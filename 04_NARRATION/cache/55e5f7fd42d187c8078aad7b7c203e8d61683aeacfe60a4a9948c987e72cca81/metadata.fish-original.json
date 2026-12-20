@@ -1,0 +1,340 @@
+{
+  "duration": 22.72,
+  "words": [
+    {
+      "text": "On",
+      "start": 0.0,
+      "end": 0.16
+    },
+    {
+      "text": "Tuesday",
+      "start": 0.16,
+      "end": 0.64
+    },
+    {
+      "text": "the",
+      "start": 0.64,
+      "end": 0.72
+    },
+    {
+      "text": "ninth",
+      "start": 0.72,
+      "end": 1.04
+    },
+    {
+      "text": "of",
+      "start": 1.04,
+      "end": 1.12
+    },
+    {
+      "text": "December",
+      "start": 1.12,
+      "end": 1.68
+    },
+    {
+      "text": "the",
+      "start": 1.92,
+      "end": 1.92
+    },
+    {
+      "text": "smog",
+      "start": 1.92,
+      "end": 2.4
+    },
+    {
+      "text": "finally",
+      "start": 2.4,
+      "end": 2.96
+    },
+    {
+      "text": "cleared",
+      "start": 2.96,
+      "end": 3.36
+    },
+    {
+      "text": "Its",
+      "start": 3.92,
+      "end": 4.08
+    },
+    {
+      "text": "disappearance",
+      "start": 4.08,
+      "end": 4.8
+    },
+    {
+      "text": "changed",
+      "start": 4.8,
+      "end": 5.28
+    },
+    {
+      "text": "what",
+      "start": 5.28,
+      "end": 5.36
+    },
+    {
+      "text": "people",
+      "start": 5.36,
+      "end": 5.68
+    },
+    {
+      "text": "could",
+      "start": 5.68,
+      "end": 5.84
+    },
+    {
+      "text": "see",
+      "start": 5.84,
+      "end": 6.16
+    },
+    {
+      "text": "it",
+      "start": 6.56,
+      "end": 6.64
+    },
+    {
+      "text": "did",
+      "start": 6.64,
+      "end": 6.8
+    },
+    {
+      "text": "not",
+      "start": 6.8,
+      "end": 7.04
+    },
+    {
+      "text": "undo",
+      "start": 7.04,
+      "end": 7.44
+    },
+    {
+      "text": "what",
+      "start": 7.44,
+      "end": 7.6
+    },
+    {
+      "text": "they",
+      "start": 7.6,
+      "end": 7.76
+    },
+    {
+      "text": "had",
+      "start": 7.76,
+      "end": 7.92
+    },
+    {
+      "text": "inhaled",
+      "start": 7.92,
+      "end": 8.4
+    },
+    {
+      "text": "The",
+      "start": 8.96,
+      "end": 9.04
+    },
+    {
+      "text": "crisis",
+      "start": 9.04,
+      "end": 9.52
+    },
+    {
+      "text": "revealed",
+      "start": 9.52,
+      "end": 9.92
+    },
+    {
+      "text": "the",
+      "start": 9.92,
+      "end": 9.92
+    },
+    {
+      "text": "cost",
+      "start": 9.92,
+      "end": 10.4
+    },
+    {
+      "text": "of",
+      "start": 10.4,
+      "end": 10.48
+    },
+    {
+      "text": "treating",
+      "start": 10.48,
+      "end": 10.88
+    },
+    {
+      "text": "smoke",
+      "start": 10.88,
+      "end": 11.28
+    },
+    {
+      "text": "as",
+      "start": 11.28,
+      "end": 11.44
+    },
+    {
+      "text": "an",
+      "start": 11.44,
+      "end": 11.52
+    },
+    {
+      "text": "unavoidable",
+      "start": 11.6,
+      "end": 12.16
+    },
+    {
+      "text": "feature",
+      "start": 12.16,
+      "end": 12.64
+    },
+    {
+      "text": "of",
+      "start": 12.64,
+      "end": 12.72
+    },
+    {
+      "text": "city",
+      "start": 12.72,
+      "end": 12.96
+    },
+    {
+      "text": "life",
+      "start": 12.96,
+      "end": 13.36
+    },
+    {
+      "text": "London",
+      "start": 13.92,
+      "end": 14.24
+    },
+    {
+      "text": "had",
+      "start": 14.24,
+      "end": 14.32
+    },
+    {
+      "text": "experienced",
+      "start": 14.32,
+      "end": 14.88
+    },
+    {
+      "text": "dangerous",
+      "start": 14.88,
+      "end": 15.44
+    },
+    {
+      "text": "fogs",
+      "start": 15.44,
+      "end": 15.76
+    },
+    {
+      "text": "before",
+      "start": 15.76,
+      "end": 16.32
+    },
+    {
+      "text": "but",
+      "start": 16.64,
+      "end": 16.72
+    },
+    {
+      "text": "the",
+      "start": 16.72,
+      "end": 16.8
+    },
+    {
+      "text": "scale",
+      "start": 16.8,
+      "end": 17.28
+    },
+    {
+      "text": "of",
+      "start": 17.28,
+      "end": 17.36
+    },
+    {
+      "text": "this",
+      "start": 17.36,
+      "end": 17.6
+    },
+    {
+      "text": "event",
+      "start": 17.6,
+      "end": 17.92
+    },
+    {
+      "text": "made",
+      "start": 17.92,
+      "end": 18.08
+    },
+    {
+      "text": "the",
+      "start": 18.08,
+      "end": 18.16
+    },
+    {
+      "text": "relationship",
+      "start": 18.16,
+      "end": 18.8
+    },
+    {
+      "text": "between",
+      "start": 18.8,
+      "end": 19.2
+    },
+    {
+      "text": "polluted",
+      "start": 19.2,
+      "end": 19.6
+    },
+    {
+      "text": "air",
+      "start": 19.6,
+      "end": 19.92
+    },
+    {
+      "text": "and",
+      "start": 19.92,
+      "end": 20.08
+    },
+    {
+      "text": "public",
+      "start": 20.08,
+      "end": 20.48
+    },
+    {
+      "text": "health",
+      "start": 20.48,
+      "end": 20.8
+    },
+    {
+      "text": "much",
+      "start": 21.04,
+      "end": 21.36
+    },
+    {
+      "text": "harder",
+      "start": 21.36,
+      "end": 21.68
+    },
+    {
+      "text": "to",
+      "start": 21.68,
+      "end": 21.76
+    },
+    {
+      "text": "set",
+      "start": 21.76,
+      "end": 22.0
+    },
+    {
+      "text": "aside",
+      "start": 22.0,
+      "end": 22.48
+    }
+  ],
+  "text": "On Tuesday, the ninth of December, the smog finally cleared. Its disappearance changed what people could see; it did not undo what they had inhaled. The crisis revealed the cost of treating smoke as an unavoidable feature of city life. London had experienced dangerous fogs before, but the scale of this event made the relationship between polluted air and public health much harder to set aside.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "b2fe8602449c2e6eb5bb9fefe255249faae5319b7c5e0a684fe9261e2b3ba6b7"
+}

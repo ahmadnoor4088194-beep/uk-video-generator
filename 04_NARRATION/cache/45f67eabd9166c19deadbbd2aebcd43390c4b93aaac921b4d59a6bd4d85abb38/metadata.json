@@ -1,0 +1,693 @@
+{
+  "duration": 23.28,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.0,
+      "end": 0.09
+    },
+    {
+      "text": "Great",
+      "start": 0.09,
+      "end": 0.39
+    },
+    {
+      "text": "Smog",
+      "start": 0.39,
+      "end": 0.81
+    },
+    {
+      "text": "lasted",
+      "start": 0.81,
+      "end": 1.23
+    },
+    {
+      "text": "from",
+      "start": 1.23,
+      "end": 1.38
+    },
+    {
+      "text": "the",
+      "start": 1.38,
+      "end": 1.47
+    },
+    {
+      "text": "fifth",
+      "start": 1.47,
+      "end": 1.89
+    },
+    {
+      "text": "to",
+      "start": 1.95,
+      "end": 2.1
+    },
+    {
+      "text": "the",
+      "start": 2.1,
+      "end": 2.22
+    },
+    {
+      "text": "ninth",
+      "start": 2.22,
+      "end": 2.58
+    },
+    {
+      "text": "of",
+      "start": 2.58,
+      "end": 2.64
+    },
+    {
+      "text": "December.",
+      "start": 2.64,
+      "end": 3.18
+    },
+    {
+      "text": "Its",
+      "start": 3.69,
+      "end": 3.93
+    },
+    {
+      "text": "lesson",
+      "start": 3.93,
+      "end": 4.32
+    },
+    {
+      "text": "reaches",
+      "start": 4.32,
+      "end": 4.65
+    },
+    {
+      "text": "far",
+      "start": 4.65,
+      "end": 5.01
+    },
+    {
+      "text": "beyond",
+      "start": 5.01,
+      "end": 5.37
+    },
+    {
+      "text": "those",
+      "start": 5.37,
+      "end": 5.58
+    },
+    {
+      "text": "dates.",
+      "start": 5.58,
+      "end": 6.0
+    },
+    {
+      "text": "Something",
+      "start": 6.42,
+      "end": 6.81
+    },
+    {
+      "text": "familiar",
+      "start": 6.81,
+      "end": 7.35
+    },
+    {
+      "text": "can",
+      "start": 7.35,
+      "end": 7.5
+    },
+    {
+      "text": "be",
+      "start": 7.5,
+      "end": 7.62
+    },
+    {
+      "text": "dangerous,",
+      "start": 7.62,
+      "end": 8.25
+    },
+    {
+      "text": "and",
+      "start": 8.52,
+      "end": 8.67
+    },
+    {
+      "text": "something",
+      "start": 8.67,
+      "end": 9.0
+    },
+    {
+      "text": "shared",
+      "start": 9.0,
+      "end": 9.33
+    },
+    {
+      "text": "by",
+      "start": 9.33,
+      "end": 9.51
+    },
+    {
+      "text": "everyone",
+      "start": 9.54,
+      "end": 10.11
+    },
+    {
+      "text": "can",
+      "start": 10.14,
+      "end": 10.32
+    },
+    {
+      "text": "demand",
+      "start": 10.32,
+      "end": 10.68
+    },
+    {
+      "text": "collective",
+      "start": 10.68,
+      "end": 11.22
+    },
+    {
+      "text": "action.",
+      "start": 11.22,
+      "end": 11.7
+    },
+    {
+      "text": "London",
+      "start": 12.27,
+      "end": 12.72
+    },
+    {
+      "text": "learned",
+      "start": 12.72,
+      "end": 12.99
+    },
+    {
+      "text": "that",
+      "start": 12.99,
+      "end": 13.11
+    },
+    {
+      "text": "the",
+      "start": 13.11,
+      "end": 13.26
+    },
+    {
+      "text": "air",
+      "start": 13.29,
+      "end": 13.53
+    },
+    {
+      "text": "between",
+      "start": 13.53,
+      "end": 13.86
+    },
+    {
+      "text": "its",
+      "start": 13.86,
+      "end": 14.01
+    },
+    {
+      "text": "buildings",
+      "start": 14.01,
+      "end": 14.52
+    },
+    {
+      "text": "was",
+      "start": 14.52,
+      "end": 14.67
+    },
+    {
+      "text": "part",
+      "start": 14.67,
+      "end": 14.97
+    },
+    {
+      "text": "of",
+      "start": 14.97,
+      "end": 15.03
+    },
+    {
+      "text": "the",
+      "start": 15.03,
+      "end": 15.12
+    },
+    {
+      "text": "city's",
+      "start": 15.12,
+      "end": 15.48
+    },
+    {
+      "text": "life",
+      "start": 15.48,
+      "end": 15.78
+    },
+    {
+      "text": "support.",
+      "start": 15.78,
+      "end": 16.26
+    },
+    {
+      "text": "When",
+      "start": 16.71,
+      "end": 16.92
+    },
+    {
+      "text": "the",
+      "start": 16.92,
+      "end": 17.01
+    },
+    {
+      "text": "fog",
+      "start": 17.01,
+      "end": 17.37
+    },
+    {
+      "text": "lifted,",
+      "start": 17.37,
+      "end": 17.85
+    },
+    {
+      "text": "the",
+      "start": 17.94,
+      "end": 18.06
+    },
+    {
+      "text": "question",
+      "start": 18.06,
+      "end": 18.48
+    },
+    {
+      "text": "remained:",
+      "start": 18.48,
+      "end": 18.96
+    },
+    {
+      "text": "what",
+      "start": 19.32,
+      "end": 19.65
+    },
+    {
+      "text": "must",
+      "start": 19.65,
+      "end": 19.92
+    },
+    {
+      "text": "a",
+      "start": 19.92,
+      "end": 19.95
+    },
+    {
+      "text": "city",
+      "start": 19.95,
+      "end": 20.16
+    },
+    {
+      "text": "change",
+      "start": 20.28,
+      "end": 20.82
+    },
+    {
+      "text": "so",
+      "start": 20.85,
+      "end": 21.03
+    },
+    {
+      "text": "that",
+      "start": 21.03,
+      "end": 21.21
+    },
+    {
+      "text": "an",
+      "start": 21.21,
+      "end": 21.3
+    },
+    {
+      "text": "ordinary",
+      "start": 21.33,
+      "end": 21.84
+    },
+    {
+      "text": "breath",
+      "start": 21.84,
+      "end": 22.26
+    },
+    {
+      "text": "can",
+      "start": 22.26,
+      "end": 22.41
+    },
+    {
+      "text": "be",
+      "start": 22.41,
+      "end": 22.53
+    },
+    {
+      "text": "safe?",
+      "start": 22.53,
+      "end": 23.04
+    }
+  ],
+  "text": "The Great Smog lasted from the fifth to the ninth of December. Its lesson reaches far beyond those dates. Something familiar can be dangerous, and something shared by everyone can demand collective action. London learned that the air between its buildings was part of the city's life support. When the fog lifted, the question remained: what must a city change so that an ordinary breath can be safe?",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "030e83c5e6e1101545cfa6cd35d031d02cd743e03aa044db0d6b5a534b714b01",
+  "original_fish_words": [
+    {
+      "text": "The",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "Great",
+      "start": 0.08,
+      "end": 0.32
+    },
+    {
+      "text": "Smog",
+      "start": 0.32,
+      "end": 0.8
+    },
+    {
+      "text": "lasted",
+      "start": 0.8,
+      "end": 1.2
+    },
+    {
+      "text": "from",
+      "start": 1.2,
+      "end": 1.36
+    },
+    {
+      "text": "the",
+      "start": 1.36,
+      "end": 1.44
+    },
+    {
+      "text": "fifth",
+      "start": 1.44,
+      "end": 1.84
+    },
+    {
+      "text": "to",
+      "start": 2.0,
+      "end": 2.08
+    },
+    {
+      "text": "the",
+      "start": 2.08,
+      "end": 2.16
+    },
+    {
+      "text": "ninth",
+      "start": 2.16,
+      "end": 2.56
+    },
+    {
+      "text": "of",
+      "start": 2.56,
+      "end": 2.64
+    },
+    {
+      "text": "December",
+      "start": 2.64,
+      "end": 3.2
+    },
+    {
+      "text": "Its",
+      "start": 3.68,
+      "end": 3.92
+    },
+    {
+      "text": "lesson",
+      "start": 3.92,
+      "end": 4.32
+    },
+    {
+      "text": "reaches",
+      "start": 4.32,
+      "end": 4.64
+    },
+    {
+      "text": "far",
+      "start": 4.64,
+      "end": 4.96
+    },
+    {
+      "text": "beyond",
+      "start": 4.96,
+      "end": 5.36
+    },
+    {
+      "text": "those",
+      "start": 5.36,
+      "end": 5.6
+    },
+    {
+      "text": "dates",
+      "start": 5.6,
+      "end": 6.0
+    },
+    {
+      "text": "Something",
+      "start": 6.4,
+      "end": 6.8
+    },
+    {
+      "text": "familiar",
+      "start": 6.8,
+      "end": 7.36
+    },
+    {
+      "text": "can",
+      "start": 7.36,
+      "end": 7.52
+    },
+    {
+      "text": "be",
+      "start": 7.52,
+      "end": 7.6
+    },
+    {
+      "text": "dangerous",
+      "start": 7.6,
+      "end": 8.24
+    },
+    {
+      "text": "and",
+      "start": 8.56,
+      "end": 8.64
+    },
+    {
+      "text": "something",
+      "start": 8.64,
+      "end": 8.96
+    },
+    {
+      "text": "shared",
+      "start": 8.96,
+      "end": 9.28
+    },
+    {
+      "text": "by",
+      "start": 9.28,
+      "end": 9.52
+    },
+    {
+      "text": "everyone",
+      "start": 9.52,
+      "end": 10.08
+    },
+    {
+      "text": "can",
+      "start": 10.16,
+      "end": 10.32
+    },
+    {
+      "text": "demand",
+      "start": 10.32,
+      "end": 10.64
+    },
+    {
+      "text": "collective",
+      "start": 10.64,
+      "end": 11.2
+    },
+    {
+      "text": "action",
+      "start": 11.2,
+      "end": 11.68
+    },
+    {
+      "text": "London",
+      "start": 12.32,
+      "end": 12.72
+    },
+    {
+      "text": "learned",
+      "start": 12.72,
+      "end": 13.04
+    },
+    {
+      "text": "that",
+      "start": 13.04,
+      "end": 13.12
+    },
+    {
+      "text": "the",
+      "start": 13.12,
+      "end": 13.2
+    },
+    {
+      "text": "air",
+      "start": 13.28,
+      "end": 13.52
+    },
+    {
+      "text": "between",
+      "start": 13.52,
+      "end": 13.84
+    },
+    {
+      "text": "its",
+      "start": 13.84,
+      "end": 14.0
+    },
+    {
+      "text": "buildings",
+      "start": 14.0,
+      "end": 14.48
+    },
+    {
+      "text": "was",
+      "start": 14.48,
+      "end": 14.64
+    },
+    {
+      "text": "part",
+      "start": 14.64,
+      "end": 14.96
+    },
+    {
+      "text": "of",
+      "start": 14.96,
+      "end": 15.04
+    },
+    {
+      "text": "the",
+      "start": 15.04,
+      "end": 15.12
+    },
+    {
+      "text": "city's",
+      "start": 15.12,
+      "end": 15.44
+    },
+    {
+      "text": "life",
+      "start": 15.44,
+      "end": 15.76
+    },
+    {
+      "text": "support",
+      "start": 15.76,
+      "end": 16.16
+    },
+    {
+      "text": "When",
+      "start": 16.8,
+      "end": 16.88
+    },
+    {
+      "text": "the",
+      "start": 16.88,
+      "end": 16.96
+    },
+    {
+      "text": "fog",
+      "start": 16.96,
+      "end": 17.36
+    },
+    {
+      "text": "lifted",
+      "start": 17.36,
+      "end": 17.76
+    },
+    {
+      "text": "the",
+      "start": 17.92,
+      "end": 18.0
+    },
+    {
+      "text": "question",
+      "start": 18.0,
+      "end": 18.48
+    },
+    {
+      "text": "remained",
+      "start": 18.48,
+      "end": 18.88
+    },
+    {
+      "text": "what",
+      "start": 19.36,
+      "end": 19.6
+    },
+    {
+      "text": "must",
+      "start": 19.6,
+      "end": 19.84
+    },
+    {
+      "text": "a",
+      "start": 19.84,
+      "end": 19.92
+    },
+    {
+      "text": "city",
+      "start": 19.92,
+      "end": 20.24
+    },
+    {
+      "text": "change",
+      "start": 20.24,
+      "end": 20.8
+    },
+    {
+      "text": "so",
+      "start": 20.88,
+      "end": 21.12
+    },
+    {
+      "text": "that",
+      "start": 21.12,
+      "end": 21.12
+    },
+    {
+      "text": "an",
+      "start": 21.12,
+      "end": 21.28
+    },
+    {
+      "text": "ordinary",
+      "start": 21.36,
+      "end": 21.76
+    },
+    {
+      "text": "breath",
+      "start": 21.76,
+      "end": 22.24
+    },
+    {
+      "text": "can",
+      "start": 22.24,
+      "end": 22.4
+    },
+    {
+      "text": "be",
+      "start": 22.4,
+      "end": 22.48
+    },
+    {
+      "text": "safe",
+      "start": 22.48,
+      "end": 23.04
+    }
+  ],
+  "alignment_method": "Vosk transcript-constrained acoustic recognition; exact lexical match"
+}

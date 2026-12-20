@@ -1,0 +1,673 @@
+{
+  "duration": 24.76,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.0,
+      "end": 0.15
+    },
+    {
+      "text": "visible",
+      "start": 0.15,
+      "end": 0.57
+    },
+    {
+      "text": "fog",
+      "start": 0.57,
+      "end": 1.08
+    },
+    {
+      "text": "and",
+      "start": 1.08,
+      "end": 1.2
+    },
+    {
+      "text": "the",
+      "start": 1.2,
+      "end": 1.32
+    },
+    {
+      "text": "invisible",
+      "start": 1.32,
+      "end": 1.83
+    },
+    {
+      "text": "health",
+      "start": 1.83,
+      "end": 2.13
+    },
+    {
+      "text": "damage",
+      "start": 2.13,
+      "end": 2.52
+    },
+    {
+      "text": "were",
+      "start": 2.52,
+      "end": 2.64
+    },
+    {
+      "text": "connected,",
+      "start": 2.64,
+      "end": 3.24
+    },
+    {
+      "text": "but",
+      "start": 3.48,
+      "end": 3.66
+    },
+    {
+      "text": "they",
+      "start": 3.66,
+      "end": 3.75
+    },
+    {
+      "text": "were",
+      "start": 3.75,
+      "end": 3.9
+    },
+    {
+      "text": "not",
+      "start": 3.9,
+      "end": 4.2
+    },
+    {
+      "text": "the",
+      "start": 4.2,
+      "end": 4.29
+    },
+    {
+      "text": "same",
+      "start": 4.29,
+      "end": 4.59
+    },
+    {
+      "text": "thing.",
+      "start": 4.59,
+      "end": 4.95
+    },
+    {
+      "text": "A",
+      "start": 5.67,
+      "end": 5.76
+    },
+    {
+      "text": "photograph",
+      "start": 5.76,
+      "end": 6.33
+    },
+    {
+      "text": "can",
+      "start": 6.33,
+      "end": 6.48
+    },
+    {
+      "text": "show",
+      "start": 6.48,
+      "end": 6.69
+    },
+    {
+      "text": "a",
+      "start": 6.69,
+      "end": 6.72
+    },
+    {
+      "text": "street",
+      "start": 6.72,
+      "end": 7.14
+    },
+    {
+      "text": "disappearing",
+      "start": 7.14,
+      "end": 7.77
+    },
+    {
+      "text": "into",
+      "start": 7.77,
+      "end": 7.95
+    },
+    {
+      "text": "haze.",
+      "start": 7.95,
+      "end": 8.43
+    },
+    {
+      "text": "It",
+      "start": 8.85,
+      "end": 9.0
+    },
+    {
+      "text": "cannot",
+      "start": 9.0,
+      "end": 9.36
+    },
+    {
+      "text": "by",
+      "start": 9.36,
+      "end": 9.57
+    },
+    {
+      "text": "itself",
+      "start": 9.57,
+      "end": 10.08
+    },
+    {
+      "text": "measure",
+      "start": 10.11,
+      "end": 10.41
+    },
+    {
+      "text": "the",
+      "start": 10.41,
+      "end": 10.53
+    },
+    {
+      "text": "mixture",
+      "start": 10.53,
+      "end": 10.98
+    },
+    {
+      "text": "entering",
+      "start": 10.98,
+      "end": 11.34
+    },
+    {
+      "text": "someone's",
+      "start": 11.34,
+      "end": 11.73
+    },
+    {
+      "text": "lungs,",
+      "start": 11.73,
+      "end": 12.21
+    },
+    {
+      "text": "or",
+      "start": 12.48,
+      "end": 12.72
+    },
+    {
+      "text": "establish",
+      "start": 12.72,
+      "end": 13.23
+    },
+    {
+      "text": "the",
+      "start": 13.23,
+      "end": 13.35
+    },
+    {
+      "text": "number",
+      "start": 13.35,
+      "end": 13.62
+    },
+    {
+      "text": "of",
+      "start": 13.62,
+      "end": 13.74
+    },
+    {
+      "text": "deaths",
+      "start": 13.74,
+      "end": 14.19
+    },
+    {
+      "text": "caused",
+      "start": 14.19,
+      "end": 14.55
+    },
+    {
+      "text": "by",
+      "start": 14.55,
+      "end": 14.7
+    },
+    {
+      "text": "exposure.",
+      "start": 14.7,
+      "end": 15.36
+    },
+    {
+      "text": "Reconstructing",
+      "start": 16.05,
+      "end": 16.83
+    },
+    {
+      "text": "the",
+      "start": 16.83,
+      "end": 16.95
+    },
+    {
+      "text": "event",
+      "start": 16.95,
+      "end": 17.25
+    },
+    {
+      "text": "requires",
+      "start": 17.25,
+      "end": 17.73
+    },
+    {
+      "text": "weather",
+      "start": 17.73,
+      "end": 18.03
+    },
+    {
+      "text": "records,",
+      "start": 18.03,
+      "end": 18.57
+    },
+    {
+      "text": "evidence",
+      "start": 18.75,
+      "end": 19.17
+    },
+    {
+      "text": "of",
+      "start": 19.17,
+      "end": 19.26
+    },
+    {
+      "text": "pollution,",
+      "start": 19.26,
+      "end": 19.89
+    },
+    {
+      "text": "and",
+      "start": 20.16,
+      "end": 20.25
+    },
+    {
+      "text": "mortality",
+      "start": 20.25,
+      "end": 20.85
+    },
+    {
+      "text": "information.",
+      "start": 20.85,
+      "end": 21.51
+    },
+    {
+      "text": "Each",
+      "start": 22.08,
+      "end": 22.35
+    },
+    {
+      "text": "source",
+      "start": 22.35,
+      "end": 22.74
+    },
+    {
+      "text": "answers",
+      "start": 22.74,
+      "end": 23.13
+    },
+    {
+      "text": "a",
+      "start": 23.13,
+      "end": 23.19
+    },
+    {
+      "text": "different",
+      "start": 23.19,
+      "end": 23.61
+    },
+    {
+      "text": "part",
+      "start": 23.61,
+      "end": 23.85
+    },
+    {
+      "text": "of",
+      "start": 23.85,
+      "end": 23.94
+    },
+    {
+      "text": "the",
+      "start": 23.94,
+      "end": 24.03
+    },
+    {
+      "text": "question.",
+      "start": 24.03,
+      "end": 24.57
+    }
+  ],
+  "text": "The visible fog and the invisible health damage were connected, but they were not the same thing. A photograph can show a street disappearing into haze. It cannot by itself measure the mixture entering someone's lungs, or establish the number of deaths caused by exposure. Reconstructing the event requires weather records, evidence of pollution, and mortality information. Each source answers a different part of the question.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "480db63f86b4b034980da6b5a2fb20f4dee7c8ffbc39ae05e714f48aaaa956b0",
+  "original_fish_words": [
+    {
+      "text": "The",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "visible",
+      "start": 0.08,
+      "end": 0.56
+    },
+    {
+      "text": "fog",
+      "start": 0.56,
+      "end": 1.04
+    },
+    {
+      "text": "and",
+      "start": 1.04,
+      "end": 1.2
+    },
+    {
+      "text": "the",
+      "start": 1.2,
+      "end": 1.28
+    },
+    {
+      "text": "invisible",
+      "start": 1.28,
+      "end": 1.76
+    },
+    {
+      "text": "health",
+      "start": 1.76,
+      "end": 2.08
+    },
+    {
+      "text": "damage",
+      "start": 2.08,
+      "end": 2.48
+    },
+    {
+      "text": "were",
+      "start": 2.48,
+      "end": 2.64
+    },
+    {
+      "text": "connected",
+      "start": 2.64,
+      "end": 3.2
+    },
+    {
+      "text": "but",
+      "start": 3.52,
+      "end": 3.68
+    },
+    {
+      "text": "they",
+      "start": 3.68,
+      "end": 3.76
+    },
+    {
+      "text": "were",
+      "start": 3.76,
+      "end": 3.84
+    },
+    {
+      "text": "not",
+      "start": 3.84,
+      "end": 4.16
+    },
+    {
+      "text": "the",
+      "start": 4.16,
+      "end": 4.24
+    },
+    {
+      "text": "same",
+      "start": 4.24,
+      "end": 4.56
+    },
+    {
+      "text": "thing",
+      "start": 4.56,
+      "end": 4.88
+    },
+    {
+      "text": "A",
+      "start": 5.68,
+      "end": 5.76
+    },
+    {
+      "text": "photograph",
+      "start": 5.76,
+      "end": 6.32
+    },
+    {
+      "text": "can",
+      "start": 6.32,
+      "end": 6.48
+    },
+    {
+      "text": "show",
+      "start": 6.48,
+      "end": 6.64
+    },
+    {
+      "text": "a",
+      "start": 6.64,
+      "end": 6.72
+    },
+    {
+      "text": "street",
+      "start": 6.72,
+      "end": 7.12
+    },
+    {
+      "text": "disappearing",
+      "start": 7.12,
+      "end": 7.76
+    },
+    {
+      "text": "into",
+      "start": 7.76,
+      "end": 7.92
+    },
+    {
+      "text": "haze",
+      "start": 7.92,
+      "end": 8.4
+    },
+    {
+      "text": "It",
+      "start": 8.8,
+      "end": 8.96
+    },
+    {
+      "text": "cannot",
+      "start": 8.96,
+      "end": 9.36
+    },
+    {
+      "text": "by",
+      "start": 9.36,
+      "end": 9.52
+    },
+    {
+      "text": "itself",
+      "start": 9.52,
+      "end": 10.08
+    },
+    {
+      "text": "measure",
+      "start": 10.08,
+      "end": 10.4
+    },
+    {
+      "text": "the",
+      "start": 10.4,
+      "end": 10.48
+    },
+    {
+      "text": "mixture",
+      "start": 10.48,
+      "end": 10.96
+    },
+    {
+      "text": "entering",
+      "start": 10.96,
+      "end": 11.28
+    },
+    {
+      "text": "someone's",
+      "start": 11.28,
+      "end": 11.68
+    },
+    {
+      "text": "lungs",
+      "start": 11.68,
+      "end": 12.16
+    },
+    {
+      "text": "or",
+      "start": 12.48,
+      "end": 12.72
+    },
+    {
+      "text": "establish",
+      "start": 12.72,
+      "end": 13.28
+    },
+    {
+      "text": "the",
+      "start": 13.28,
+      "end": 13.28
+    },
+    {
+      "text": "number",
+      "start": 13.28,
+      "end": 13.6
+    },
+    {
+      "text": "of",
+      "start": 13.6,
+      "end": 13.76
+    },
+    {
+      "text": "deaths",
+      "start": 13.76,
+      "end": 14.16
+    },
+    {
+      "text": "caused",
+      "start": 14.16,
+      "end": 14.56
+    },
+    {
+      "text": "by",
+      "start": 14.56,
+      "end": 14.72
+    },
+    {
+      "text": "exposure",
+      "start": 14.72,
+      "end": 15.28
+    },
+    {
+      "text": "Reconstructing",
+      "start": 16.08,
+      "end": 16.8
+    },
+    {
+      "text": "the",
+      "start": 16.8,
+      "end": 16.96
+    },
+    {
+      "text": "event",
+      "start": 16.96,
+      "end": 17.2
+    },
+    {
+      "text": "requires",
+      "start": 17.2,
+      "end": 17.68
+    },
+    {
+      "text": "weather",
+      "start": 17.68,
+      "end": 18.0
+    },
+    {
+      "text": "records",
+      "start": 18.0,
+      "end": 18.56
+    },
+    {
+      "text": "evidence",
+      "start": 18.8,
+      "end": 19.12
+    },
+    {
+      "text": "of",
+      "start": 19.12,
+      "end": 19.28
+    },
+    {
+      "text": "pollution",
+      "start": 19.28,
+      "end": 19.92
+    },
+    {
+      "text": "and",
+      "start": 20.08,
+      "end": 20.24
+    },
+    {
+      "text": "mortality",
+      "start": 20.24,
+      "end": 20.8
+    },
+    {
+      "text": "information",
+      "start": 20.8,
+      "end": 21.44
+    },
+    {
+      "text": "Each",
+      "start": 22.08,
+      "end": 22.32
+    },
+    {
+      "text": "source",
+      "start": 22.32,
+      "end": 22.72
+    },
+    {
+      "text": "answers",
+      "start": 22.72,
+      "end": 23.12
+    },
+    {
+      "text": "a",
+      "start": 23.12,
+      "end": 23.2
+    },
+    {
+      "text": "different",
+      "start": 23.2,
+      "end": 23.6
+    },
+    {
+      "text": "part",
+      "start": 23.6,
+      "end": 23.84
+    },
+    {
+      "text": "of",
+      "start": 23.84,
+      "end": 23.92
+    },
+    {
+      "text": "the",
+      "start": 23.92,
+      "end": 24.0
+    },
+    {
+      "text": "question",
+      "start": 24.0,
+      "end": 24.48
+    }
+  ],
+  "alignment_method": "Vosk transcript-constrained acoustic recognition; exact lexical match"
+}

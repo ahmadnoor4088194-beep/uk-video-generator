@@ -1,0 +1,4065 @@
+{
+  "duration": 303.7,
+  "words": [
+    {
+      "text": "London",
+      "start": 0.03,
+      "end": 0.42
+    },
+    {
+      "text": "did",
+      "start": 0.42,
+      "end": 0.57
+    },
+    {
+      "text": "not",
+      "start": 0.57,
+      "end": 0.9
+    },
+    {
+      "text": "hear",
+      "start": 0.9,
+      "end": 1.11
+    },
+    {
+      "text": "this",
+      "start": 1.11,
+      "end": 1.29
+    },
+    {
+      "text": "disaster",
+      "start": 1.29,
+      "end": 1.8
+    },
+    {
+      "text": "coming.",
+      "start": 1.8,
+      "end": 2.19
+    },
+    {
+      "text": "There",
+      "start": 2.61,
+      "end": 2.76
+    },
+    {
+      "text": "was",
+      "start": 2.76,
+      "end": 2.88
+    },
+    {
+      "text": "no",
+      "start": 2.88,
+      "end": 3.12
+    },
+    {
+      "text": "explosion,",
+      "start": 3.12,
+      "end": 3.81
+    },
+    {
+      "text": "no",
+      "start": 3.9,
+      "end": 4.14
+    },
+    {
+      "text": "sudden",
+      "start": 4.14,
+      "end": 4.5
+    },
+    {
+      "text": "wall",
+      "start": 4.5,
+      "end": 4.8
+    },
+    {
+      "text": "of",
+      "start": 4.8,
+      "end": 4.92
+    },
+    {
+      "text": "water.",
+      "start": 4.92,
+      "end": 5.31
+    },
+    {
+      "text": "On",
+      "start": 5.88,
+      "end": 6.09
+    },
+    {
+      "text": "Friday,",
+      "start": 6.09,
+      "end": 6.54
+    },
+    {
+      "text": "the",
+      "start": 6.54,
+      "end": 6.69
+    },
+    {
+      "text": "fifth",
+      "start": 6.69,
+      "end": 6.99
+    },
+    {
+      "text": "of",
+      "start": 6.99,
+      "end": 7.05
+    },
+    {
+      "text": "December,",
+      "start": 7.05,
+      "end": 7.53
+    },
+    {
+      "text": "nineteen",
+      "start": 7.53,
+      "end": 8.01
+    },
+    {
+      "text": "fifty-two,",
+      "start": 8.01,
+      "end": 8.64
+    },
+    {
+      "text": "a",
+      "start": 8.94,
+      "end": 9.03
+    },
+    {
+      "text": "smoky",
+      "start": 9.03,
+      "end": 9.54
+    },
+    {
+      "text": "fog",
+      "start": 9.54,
+      "end": 9.99
+    },
+    {
+      "text": "settled",
+      "start": 9.99,
+      "end": 10.32
+    },
+    {
+      "text": "over",
+      "start": 10.32,
+      "end": 10.5
+    },
+    {
+      "text": "the",
+      "start": 10.5,
+      "end": 10.59
+    },
+    {
+      "text": "capital.",
+      "start": 10.59,
+      "end": 11.07
+    },
+    {
+      "text": "By",
+      "start": 11.64,
+      "end": 11.82
+    },
+    {
+      "text": "night,",
+      "start": 11.82,
+      "end": 12.27
+    },
+    {
+      "text": "familiar",
+      "start": 12.36,
+      "end": 12.87
+    },
+    {
+      "text": "streets",
+      "start": 12.87,
+      "end": 13.26
+    },
+    {
+      "text": "were",
+      "start": 13.26,
+      "end": 13.35
+    },
+    {
+      "text": "becoming",
+      "start": 13.35,
+      "end": 13.74
+    },
+    {
+      "text": "difficult",
+      "start": 13.74,
+      "end": 14.22
+    },
+    {
+      "text": "to",
+      "start": 14.22,
+      "end": 14.31
+    },
+    {
+      "text": "recognise.",
+      "start": 14.31,
+      "end": 14.97
+    },
+    {
+      "text": "Over",
+      "start": 15.54,
+      "end": 15.75
+    },
+    {
+      "text": "the",
+      "start": 15.75,
+      "end": 15.84
+    },
+    {
+      "text": "following",
+      "start": 15.84,
+      "end": 16.26
+    },
+    {
+      "text": "days,",
+      "start": 16.26,
+      "end": 16.65
+    },
+    {
+      "text": "the",
+      "start": 16.83,
+      "end": 17.01
+    },
+    {
+      "text": "air",
+      "start": 17.01,
+      "end": 17.25
+    },
+    {
+      "text": "that",
+      "start": 17.25,
+      "end": 17.4
+    },
+    {
+      "text": "Londoners",
+      "start": 17.4,
+      "end": 17.85
+    },
+    {
+      "text": "depended",
+      "start": 17.85,
+      "end": 18.33
+    },
+    {
+      "text": "on",
+      "start": 18.33,
+      "end": 18.54
+    },
+    {
+      "text": "would",
+      "start": 18.57,
+      "end": 18.72
+    },
+    {
+      "text": "become",
+      "start": 18.72,
+      "end": 18.99
+    },
+    {
+      "text": "a",
+      "start": 18.99,
+      "end": 19.05
+    },
+    {
+      "text": "danger",
+      "start": 19.08,
+      "end": 19.5
+    },
+    {
+      "text": "they",
+      "start": 19.5,
+      "end": 19.65
+    },
+    {
+      "text": "could",
+      "start": 19.65,
+      "end": 19.83
+    },
+    {
+      "text": "not",
+      "start": 19.83,
+      "end": 20.13
+    },
+    {
+      "text": "simply",
+      "start": 20.16,
+      "end": 20.49
+    },
+    {
+      "text": "leave",
+      "start": 20.49,
+      "end": 20.73
+    },
+    {
+      "text": "behind.",
+      "start": 20.73,
+      "end": 21.27
+    },
+    {
+      "text": "The",
+      "start": 21.66,
+      "end": 21.74
+    },
+    {
+      "text": "cold",
+      "start": 21.74,
+      "end": 22.14
+    },
+    {
+      "text": "had",
+      "start": 22.14,
+      "end": 22.22
+    },
+    {
+      "text": "come",
+      "start": 22.22,
+      "end": 22.46
+    },
+    {
+      "text": "first",
+      "start": 22.46,
+      "end": 22.94
+    },
+    {
+      "text": "November",
+      "start": 23.5,
+      "end": 23.98
+    },
+    {
+      "text": "and",
+      "start": 23.98,
+      "end": 24.06
+    },
+    {
+      "text": "early",
+      "start": 24.06,
+      "end": 24.38
+    },
+    {
+      "text": "December",
+      "start": 24.38,
+      "end": 24.78
+    },
+    {
+      "text": "had",
+      "start": 24.78,
+      "end": 24.94
+    },
+    {
+      "text": "brought",
+      "start": 24.94,
+      "end": 25.18
+    },
+    {
+      "text": "wintry",
+      "start": 25.18,
+      "end": 25.66
+    },
+    {
+      "text": "weather",
+      "start": 25.66,
+      "end": 25.98
+    },
+    {
+      "text": "and",
+      "start": 26.3,
+      "end": 26.38
+    },
+    {
+      "text": "people",
+      "start": 26.38,
+      "end": 26.7
+    },
+    {
+      "text": "burned",
+      "start": 26.7,
+      "end": 27.1
+    },
+    {
+      "text": "coal",
+      "start": 27.1,
+      "end": 27.42
+    },
+    {
+      "text": "to",
+      "start": 27.42,
+      "end": 27.5
+    },
+    {
+      "text": "keep",
+      "start": 27.5,
+      "end": 27.740000000000002
+    },
+    {
+      "text": "their",
+      "start": 27.740000000000002,
+      "end": 27.9
+    },
+    {
+      "text": "homes",
+      "start": 27.9,
+      "end": 28.22
+    },
+    {
+      "text": "warm",
+      "start": 28.22,
+      "end": 28.54
+    },
+    {
+      "text": "Across",
+      "start": 29.259999999999998,
+      "end": 29.66
+    },
+    {
+      "text": "the",
+      "start": 29.66,
+      "end": 29.740000000000002
+    },
+    {
+      "text": "city",
+      "start": 29.740000000000002,
+      "end": 30.14
+    },
+    {
+      "text": "countless",
+      "start": 30.380000000000003,
+      "end": 30.86
+    },
+    {
+      "text": "domestic",
+      "start": 30.86,
+      "end": 31.259999999999998
+    },
+    {
+      "text": "chimneys",
+      "start": 31.259999999999998,
+      "end": 31.740000000000002
+    },
+    {
+      "text": "joined",
+      "start": 31.740000000000002,
+      "end": 32.06
+    },
+    {
+      "text": "the",
+      "start": 32.06,
+      "end": 32.14
+    },
+    {
+      "text": "smoke",
+      "start": 32.14,
+      "end": 32.54
+    },
+    {
+      "text": "from",
+      "start": 32.54,
+      "end": 32.7
+    },
+    {
+      "text": "industry",
+      "start": 32.7,
+      "end": 33.26
+    },
+    {
+      "text": "Coal",
+      "start": 33.9,
+      "end": 34.14
+    },
+    {
+      "text": "supported",
+      "start": 34.14,
+      "end": 34.620000000000005
+    },
+    {
+      "text": "everyday",
+      "start": 34.620000000000005,
+      "end": 35.1
+    },
+    {
+      "text": "life",
+      "start": 35.1,
+      "end": 35.5
+    },
+    {
+      "text": "warmth",
+      "start": 35.82,
+      "end": 36.22
+    },
+    {
+      "text": "work",
+      "start": 36.46,
+      "end": 36.94
+    },
+    {
+      "text": "and",
+      "start": 37.18,
+      "end": 37.26
+    },
+    {
+      "text": "the",
+      "start": 37.26,
+      "end": 37.34
+    },
+    {
+      "text": "routines",
+      "start": 37.34,
+      "end": 37.9
+    },
+    {
+      "text": "of",
+      "start": 37.9,
+      "end": 37.980000000000004
+    },
+    {
+      "text": "a",
+      "start": 38.010000000000005,
+      "end": 38.04
+    },
+    {
+      "text": "great",
+      "start": 38.04,
+      "end": 38.379999999999995
+    },
+    {
+      "text": "capital",
+      "start": 38.379999999999995,
+      "end": 38.86
+    },
+    {
+      "text": "Its",
+      "start": 39.42,
+      "end": 39.58
+    },
+    {
+      "text": "smoke",
+      "start": 39.58,
+      "end": 39.980000000000004
+    },
+    {
+      "text": "was",
+      "start": 39.980000000000004,
+      "end": 40.14
+    },
+    {
+      "text": "familiar",
+      "start": 40.14,
+      "end": 40.7
+    },
+    {
+      "text": "That",
+      "start": 41.260000000000005,
+      "end": 41.34
+    },
+    {
+      "text": "familiarity",
+      "start": 41.34,
+      "end": 42.06
+    },
+    {
+      "text": "could",
+      "start": 42.06,
+      "end": 42.22
+    },
+    {
+      "text": "make",
+      "start": 42.22,
+      "end": 42.379999999999995
+    },
+    {
+      "text": "a",
+      "start": 42.39,
+      "end": 42.45
+    },
+    {
+      "text": "dangerous",
+      "start": 42.45,
+      "end": 42.94
+    },
+    {
+      "text": "atmosphere",
+      "start": 42.94,
+      "end": 43.5
+    },
+    {
+      "text": "seem",
+      "start": 43.5,
+      "end": 43.739999999999995
+    },
+    {
+      "text": "like",
+      "start": 43.739999999999995,
+      "end": 43.980000000000004
+    },
+    {
+      "text": "another",
+      "start": 43.980000000000004,
+      "end": 44.379999999999995
+    },
+    {
+      "text": "unpleasant",
+      "start": 44.379999999999995,
+      "end": 45.019999999999996
+    },
+    {
+      "text": "London",
+      "start": 45.019999999999996,
+      "end": 45.34
+    },
+    {
+      "text": "winter",
+      "start": 45.34,
+      "end": 45.82
+    },
+    {
+      "text": "Then",
+      "start": 46.2,
+      "end": 46.410000000000004
+    },
+    {
+      "text": "the",
+      "start": 46.410000000000004,
+      "end": 46.5
+    },
+    {
+      "text": "weather",
+      "start": 46.5,
+      "end": 46.830000000000005
+    },
+    {
+      "text": "closed",
+      "start": 46.830000000000005,
+      "end": 47.190000000000005
+    },
+    {
+      "text": "the",
+      "start": 47.190000000000005,
+      "end": 47.28
+    },
+    {
+      "text": "trap.",
+      "start": 47.28,
+      "end": 47.7
+    },
+    {
+      "text": "An",
+      "start": 48.150000000000006,
+      "end": 48.330000000000005
+    },
+    {
+      "text": "area",
+      "start": 48.330000000000005,
+      "end": 48.63
+    },
+    {
+      "text": "of",
+      "start": 48.63,
+      "end": 48.720000000000006
+    },
+    {
+      "text": "high",
+      "start": 48.720000000000006,
+      "end": 48.93
+    },
+    {
+      "text": "pressure",
+      "start": 48.93,
+      "end": 49.38
+    },
+    {
+      "text": "settled",
+      "start": 49.38,
+      "end": 49.74
+    },
+    {
+      "text": "over",
+      "start": 49.74,
+      "end": 49.92
+    },
+    {
+      "text": "the",
+      "start": 49.92,
+      "end": 50.010000000000005
+    },
+    {
+      "text": "region.",
+      "start": 50.010000000000005,
+      "end": 50.43000000000001
+    },
+    {
+      "text": "Above",
+      "start": 50.940000000000005,
+      "end": 51.27
+    },
+    {
+      "text": "the",
+      "start": 51.27,
+      "end": 51.36
+    },
+    {
+      "text": "cold",
+      "start": 51.36,
+      "end": 51.690000000000005
+    },
+    {
+      "text": "air",
+      "start": 51.690000000000005,
+      "end": 51.84
+    },
+    {
+      "text": "near",
+      "start": 51.84,
+      "end": 52.02
+    },
+    {
+      "text": "the",
+      "start": 52.02,
+      "end": 52.11
+    },
+    {
+      "text": "ground",
+      "start": 52.11,
+      "end": 52.53
+    },
+    {
+      "text": "lay",
+      "start": 52.53,
+      "end": 52.71
+    },
+    {
+      "text": "warmer",
+      "start": 52.71,
+      "end": 53.13
+    },
+    {
+      "text": "air,",
+      "start": 53.13,
+      "end": 53.43000000000001
+    },
+    {
+      "text": "creating",
+      "start": 53.67,
+      "end": 54.09
+    },
+    {
+      "text": "what",
+      "start": 54.09,
+      "end": 54.21
+    },
+    {
+      "text": "meteorologists",
+      "start": 54.21,
+      "end": 54.99
+    },
+    {
+      "text": "call",
+      "start": 54.99,
+      "end": 55.290000000000006
+    },
+    {
+      "text": "a",
+      "start": 55.290000000000006,
+      "end": 55.35
+    },
+    {
+      "text": "temperature",
+      "start": 55.35,
+      "end": 55.92
+    },
+    {
+      "text": "inversion.",
+      "start": 55.92,
+      "end": 56.49
+    },
+    {
+      "text": "Ordinarily,",
+      "start": 57.120000000000005,
+      "end": 57.84
+    },
+    {
+      "text": "rising",
+      "start": 57.870000000000005,
+      "end": 58.35
+    },
+    {
+      "text": "air",
+      "start": 58.35,
+      "end": 58.53
+    },
+    {
+      "text": "can",
+      "start": 58.53,
+      "end": 58.68000000000001
+    },
+    {
+      "text": "help",
+      "start": 58.68000000000001,
+      "end": 58.89
+    },
+    {
+      "text": "carry",
+      "start": 58.89,
+      "end": 59.190000000000005
+    },
+    {
+      "text": "pollution",
+      "start": 59.190000000000005,
+      "end": 59.64
+    },
+    {
+      "text": "away.",
+      "start": 59.64,
+      "end": 60.0
+    },
+    {
+      "text": "This",
+      "start": 60.480000000000004,
+      "end": 60.72
+    },
+    {
+      "text": "arrangement",
+      "start": 60.72,
+      "end": 61.17
+    },
+    {
+      "text": "restricted",
+      "start": 61.17,
+      "end": 61.74
+    },
+    {
+      "text": "that",
+      "start": 61.74,
+      "end": 61.92
+    },
+    {
+      "text": "movement.",
+      "start": 61.92,
+      "end": 62.34
+    },
+    {
+      "text": "With",
+      "start": 62.790000000000006,
+      "end": 63.0
+    },
+    {
+      "text": "little",
+      "start": 63.0,
+      "end": 63.27
+    },
+    {
+      "text": "wind",
+      "start": 63.27,
+      "end": 63.540000000000006
+    },
+    {
+      "text": "to",
+      "start": 63.540000000000006,
+      "end": 63.6
+    },
+    {
+      "text": "disperse",
+      "start": 63.6,
+      "end": 64.08
+    },
+    {
+      "text": "it,",
+      "start": 64.08,
+      "end": 64.26
+    },
+    {
+      "text": "smoke",
+      "start": 64.47,
+      "end": 64.98
+    },
+    {
+      "text": "and",
+      "start": 64.98,
+      "end": 65.07000000000001
+    },
+    {
+      "text": "other",
+      "start": 65.07000000000001,
+      "end": 65.28
+    },
+    {
+      "text": "pollutants",
+      "start": 65.28,
+      "end": 65.76
+    },
+    {
+      "text": "accumulated",
+      "start": 65.76,
+      "end": 66.36
+    },
+    {
+      "text": "close",
+      "start": 66.42,
+      "end": 66.75
+    },
+    {
+      "text": "to",
+      "start": 66.75,
+      "end": 66.84
+    },
+    {
+      "text": "the",
+      "start": 66.84,
+      "end": 66.93
+    },
+    {
+      "text": "streets",
+      "start": 66.93,
+      "end": 67.38
+    },
+    {
+      "text": "where",
+      "start": 67.38,
+      "end": 67.5
+    },
+    {
+      "text": "people",
+      "start": 67.5,
+      "end": 67.83
+    },
+    {
+      "text": "lived",
+      "start": 67.83,
+      "end": 68.22
+    },
+    {
+      "text": "and",
+      "start": 68.22,
+      "end": 68.34
+    },
+    {
+      "text": "walked.",
+      "start": 68.34,
+      "end": 68.79
+    },
+    {
+      "text": "Fog",
+      "start": 69.23,
+      "end": 69.56
+    },
+    {
+      "text": "itself",
+      "start": 69.56,
+      "end": 70.01
+    },
+    {
+      "text": "is",
+      "start": 70.01,
+      "end": 70.10000000000001
+    },
+    {
+      "text": "made",
+      "start": 70.10000000000001,
+      "end": 70.28
+    },
+    {
+      "text": "of",
+      "start": 70.28,
+      "end": 70.4
+    },
+    {
+      "text": "tiny",
+      "start": 70.4,
+      "end": 70.79
+    },
+    {
+      "text": "water",
+      "start": 70.79,
+      "end": 71.12
+    },
+    {
+      "text": "droplets",
+      "start": 71.12,
+      "end": 71.60000000000001
+    },
+    {
+      "text": "suspended",
+      "start": 71.60000000000001,
+      "end": 72.14
+    },
+    {
+      "text": "in",
+      "start": 72.14,
+      "end": 72.23
+    },
+    {
+      "text": "the",
+      "start": 72.23,
+      "end": 72.35000000000001
+    },
+    {
+      "text": "air.",
+      "start": 72.35000000000001,
+      "end": 72.65
+    },
+    {
+      "text": "In",
+      "start": 73.22,
+      "end": 73.43
+    },
+    {
+      "text": "London,",
+      "start": 73.43,
+      "end": 73.91
+    },
+    {
+      "text": "those",
+      "start": 74.09,
+      "end": 74.36
+    },
+    {
+      "text": "droplets",
+      "start": 74.36,
+      "end": 74.81
+    },
+    {
+      "text": "formed",
+      "start": 74.81,
+      "end": 75.17
+    },
+    {
+      "text": "among",
+      "start": 75.17,
+      "end": 75.35000000000001
+    },
+    {
+      "text": "the",
+      "start": 75.35000000000001,
+      "end": 75.44
+    },
+    {
+      "text": "products",
+      "start": 75.44,
+      "end": 75.86
+    },
+    {
+      "text": "of",
+      "start": 75.86,
+      "end": 75.98
+    },
+    {
+      "text": "combustion.",
+      "start": 75.98,
+      "end": 76.64
+    },
+    {
+      "text": "The",
+      "start": 77.12,
+      "end": 77.24000000000001
+    },
+    {
+      "text": "mixture",
+      "start": 77.24000000000001,
+      "end": 77.63
+    },
+    {
+      "text": "was",
+      "start": 77.63,
+      "end": 77.78
+    },
+    {
+      "text": "dirty,",
+      "start": 77.78,
+      "end": 78.35000000000001
+    },
+    {
+      "text": "yellowish",
+      "start": 78.44,
+      "end": 79.07000000000001
+    },
+    {
+      "text": "or",
+      "start": 79.07000000000001,
+      "end": 79.16
+    },
+    {
+      "text": "brownish,",
+      "start": 79.16,
+      "end": 79.79
+    },
+    {
+      "text": "and",
+      "start": 79.82000000000001,
+      "end": 79.97
+    },
+    {
+      "text": "foul",
+      "start": 79.97,
+      "end": 80.39
+    },
+    {
+      "text": "smelling.",
+      "start": 80.39,
+      "end": 80.87
+    },
+    {
+      "text": "Sulphur",
+      "start": 81.35000000000001,
+      "end": 81.86
+    },
+    {
+      "text": "pollution",
+      "start": 81.86,
+      "end": 82.34
+    },
+    {
+      "text": "added",
+      "start": 82.37,
+      "end": 82.67
+    },
+    {
+      "text": "to",
+      "start": 82.67,
+      "end": 82.82000000000001
+    },
+    {
+      "text": "its",
+      "start": 82.82000000000001,
+      "end": 82.94
+    },
+    {
+      "text": "harmful",
+      "start": 82.94,
+      "end": 83.36
+    },
+    {
+      "text": "effects.",
+      "start": 83.36,
+      "end": 83.93
+    },
+    {
+      "text": "This",
+      "start": 84.41,
+      "end": 84.62
+    },
+    {
+      "text": "was",
+      "start": 84.62,
+      "end": 84.74000000000001
+    },
+    {
+      "text": "more",
+      "start": 84.74000000000001,
+      "end": 85.01
+    },
+    {
+      "text": "than",
+      "start": 85.01,
+      "end": 85.16
+    },
+    {
+      "text": "a",
+      "start": 85.16,
+      "end": 85.22
+    },
+    {
+      "text": "thick",
+      "start": 85.22,
+      "end": 85.58
+    },
+    {
+      "text": "white",
+      "start": 85.58,
+      "end": 85.85
+    },
+    {
+      "text": "mist",
+      "start": 85.85,
+      "end": 86.24000000000001
+    },
+    {
+      "text": "hiding",
+      "start": 86.24000000000001,
+      "end": 86.57000000000001
+    },
+    {
+      "text": "the",
+      "start": 86.57000000000001,
+      "end": 86.66
+    },
+    {
+      "text": "skyline.",
+      "start": 86.66,
+      "end": 87.26
+    },
+    {
+      "text": "The",
+      "start": 87.68,
+      "end": 87.80000000000001
+    },
+    {
+      "text": "weather",
+      "start": 87.80000000000001,
+      "end": 88.22
+    },
+    {
+      "text": "and",
+      "start": 88.22,
+      "end": 88.34
+    },
+    {
+      "text": "the",
+      "start": 88.34,
+      "end": 88.43
+    },
+    {
+      "text": "city's",
+      "start": 88.43,
+      "end": 88.79
+    },
+    {
+      "text": "emissions",
+      "start": 88.79,
+      "end": 89.30000000000001
+    },
+    {
+      "text": "had",
+      "start": 89.36,
+      "end": 89.45
+    },
+    {
+      "text": "combined",
+      "start": 89.45,
+      "end": 89.93
+    },
+    {
+      "text": "to",
+      "start": 89.93,
+      "end": 90.05000000000001
+    },
+    {
+      "text": "produce",
+      "start": 90.05000000000001,
+      "end": 90.38
+    },
+    {
+      "text": "an",
+      "start": 90.38,
+      "end": 90.47
+    },
+    {
+      "text": "atmosphere",
+      "start": 90.47,
+      "end": 91.13
+    },
+    {
+      "text": "that",
+      "start": 91.13,
+      "end": 91.28
+    },
+    {
+      "text": "threatened",
+      "start": 91.28,
+      "end": 91.79
+    },
+    {
+      "text": "human",
+      "start": 91.79,
+      "end": 92.12
+    },
+    {
+      "text": "health.",
+      "start": 92.12,
+      "end": 92.54
+    },
+    {
+      "text": "During",
+      "start": 92.9,
+      "end": 93.14
+    },
+    {
+      "text": "the",
+      "start": 93.14,
+      "end": 93.22
+    },
+    {
+      "text": "night",
+      "start": 93.22,
+      "end": 93.46000000000001
+    },
+    {
+      "text": "of",
+      "start": 93.46000000000001,
+      "end": 93.54
+    },
+    {
+      "text": "the",
+      "start": 93.54,
+      "end": 93.62
+    },
+    {
+      "text": "fifth",
+      "start": 93.62,
+      "end": 94.02000000000001
+    },
+    {
+      "text": "visibility",
+      "start": 94.26,
+      "end": 94.9
+    },
+    {
+      "text": "fell",
+      "start": 94.9,
+      "end": 95.14
+    },
+    {
+      "text": "sharply",
+      "start": 95.14,
+      "end": 95.78
+    },
+    {
+      "text": "The",
+      "start": 96.2,
+      "end": 96.32000000000001
+    },
+    {
+      "text": "Met",
+      "start": 96.32000000000001,
+      "end": 96.5
+    },
+    {
+      "text": "Office",
+      "start": 96.5,
+      "end": 96.9
+    },
+    {
+      "text": "describes",
+      "start": 96.9,
+      "end": 97.30000000000001
+    },
+    {
+      "text": "conditions",
+      "start": 97.30000000000001,
+      "end": 97.86
+    },
+    {
+      "text": "in",
+      "start": 97.86,
+      "end": 97.94000000000001
+    },
+    {
+      "text": "which",
+      "start": 97.94000000000001,
+      "end": 98.10000000000001
+    },
+    {
+      "text": "people",
+      "start": 98.10000000000001,
+      "end": 98.42
+    },
+    {
+      "text": "could",
+      "start": 98.42,
+      "end": 98.58000000000001
+    },
+    {
+      "text": "see",
+      "start": 98.58000000000001,
+      "end": 98.82000000000001
+    },
+    {
+      "text": "only",
+      "start": 98.82000000000001,
+      "end": 99.06
+    },
+    {
+      "text": "a",
+      "start": 99.06,
+      "end": 99.14
+    },
+    {
+      "text": "few",
+      "start": 99.14,
+      "end": 99.46000000000001
+    },
+    {
+      "text": "metres",
+      "start": 99.46000000000001,
+      "end": 100.02000000000001
+    },
+    {
+      "text": "In",
+      "start": 100.42,
+      "end": 100.58000000000001
+    },
+    {
+      "text": "some",
+      "start": 100.58000000000001,
+      "end": 100.82000000000001
+    },
+    {
+      "text": "districts",
+      "start": 100.82000000000001,
+      "end": 101.38000000000001
+    },
+    {
+      "text": "even",
+      "start": 101.54,
+      "end": 101.86000000000001
+    },
+    {
+      "text": "those",
+      "start": 101.86000000000001,
+      "end": 102.02000000000001
+    },
+    {
+      "text": "who",
+      "start": 102.02000000000001,
+      "end": 102.18
+    },
+    {
+      "text": "knew",
+      "start": 102.18,
+      "end": 102.42
+    },
+    {
+      "text": "their",
+      "start": 102.42,
+      "end": 102.58000000000001
+    },
+    {
+      "text": "neighbourhoods",
+      "start": 102.58000000000001,
+      "end": 103.14
+    },
+    {
+      "text": "struggled",
+      "start": 103.14,
+      "end": 103.7
+    },
+    {
+      "text": "to",
+      "start": 103.7,
+      "end": 103.78
+    },
+    {
+      "text": "find",
+      "start": 103.78,
+      "end": 104.02000000000001
+    },
+    {
+      "text": "their",
+      "start": 104.02000000000001,
+      "end": 104.10000000000001
+    },
+    {
+      "text": "way",
+      "start": 104.10000000000001,
+      "end": 104.42
+    },
+    {
+      "text": "Reports",
+      "start": 104.98,
+      "end": 105.38000000000001
+    },
+    {
+      "text": "from",
+      "start": 105.38000000000001,
+      "end": 105.54
+    },
+    {
+      "text": "the",
+      "start": 105.54,
+      "end": 105.62
+    },
+    {
+      "text": "Isle",
+      "start": 105.62,
+      "end": 105.86000000000001
+    },
+    {
+      "text": "of",
+      "start": 105.86000000000001,
+      "end": 105.94
+    },
+    {
+      "text": "Dogs",
+      "start": 105.94,
+      "end": 106.34
+    },
+    {
+      "text": "described",
+      "start": 106.34,
+      "end": 106.82000000000001
+    },
+    {
+      "text": "people",
+      "start": 106.82000000000001,
+      "end": 107.14
+    },
+    {
+      "text": "unable",
+      "start": 107.14,
+      "end": 107.54
+    },
+    {
+      "text": "to",
+      "start": 107.54,
+      "end": 107.62
+    },
+    {
+      "text": "see",
+      "start": 107.62,
+      "end": 107.86000000000001
+    },
+    {
+      "text": "their",
+      "start": 107.86000000000001,
+      "end": 108.02000000000001
+    },
+    {
+      "text": "own",
+      "start": 108.02000000000001,
+      "end": 108.18
+    },
+    {
+      "text": "feet",
+      "start": 108.18,
+      "end": 108.66000000000001
+    },
+    {
+      "text": "The",
+      "start": 109.06,
+      "end": 109.14
+    },
+    {
+      "text": "distance",
+      "start": 109.14,
+      "end": 109.62
+    },
+    {
+      "text": "between",
+      "start": 109.62,
+      "end": 110.02000000000001
+    },
+    {
+      "text": "one",
+      "start": 110.02000000000001,
+      "end": 110.18
+    },
+    {
+      "text": "familiar",
+      "start": 110.18,
+      "end": 110.58000000000001
+    },
+    {
+      "text": "doorway",
+      "start": 110.58000000000001,
+      "end": 111.06
+    },
+    {
+      "text": "and",
+      "start": 111.06,
+      "end": 111.14
+    },
+    {
+      "text": "the",
+      "start": 111.14,
+      "end": 111.22
+    },
+    {
+      "text": "next",
+      "start": 111.22,
+      "end": 111.7
+    },
+    {
+      "text": "could",
+      "start": 111.78,
+      "end": 111.94
+    },
+    {
+      "text": "suddenly",
+      "start": 111.94,
+      "end": 112.34
+    },
+    {
+      "text": "feel",
+      "start": 112.34,
+      "end": 112.58000000000001
+    },
+    {
+      "text": "uncertain",
+      "start": 112.66000000000001,
+      "end": 113.30000000000001
+    },
+    {
+      "text": "The",
+      "start": 113.68,
+      "end": 113.77000000000001
+    },
+    {
+      "text": "following",
+      "start": 113.77000000000001,
+      "end": 114.25
+    },
+    {
+      "text": "day",
+      "start": 114.25,
+      "end": 114.46000000000001
+    },
+    {
+      "text": "brought",
+      "start": 114.46000000000001,
+      "end": 114.76
+    },
+    {
+      "text": "no",
+      "start": 114.76,
+      "end": 115.03
+    },
+    {
+      "text": "simple",
+      "start": 115.03,
+      "end": 115.42
+    },
+    {
+      "text": "rescue",
+      "start": 115.42,
+      "end": 115.84
+    },
+    {
+      "text": "from",
+      "start": 115.84,
+      "end": 116.02000000000001
+    },
+    {
+      "text": "the",
+      "start": 116.02000000000001,
+      "end": 116.11000000000001
+    },
+    {
+      "text": "sun.",
+      "start": 116.11000000000001,
+      "end": 116.5
+    },
+    {
+      "text": "December",
+      "start": 117.04,
+      "end": 117.49000000000001
+    },
+    {
+      "text": "sunlight",
+      "start": 117.49000000000001,
+      "end": 117.97000000000001
+    },
+    {
+      "text": "was",
+      "start": 117.97000000000001,
+      "end": 118.12
+    },
+    {
+      "text": "weak,",
+      "start": 118.12,
+      "end": 118.57000000000001
+    },
+    {
+      "text": "and",
+      "start": 118.63000000000001,
+      "end": 118.78
+    },
+    {
+      "text": "the",
+      "start": 118.78,
+      "end": 118.87
+    },
+    {
+      "text": "fog",
+      "start": 118.87,
+      "end": 119.23
+    },
+    {
+      "text": "persisted.",
+      "start": 119.23,
+      "end": 119.89
+    },
+    {
+      "text": "Another",
+      "start": 120.4,
+      "end": 120.79
+    },
+    {
+      "text": "night",
+      "start": 120.79,
+      "end": 121.06
+    },
+    {
+      "text": "allowed",
+      "start": 121.06,
+      "end": 121.39
+    },
+    {
+      "text": "it",
+      "start": 121.39,
+      "end": 121.48
+    },
+    {
+      "text": "to",
+      "start": 121.48,
+      "end": 121.57000000000001
+    },
+    {
+      "text": "thicken",
+      "start": 121.57000000000001,
+      "end": 121.93
+    },
+    {
+      "text": "again.",
+      "start": 121.93,
+      "end": 122.32000000000001
+    },
+    {
+      "text": "Transport",
+      "start": 122.74000000000001,
+      "end": 123.31
+    },
+    {
+      "text": "was",
+      "start": 123.31,
+      "end": 123.46000000000001
+    },
+    {
+      "text": "disrupted,",
+      "start": 123.46000000000001,
+      "end": 124.12
+    },
+    {
+      "text": "and",
+      "start": 124.21000000000001,
+      "end": 124.39000000000001
+    },
+    {
+      "text": "ordinary",
+      "start": 124.39000000000001,
+      "end": 124.84
+    },
+    {
+      "text": "movement",
+      "start": 124.84,
+      "end": 125.29
+    },
+    {
+      "text": "became",
+      "start": 125.29,
+      "end": 125.65
+    },
+    {
+      "text": "difficult.",
+      "start": 125.65,
+      "end": 126.22
+    },
+    {
+      "text": "These",
+      "start": 126.67,
+      "end": 126.88000000000001
+    },
+    {
+      "text": "were",
+      "start": 126.88000000000001,
+      "end": 127.0
+    },
+    {
+      "text": "practical",
+      "start": 127.0,
+      "end": 127.57000000000001
+    },
+    {
+      "text": "failures",
+      "start": 127.57000000000001,
+      "end": 128.08
+    },
+    {
+      "text": "with",
+      "start": 128.08,
+      "end": 128.23000000000002
+    },
+    {
+      "text": "human",
+      "start": 128.23000000000002,
+      "end": 128.56
+    },
+    {
+      "text": "consequences.",
+      "start": 128.56,
+      "end": 129.43
+    },
+    {
+      "text": "Work,",
+      "start": 129.79000000000002,
+      "end": 130.24
+    },
+    {
+      "text": "shopping,",
+      "start": 130.27,
+      "end": 130.96
+    },
+    {
+      "text": "visits",
+      "start": 130.99,
+      "end": 131.47
+    },
+    {
+      "text": "and",
+      "start": 131.47,
+      "end": 131.59
+    },
+    {
+      "text": "journeys",
+      "start": 131.59,
+      "end": 131.98000000000002
+    },
+    {
+      "text": "home",
+      "start": 131.98000000000002,
+      "end": 132.34
+    },
+    {
+      "text": "all",
+      "start": 132.58,
+      "end": 132.85000000000002
+    },
+    {
+      "text": "depended",
+      "start": 132.85000000000002,
+      "end": 133.3
+    },
+    {
+      "text": "on",
+      "start": 133.3,
+      "end": 133.42000000000002
+    },
+    {
+      "text": "being",
+      "start": 133.42000000000002,
+      "end": 133.66
+    },
+    {
+      "text": "able",
+      "start": 133.66,
+      "end": 133.84
+    },
+    {
+      "text": "to",
+      "start": 133.87,
+      "end": 133.93
+    },
+    {
+      "text": "see",
+      "start": 133.93,
+      "end": 134.35000000000002
+    },
+    {
+      "text": "and",
+      "start": 134.35000000000002,
+      "end": 134.5
+    },
+    {
+      "text": "move",
+      "start": 134.5,
+      "end": 134.8
+    },
+    {
+      "text": "through",
+      "start": 134.8,
+      "end": 135.01
+    },
+    {
+      "text": "a",
+      "start": 135.01,
+      "end": 135.07
+    },
+    {
+      "text": "city",
+      "start": 135.07,
+      "end": 135.49
+    },
+    {
+      "text": "that",
+      "start": 135.67000000000002,
+      "end": 135.82
+    },
+    {
+      "text": "had",
+      "start": 135.82,
+      "end": 135.91
+    },
+    {
+      "text": "become",
+      "start": 135.91,
+      "end": 136.21
+    },
+    {
+      "text": "extraordinarily",
+      "start": 136.21,
+      "end": 137.14000000000001
+    },
+    {
+      "text": "hard",
+      "start": 137.14000000000001,
+      "end": 137.38
+    },
+    {
+      "text": "to",
+      "start": 137.38,
+      "end": 137.5
+    },
+    {
+      "text": "navigate.",
+      "start": 137.5,
+      "end": 138.07
+    },
+    {
+      "text": "The",
+      "start": 138.45999999999998,
+      "end": 138.54
+    },
+    {
+      "text": "deeper",
+      "start": 138.54,
+      "end": 138.93999999999997
+    },
+    {
+      "text": "danger",
+      "start": 138.93999999999997,
+      "end": 139.26
+    },
+    {
+      "text": "was",
+      "start": 139.26,
+      "end": 139.49999999999997
+    },
+    {
+      "text": "less",
+      "start": 139.49999999999997,
+      "end": 139.73999999999998
+    },
+    {
+      "text": "visible",
+      "start": 139.73999999999998,
+      "end": 140.21999999999997
+    },
+    {
+      "text": "than",
+      "start": 140.21999999999997,
+      "end": 140.37999999999997
+    },
+    {
+      "text": "the",
+      "start": 140.37999999999997,
+      "end": 140.45999999999998
+    },
+    {
+      "text": "loss",
+      "start": 140.45999999999998,
+      "end": 140.77999999999997
+    },
+    {
+      "text": "of",
+      "start": 140.77999999999997,
+      "end": 140.85999999999999
+    },
+    {
+      "text": "visibility",
+      "start": 140.85999999999999,
+      "end": 141.57999999999998
+    },
+    {
+      "text": "Breathing",
+      "start": 142.14,
+      "end": 142.45999999999998
+    },
+    {
+      "text": "became",
+      "start": 142.45999999999998,
+      "end": 142.77999999999997
+    },
+    {
+      "text": "difficult",
+      "start": 142.77999999999997,
+      "end": 143.26
+    },
+    {
+      "text": "for",
+      "start": 143.26,
+      "end": 143.42
+    },
+    {
+      "text": "many",
+      "start": 143.42,
+      "end": 143.65999999999997
+    },
+    {
+      "text": "people",
+      "start": 143.65999999999997,
+      "end": 144.05999999999997
+    },
+    {
+      "text": "and",
+      "start": 144.21999999999997,
+      "end": 144.37999999999997
+    },
+    {
+      "text": "deaths",
+      "start": 144.37999999999997,
+      "end": 144.7
+    },
+    {
+      "text": "rose",
+      "start": 144.7,
+      "end": 145.17999999999998
+    },
+    {
+      "text": "The",
+      "start": 145.73999999999998,
+      "end": 145.82
+    },
+    {
+      "text": "Met",
+      "start": 145.82,
+      "end": 145.98
+    },
+    {
+      "text": "Office",
+      "start": 145.98,
+      "end": 146.29999999999998
+    },
+    {
+      "text": "records",
+      "start": 146.29999999999998,
+      "end": 146.7
+    },
+    {
+      "text": "about",
+      "start": 146.7,
+      "end": 146.93999999999997
+    },
+    {
+      "text": "four",
+      "start": 146.93999999999997,
+      "end": 147.26
+    },
+    {
+      "text": "thousand",
+      "start": 147.26,
+      "end": 147.82
+    },
+    {
+      "text": "known",
+      "start": 147.82,
+      "end": 148.05999999999997
+    },
+    {
+      "text": "deaths",
+      "start": 148.05999999999997,
+      "end": 148.37999999999997
+    },
+    {
+      "text": "associated",
+      "start": 148.37999999999997,
+      "end": 149.01999999999998
+    },
+    {
+      "text": "with",
+      "start": 149.01999999999998,
+      "end": 149.17999999999998
+    },
+    {
+      "text": "the",
+      "start": 149.17999999999998,
+      "end": 149.26
+    },
+    {
+      "text": "episode",
+      "start": 149.26,
+      "end": 149.73999999999998
+    },
+    {
+      "text": "while",
+      "start": 150.05999999999997,
+      "end": 150.21999999999997
+    },
+    {
+      "text": "warning",
+      "start": 150.21999999999997,
+      "end": 150.61999999999998
+    },
+    {
+      "text": "that",
+      "start": 150.61999999999998,
+      "end": 150.7
+    },
+    {
+      "text": "the",
+      "start": 150.7,
+      "end": 150.77999999999997
+    },
+    {
+      "text": "total",
+      "start": 150.77999999999997,
+      "end": 151.17999999999998
+    },
+    {
+      "text": "could",
+      "start": 151.17999999999998,
+      "end": 151.33999999999997
+    },
+    {
+      "text": "have",
+      "start": 151.33999999999997,
+      "end": 151.42
+    },
+    {
+      "text": "been",
+      "start": 151.42,
+      "end": 151.57999999999998
+    },
+    {
+      "text": "much",
+      "start": 151.57999999999998,
+      "end": 151.89999999999998
+    },
+    {
+      "text": "higher",
+      "start": 151.89999999999998,
+      "end": 152.29999999999998
+    },
+    {
+      "text": "That",
+      "start": 152.85999999999999,
+      "end": 153.01999999999998
+    },
+    {
+      "text": "uncertainty",
+      "start": 153.01999999999998,
+      "end": 153.65999999999997
+    },
+    {
+      "text": "matters",
+      "start": 153.65999999999997,
+      "end": 154.21999999999997
+    },
+    {
+      "text": "A",
+      "start": 154.53999999999996,
+      "end": 154.61999999999998
+    },
+    {
+      "text": "death",
+      "start": 154.61999999999998,
+      "end": 154.93999999999997
+    },
+    {
+      "text": "count",
+      "start": 154.93999999999997,
+      "end": 155.17999999999998
+    },
+    {
+      "text": "depends",
+      "start": 155.17999999999998,
+      "end": 155.49999999999997
+    },
+    {
+      "text": "on",
+      "start": 155.49999999999997,
+      "end": 155.64999999999998
+    },
+    {
+      "text": "the",
+      "start": 155.64999999999998,
+      "end": 155.73999999999998
+    },
+    {
+      "text": "period",
+      "start": 155.73999999999998,
+      "end": 156.05999999999997
+    },
+    {
+      "text": "examined",
+      "start": 156.05999999999997,
+      "end": 156.7
+    },
+    {
+      "text": "and",
+      "start": 156.7,
+      "end": 156.85999999999999
+    },
+    {
+      "text": "on",
+      "start": 156.85999999999999,
+      "end": 156.93999999999997
+    },
+    {
+      "text": "how",
+      "start": 156.93999999999997,
+      "end": 157.09999999999997
+    },
+    {
+      "text": "deaths",
+      "start": 157.09999999999997,
+      "end": 157.49999999999997
+    },
+    {
+      "text": "connected",
+      "start": 157.49999999999997,
+      "end": 157.98
+    },
+    {
+      "text": "with",
+      "start": 157.98,
+      "end": 158.14
+    },
+    {
+      "text": "pollution",
+      "start": 158.14,
+      "end": 158.53999999999996
+    },
+    {
+      "text": "are",
+      "start": 158.53999999999996,
+      "end": 158.61999999999998
+    },
+    {
+      "text": "identified",
+      "start": 158.61999999999998,
+      "end": 159.33999999999997
+    },
+    {
+      "text": "It",
+      "start": 159.57999999999998,
+      "end": 159.73999999999998
+    },
+    {
+      "text": "should",
+      "start": 159.73999999999998,
+      "end": 159.89999999999998
+    },
+    {
+      "text": "never",
+      "start": 159.89999999999998,
+      "end": 160.21999999999997
+    },
+    {
+      "text": "be",
+      "start": 160.21999999999997,
+      "end": 160.29999999999998
+    },
+    {
+      "text": "treated",
+      "start": 160.29999999999998,
+      "end": 160.7
+    },
+    {
+      "text": "as",
+      "start": 160.7,
+      "end": 160.77999999999997
+    },
+    {
+      "text": "a",
+      "start": 160.77999999999997,
+      "end": 160.85999999999999
+    },
+    {
+      "text": "perfectly",
+      "start": 160.85999999999999,
+      "end": 161.42
+    },
+    {
+      "text": "complete",
+      "start": 161.42,
+      "end": 161.89999999999998
+    },
+    {
+      "text": "list",
+      "start": 161.89999999999998,
+      "end": 162.29999999999998
+    },
+    {
+      "text": "On",
+      "start": 162.77999999999997,
+      "end": 162.86999999999998
+    },
+    {
+      "text": "Tuesday,",
+      "start": 162.86999999999998,
+      "end": 163.34999999999997
+    },
+    {
+      "text": "the",
+      "start": 163.34999999999997,
+      "end": 163.46999999999997
+    },
+    {
+      "text": "ninth",
+      "start": 163.46999999999997,
+      "end": 163.79999999999998
+    },
+    {
+      "text": "of",
+      "start": 163.79999999999998,
+      "end": 163.88999999999996
+    },
+    {
+      "text": "December,",
+      "start": 163.88999999999996,
+      "end": 164.39999999999998
+    },
+    {
+      "text": "the",
+      "start": 164.57999999999998,
+      "end": 164.69999999999996
+    },
+    {
+      "text": "smog",
+      "start": 164.69999999999996,
+      "end": 165.20999999999998
+    },
+    {
+      "text": "finally",
+      "start": 165.20999999999998,
+      "end": 165.71999999999997
+    },
+    {
+      "text": "cleared.",
+      "start": 165.71999999999997,
+      "end": 166.16999999999996
+    },
+    {
+      "text": "Its",
+      "start": 166.64999999999998,
+      "end": 166.82999999999998
+    },
+    {
+      "text": "disappearance",
+      "start": 166.82999999999998,
+      "end": 167.48999999999998
+    },
+    {
+      "text": "changed",
+      "start": 167.48999999999998,
+      "end": 167.99999999999997
+    },
+    {
+      "text": "what",
+      "start": 167.99999999999997,
+      "end": 168.11999999999998
+    },
+    {
+      "text": "people",
+      "start": 168.11999999999998,
+      "end": 168.38999999999996
+    },
+    {
+      "text": "could",
+      "start": 168.38999999999996,
+      "end": 168.56999999999996
+    },
+    {
+      "text": "see;",
+      "start": 168.56999999999996,
+      "end": 168.92999999999998
+    },
+    {
+      "text": "it",
+      "start": 169.25999999999996,
+      "end": 169.40999999999997
+    },
+    {
+      "text": "did",
+      "start": 169.40999999999997,
+      "end": 169.52999999999997
+    },
+    {
+      "text": "not",
+      "start": 169.52999999999997,
+      "end": 169.79999999999998
+    },
+    {
+      "text": "undo",
+      "start": 169.79999999999998,
+      "end": 170.21999999999997
+    },
+    {
+      "text": "what",
+      "start": 170.21999999999997,
+      "end": 170.36999999999998
+    },
+    {
+      "text": "they",
+      "start": 170.36999999999998,
+      "end": 170.48999999999998
+    },
+    {
+      "text": "had",
+      "start": 170.48999999999998,
+      "end": 170.63999999999996
+    },
+    {
+      "text": "inhaled.",
+      "start": 170.63999999999996,
+      "end": 171.17999999999998
+    },
+    {
+      "text": "The",
+      "start": 171.62999999999997,
+      "end": 171.74999999999997
+    },
+    {
+      "text": "crisis",
+      "start": 171.74999999999997,
+      "end": 172.22999999999996
+    },
+    {
+      "text": "revealed",
+      "start": 172.22999999999996,
+      "end": 172.61999999999998
+    },
+    {
+      "text": "the",
+      "start": 172.61999999999998,
+      "end": 172.70999999999998
+    },
+    {
+      "text": "cost",
+      "start": 172.70999999999998,
+      "end": 173.15999999999997
+    },
+    {
+      "text": "of",
+      "start": 173.15999999999997,
+      "end": 173.24999999999997
+    },
+    {
+      "text": "treating",
+      "start": 173.24999999999997,
+      "end": 173.57999999999998
+    },
+    {
+      "text": "smoke",
+      "start": 173.57999999999998,
+      "end": 174.02999999999997
+    },
+    {
+      "text": "as",
+      "start": 174.02999999999997,
+      "end": 174.14999999999998
+    },
+    {
+      "text": "an",
+      "start": 174.14999999999998,
+      "end": 174.29999999999998
+    },
+    {
+      "text": "unavoidable",
+      "start": 174.29999999999998,
+      "end": 174.92999999999998
+    },
+    {
+      "text": "feature",
+      "start": 174.92999999999998,
+      "end": 175.34999999999997
+    },
+    {
+      "text": "of",
+      "start": 175.34999999999997,
+      "end": 175.43999999999997
+    },
+    {
+      "text": "city",
+      "start": 175.43999999999997,
+      "end": 175.70999999999998
+    },
+    {
+      "text": "life.",
+      "start": 175.70999999999998,
+      "end": 176.12999999999997
+    },
+    {
+      "text": "London",
+      "start": 176.57999999999998,
+      "end": 176.96999999999997
+    },
+    {
+      "text": "had",
+      "start": 176.96999999999997,
+      "end": 177.08999999999997
+    },
+    {
+      "text": "experienced",
+      "start": 177.08999999999997,
+      "end": 177.65999999999997
+    },
+    {
+      "text": "dangerous",
+      "start": 177.68999999999997,
+      "end": 178.19999999999996
+    },
+    {
+      "text": "fogs",
+      "start": 178.19999999999996,
+      "end": 178.55999999999997
+    },
+    {
+      "text": "before,",
+      "start": 178.55999999999997,
+      "end": 179.06999999999996
+    },
+    {
+      "text": "but",
+      "start": 179.30999999999997,
+      "end": 179.45999999999998
+    },
+    {
+      "text": "the",
+      "start": 179.45999999999998,
+      "end": 179.54999999999995
+    },
+    {
+      "text": "scale",
+      "start": 179.54999999999995,
+      "end": 180.02999999999997
+    },
+    {
+      "text": "of",
+      "start": 180.02999999999997,
+      "end": 180.11999999999998
+    },
+    {
+      "text": "this",
+      "start": 180.11999999999998,
+      "end": 180.29999999999995
+    },
+    {
+      "text": "event",
+      "start": 180.29999999999995,
+      "end": 180.59999999999997
+    },
+    {
+      "text": "made",
+      "start": 180.62999999999997,
+      "end": 180.83999999999997
+    },
+    {
+      "text": "the",
+      "start": 180.83999999999997,
+      "end": 180.92999999999998
+    },
+    {
+      "text": "relationship",
+      "start": 180.92999999999998,
+      "end": 181.55999999999997
+    },
+    {
+      "text": "between",
+      "start": 181.55999999999997,
+      "end": 181.91999999999996
+    },
+    {
+      "text": "polluted",
+      "start": 181.91999999999996,
+      "end": 182.39999999999998
+    },
+    {
+      "text": "air",
+      "start": 182.39999999999998,
+      "end": 182.69999999999996
+    },
+    {
+      "text": "and",
+      "start": 182.69999999999996,
+      "end": 182.84999999999997
+    },
+    {
+      "text": "public",
+      "start": 182.87999999999997,
+      "end": 183.20999999999998
+    },
+    {
+      "text": "health",
+      "start": 183.20999999999998,
+      "end": 183.56999999999996
+    },
+    {
+      "text": "much",
+      "start": 183.77999999999997,
+      "end": 184.14
+    },
+    {
+      "text": "harder",
+      "start": 184.14,
+      "end": 184.43999999999997
+    },
+    {
+      "text": "to",
+      "start": 184.43999999999997,
+      "end": 184.55999999999997
+    },
+    {
+      "text": "set",
+      "start": 184.55999999999997,
+      "end": 184.76999999999998
+    },
+    {
+      "text": "aside.",
+      "start": 184.76999999999998,
+      "end": 185.24999999999997
+    },
+    {
+      "text": "Pause",
+      "start": 185.69999999999996,
+      "end": 185.96999999999997
+    },
+    {
+      "text": "over",
+      "start": 185.96999999999997,
+      "end": 186.14999999999995
+    },
+    {
+      "text": "the",
+      "start": 186.14999999999995,
+      "end": 186.26999999999995
+    },
+    {
+      "text": "city",
+      "start": 186.26999999999995,
+      "end": 186.56999999999996
+    },
+    {
+      "text": "for",
+      "start": 186.56999999999996,
+      "end": 186.74999999999997
+    },
+    {
+      "text": "a",
+      "start": 186.74999999999997,
+      "end": 186.80999999999995
+    },
+    {
+      "text": "moment.",
+      "start": 186.80999999999995,
+      "end": 187.16999999999996
+    },
+    {
+      "text": "The",
+      "start": 187.67999999999995,
+      "end": 187.79999999999995
+    },
+    {
+      "text": "rooftops",
+      "start": 187.79999999999995,
+      "end": 188.36999999999995
+    },
+    {
+      "text": "belonged",
+      "start": 188.36999999999995,
+      "end": 188.75999999999996
+    },
+    {
+      "text": "to",
+      "start": 188.75999999999996,
+      "end": 188.84999999999997
+    },
+    {
+      "text": "homes",
+      "start": 188.84999999999997,
+      "end": 189.23999999999995
+    },
+    {
+      "text": "that",
+      "start": 189.23999999999995,
+      "end": 189.38999999999996
+    },
+    {
+      "text": "needed",
+      "start": 189.38999999999996,
+      "end": 189.68999999999997
+    },
+    {
+      "text": "warmth.",
+      "start": 189.68999999999997,
+      "end": 190.16999999999996
+    },
+    {
+      "text": "The",
+      "start": 190.61999999999995,
+      "end": 190.73999999999995
+    },
+    {
+      "text": "chimneys",
+      "start": 190.73999999999995,
+      "end": 191.24999999999997
+    },
+    {
+      "text": "served",
+      "start": 191.24999999999997,
+      "end": 191.54999999999995
+    },
+    {
+      "text": "workplaces",
+      "start": 191.54999999999995,
+      "end": 192.20999999999995
+    },
+    {
+      "text": "that",
+      "start": 192.20999999999995,
+      "end": 192.32999999999996
+    },
+    {
+      "text": "provided",
+      "start": 192.32999999999996,
+      "end": 192.74999999999997
+    },
+    {
+      "text": "livelihoods.",
+      "start": 192.74999999999997,
+      "end": 193.49999999999997
+    },
+    {
+      "text": "Between",
+      "start": 193.97999999999996,
+      "end": 194.39999999999995
+    },
+    {
+      "text": "them",
+      "start": 194.39999999999995,
+      "end": 194.60999999999996
+    },
+    {
+      "text": "were",
+      "start": 194.60999999999996,
+      "end": 194.75999999999996
+    },
+    {
+      "text": "streets,",
+      "start": 194.75999999999996,
+      "end": 195.41999999999996
+    },
+    {
+      "text": "windows",
+      "start": 195.47999999999996,
+      "end": 196.07999999999996
+    },
+    {
+      "text": "and",
+      "start": 196.07999999999996,
+      "end": 196.22999999999996
+    },
+    {
+      "text": "lungs.",
+      "start": 196.22999999999996,
+      "end": 196.73999999999995
+    },
+    {
+      "text": "The",
+      "start": 197.21999999999997,
+      "end": 197.33999999999995
+    },
+    {
+      "text": "danger",
+      "start": 197.33999999999995,
+      "end": 197.75999999999996
+    },
+    {
+      "text": "came",
+      "start": 197.75999999999996,
+      "end": 198.05999999999995
+    },
+    {
+      "text": "from",
+      "start": 198.05999999999995,
+      "end": 198.20999999999995
+    },
+    {
+      "text": "an",
+      "start": 198.20999999999995,
+      "end": 198.29999999999995
+    },
+    {
+      "text": "entire",
+      "start": 198.29999999999995,
+      "end": 198.80999999999995
+    },
+    {
+      "text": "system",
+      "start": 198.80999999999995,
+      "end": 199.28999999999996
+    },
+    {
+      "text": "of",
+      "start": 199.28999999999996,
+      "end": 199.40999999999997
+    },
+    {
+      "text": "ordinary",
+      "start": 199.43999999999997,
+      "end": 199.94999999999996
+    },
+    {
+      "text": "activities",
+      "start": 199.94999999999996,
+      "end": 200.60999999999996
+    },
+    {
+      "text": "meeting",
+      "start": 200.78999999999996,
+      "end": 201.14999999999995
+    },
+    {
+      "text": "an",
+      "start": 201.14999999999995,
+      "end": 201.23999999999995
+    },
+    {
+      "text": "exceptional",
+      "start": 201.23999999999995,
+      "end": 201.92999999999995
+    },
+    {
+      "text": "spell",
+      "start": 201.92999999999995,
+      "end": 202.25999999999996
+    },
+    {
+      "text": "of",
+      "start": 202.25999999999996,
+      "end": 202.37999999999997
+    },
+    {
+      "text": "weather.",
+      "start": 202.37999999999997,
+      "end": 202.73999999999995
+    },
+    {
+      "text": "Understanding",
+      "start": 203.30999999999995,
+      "end": 203.90999999999997
+    },
+    {
+      "text": "that",
+      "start": 203.90999999999997,
+      "end": 204.08999999999995
+    },
+    {
+      "text": "system",
+      "start": 204.08999999999995,
+      "end": 204.47999999999996
+    },
+    {
+      "text": "is",
+      "start": 204.47999999999996,
+      "end": 204.62999999999997
+    },
+    {
+      "text": "essential,",
+      "start": 204.62999999999997,
+      "end": 205.25999999999996
+    },
+    {
+      "text": "because",
+      "start": 205.49999999999994,
+      "end": 205.79999999999995
+    },
+    {
+      "text": "a",
+      "start": 205.79999999999995,
+      "end": 205.82982199999995
+    },
+    {
+      "text": "lasting",
+      "start": 205.82982199999995,
+      "end": 206.33999999999995
+    },
+    {
+      "text": "response",
+      "start": 206.33999999999995,
+      "end": 206.87999999999997
+    },
+    {
+      "text": "required",
+      "start": 206.87999999999997,
+      "end": 207.35999999999996
+    },
+    {
+      "text": "more",
+      "start": 207.35999999999996,
+      "end": 207.62999999999997
+    },
+    {
+      "text": "than",
+      "start": 207.62999999999997,
+      "end": 207.77999999999997
+    },
+    {
+      "text": "asking",
+      "start": 207.77999999999997,
+      "end": 208.19999999999996
+    },
+    {
+      "text": "individuals",
+      "start": 208.19999999999996,
+      "end": 208.88999999999996
+    },
+    {
+      "text": "to",
+      "start": 208.88999999999996,
+      "end": 209.03999999999996
+    },
+    {
+      "text": "endure",
+      "start": 209.03999999999996,
+      "end": 209.45999999999995
+    },
+    {
+      "text": "another",
+      "start": 209.45999999999995,
+      "end": 209.78999999999996
+    },
+    {
+      "text": "winter",
+      "start": 209.78999999999996,
+      "end": 210.14999999999995
+    },
+    {
+      "text": "differently.",
+      "start": 210.14999999999995,
+      "end": 210.74999999999994
+    },
+    {
+      "text": "The",
+      "start": 211.15999999999994,
+      "end": 211.23999999999995
+    },
+    {
+      "text": "Clean",
+      "start": 211.23999999999995,
+      "end": 211.55999999999995
+    },
+    {
+      "text": "Air",
+      "start": 211.55999999999995,
+      "end": 211.71999999999994
+    },
+    {
+      "text": "Act",
+      "start": 211.71999999999994,
+      "end": 212.03999999999994
+    },
+    {
+      "text": "of",
+      "start": 212.03999999999994,
+      "end": 212.11999999999995
+    },
+    {
+      "text": "nineteen",
+      "start": 212.11999999999995,
+      "end": 212.51999999999995
+    },
+    {
+      "text": "fifty",
+      "start": 212.51999999999995,
+      "end": 212.83999999999995
+    },
+    {
+      "text": "six",
+      "start": 212.83999999999995,
+      "end": 213.23999999999995
+    },
+    {
+      "text": "became",
+      "start": 213.23999999999995,
+      "end": 213.55999999999995
+    },
+    {
+      "text": "an",
+      "start": 213.55999999999995,
+      "end": 213.63999999999993
+    },
+    {
+      "text": "important",
+      "start": 213.63999999999993,
+      "end": 214.19999999999993
+    },
+    {
+      "text": "part",
+      "start": 214.19999999999993,
+      "end": 214.43999999999994
+    },
+    {
+      "text": "of",
+      "start": 214.43999999999994,
+      "end": 214.51999999999995
+    },
+    {
+      "text": "that",
+      "start": 214.51999999999995,
+      "end": 214.67999999999995
+    },
+    {
+      "text": "response",
+      "start": 214.67999999999995,
+      "end": 215.31999999999994
+    },
+    {
+      "text": "Among",
+      "start": 215.79999999999993,
+      "end": 216.11999999999995
+    },
+    {
+      "text": "its",
+      "start": 216.11999999999995,
+      "end": 216.27999999999994
+    },
+    {
+      "text": "measures",
+      "start": 216.27999999999994,
+      "end": 216.67999999999995
+    },
+    {
+      "text": "were",
+      "start": 216.67999999999995,
+      "end": 216.75999999999993
+    },
+    {
+      "text": "powers",
+      "start": 216.75999999999993,
+      "end": 217.23999999999995
+    },
+    {
+      "text": "to",
+      "start": 217.23999999999995,
+      "end": 217.31999999999994
+    },
+    {
+      "text": "create",
+      "start": 217.31999999999994,
+      "end": 217.63999999999993
+    },
+    {
+      "text": "smoke",
+      "start": 217.63999999999993,
+      "end": 217.95999999999995
+    },
+    {
+      "text": "control",
+      "start": 217.95999999999995,
+      "end": 218.43999999999994
+    },
+    {
+      "text": "areas",
+      "start": 218.43999999999994,
+      "end": 218.83999999999995
+    },
+    {
+      "text": "alongside",
+      "start": 219.15999999999994,
+      "end": 219.63999999999993
+    },
+    {
+      "text": "controls",
+      "start": 219.63999999999993,
+      "end": 220.19999999999993
+    },
+    {
+      "text": "on",
+      "start": 220.19999999999993,
+      "end": 220.35999999999993
+    },
+    {
+      "text": "certain",
+      "start": 220.35999999999993,
+      "end": 220.67999999999995
+    },
+    {
+      "text": "emissions",
+      "start": 220.67999999999995,
+      "end": 221.23999999999995
+    },
+    {
+      "text": "Changing",
+      "start": 221.87999999999994,
+      "end": 222.27999999999994
+    },
+    {
+      "text": "the",
+      "start": 222.27999999999994,
+      "end": 222.35999999999993
+    },
+    {
+      "text": "air",
+      "start": 222.35999999999993,
+      "end": 222.59999999999994
+    },
+    {
+      "text": "required",
+      "start": 222.59999999999994,
+      "end": 223.07999999999993
+    },
+    {
+      "text": "changes",
+      "start": 223.07999999999993,
+      "end": 223.47999999999993
+    },
+    {
+      "text": "in",
+      "start": 223.47999999999993,
+      "end": 223.63999999999993
+    },
+    {
+      "text": "fuels",
+      "start": 223.63999999999993,
+      "end": 224.27999999999994
+    },
+    {
+      "text": "appliances",
+      "start": 224.35999999999993,
+      "end": 225.07999999999993
+    },
+    {
+      "text": "and",
+      "start": 225.15999999999994,
+      "end": 225.23999999999995
+    },
+    {
+      "text": "industrial",
+      "start": 225.23999999999995,
+      "end": 225.79999999999995
+    },
+    {
+      "text": "practice",
+      "start": 225.79999999999995,
+      "end": 226.35999999999993
+    },
+    {
+      "text": "It",
+      "start": 226.83999999999995,
+      "end": 226.91999999999993
+    },
+    {
+      "text": "also",
+      "start": 226.91999999999993,
+      "end": 227.15999999999994
+    },
+    {
+      "text": "required",
+      "start": 227.15999999999994,
+      "end": 227.63999999999993
+    },
+    {
+      "text": "time",
+      "start": 227.63999999999993,
+      "end": 228.03999999999994
+    },
+    {
+      "text": "The",
+      "start": 228.59999999999994,
+      "end": 228.75999999999993
+    },
+    {
+      "text": "Act",
+      "start": 228.75999999999993,
+      "end": 228.99999999999994
+    },
+    {
+      "text": "was",
+      "start": 228.99999999999994,
+      "end": 229.07999999999993
+    },
+    {
+      "text": "not",
+      "start": 229.07999999999993,
+      "end": 229.31999999999994
+    },
+    {
+      "text": "an",
+      "start": 229.31999999999994,
+      "end": 229.47999999999993
+    },
+    {
+      "text": "overnight",
+      "start": 229.47999999999993,
+      "end": 229.95999999999995
+    },
+    {
+      "text": "ban",
+      "start": 229.95999999999995,
+      "end": 230.27999999999994
+    },
+    {
+      "text": "on",
+      "start": 230.27999999999994,
+      "end": 230.43999999999994
+    },
+    {
+      "text": "every",
+      "start": 230.51999999999992,
+      "end": 230.83999999999995
+    },
+    {
+      "text": "coal",
+      "start": 230.83999999999995,
+      "end": 231.07999999999993
+    },
+    {
+      "text": "fire",
+      "start": 231.07999999999993,
+      "end": 231.47999999999993
+    },
+    {
+      "text": "and",
+      "start": 231.79999999999995,
+      "end": 231.95999999999995
+    },
+    {
+      "text": "the",
+      "start": 231.95999999999995,
+      "end": 232.03999999999994
+    },
+    {
+      "text": "passing",
+      "start": 232.03999999999994,
+      "end": 232.43999999999994
+    },
+    {
+      "text": "of",
+      "start": 232.43999999999994,
+      "end": 232.51999999999992
+    },
+    {
+      "text": "a",
+      "start": 232.51999999999992,
+      "end": 232.59999999999994
+    },
+    {
+      "text": "law",
+      "start": 232.59999999999994,
+      "end": 232.83999999999995
+    },
+    {
+      "text": "did",
+      "start": 232.83999999999995,
+      "end": 233.07999999999993
+    },
+    {
+      "text": "not",
+      "start": 233.07999999999993,
+      "end": 233.23999999999995
+    },
+    {
+      "text": "instantly",
+      "start": 233.31999999999994,
+      "end": 233.79999999999995
+    },
+    {
+      "text": "remove",
+      "start": 233.79999999999995,
+      "end": 234.19999999999993
+    },
+    {
+      "text": "the",
+      "start": 234.19999999999993,
+      "end": 234.27999999999994
+    },
+    {
+      "text": "conditions",
+      "start": 234.27999999999994,
+      "end": 234.91999999999993
+    },
+    {
+      "text": "that",
+      "start": 234.91999999999993,
+      "end": 234.99999999999994
+    },
+    {
+      "text": "had",
+      "start": 234.99999999999994,
+      "end": 235.15999999999994
+    },
+    {
+      "text": "made",
+      "start": 235.15999999999994,
+      "end": 235.31999999999994
+    },
+    {
+      "text": "smoke",
+      "start": 235.31999999999994,
+      "end": 235.79999999999995
+    },
+    {
+      "text": "so",
+      "start": 235.79999999999995,
+      "end": 236.03999999999994
+    },
+    {
+      "text": "widespread",
+      "start": 236.03999999999994,
+      "end": 236.75999999999993
+    },
+    {
+      "text": "Further",
+      "start": 237.23999999999992,
+      "end": 237.55999999999992
+    },
+    {
+      "text": "legislation",
+      "start": 237.55999999999992,
+      "end": 238.19999999999993
+    },
+    {
+      "text": "followed",
+      "start": 238.19999999999993,
+      "end": 238.59999999999994
+    },
+    {
+      "text": "in",
+      "start": 238.59999999999994,
+      "end": 238.67999999999992
+    },
+    {
+      "text": "nineteen",
+      "start": 238.67999999999992,
+      "end": 239.07999999999993
+    },
+    {
+      "text": "sixty",
+      "start": 239.07999999999993,
+      "end": 239.47999999999993
+    },
+    {
+      "text": "eight",
+      "start": 239.47999999999993,
+      "end": 239.63999999999993
+    },
+    {
+      "text": "Even",
+      "start": 240.27999999999992,
+      "end": 240.51999999999992
+    },
+    {
+      "text": "after",
+      "start": 240.51999999999992,
+      "end": 240.75999999999993
+    },
+    {
+      "text": "the",
+      "start": 240.75999999999993,
+      "end": 240.83999999999992
+    },
+    {
+      "text": "first",
+      "start": 240.83999999999992,
+      "end": 241.23999999999992
+    },
+    {
+      "text": "Act",
+      "start": 241.23999999999992,
+      "end": 241.55999999999992
+    },
+    {
+      "text": "serious",
+      "start": 241.63999999999993,
+      "end": 242.11999999999992
+    },
+    {
+      "text": "smog",
+      "start": 242.11999999999992,
+      "end": 242.51999999999992
+    },
+    {
+      "text": "episodes",
+      "start": 242.51999999999992,
+      "end": 242.99999999999991
+    },
+    {
+      "text": "still",
+      "start": 242.99999999999991,
+      "end": 243.31999999999994
+    },
+    {
+      "text": "occurred",
+      "start": 243.31999999999994,
+      "end": 243.7199999999999
+    },
+    {
+      "text": "The",
+      "start": 244.35999999999993,
+      "end": 244.4399999999999
+    },
+    {
+      "text": "history",
+      "start": 244.4399999999999,
+      "end": 244.83999999999992
+    },
+    {
+      "text": "of",
+      "start": 244.83999999999992,
+      "end": 244.91999999999993
+    },
+    {
+      "text": "cleaner",
+      "start": 244.91999999999993,
+      "end": 245.23999999999992
+    },
+    {
+      "text": "air",
+      "start": 245.23999999999992,
+      "end": 245.55999999999992
+    },
+    {
+      "text": "is",
+      "start": 245.55999999999992,
+      "end": 245.7199999999999
+    },
+    {
+      "text": "therefore",
+      "start": 245.7199999999999,
+      "end": 246.17999999999992
+    },
+    {
+      "text": "a",
+      "start": 246.17999999999992,
+      "end": 246.20999999999992
+    },
+    {
+      "text": "story",
+      "start": 246.20999999999992,
+      "end": 246.5999999999999
+    },
+    {
+      "text": "of",
+      "start": 246.5999999999999,
+      "end": 246.67999999999992
+    },
+    {
+      "text": "implementation",
+      "start": 246.75999999999993,
+      "end": 247.63999999999993
+    },
+    {
+      "text": "as",
+      "start": 247.7199999999999,
+      "end": 247.87999999999994
+    },
+    {
+      "text": "well",
+      "start": 247.87999999999994,
+      "end": 248.11999999999992
+    },
+    {
+      "text": "as",
+      "start": 248.11999999999992,
+      "end": 248.19999999999993
+    },
+    {
+      "text": "outrage",
+      "start": 248.19999999999993,
+      "end": 248.83999999999992
+    },
+    {
+      "text": "moving",
+      "start": 249.23999999999992,
+      "end": 249.55999999999992
+    },
+    {
+      "text": "from",
+      "start": 249.55999999999992,
+      "end": 249.79999999999993
+    },
+    {
+      "text": "recognising",
+      "start": 249.79999999999993,
+      "end": 250.35999999999993
+    },
+    {
+      "text": "a",
+      "start": 250.35999999999993,
+      "end": 250.4399999999999
+    },
+    {
+      "text": "problem",
+      "start": 250.4399999999999,
+      "end": 250.91999999999993
+    },
+    {
+      "text": "to",
+      "start": 251.07999999999993,
+      "end": 251.1599999999999
+    },
+    {
+      "text": "changing",
+      "start": 251.1599999999999,
+      "end": 251.55999999999992
+    },
+    {
+      "text": "the",
+      "start": 251.55999999999992,
+      "end": 251.63999999999993
+    },
+    {
+      "text": "infrastructure",
+      "start": 251.63999999999993,
+      "end": 252.4399999999999
+    },
+    {
+      "text": "and",
+      "start": 252.4399999999999,
+      "end": 252.5999999999999
+    },
+    {
+      "text": "habits",
+      "start": 252.5999999999999,
+      "end": 253.07999999999993
+    },
+    {
+      "text": "that",
+      "start": 253.07999999999993,
+      "end": 253.23999999999992
+    },
+    {
+      "text": "produced",
+      "start": 253.23999999999992,
+      "end": 253.63999999999993
+    },
+    {
+      "text": "it",
+      "start": 253.63999999999993,
+      "end": 253.7199999999999
+    },
+    {
+      "text": "A",
+      "start": 254.35999999999993,
+      "end": 254.4399999999999
+    },
+    {
+      "text": "clear",
+      "start": 254.4399999999999,
+      "end": 254.75999999999993
+    },
+    {
+      "text": "sky",
+      "start": 254.75999999999993,
+      "end": 255.1599999999999
+    },
+    {
+      "text": "on",
+      "start": 255.1599999999999,
+      "end": 255.31999999999994
+    },
+    {
+      "text": "one",
+      "start": 255.31999999999994,
+      "end": 255.55999999999992
+    },
+    {
+      "text": "morning",
+      "start": 255.55999999999992,
+      "end": 255.87999999999994
+    },
+    {
+      "text": "was",
+      "start": 255.87999999999994,
+      "end": 255.95999999999992
+    },
+    {
+      "text": "welcome",
+      "start": 255.95999999999992,
+      "end": 256.43999999999994
+    },
+    {
+      "text": "A",
+      "start": 256.88999999999993,
+      "end": 256.9799999999999
+    },
+    {
+      "text": "city",
+      "start": 256.9799999999999,
+      "end": 257.3999999999999
+    },
+    {
+      "text": "able",
+      "start": 257.3999999999999,
+      "end": 257.55999999999995
+    },
+    {
+      "text": "to",
+      "start": 257.5799999999999,
+      "end": 257.69999999999993
+    },
+    {
+      "text": "protect",
+      "start": 257.69999999999993,
+      "end": 258.11999999999995
+    },
+    {
+      "text": "its",
+      "start": 258.11999999999995,
+      "end": 258.2799999999999
+    },
+    {
+      "text": "inhabitants",
+      "start": 258.2799999999999,
+      "end": 258.8399999999999
+    },
+    {
+      "text": "through",
+      "start": 258.8399999999999,
+      "end": 258.99999999999994
+    },
+    {
+      "text": "many",
+      "start": 258.99999999999994,
+      "end": 259.31999999999994
+    },
+    {
+      "text": "winters",
+      "start": 259.31999999999994,
+      "end": 259.87999999999994
+    },
+    {
+      "text": "was",
+      "start": 259.9599999999999,
+      "end": 260.11999999999995
+    },
+    {
+      "text": "the",
+      "start": 260.11999999999995,
+      "end": 260.19999999999993
+    },
+    {
+      "text": "larger",
+      "start": 260.19999999999993,
+      "end": 260.5999999999999
+    },
+    {
+      "text": "task",
+      "start": 260.5999999999999,
+      "end": 261.0799999999999
+    },
+    {
+      "text": "The",
+      "start": 273.3999999999999,
+      "end": 273.4899999999999
+    },
+    {
+      "text": "Great",
+      "start": 273.4899999999999,
+      "end": 273.7899999999999
+    },
+    {
+      "text": "Smog",
+      "start": 273.7899999999999,
+      "end": 274.2099999999999
+    },
+    {
+      "text": "lasted",
+      "start": 274.2099999999999,
+      "end": 274.62999999999994
+    },
+    {
+      "text": "from",
+      "start": 274.62999999999994,
+      "end": 274.7799999999999
+    },
+    {
+      "text": "the",
+      "start": 274.7799999999999,
+      "end": 274.86999999999995
+    },
+    {
+      "text": "fifth",
+      "start": 274.86999999999995,
+      "end": 275.2899999999999
+    },
+    {
+      "text": "to",
+      "start": 275.3499999999999,
+      "end": 275.49999999999994
+    },
+    {
+      "text": "the",
+      "start": 275.49999999999994,
+      "end": 275.61999999999995
+    },
+    {
+      "text": "ninth",
+      "start": 275.61999999999995,
+      "end": 275.9799999999999
+    },
+    {
+      "text": "of",
+      "start": 275.9799999999999,
+      "end": 276.0399999999999
+    },
+    {
+      "text": "December.",
+      "start": 276.0399999999999,
+      "end": 276.5799999999999
+    },
+    {
+      "text": "Its",
+      "start": 277.0899999999999,
+      "end": 277.3299999999999
+    },
+    {
+      "text": "lesson",
+      "start": 277.3299999999999,
+      "end": 277.7199999999999
+    },
+    {
+      "text": "reaches",
+      "start": 277.7199999999999,
+      "end": 278.0499999999999
+    },
+    {
+      "text": "far",
+      "start": 278.0499999999999,
+      "end": 278.4099999999999
+    },
+    {
+      "text": "beyond",
+      "start": 278.4099999999999,
+      "end": 278.7699999999999
+    },
+    {
+      "text": "those",
+      "start": 278.7699999999999,
+      "end": 278.9799999999999
+    },
+    {
+      "text": "dates.",
+      "start": 278.9799999999999,
+      "end": 279.3999999999999
+    },
+    {
+      "text": "Something",
+      "start": 279.81999999999994,
+      "end": 280.2099999999999
+    },
+    {
+      "text": "familiar",
+      "start": 280.2099999999999,
+      "end": 280.74999999999994
+    },
+    {
+      "text": "can",
+      "start": 280.74999999999994,
+      "end": 280.8999999999999
+    },
+    {
+      "text": "be",
+      "start": 280.8999999999999,
+      "end": 281.0199999999999
+    },
+    {
+      "text": "dangerous,",
+      "start": 281.0199999999999,
+      "end": 281.6499999999999
+    },
+    {
+      "text": "and",
+      "start": 281.9199999999999,
+      "end": 282.06999999999994
+    },
+    {
+      "text": "something",
+      "start": 282.06999999999994,
+      "end": 282.3999999999999
+    },
+    {
+      "text": "shared",
+      "start": 282.3999999999999,
+      "end": 282.7299999999999
+    },
+    {
+      "text": "by",
+      "start": 282.7299999999999,
+      "end": 282.9099999999999
+    },
+    {
+      "text": "everyone",
+      "start": 282.93999999999994,
+      "end": 283.50999999999993
+    },
+    {
+      "text": "can",
+      "start": 283.5399999999999,
+      "end": 283.7199999999999
+    },
+    {
+      "text": "demand",
+      "start": 283.7199999999999,
+      "end": 284.0799999999999
+    },
+    {
+      "text": "collective",
+      "start": 284.0799999999999,
+      "end": 284.61999999999995
+    },
+    {
+      "text": "action.",
+      "start": 284.61999999999995,
+      "end": 285.0999999999999
+    },
+    {
+      "text": "London",
+      "start": 285.6699999999999,
+      "end": 286.11999999999995
+    },
+    {
+      "text": "learned",
+      "start": 286.11999999999995,
+      "end": 286.38999999999993
+    },
+    {
+      "text": "that",
+      "start": 286.38999999999993,
+      "end": 286.50999999999993
+    },
+    {
+      "text": "the",
+      "start": 286.50999999999993,
+      "end": 286.6599999999999
+    },
+    {
+      "text": "air",
+      "start": 286.68999999999994,
+      "end": 286.9299999999999
+    },
+    {
+      "text": "between",
+      "start": 286.9299999999999,
+      "end": 287.25999999999993
+    },
+    {
+      "text": "its",
+      "start": 287.25999999999993,
+      "end": 287.4099999999999
+    },
+    {
+      "text": "buildings",
+      "start": 287.4099999999999,
+      "end": 287.9199999999999
+    },
+    {
+      "text": "was",
+      "start": 287.9199999999999,
+      "end": 288.06999999999994
+    },
+    {
+      "text": "part",
+      "start": 288.06999999999994,
+      "end": 288.36999999999995
+    },
+    {
+      "text": "of",
+      "start": 288.36999999999995,
+      "end": 288.4299999999999
+    },
+    {
+      "text": "the",
+      "start": 288.4299999999999,
+      "end": 288.5199999999999
+    },
+    {
+      "text": "city's",
+      "start": 288.5199999999999,
+      "end": 288.87999999999994
+    },
+    {
+      "text": "life",
+      "start": 288.87999999999994,
+      "end": 289.1799999999999
+    },
+    {
+      "text": "support.",
+      "start": 289.1799999999999,
+      "end": 289.6599999999999
+    },
+    {
+      "text": "When",
+      "start": 290.1099999999999,
+      "end": 290.31999999999994
+    },
+    {
+      "text": "the",
+      "start": 290.31999999999994,
+      "end": 290.4099999999999
+    },
+    {
+      "text": "fog",
+      "start": 290.4099999999999,
+      "end": 290.7699999999999
+    },
+    {
+      "text": "lifted,",
+      "start": 290.7699999999999,
+      "end": 291.24999999999994
+    },
+    {
+      "text": "the",
+      "start": 291.3399999999999,
+      "end": 291.4599999999999
+    },
+    {
+      "text": "question",
+      "start": 291.4599999999999,
+      "end": 291.87999999999994
+    },
+    {
+      "text": "remained:",
+      "start": 291.87999999999994,
+      "end": 292.3599999999999
+    },
+    {
+      "text": "what",
+      "start": 292.7199999999999,
+      "end": 293.0499999999999
+    },
+    {
+      "text": "must",
+      "start": 293.0499999999999,
+      "end": 293.31999999999994
+    },
+    {
+      "text": "a",
+      "start": 293.31999999999994,
+      "end": 293.3499999999999
+    },
+    {
+      "text": "city",
+      "start": 293.3499999999999,
+      "end": 293.55999999999995
+    },
+    {
+      "text": "change",
+      "start": 293.67999999999995,
+      "end": 294.2199999999999
+    },
+    {
+      "text": "so",
+      "start": 294.24999999999994,
+      "end": 294.42999999999995
+    },
+    {
+      "text": "that",
+      "start": 294.42999999999995,
+      "end": 294.6099999999999
+    },
+    {
+      "text": "an",
+      "start": 294.6099999999999,
+      "end": 294.69999999999993
+    },
+    {
+      "text": "ordinary",
+      "start": 294.7299999999999,
+      "end": 295.2399999999999
+    },
+    {
+      "text": "breath",
+      "start": 295.2399999999999,
+      "end": 295.6599999999999
+    },
+    {
+      "text": "can",
+      "start": 295.6599999999999,
+      "end": 295.80999999999995
+    },
+    {
+      "text": "be",
+      "start": 295.80999999999995,
+      "end": 295.92999999999995
+    },
+    {
+      "text": "safe?",
+      "start": 295.92999999999995,
+      "end": 296.43999999999994
+    }
+  ],
+  "sections": [
+    {
+      "start": 0,
+      "end": 21.46,
+      "paragraph": 1,
+      "text": "London did not hear this disaster coming. There was no explosion, no sudden wall of water. On Friday, the fifth of December, nineteen fifty-two, a smoky fog settled over the capital. By night, familiar streets were becoming difficult to recognise. Over the following days, the air that Londoners depended on would become a danger they could not simply leave behind."
+    },
+    {
+      "start": 21.66,
+      "end": 46.0,
+      "paragraph": 2,
+      "text": "The cold had come first. November and early December had brought wintry weather, and people burned coal to keep their homes warm. Across the city, countless domestic chimneys joined the smoke from industry. Coal supported everyday life: warmth, work, and the routines of a great capital. Its smoke was familiar. That familiarity could make a dangerous atmosphere seem like another unpleasant London winter."
+    },
+    {
+      "start": 46.2,
+      "end": 69.0,
+      "paragraph": 3,
+      "text": "Then the weather closed the trap. An area of high pressure settled over the region. Above the cold air near the ground lay warmer air, creating what meteorologists call a temperature inversion. Ordinarily, rising air can help carry pollution away. This arrangement restricted that movement. With little wind to disperse it, smoke and other pollutants accumulated close to the streets where people lived and walked."
+    },
+    {
+      "start": 69.2,
+      "end": 92.7,
+      "paragraph": 4,
+      "text": "Fog itself is made of tiny water droplets suspended in the air. In London, those droplets formed among the products of combustion. The mixture was dirty, yellowish or brownish, and foul smelling. Sulphur pollution added to its harmful effects. This was more than a thick white mist hiding the skyline. The weather and the city's emissions had combined to produce an atmosphere that threatened human health."
+    },
+    {
+      "start": 92.9,
+      "end": 113.48,
+      "paragraph": 5,
+      "text": "During the night of the fifth, visibility fell sharply. The Met Office describes conditions in which people could see only a few metres. In some districts, even those who knew their neighbourhoods struggled to find their way. Reports from the Isle of Dogs described people unable to see their own feet. The distance between one familiar doorway and the next could suddenly feel uncertain."
+    },
+    {
+      "start": 113.68,
+      "end": 138.26,
+      "paragraph": 6,
+      "text": "The following day brought no simple rescue from the sun. December sunlight was weak, and the fog persisted. Another night allowed it to thicken again. Transport was disrupted, and ordinary movement became difficult. These were practical failures with human consequences. Work, shopping, visits and journeys home all depended on being able to see and move through a city that had become extraordinarily hard to navigate."
+    },
+    {
+      "start": 138.45999999999998,
+      "end": 162.51999999999998,
+      "paragraph": 7,
+      "text": "The deeper danger was less visible than the loss of visibility. Breathing became difficult for many people, and deaths rose. The Met Office records about four thousand known deaths associated with the episode, while warning that the total could have been much higher. That uncertainty matters. A death count depends on the period examined and on how deaths connected with pollution are identified. It should never be treated as a perfectly complete list."
+    },
+    {
+      "start": 162.71999999999997,
+      "end": 185.43999999999997,
+      "paragraph": 8,
+      "text": "On Tuesday, the ninth of December, the smog finally cleared. Its disappearance changed what people could see; it did not undo what they had inhaled. The crisis revealed the cost of treating smoke as an unavoidable feature of city life. London had experienced dangerous fogs before, but the scale of this event made the relationship between polluted air and public health much harder to set aside."
+    },
+    {
+      "start": 185.63999999999996,
+      "end": 210.95999999999995,
+      "paragraph": 9,
+      "text": "Pause over the city for a moment. The rooftops belonged to homes that needed warmth. The chimneys served workplaces that provided livelihoods. Between them were streets, windows and lungs. The danger came from an entire system of ordinary activities meeting an exceptional spell of weather. Understanding that system is essential, because a lasting response required more than asking individuals to endure another winter differently."
+    },
+    {
+      "start": 211.15999999999994,
+      "end": 237.03999999999994,
+      "paragraph": 10,
+      "text": "The Clean Air Act of nineteen fifty-six became an important part of that response. Among its measures were powers to create smoke control areas, alongside controls on certain emissions. Changing the air required changes in fuels, appliances and industrial practice. It also required time. The Act was not an overnight ban on every coal fire, and the passing of a law did not instantly remove the conditions that had made smoke so widespread."
+    },
+    {
+      "start": 237.23999999999992,
+      "end": 261.3999999999999,
+      "paragraph": 11,
+      "text": "Further legislation followed in nineteen sixty-eight. Even after the first Act, serious smog episodes still occurred. The history of cleaner air is therefore a story of implementation as well as outrage: moving from recognising a problem to changing the infrastructure and habits that produced it. A clear sky on one morning was welcome. A city able to protect its inhabitants through many winters was the larger task."
+    },
+    {
+      "start": 273.3999999999999,
+      "end": 296.67999999999995,
+      "paragraph": 12,
+      "text": "The Great Smog lasted from the fifth to the ninth of December. Its lesson reaches far beyond those dates. Something familiar can be dangerous, and something shared by everyone can demand collective action. London learned that the air between its buildings was part of the city's life support. When the fog lifted, the question remained: what must a city change so that an ordinary breath can be safe?"
+    }
+  ],
+  "montages": [
+    {
+      "start": 261.3999999999999,
+      "end": 273.3999999999999
+    }
+  ]
+}

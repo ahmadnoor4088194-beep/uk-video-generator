@@ -1,0 +1,648 @@
+{
+  "duration": 23.6,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.0,
+      "end": 0.09
+    },
+    {
+      "text": "most",
+      "start": 0.09,
+      "end": 0.39
+    },
+    {
+      "text": "unsettling",
+      "start": 0.39,
+      "end": 1.08
+    },
+    {
+      "text": "thing",
+      "start": 1.08,
+      "end": 1.35
+    },
+    {
+      "text": "about",
+      "start": 1.35,
+      "end": 1.56
+    },
+    {
+      "text": "London's",
+      "start": 1.56,
+      "end": 2.01
+    },
+    {
+      "text": "Great",
+      "start": 2.01,
+      "end": 2.31
+    },
+    {
+      "text": "Smog",
+      "start": 2.31,
+      "end": 2.85
+    },
+    {
+      "text": "was",
+      "start": 3.06,
+      "end": 3.27
+    },
+    {
+      "text": "that",
+      "start": 3.27,
+      "end": 3.45
+    },
+    {
+      "text": "fog",
+      "start": 3.45,
+      "end": 3.87
+    },
+    {
+      "text": "was",
+      "start": 3.87,
+      "end": 4.02
+    },
+    {
+      "text": "not",
+      "start": 4.02,
+      "end": 4.32
+    },
+    {
+      "text": "a",
+      "start": 4.32,
+      "end": 4.38
+    },
+    {
+      "text": "stranger.",
+      "start": 4.38,
+      "end": 4.95
+    },
+    {
+      "text": "Londoners",
+      "start": 5.52,
+      "end": 6.06
+    },
+    {
+      "text": "had",
+      "start": 6.06,
+      "end": 6.18
+    },
+    {
+      "text": "seen",
+      "start": 6.18,
+      "end": 6.45
+    },
+    {
+      "text": "streets",
+      "start": 6.45,
+      "end": 6.93
+    },
+    {
+      "text": "disappear",
+      "start": 6.96,
+      "end": 7.53
+    },
+    {
+      "text": "into",
+      "start": 7.53,
+      "end": 7.74
+    },
+    {
+      "text": "dirty",
+      "start": 7.77,
+      "end": 8.1
+    },
+    {
+      "text": "air",
+      "start": 8.1,
+      "end": 8.31
+    },
+    {
+      "text": "before.",
+      "start": 8.31,
+      "end": 8.82
+    },
+    {
+      "text": "In",
+      "start": 9.39,
+      "end": 9.54
+    },
+    {
+      "text": "December",
+      "start": 9.54,
+      "end": 9.96
+    },
+    {
+      "text": "nineteen",
+      "start": 9.96,
+      "end": 10.35
+    },
+    {
+      "text": "fifty-two,",
+      "start": 10.35,
+      "end": 11.04
+    },
+    {
+      "text": "that",
+      "start": 11.28,
+      "end": 11.49
+    },
+    {
+      "text": "familiar",
+      "start": 11.49,
+      "end": 11.97
+    },
+    {
+      "text": "sight",
+      "start": 11.97,
+      "end": 12.33
+    },
+    {
+      "text": "became",
+      "start": 12.33,
+      "end": 12.63
+    },
+    {
+      "text": "an",
+      "start": 12.63,
+      "end": 12.72
+    },
+    {
+      "text": "extraordinary",
+      "start": 12.72,
+      "end": 13.56
+    },
+    {
+      "text": "disaster.",
+      "start": 13.56,
+      "end": 14.25
+    },
+    {
+      "text": "The",
+      "start": 14.82,
+      "end": 14.94
+    },
+    {
+      "text": "mystery",
+      "start": 14.94,
+      "end": 15.36
+    },
+    {
+      "text": "is",
+      "start": 15.36,
+      "end": 15.48
+    },
+    {
+      "text": "not",
+      "start": 15.48,
+      "end": 15.72
+    },
+    {
+      "text": "whether",
+      "start": 15.72,
+      "end": 15.96
+    },
+    {
+      "text": "something",
+      "start": 15.96,
+      "end": 16.29
+    },
+    {
+      "text": "supernatural",
+      "start": 16.29,
+      "end": 17.13
+    },
+    {
+      "text": "hid",
+      "start": 17.13,
+      "end": 17.34
+    },
+    {
+      "text": "the",
+      "start": 17.34,
+      "end": 17.43
+    },
+    {
+      "text": "city.",
+      "start": 17.43,
+      "end": 17.82
+    },
+    {
+      "text": "It",
+      "start": 18.21,
+      "end": 18.36
+    },
+    {
+      "text": "is",
+      "start": 18.36,
+      "end": 18.45
+    },
+    {
+      "text": "how",
+      "start": 18.45,
+      "end": 18.63
+    },
+    {
+      "text": "an",
+      "start": 18.63,
+      "end": 18.75
+    },
+    {
+      "text": "everyday",
+      "start": 18.75,
+      "end": 19.26
+    },
+    {
+      "text": "feature",
+      "start": 19.26,
+      "end": 19.71
+    },
+    {
+      "text": "of",
+      "start": 19.71,
+      "end": 19.83
+    },
+    {
+      "text": "urban",
+      "start": 19.86,
+      "end": 20.16
+    },
+    {
+      "text": "life",
+      "start": 20.16,
+      "end": 20.49
+    },
+    {
+      "text": "could",
+      "start": 20.52,
+      "end": 20.7
+    },
+    {
+      "text": "conceal",
+      "start": 20.7,
+      "end": 21.18
+    },
+    {
+      "text": "a",
+      "start": 21.18,
+      "end": 21.24
+    },
+    {
+      "text": "danger",
+      "start": 21.24,
+      "end": 21.75
+    },
+    {
+      "text": "on",
+      "start": 21.75,
+      "end": 21.87
+    },
+    {
+      "text": "such",
+      "start": 21.87,
+      "end": 22.14
+    },
+    {
+      "text": "a",
+      "start": 22.14,
+      "end": 22.2
+    },
+    {
+      "text": "devastating",
+      "start": 22.2,
+      "end": 22.92
+    },
+    {
+      "text": "scale.",
+      "start": 22.92,
+      "end": 23.43
+    }
+  ],
+  "text": "The most unsettling thing about London's Great Smog was that fog was not a stranger. Londoners had seen streets disappear into dirty air before. In December nineteen fifty-two, that familiar sight became an extraordinary disaster. The mystery is not whether something supernatural hid the city. It is how an everyday feature of urban life could conceal a danger on such a devastating scale.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "965b91fc9797f3b880148d1ad0892ffa8a50b86639293d375ffcde29419b4d09",
+  "original_fish_words": [
+    {
+      "text": "The",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "most",
+      "start": 0.08,
+      "end": 0.32
+    },
+    {
+      "text": "unsettling",
+      "start": 0.4,
+      "end": 1.04
+    },
+    {
+      "text": "thing",
+      "start": 1.04,
+      "end": 1.28
+    },
+    {
+      "text": "about",
+      "start": 1.28,
+      "end": 1.52
+    },
+    {
+      "text": "London's",
+      "start": 1.52,
+      "end": 2.0
+    },
+    {
+      "text": "Great",
+      "start": 2.0,
+      "end": 2.24
+    },
+    {
+      "text": "Smog",
+      "start": 2.24,
+      "end": 2.8
+    },
+    {
+      "text": "was",
+      "start": 3.12,
+      "end": 3.28
+    },
+    {
+      "text": "that",
+      "start": 3.28,
+      "end": 3.44
+    },
+    {
+      "text": "fog",
+      "start": 3.44,
+      "end": 3.84
+    },
+    {
+      "text": "was",
+      "start": 3.84,
+      "end": 4.0
+    },
+    {
+      "text": "not",
+      "start": 4.0,
+      "end": 4.32
+    },
+    {
+      "text": "a",
+      "start": 4.32,
+      "end": 4.32
+    },
+    {
+      "text": "stranger",
+      "start": 4.32,
+      "end": 4.96
+    },
+    {
+      "text": "Londoners",
+      "start": 5.52,
+      "end": 6.0
+    },
+    {
+      "text": "had",
+      "start": 6.0,
+      "end": 6.16
+    },
+    {
+      "text": "seen",
+      "start": 6.16,
+      "end": 6.4
+    },
+    {
+      "text": "streets",
+      "start": 6.4,
+      "end": 6.96
+    },
+    {
+      "text": "disappear",
+      "start": 6.96,
+      "end": 7.52
+    },
+    {
+      "text": "into",
+      "start": 7.52,
+      "end": 7.68
+    },
+    {
+      "text": "dirty",
+      "start": 7.68,
+      "end": 8.08
+    },
+    {
+      "text": "air",
+      "start": 8.08,
+      "end": 8.24
+    },
+    {
+      "text": "before",
+      "start": 8.24,
+      "end": 8.8
+    },
+    {
+      "text": "In",
+      "start": 9.36,
+      "end": 9.52
+    },
+    {
+      "text": "December",
+      "start": 9.52,
+      "end": 9.92
+    },
+    {
+      "text": "nineteen",
+      "start": 9.92,
+      "end": 10.32
+    },
+    {
+      "text": "fifty",
+      "start": 10.32,
+      "end": 10.64
+    },
+    {
+      "text": "two",
+      "start": 10.64,
+      "end": 11.04
+    },
+    {
+      "text": "that",
+      "start": 11.36,
+      "end": 11.52
+    },
+    {
+      "text": "familiar",
+      "start": 11.52,
+      "end": 11.92
+    },
+    {
+      "text": "sight",
+      "start": 11.92,
+      "end": 12.32
+    },
+    {
+      "text": "became",
+      "start": 12.32,
+      "end": 12.64
+    },
+    {
+      "text": "an",
+      "start": 12.64,
+      "end": 12.72
+    },
+    {
+      "text": "extraordinary",
+      "start": 12.72,
+      "end": 13.52
+    },
+    {
+      "text": "disaster",
+      "start": 13.52,
+      "end": 14.24
+    },
+    {
+      "text": "The",
+      "start": 14.88,
+      "end": 14.96
+    },
+    {
+      "text": "mystery",
+      "start": 14.96,
+      "end": 15.36
+    },
+    {
+      "text": "is",
+      "start": 15.36,
+      "end": 15.44
+    },
+    {
+      "text": "not",
+      "start": 15.44,
+      "end": 15.68
+    },
+    {
+      "text": "whether",
+      "start": 15.68,
+      "end": 15.92
+    },
+    {
+      "text": "something",
+      "start": 15.92,
+      "end": 16.24
+    },
+    {
+      "text": "supernatural",
+      "start": 16.24,
+      "end": 17.12
+    },
+    {
+      "text": "hid",
+      "start": 17.12,
+      "end": 17.28
+    },
+    {
+      "text": "the",
+      "start": 17.28,
+      "end": 17.36
+    },
+    {
+      "text": "city",
+      "start": 17.36,
+      "end": 17.76
+    },
+    {
+      "text": "It",
+      "start": 18.24,
+      "end": 18.32
+    },
+    {
+      "text": "is",
+      "start": 18.32,
+      "end": 18.4
+    },
+    {
+      "text": "how",
+      "start": 18.4,
+      "end": 18.64
+    },
+    {
+      "text": "an",
+      "start": 18.64,
+      "end": 18.72
+    },
+    {
+      "text": "everyday",
+      "start": 18.8,
+      "end": 19.2
+    },
+    {
+      "text": "feature",
+      "start": 19.2,
+      "end": 19.68
+    },
+    {
+      "text": "of",
+      "start": 19.68,
+      "end": 19.76
+    },
+    {
+      "text": "urban",
+      "start": 19.84,
+      "end": 20.16
+    },
+    {
+      "text": "life",
+      "start": 20.16,
+      "end": 20.48
+    },
+    {
+      "text": "could",
+      "start": 20.48,
+      "end": 20.72
+    },
+    {
+      "text": "conceal",
+      "start": 20.72,
+      "end": 21.2
+    },
+    {
+      "text": "a",
+      "start": 21.2,
+      "end": 21.2
+    },
+    {
+      "text": "danger",
+      "start": 21.2,
+      "end": 21.68
+    },
+    {
+      "text": "on",
+      "start": 21.68,
+      "end": 21.84
+    },
+    {
+      "text": "such",
+      "start": 21.84,
+      "end": 22.08
+    },
+    {
+      "text": "a",
+      "start": 22.08,
+      "end": 22.16
+    },
+    {
+      "text": "devastating",
+      "start": 22.32,
+      "end": 22.88
+    },
+    {
+      "text": "scale",
+      "start": 22.88,
+      "end": 23.36
+    }
+  ],
+  "alignment_method": "Vosk transcript-constrained acoustic recognition; exact lexical match"
+}

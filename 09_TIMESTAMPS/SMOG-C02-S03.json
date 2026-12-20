@@ -1,0 +1,439 @@
+{
+  "duration": 40.0,
+  "words": [
+    {
+      "text": "London",
+      "start": 0.03,
+      "end": 0.39
+    },
+    {
+      "text": "had",
+      "start": 0.39,
+      "end": 0.54
+    },
+    {
+      "text": "experienced",
+      "start": 0.54,
+      "end": 1.14
+    },
+    {
+      "text": "deadly",
+      "start": 1.17,
+      "end": 1.59
+    },
+    {
+      "text": "fogs",
+      "start": 1.59,
+      "end": 2.04
+    },
+    {
+      "text": "before",
+      "start": 2.04,
+      "end": 2.43
+    },
+    {
+      "text": "nineteen",
+      "start": 2.43,
+      "end": 2.82
+    },
+    {
+      "text": "fifty-two.",
+      "start": 2.82,
+      "end": 3.48
+    },
+    {
+      "text": "Coal",
+      "start": 3.99,
+      "end": 4.29
+    },
+    {
+      "text": "smoke",
+      "start": 4.29,
+      "end": 4.62
+    },
+    {
+      "text": "was",
+      "start": 4.62,
+      "end": 4.77
+    },
+    {
+      "text": "familiar,",
+      "start": 4.77,
+      "end": 5.37
+    },
+    {
+      "text": "and",
+      "start": 5.43,
+      "end": 5.61
+    },
+    {
+      "text": "winter",
+      "start": 5.61,
+      "end": 5.94
+    },
+    {
+      "text": "fires",
+      "start": 5.94,
+      "end": 6.36
+    },
+    {
+      "text": "were",
+      "start": 6.36,
+      "end": 6.48
+    },
+    {
+      "text": "part",
+      "start": 6.48,
+      "end": 6.72
+    },
+    {
+      "text": "of",
+      "start": 6.72,
+      "end": 6.84
+    },
+    {
+      "text": "everyday",
+      "start": 6.84,
+      "end": 7.26
+    },
+    {
+      "text": "life.",
+      "start": 7.26,
+      "end": 7.68
+    },
+    {
+      "text": "That",
+      "start": 8.28,
+      "end": 8.58
+    },
+    {
+      "text": "is",
+      "start": 8.58,
+      "end": 8.7
+    },
+    {
+      "text": "what",
+      "start": 8.7,
+      "end": 8.85
+    },
+    {
+      "text": "makes",
+      "start": 8.85,
+      "end": 9.09
+    },
+    {
+      "text": "the",
+      "start": 9.09,
+      "end": 9.18
+    },
+    {
+      "text": "Great",
+      "start": 9.18,
+      "end": 9.51
+    },
+    {
+      "text": "Smog",
+      "start": 9.51,
+      "end": 9.9
+    },
+    {
+      "text": "so",
+      "start": 9.9,
+      "end": 10.26
+    },
+    {
+      "text": "unsettling.",
+      "start": 10.26,
+      "end": 10.95
+    },
+    {
+      "text": "An",
+      "start": 11.43,
+      "end": 11.61
+    },
+    {
+      "text": "established",
+      "start": 11.61,
+      "end": 12.21
+    },
+    {
+      "text": "problem",
+      "start": 12.21,
+      "end": 12.69
+    },
+    {
+      "text": "met",
+      "start": 12.69,
+      "end": 12.9
+    },
+    {
+      "text": "weather",
+      "start": 12.9,
+      "end": 13.2
+    },
+    {
+      "text": "that",
+      "start": 13.2,
+      "end": 13.38
+    },
+    {
+      "text": "trapped",
+      "start": 13.38,
+      "end": 13.8
+    },
+    {
+      "text": "pollution",
+      "start": 13.83,
+      "end": 14.34
+    },
+    {
+      "text": "near",
+      "start": 14.34,
+      "end": 14.49
+    },
+    {
+      "text": "the",
+      "start": 14.49,
+      "end": 14.61
+    },
+    {
+      "text": "ground,",
+      "start": 14.61,
+      "end": 15.06
+    },
+    {
+      "text": "and",
+      "start": 15.39,
+      "end": 15.54
+    },
+    {
+      "text": "a",
+      "start": 15.54,
+      "end": 15.57
+    },
+    {
+      "text": "familiar",
+      "start": 15.57,
+      "end": 16.08
+    },
+    {
+      "text": "sight",
+      "start": 16.08,
+      "end": 16.44
+    },
+    {
+      "text": "became",
+      "start": 16.44,
+      "end": 16.77
+    },
+    {
+      "text": "a",
+      "start": 16.77,
+      "end": 16.83
+    },
+    {
+      "text": "public",
+      "start": 16.83,
+      "end": 17.28
+    },
+    {
+      "text": "health",
+      "start": 17.28,
+      "end": 17.55
+    },
+    {
+      "text": "catastrophe.",
+      "start": 17.55,
+      "end": 18.45
+    },
+    {
+      "text": "The",
+      "start": 19.08,
+      "end": 19.23
+    },
+    {
+      "text": "disaster",
+      "start": 19.23,
+      "end": 19.74
+    },
+    {
+      "text": "did",
+      "start": 19.74,
+      "end": 19.92
+    },
+    {
+      "text": "not",
+      "start": 19.92,
+      "end": 20.16
+    },
+    {
+      "text": "reveal",
+      "start": 20.16,
+      "end": 20.52
+    },
+    {
+      "text": "a",
+      "start": 20.52,
+      "end": 20.55
+    },
+    {
+      "text": "mysterious",
+      "start": 20.55,
+      "end": 21.21
+    },
+    {
+      "text": "new",
+      "start": 21.21,
+      "end": 21.42
+    },
+    {
+      "text": "substance.",
+      "start": 21.42,
+      "end": 22.11
+    },
+    {
+      "text": "It",
+      "start": 22.47,
+      "end": 22.62
+    },
+    {
+      "text": "revealed",
+      "start": 22.62,
+      "end": 23.01
+    },
+    {
+      "text": "the",
+      "start": 23.01,
+      "end": 23.1
+    },
+    {
+      "text": "consequences",
+      "start": 23.1,
+      "end": 23.97
+    },
+    {
+      "text": "of",
+      "start": 23.97,
+      "end": 24.09
+    },
+    {
+      "text": "living",
+      "start": 24.09,
+      "end": 24.45
+    },
+    {
+      "text": "with",
+      "start": 24.45,
+      "end": 24.6
+    },
+    {
+      "text": "polluted",
+      "start": 24.6,
+      "end": 25.05
+    },
+    {
+      "text": "air.",
+      "start": 25.05,
+      "end": 25.41
+    },
+    {
+      "text": "Sometimes",
+      "start": 25.98,
+      "end": 26.58
+    },
+    {
+      "text": "the",
+      "start": 26.58,
+      "end": 26.7
+    },
+    {
+      "text": "danger",
+      "start": 26.7,
+      "end": 27.06
+    },
+    {
+      "text": "we",
+      "start": 27.06,
+      "end": 27.21
+    },
+    {
+      "text": "most",
+      "start": 27.21,
+      "end": 27.57
+    },
+    {
+      "text": "need",
+      "start": 27.57,
+      "end": 27.78
+    },
+    {
+      "text": "to",
+      "start": 27.78,
+      "end": 27.87
+    },
+    {
+      "text": "confront",
+      "start": 27.87,
+      "end": 28.41
+    },
+    {
+      "text": "is",
+      "start": 28.62,
+      "end": 28.8
+    },
+    {
+      "text": "the",
+      "start": 28.8,
+      "end": 28.89
+    },
+    {
+      "text": "one",
+      "start": 28.89,
+      "end": 29.13
+    },
+    {
+      "text": "that",
+      "start": 29.13,
+      "end": 29.25
+    },
+    {
+      "text": "has",
+      "start": 29.25,
+      "end": 29.34
+    },
+    {
+      "text": "become",
+      "start": 29.34,
+      "end": 29.7
+    },
+    {
+      "text": "part",
+      "start": 29.7,
+      "end": 29.97
+    },
+    {
+      "text": "of",
+      "start": 29.97,
+      "end": 30.06
+    },
+    {
+      "text": "the",
+      "start": 30.06,
+      "end": 30.15
+    },
+    {
+      "text": "background.",
+      "start": 30.15,
+      "end": 30.81
+    }
+  ],
+  "sections": [
+    {
+      "start": 0,
+      "end": 31.02,
+      "paragraph": 1,
+      "text": "London had experienced deadly fogs before nineteen fifty-two. Coal smoke was familiar, and winter fires were part of everyday life. That is what makes the Great Smog so unsettling. An established problem met weather that trapped pollution near the ground, and a familiar sight became a public health catastrophe. The disaster did not reveal a mysterious new substance. It revealed the consequences of living with polluted air. Sometimes the danger we most need to confront is the one that has become part of the background."
+    }
+  ],
+  "montages": []
+}

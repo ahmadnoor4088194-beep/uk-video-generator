@@ -1,0 +1,101 @@
+[
+  {
+    "id": "SMOG-C01-L01",
+    "caption_text_matches_script": true,
+    "duration": 303.7,
+    "montages": [
+      {
+        "start": 261.3999999999999,
+        "end": 273.3999999999999
+      }
+    ],
+    "words": 796
+  },
+  {
+    "id": "SMOG-C01-S01",
+    "caption_text_matches_script": true,
+    "duration": 40.0,
+    "montages": [],
+    "words": 90
+  },
+  {
+    "id": "SMOG-C01-S02",
+    "caption_text_matches_script": true,
+    "duration": 40.0,
+    "montages": [],
+    "words": 87
+  },
+  {
+    "id": "SMOG-C01-S03",
+    "caption_text_matches_script": true,
+    "duration": 40.0,
+    "montages": [],
+    "words": 85
+  },
+  {
+    "id": "SMOG-C02-L01",
+    "caption_text_matches_script": true,
+    "duration": 309.4,
+    "montages": [
+      {
+        "start": 244.09999999999994,
+        "end": 256.0999999999999
+      }
+    ],
+    "words": 805
+  },
+  {
+    "id": "SMOG-C02-S01",
+    "caption_text_matches_script": true,
+    "duration": 40.0,
+    "montages": [],
+    "words": 84
+  },
+  {
+    "id": "SMOG-C02-S02",
+    "caption_text_matches_script": true,
+    "duration": 40.0,
+    "montages": [],
+    "words": 89
+  },
+  {
+    "id": "SMOG-C02-S03",
+    "caption_text_matches_script": true,
+    "duration": 40.0,
+    "montages": [],
+    "words": 85
+  },
+  {
+    "id": "SMOG-C03-L01",
+    "caption_text_matches_script": true,
+    "duration": 306.1,
+    "montages": [
+      {
+        "start": 241.01999999999995,
+        "end": 253.01999999999995
+      }
+    ],
+    "words": 796
+  },
+  {
+    "id": "SMOG-C03-S01",
+    "caption_text_matches_script": true,
+    "duration": 40.0,
+    "montages": [],
+    "words": 82
+  },
+  {
+    "id": "SMOG-C03-S02",
+    "caption_text_matches_script": true,
+    "duration": 40.0,
+    "montages": [],
+    "words": 82
+  },
+  {
+    "id": "SMOG-C03-S03",
+    "caption_text_matches_script": true,
+    "duration": 40.0,
+    "montages": [],
+    "words": 89
+  }
+]

@@ -1,0 +1,663 @@
+{
+  "duration": 22.8,
+  "words": [
+    {
+      "text": "Then",
+      "start": 0.0,
+      "end": 0.21
+    },
+    {
+      "text": "the",
+      "start": 0.21,
+      "end": 0.3
+    },
+    {
+      "text": "weather",
+      "start": 0.3,
+      "end": 0.63
+    },
+    {
+      "text": "closed",
+      "start": 0.63,
+      "end": 0.99
+    },
+    {
+      "text": "the",
+      "start": 0.99,
+      "end": 1.08
+    },
+    {
+      "text": "trap.",
+      "start": 1.08,
+      "end": 1.5
+    },
+    {
+      "text": "An",
+      "start": 1.95,
+      "end": 2.13
+    },
+    {
+      "text": "area",
+      "start": 2.13,
+      "end": 2.43
+    },
+    {
+      "text": "of",
+      "start": 2.43,
+      "end": 2.52
+    },
+    {
+      "text": "high",
+      "start": 2.52,
+      "end": 2.73
+    },
+    {
+      "text": "pressure",
+      "start": 2.73,
+      "end": 3.18
+    },
+    {
+      "text": "settled",
+      "start": 3.18,
+      "end": 3.54
+    },
+    {
+      "text": "over",
+      "start": 3.54,
+      "end": 3.72
+    },
+    {
+      "text": "the",
+      "start": 3.72,
+      "end": 3.81
+    },
+    {
+      "text": "region.",
+      "start": 3.81,
+      "end": 4.23
+    },
+    {
+      "text": "Above",
+      "start": 4.74,
+      "end": 5.07
+    },
+    {
+      "text": "the",
+      "start": 5.07,
+      "end": 5.16
+    },
+    {
+      "text": "cold",
+      "start": 5.16,
+      "end": 5.49
+    },
+    {
+      "text": "air",
+      "start": 5.49,
+      "end": 5.64
+    },
+    {
+      "text": "near",
+      "start": 5.64,
+      "end": 5.82
+    },
+    {
+      "text": "the",
+      "start": 5.82,
+      "end": 5.91
+    },
+    {
+      "text": "ground",
+      "start": 5.91,
+      "end": 6.33
+    },
+    {
+      "text": "lay",
+      "start": 6.33,
+      "end": 6.51
+    },
+    {
+      "text": "warmer",
+      "start": 6.51,
+      "end": 6.93
+    },
+    {
+      "text": "air,",
+      "start": 6.93,
+      "end": 7.23
+    },
+    {
+      "text": "creating",
+      "start": 7.47,
+      "end": 7.89
+    },
+    {
+      "text": "what",
+      "start": 7.89,
+      "end": 8.01
+    },
+    {
+      "text": "meteorologists",
+      "start": 8.01,
+      "end": 8.79
+    },
+    {
+      "text": "call",
+      "start": 8.79,
+      "end": 9.09
+    },
+    {
+      "text": "a",
+      "start": 9.09,
+      "end": 9.15
+    },
+    {
+      "text": "temperature",
+      "start": 9.15,
+      "end": 9.72
+    },
+    {
+      "text": "inversion.",
+      "start": 9.72,
+      "end": 10.29
+    },
+    {
+      "text": "Ordinarily,",
+      "start": 10.92,
+      "end": 11.64
+    },
+    {
+      "text": "rising",
+      "start": 11.67,
+      "end": 12.15
+    },
+    {
+      "text": "air",
+      "start": 12.15,
+      "end": 12.33
+    },
+    {
+      "text": "can",
+      "start": 12.33,
+      "end": 12.48
+    },
+    {
+      "text": "help",
+      "start": 12.48,
+      "end": 12.69
+    },
+    {
+      "text": "carry",
+      "start": 12.69,
+      "end": 12.99
+    },
+    {
+      "text": "pollution",
+      "start": 12.99,
+      "end": 13.44
+    },
+    {
+      "text": "away.",
+      "start": 13.44,
+      "end": 13.8
+    },
+    {
+      "text": "This",
+      "start": 14.28,
+      "end": 14.52
+    },
+    {
+      "text": "arrangement",
+      "start": 14.52,
+      "end": 14.97
+    },
+    {
+      "text": "restricted",
+      "start": 14.97,
+      "end": 15.54
+    },
+    {
+      "text": "that",
+      "start": 15.54,
+      "end": 15.72
+    },
+    {
+      "text": "movement.",
+      "start": 15.72,
+      "end": 16.14
+    },
+    {
+      "text": "With",
+      "start": 16.59,
+      "end": 16.8
+    },
+    {
+      "text": "little",
+      "start": 16.8,
+      "end": 17.07
+    },
+    {
+      "text": "wind",
+      "start": 17.07,
+      "end": 17.34
+    },
+    {
+      "text": "to",
+      "start": 17.34,
+      "end": 17.4
+    },
+    {
+      "text": "disperse",
+      "start": 17.4,
+      "end": 17.88
+    },
+    {
+      "text": "it,",
+      "start": 17.88,
+      "end": 18.06
+    },
+    {
+      "text": "smoke",
+      "start": 18.27,
+      "end": 18.78
+    },
+    {
+      "text": "and",
+      "start": 18.78,
+      "end": 18.87
+    },
+    {
+      "text": "other",
+      "start": 18.87,
+      "end": 19.08
+    },
+    {
+      "text": "pollutants",
+      "start": 19.08,
+      "end": 19.56
+    },
+    {
+      "text": "accumulated",
+      "start": 19.56,
+      "end": 20.16
+    },
+    {
+      "text": "close",
+      "start": 20.22,
+      "end": 20.55
+    },
+    {
+      "text": "to",
+      "start": 20.55,
+      "end": 20.64
+    },
+    {
+      "text": "the",
+      "start": 20.64,
+      "end": 20.73
+    },
+    {
+      "text": "streets",
+      "start": 20.73,
+      "end": 21.18
+    },
+    {
+      "text": "where",
+      "start": 21.18,
+      "end": 21.3
+    },
+    {
+      "text": "people",
+      "start": 21.3,
+      "end": 21.63
+    },
+    {
+      "text": "lived",
+      "start": 21.63,
+      "end": 22.02
+    },
+    {
+      "text": "and",
+      "start": 22.02,
+      "end": 22.14
+    },
+    {
+      "text": "walked.",
+      "start": 22.14,
+      "end": 22.59
+    }
+  ],
+  "text": "Then the weather closed the trap. An area of high pressure settled over the region. Above the cold air near the ground lay warmer air, creating what meteorologists call a temperature inversion. Ordinarily, rising air can help carry pollution away. This arrangement restricted that movement. With little wind to disperse it, smoke and other pollutants accumulated close to the streets where people lived and walked.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "6ce769b38afd04ca830ab2b27078c83a2519aeaef52d7c6ea7afb096a7a69a8b",
+  "original_fish_words": [
+    {
+      "text": "Then",
+      "start": 0.0,
+      "end": 0.16
+    },
+    {
+      "text": "the",
+      "start": 0.16,
+      "end": 0.24
+    },
+    {
+      "text": "weather",
+      "start": 0.24,
+      "end": 0.56
+    },
+    {
+      "text": "closed",
+      "start": 0.56,
+      "end": 0.96
+    },
+    {
+      "text": "the",
+      "start": 0.96,
+      "end": 1.04
+    },
+    {
+      "text": "trap",
+      "start": 1.04,
+      "end": 1.44
+    },
+    {
+      "text": "An",
+      "start": 1.92,
+      "end": 2.08
+    },
+    {
+      "text": "area",
+      "start": 2.08,
+      "end": 2.4
+    },
+    {
+      "text": "of",
+      "start": 2.4,
+      "end": 2.48
+    },
+    {
+      "text": "high",
+      "start": 2.48,
+      "end": 2.72
+    },
+    {
+      "text": "pressure",
+      "start": 2.72,
+      "end": 3.12
+    },
+    {
+      "text": "settled",
+      "start": 3.12,
+      "end": 3.52
+    },
+    {
+      "text": "over",
+      "start": 3.52,
+      "end": 3.68
+    },
+    {
+      "text": "the",
+      "start": 3.68,
+      "end": 3.76
+    },
+    {
+      "text": "region",
+      "start": 3.76,
+      "end": 4.16
+    },
+    {
+      "text": "Above",
+      "start": 4.72,
+      "end": 5.04
+    },
+    {
+      "text": "the",
+      "start": 5.04,
+      "end": 5.12
+    },
+    {
+      "text": "cold",
+      "start": 5.12,
+      "end": 5.44
+    },
+    {
+      "text": "air",
+      "start": 5.44,
+      "end": 5.6
+    },
+    {
+      "text": "near",
+      "start": 5.6,
+      "end": 5.76
+    },
+    {
+      "text": "the",
+      "start": 5.76,
+      "end": 5.92
+    },
+    {
+      "text": "ground",
+      "start": 5.92,
+      "end": 6.32
+    },
+    {
+      "text": "lay",
+      "start": 6.32,
+      "end": 6.48
+    },
+    {
+      "text": "warmer",
+      "start": 6.48,
+      "end": 6.88
+    },
+    {
+      "text": "air",
+      "start": 6.88,
+      "end": 7.2
+    },
+    {
+      "text": "creating",
+      "start": 7.52,
+      "end": 7.84
+    },
+    {
+      "text": "what",
+      "start": 7.84,
+      "end": 8.0
+    },
+    {
+      "text": "meteorologists",
+      "start": 8.0,
+      "end": 8.8
+    },
+    {
+      "text": "call",
+      "start": 8.8,
+      "end": 9.04
+    },
+    {
+      "text": "a",
+      "start": 9.12,
+      "end": 9.12
+    },
+    {
+      "text": "temperature",
+      "start": 9.12,
+      "end": 9.68
+    },
+    {
+      "text": "inversion",
+      "start": 9.68,
+      "end": 10.24
+    },
+    {
+      "text": "Ordinarily",
+      "start": 10.96,
+      "end": 11.6
+    },
+    {
+      "text": "rising",
+      "start": 11.68,
+      "end": 12.16
+    },
+    {
+      "text": "air",
+      "start": 12.16,
+      "end": 12.32
+    },
+    {
+      "text": "can",
+      "start": 12.32,
+      "end": 12.48
+    },
+    {
+      "text": "help",
+      "start": 12.48,
+      "end": 12.72
+    },
+    {
+      "text": "carry",
+      "start": 12.72,
+      "end": 12.96
+    },
+    {
+      "text": "pollution",
+      "start": 12.96,
+      "end": 13.44
+    },
+    {
+      "text": "away",
+      "start": 13.44,
+      "end": 13.76
+    },
+    {
+      "text": "This",
+      "start": 14.32,
+      "end": 14.48
+    },
+    {
+      "text": "arrangement",
+      "start": 14.48,
+      "end": 14.96
+    },
+    {
+      "text": "restricted",
+      "start": 14.96,
+      "end": 15.52
+    },
+    {
+      "text": "that",
+      "start": 15.52,
+      "end": 15.68
+    },
+    {
+      "text": "movement",
+      "start": 15.68,
+      "end": 16.08
+    },
+    {
+      "text": "With",
+      "start": 16.64,
+      "end": 16.8
+    },
+    {
+      "text": "little",
+      "start": 16.8,
+      "end": 17.04
+    },
+    {
+      "text": "wind",
+      "start": 17.04,
+      "end": 17.36
+    },
+    {
+      "text": "to",
+      "start": 17.36,
+      "end": 17.36
+    },
+    {
+      "text": "disperse",
+      "start": 17.36,
+      "end": 17.84
+    },
+    {
+      "text": "it",
+      "start": 17.84,
+      "end": 18.0
+    },
+    {
+      "text": "smoke",
+      "start": 18.24,
+      "end": 18.72
+    },
+    {
+      "text": "and",
+      "start": 18.72,
+      "end": 18.88
+    },
+    {
+      "text": "other",
+      "start": 18.88,
+      "end": 19.04
+    },
+    {
+      "text": "pollutants",
+      "start": 19.04,
+      "end": 19.52
+    },
+    {
+      "text": "accumulated",
+      "start": 19.52,
+      "end": 20.24
+    },
+    {
+      "text": "close",
+      "start": 20.24,
+      "end": 20.56
+    },
+    {
+      "text": "to",
+      "start": 20.56,
+      "end": 20.64
+    },
+    {
+      "text": "the",
+      "start": 20.64,
+      "end": 20.72
+    },
+    {
+      "text": "streets",
+      "start": 20.72,
+      "end": 21.2
+    },
+    {
+      "text": "where",
+      "start": 21.2,
+      "end": 21.28
+    },
+    {
+      "text": "people",
+      "start": 21.28,
+      "end": 21.68
+    },
+    {
+      "text": "lived",
+      "start": 21.68,
+      "end": 22.0
+    },
+    {
+      "text": "and",
+      "start": 22.0,
+      "end": 22.16
+    },
+    {
+      "text": "walked",
+      "start": 22.16,
+      "end": 22.56
+    }
+  ],
+  "alignment_method": "Vosk transcript-constrained acoustic recognition; exact lexical match"
+}

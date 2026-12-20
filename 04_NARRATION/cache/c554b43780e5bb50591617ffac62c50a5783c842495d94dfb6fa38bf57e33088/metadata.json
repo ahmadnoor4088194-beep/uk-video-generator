@@ -1,0 +1,728 @@
+{
+  "duration": 23.7,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.0,
+      "end": 0.09
+    },
+    {
+      "text": "Great",
+      "start": 0.09,
+      "end": 0.39
+    },
+    {
+      "text": "Smog",
+      "start": 0.39,
+      "end": 0.84
+    },
+    {
+      "text": "challenges",
+      "start": 0.84,
+      "end": 1.38
+    },
+    {
+      "text": "a",
+      "start": 1.38,
+      "end": 1.44
+    },
+    {
+      "text": "comforting",
+      "start": 1.44,
+      "end": 1.98
+    },
+    {
+      "text": "assumption:",
+      "start": 1.98,
+      "end": 2.52
+    },
+    {
+      "text": "that",
+      "start": 2.88,
+      "end": 3.06
+    },
+    {
+      "text": "a",
+      "start": 3.06,
+      "end": 3.09
+    },
+    {
+      "text": "familiar",
+      "start": 3.09,
+      "end": 3.6
+    },
+    {
+      "text": "danger",
+      "start": 3.6,
+      "end": 4.02
+    },
+    {
+      "text": "must",
+      "start": 4.02,
+      "end": 4.44
+    },
+    {
+      "text": "be",
+      "start": 4.44,
+      "end": 4.56
+    },
+    {
+      "text": "a",
+      "start": 4.56,
+      "end": 4.62
+    },
+    {
+      "text": "manageable",
+      "start": 4.62,
+      "end": 5.19
+    },
+    {
+      "text": "one.",
+      "start": 5.19,
+      "end": 5.46
+    },
+    {
+      "text": "London",
+      "start": 6.06,
+      "end": 6.45
+    },
+    {
+      "text": "had",
+      "start": 6.45,
+      "end": 6.6
+    },
+    {
+      "text": "lived",
+      "start": 6.6,
+      "end": 6.9
+    },
+    {
+      "text": "with",
+      "start": 6.9,
+      "end": 7.05
+    },
+    {
+      "text": "smoke",
+      "start": 7.05,
+      "end": 7.41
+    },
+    {
+      "text": "for",
+      "start": 7.41,
+      "end": 7.53
+    },
+    {
+      "text": "so",
+      "start": 7.53,
+      "end": 7.89
+    },
+    {
+      "text": "long",
+      "start": 7.89,
+      "end": 8.28
+    },
+    {
+      "text": "that",
+      "start": 8.43,
+      "end": 8.61
+    },
+    {
+      "text": "it",
+      "start": 8.61,
+      "end": 8.7
+    },
+    {
+      "text": "formed",
+      "start": 8.7,
+      "end": 9.03
+    },
+    {
+      "text": "part",
+      "start": 9.03,
+      "end": 9.3
+    },
+    {
+      "text": "of",
+      "start": 9.3,
+      "end": 9.39
+    },
+    {
+      "text": "the",
+      "start": 9.39,
+      "end": 9.48
+    },
+    {
+      "text": "city's",
+      "start": 9.48,
+      "end": 9.81
+    },
+    {
+      "text": "identity.",
+      "start": 9.81,
+      "end": 10.38
+    },
+    {
+      "text": "In",
+      "start": 10.92,
+      "end": 11.1
+    },
+    {
+      "text": "nineteen",
+      "start": 11.1,
+      "end": 11.49
+    },
+    {
+      "text": "fifty-two,",
+      "start": 11.49,
+      "end": 12.15
+    },
+    {
+      "text": "the",
+      "start": 12.36,
+      "end": 12.48
+    },
+    {
+      "text": "consequences",
+      "start": 12.48,
+      "end": 13.23
+    },
+    {
+      "text": "could",
+      "start": 13.23,
+      "end": 13.41
+    },
+    {
+      "text": "no",
+      "start": 13.41,
+      "end": 13.65
+    },
+    {
+      "text": "longer",
+      "start": 13.65,
+      "end": 13.95
+    },
+    {
+      "text": "be",
+      "start": 13.95,
+      "end": 14.07
+    },
+    {
+      "text": "separated",
+      "start": 14.07,
+      "end": 14.67
+    },
+    {
+      "text": "from",
+      "start": 14.67,
+      "end": 14.82
+    },
+    {
+      "text": "the",
+      "start": 14.82,
+      "end": 14.91
+    },
+    {
+      "text": "lives",
+      "start": 14.91,
+      "end": 15.24
+    },
+    {
+      "text": "beneath",
+      "start": 15.24,
+      "end": 15.6
+    },
+    {
+      "text": "it.",
+      "start": 15.6,
+      "end": 15.75
+    },
+    {
+      "text": "When",
+      "start": 16.29,
+      "end": 16.5
+    },
+    {
+      "text": "we",
+      "start": 16.5,
+      "end": 16.59
+    },
+    {
+      "text": "look",
+      "start": 16.59,
+      "end": 16.8
+    },
+    {
+      "text": "back",
+      "start": 16.8,
+      "end": 17.1
+    },
+    {
+      "text": "through",
+      "start": 17.1,
+      "end": 17.25
+    },
+    {
+      "text": "that",
+      "start": 17.25,
+      "end": 17.43
+    },
+    {
+      "text": "fog,",
+      "start": 17.43,
+      "end": 17.88
+    },
+    {
+      "text": "the",
+      "start": 18.12,
+      "end": 18.27
+    },
+    {
+      "text": "important",
+      "start": 18.27,
+      "end": 18.69
+    },
+    {
+      "text": "question",
+      "start": 18.69,
+      "end": 19.14
+    },
+    {
+      "text": "is",
+      "start": 19.14,
+      "end": 19.23
+    },
+    {
+      "text": "not",
+      "start": 19.23,
+      "end": 19.47
+    },
+    {
+      "text": "what",
+      "start": 19.47,
+      "end": 19.65
+    },
+    {
+      "text": "mystery",
+      "start": 19.65,
+      "end": 20.16
+    },
+    {
+      "text": "it",
+      "start": 20.16,
+      "end": 20.22
+    },
+    {
+      "text": "hides,",
+      "start": 20.22,
+      "end": 20.64
+    },
+    {
+      "text": "but",
+      "start": 20.85,
+      "end": 21.06
+    },
+    {
+      "text": "what",
+      "start": 21.06,
+      "end": 21.24
+    },
+    {
+      "text": "familiarity",
+      "start": 21.24,
+      "end": 21.99
+    },
+    {
+      "text": "had",
+      "start": 21.99,
+      "end": 22.17
+    },
+    {
+      "text": "allowed",
+      "start": 22.17,
+      "end": 22.5
+    },
+    {
+      "text": "people",
+      "start": 22.5,
+      "end": 22.77
+    },
+    {
+      "text": "to",
+      "start": 22.77,
+      "end": 22.92
+    },
+    {
+      "text": "overlook.",
+      "start": 22.92,
+      "end": 23.52
+    }
+  ],
+  "text": "The Great Smog challenges a comforting assumption: that a familiar danger must be a manageable one. London had lived with smoke for so long that it formed part of the city's identity. In nineteen fifty-two, the consequences could no longer be separated from the lives beneath it. When we look back through that fog, the important question is not what mystery it hides, but what familiarity had allowed people to overlook.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "528c861e2d5b064131b30aa28e4fc9cdceb05053a5cbd05f034dbb3334ce77fe",
+  "original_fish_words": [
+    {
+      "text": "The",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "Great",
+      "start": 0.08,
+      "end": 0.32
+    },
+    {
+      "text": "Smog",
+      "start": 0.32,
+      "end": 0.8
+    },
+    {
+      "text": "challenges",
+      "start": 0.8,
+      "end": 1.36
+    },
+    {
+      "text": "a",
+      "start": 1.36,
+      "end": 1.44
+    },
+    {
+      "text": "comforting",
+      "start": 1.44,
+      "end": 1.92
+    },
+    {
+      "text": "assumption",
+      "start": 1.92,
+      "end": 2.48
+    },
+    {
+      "text": "that",
+      "start": 2.88,
+      "end": 3.04
+    },
+    {
+      "text": "a",
+      "start": 3.04,
+      "end": 3.04
+    },
+    {
+      "text": "familiar",
+      "start": 3.04,
+      "end": 3.6
+    },
+    {
+      "text": "danger",
+      "start": 3.6,
+      "end": 4.0
+    },
+    {
+      "text": "must",
+      "start": 4.0,
+      "end": 4.4
+    },
+    {
+      "text": "be",
+      "start": 4.4,
+      "end": 4.56
+    },
+    {
+      "text": "a",
+      "start": 4.56,
+      "end": 4.56
+    },
+    {
+      "text": "manageable",
+      "start": 4.56,
+      "end": 5.2
+    },
+    {
+      "text": "one",
+      "start": 5.2,
+      "end": 5.44
+    },
+    {
+      "text": "London",
+      "start": 6.08,
+      "end": 6.4
+    },
+    {
+      "text": "had",
+      "start": 6.4,
+      "end": 6.56
+    },
+    {
+      "text": "lived",
+      "start": 6.56,
+      "end": 6.88
+    },
+    {
+      "text": "with",
+      "start": 6.88,
+      "end": 6.96
+    },
+    {
+      "text": "smoke",
+      "start": 6.96,
+      "end": 7.36
+    },
+    {
+      "text": "for",
+      "start": 7.36,
+      "end": 7.52
+    },
+    {
+      "text": "so",
+      "start": 7.52,
+      "end": 7.84
+    },
+    {
+      "text": "long",
+      "start": 7.84,
+      "end": 8.24
+    },
+    {
+      "text": "that",
+      "start": 8.48,
+      "end": 8.56
+    },
+    {
+      "text": "it",
+      "start": 8.56,
+      "end": 8.64
+    },
+    {
+      "text": "formed",
+      "start": 8.64,
+      "end": 9.04
+    },
+    {
+      "text": "part",
+      "start": 9.04,
+      "end": 9.28
+    },
+    {
+      "text": "of",
+      "start": 9.28,
+      "end": 9.36
+    },
+    {
+      "text": "the",
+      "start": 9.36,
+      "end": 9.44
+    },
+    {
+      "text": "city's",
+      "start": 9.44,
+      "end": 9.76
+    },
+    {
+      "text": "identity",
+      "start": 9.76,
+      "end": 10.32
+    },
+    {
+      "text": "In",
+      "start": 10.96,
+      "end": 11.04
+    },
+    {
+      "text": "nineteen",
+      "start": 11.04,
+      "end": 11.44
+    },
+    {
+      "text": "fifty",
+      "start": 11.44,
+      "end": 11.76
+    },
+    {
+      "text": "two",
+      "start": 11.76,
+      "end": 12.16
+    },
+    {
+      "text": "the",
+      "start": 12.4,
+      "end": 12.48
+    },
+    {
+      "text": "consequences",
+      "start": 12.48,
+      "end": 13.2
+    },
+    {
+      "text": "could",
+      "start": 13.2,
+      "end": 13.36
+    },
+    {
+      "text": "no",
+      "start": 13.36,
+      "end": 13.6
+    },
+    {
+      "text": "longer",
+      "start": 13.6,
+      "end": 13.92
+    },
+    {
+      "text": "be",
+      "start": 13.92,
+      "end": 14.0
+    },
+    {
+      "text": "separated",
+      "start": 14.0,
+      "end": 14.64
+    },
+    {
+      "text": "from",
+      "start": 14.64,
+      "end": 14.8
+    },
+    {
+      "text": "the",
+      "start": 14.8,
+      "end": 14.88
+    },
+    {
+      "text": "lives",
+      "start": 14.88,
+      "end": 15.2
+    },
+    {
+      "text": "beneath",
+      "start": 15.2,
+      "end": 15.6
+    },
+    {
+      "text": "it",
+      "start": 15.6,
+      "end": 15.68
+    },
+    {
+      "text": "When",
+      "start": 16.32,
+      "end": 16.48
+    },
+    {
+      "text": "we",
+      "start": 16.48,
+      "end": 16.56
+    },
+    {
+      "text": "look",
+      "start": 16.56,
+      "end": 16.8
+    },
+    {
+      "text": "back",
+      "start": 16.8,
+      "end": 17.04
+    },
+    {
+      "text": "through",
+      "start": 17.04,
+      "end": 17.28
+    },
+    {
+      "text": "that",
+      "start": 17.28,
+      "end": 17.44
+    },
+    {
+      "text": "fog",
+      "start": 17.44,
+      "end": 17.84
+    },
+    {
+      "text": "the",
+      "start": 18.16,
+      "end": 18.24
+    },
+    {
+      "text": "important",
+      "start": 18.24,
+      "end": 18.72
+    },
+    {
+      "text": "question",
+      "start": 18.72,
+      "end": 19.12
+    },
+    {
+      "text": "is",
+      "start": 19.12,
+      "end": 19.2
+    },
+    {
+      "text": "not",
+      "start": 19.2,
+      "end": 19.44
+    },
+    {
+      "text": "what",
+      "start": 19.44,
+      "end": 19.6
+    },
+    {
+      "text": "mystery",
+      "start": 19.6,
+      "end": 20.08
+    },
+    {
+      "text": "it",
+      "start": 20.08,
+      "end": 20.16
+    },
+    {
+      "text": "hides",
+      "start": 20.16,
+      "end": 20.64
+    },
+    {
+      "text": "but",
+      "start": 20.88,
+      "end": 21.04
+    },
+    {
+      "text": "what",
+      "start": 21.04,
+      "end": 21.2
+    },
+    {
+      "text": "familiarity",
+      "start": 21.2,
+      "end": 22.0
+    },
+    {
+      "text": "had",
+      "start": 22.0,
+      "end": 22.08
+    },
+    {
+      "text": "allowed",
+      "start": 22.08,
+      "end": 22.48
+    },
+    {
+      "text": "people",
+      "start": 22.48,
+      "end": 22.72
+    },
+    {
+      "text": "to",
+      "start": 22.8,
+      "end": 22.88
+    },
+    {
+      "text": "overlook",
+      "start": 22.88,
+      "end": 23.52
+    }
+  ],
+  "alignment_method": "Vosk transcript-constrained acoustic recognition; exact lexical match"
+}

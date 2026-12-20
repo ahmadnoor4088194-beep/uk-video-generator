@@ -1,0 +1,696 @@
+{
+  "duration": 22.34,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "weather",
+      "start": 0.08,
+      "end": 0.4
+    },
+    {
+      "text": "had",
+      "start": 0.4,
+      "end": 0.56
+    },
+    {
+      "text": "been",
+      "start": 0.56,
+      "end": 0.72
+    },
+    {
+      "text": "cold",
+      "start": 0.72,
+      "end": 1.12
+    },
+    {
+      "text": "before",
+      "start": 1.12,
+      "end": 1.44
+    },
+    {
+      "text": "the",
+      "start": 1.44,
+      "end": 1.53
+    },
+    {
+      "text": "fog",
+      "start": 1.53,
+      "end": 1.76
+    },
+    {
+      "text": "arrived",
+      "start": 1.76,
+      "end": 2.24
+    },
+    {
+      "text": "People",
+      "start": 2.72,
+      "end": 2.96
+    },
+    {
+      "text": "burned",
+      "start": 2.96,
+      "end": 3.36
+    },
+    {
+      "text": "more",
+      "start": 3.36,
+      "end": 3.52
+    },
+    {
+      "text": "coal",
+      "start": 3.52,
+      "end": 3.92
+    },
+    {
+      "text": "to",
+      "start": 3.92,
+      "end": 4.0
+    },
+    {
+      "text": "keep",
+      "start": 4.0,
+      "end": 4.24
+    },
+    {
+      "text": "warm",
+      "start": 4.24,
+      "end": 4.56
+    },
+    {
+      "text": "From",
+      "start": 5.2,
+      "end": 5.36
+    },
+    {
+      "text": "inside",
+      "start": 5.36,
+      "end": 5.68
+    },
+    {
+      "text": "a",
+      "start": 5.68,
+      "end": 5.76
+    },
+    {
+      "text": "room",
+      "start": 5.76,
+      "end": 6.16
+    },
+    {
+      "text": "the",
+      "start": 6.24,
+      "end": 6.32
+    },
+    {
+      "text": "fire",
+      "start": 6.32,
+      "end": 6.64
+    },
+    {
+      "text": "offered",
+      "start": 6.64,
+      "end": 7.04
+    },
+    {
+      "text": "comfort",
+      "start": 7.04,
+      "end": 7.44
+    },
+    {
+      "text": "and",
+      "start": 7.52,
+      "end": 7.6
+    },
+    {
+      "text": "protection",
+      "start": 7.6,
+      "end": 8.16
+    },
+    {
+      "text": "from",
+      "start": 8.16,
+      "end": 8.32
+    },
+    {
+      "text": "winter",
+      "start": 8.32,
+      "end": 8.72
+    },
+    {
+      "text": "Beyond",
+      "start": 9.28,
+      "end": 9.6
+    },
+    {
+      "text": "the",
+      "start": 9.6,
+      "end": 9.68
+    },
+    {
+      "text": "chimney",
+      "start": 9.68,
+      "end": 10.16
+    },
+    {
+      "text": "its",
+      "start": 10.24,
+      "end": 10.48
+    },
+    {
+      "text": "emissions",
+      "start": 10.48,
+      "end": 10.88
+    },
+    {
+      "text": "joined",
+      "start": 10.88,
+      "end": 11.28
+    },
+    {
+      "text": "those",
+      "start": 11.28,
+      "end": 11.44
+    },
+    {
+      "text": "from",
+      "start": 11.44,
+      "end": 11.68
+    },
+    {
+      "text": "other",
+      "start": 11.68,
+      "end": 11.92
+    },
+    {
+      "text": "homes",
+      "start": 11.92,
+      "end": 12.32
+    },
+    {
+      "text": "and",
+      "start": 12.32,
+      "end": 12.4
+    },
+    {
+      "text": "from",
+      "start": 12.4,
+      "end": 12.64
+    },
+    {
+      "text": "industry",
+      "start": 12.64,
+      "end": 13.12
+    },
+    {
+      "text": "A",
+      "start": 13.68,
+      "end": 13.76
+    },
+    {
+      "text": "city",
+      "start": 13.76,
+      "end": 14.08
+    },
+    {
+      "text": "is",
+      "start": 14.08,
+      "end": 14.24
+    },
+    {
+      "text": "made",
+      "start": 14.24,
+      "end": 14.48
+    },
+    {
+      "text": "of",
+      "start": 14.48,
+      "end": 14.56
+    },
+    {
+      "text": "connected",
+      "start": 14.56,
+      "end": 15.04
+    },
+    {
+      "text": "lives",
+      "start": 15.04,
+      "end": 15.52
+    },
+    {
+      "text": "and",
+      "start": 15.68,
+      "end": 15.84
+    },
+    {
+      "text": "air",
+      "start": 15.84,
+      "end": 16.08
+    },
+    {
+      "text": "makes",
+      "start": 16.08,
+      "end": 16.4
+    },
+    {
+      "text": "those",
+      "start": 16.4,
+      "end": 16.56
+    },
+    {
+      "text": "connections",
+      "start": 16.56,
+      "end": 17.04
+    },
+    {
+      "text": "physical",
+      "start": 17.04,
+      "end": 17.68
+    },
+    {
+      "text": "What",
+      "start": 18.08,
+      "end": 18.24
+    },
+    {
+      "text": "leaves",
+      "start": 18.24,
+      "end": 18.56
+    },
+    {
+      "text": "one",
+      "start": 18.56,
+      "end": 18.8
+    },
+    {
+      "text": "building",
+      "start": 18.8,
+      "end": 19.2
+    },
+    {
+      "text": "does",
+      "start": 19.28,
+      "end": 19.44
+    },
+    {
+      "text": "not",
+      "start": 19.44,
+      "end": 19.6
+    },
+    {
+      "text": "necessarily",
+      "start": 19.6,
+      "end": 20.24
+    },
+    {
+      "text": "stay",
+      "start": 20.24,
+      "end": 20.56
+    },
+    {
+      "text": "within",
+      "start": 20.56,
+      "end": 20.8
+    },
+    {
+      "text": "the",
+      "start": 20.8,
+      "end": 20.88
+    },
+    {
+      "text": "boundaries",
+      "start": 20.88,
+      "end": 21.44
+    },
+    {
+      "text": "of",
+      "start": 21.44,
+      "end": 21.52
+    },
+    {
+      "text": "that",
+      "start": 21.52,
+      "end": 21.68
+    },
+    {
+      "text": "building",
+      "start": 21.68,
+      "end": 22.08
+    }
+  ],
+  "text": "The weather had been cold before the fog arrived. People burned more coal to keep warm. From inside a room, the fire offered comfort and protection from winter. Beyond the chimney, its emissions joined those from other homes and from industry. A city is made of connected lives, and air makes those connections physical. What leaves one building does not necessarily stay within the boundaries of that building.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "8e26fd6d8463c2b357143714bc0efbebb3a83c6d8eb5f236e4495c7e975b72fb",
+  "original_fish_words": [
+    {
+      "text": "The",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "weather",
+      "start": 0.08,
+      "end": 0.4
+    },
+    {
+      "text": "had",
+      "start": 0.4,
+      "end": 0.56
+    },
+    {
+      "text": "been",
+      "start": 0.56,
+      "end": 0.72
+    },
+    {
+      "text": "cold",
+      "start": 0.72,
+      "end": 1.12
+    },
+    {
+      "text": "before",
+      "start": 1.12,
+      "end": 1.44
+    },
+    {
+      "text": "the",
+      "start": 1.44,
+      "end": 1.44
+    },
+    {
+      "text": "fog",
+      "start": 1.44,
+      "end": 1.76
+    },
+    {
+      "text": "arrived",
+      "start": 1.76,
+      "end": 2.24
+    },
+    {
+      "text": "People",
+      "start": 2.72,
+      "end": 2.96
+    },
+    {
+      "text": "burned",
+      "start": 2.96,
+      "end": 3.36
+    },
+    {
+      "text": "more",
+      "start": 3.36,
+      "end": 3.52
+    },
+    {
+      "text": "coal",
+      "start": 3.52,
+      "end": 3.92
+    },
+    {
+      "text": "to",
+      "start": 3.92,
+      "end": 4.0
+    },
+    {
+      "text": "keep",
+      "start": 4.0,
+      "end": 4.24
+    },
+    {
+      "text": "warm",
+      "start": 4.24,
+      "end": 4.56
+    },
+    {
+      "text": "From",
+      "start": 5.2,
+      "end": 5.36
+    },
+    {
+      "text": "inside",
+      "start": 5.36,
+      "end": 5.68
+    },
+    {
+      "text": "a",
+      "start": 5.68,
+      "end": 5.76
+    },
+    {
+      "text": "room",
+      "start": 5.76,
+      "end": 6.16
+    },
+    {
+      "text": "the",
+      "start": 6.24,
+      "end": 6.32
+    },
+    {
+      "text": "fire",
+      "start": 6.32,
+      "end": 6.64
+    },
+    {
+      "text": "offered",
+      "start": 6.64,
+      "end": 7.04
+    },
+    {
+      "text": "comfort",
+      "start": 7.04,
+      "end": 7.44
+    },
+    {
+      "text": "and",
+      "start": 7.52,
+      "end": 7.6
+    },
+    {
+      "text": "protection",
+      "start": 7.6,
+      "end": 8.16
+    },
+    {
+      "text": "from",
+      "start": 8.16,
+      "end": 8.32
+    },
+    {
+      "text": "winter",
+      "start": 8.32,
+      "end": 8.72
+    },
+    {
+      "text": "Beyond",
+      "start": 9.28,
+      "end": 9.6
+    },
+    {
+      "text": "the",
+      "start": 9.6,
+      "end": 9.68
+    },
+    {
+      "text": "chimney",
+      "start": 9.68,
+      "end": 10.16
+    },
+    {
+      "text": "its",
+      "start": 10.24,
+      "end": 10.48
+    },
+    {
+      "text": "emissions",
+      "start": 10.48,
+      "end": 10.88
+    },
+    {
+      "text": "joined",
+      "start": 10.88,
+      "end": 11.28
+    },
+    {
+      "text": "those",
+      "start": 11.28,
+      "end": 11.44
+    },
+    {
+      "text": "from",
+      "start": 11.44,
+      "end": 11.68
+    },
+    {
+      "text": "other",
+      "start": 11.68,
+      "end": 11.92
+    },
+    {
+      "text": "homes",
+      "start": 11.92,
+      "end": 12.32
+    },
+    {
+      "text": "and",
+      "start": 12.32,
+      "end": 12.4
+    },
+    {
+      "text": "from",
+      "start": 12.4,
+      "end": 12.64
+    },
+    {
+      "text": "industry",
+      "start": 12.64,
+      "end": 13.12
+    },
+    {
+      "text": "A",
+      "start": 13.68,
+      "end": 13.76
+    },
+    {
+      "text": "city",
+      "start": 13.76,
+      "end": 14.08
+    },
+    {
+      "text": "is",
+      "start": 14.08,
+      "end": 14.24
+    },
+    {
+      "text": "made",
+      "start": 14.24,
+      "end": 14.48
+    },
+    {
+      "text": "of",
+      "start": 14.48,
+      "end": 14.56
+    },
+    {
+      "text": "connected",
+      "start": 14.56,
+      "end": 15.04
+    },
+    {
+      "text": "lives",
+      "start": 15.04,
+      "end": 15.52
+    },
+    {
+      "text": "and",
+      "start": 15.68,
+      "end": 15.84
+    },
+    {
+      "text": "air",
+      "start": 15.84,
+      "end": 16.08
+    },
+    {
+      "text": "makes",
+      "start": 16.08,
+      "end": 16.4
+    },
+    {
+      "text": "those",
+      "start": 16.4,
+      "end": 16.56
+    },
+    {
+      "text": "connections",
+      "start": 16.56,
+      "end": 17.04
+    },
+    {
+      "text": "physical",
+      "start": 17.04,
+      "end": 17.68
+    },
+    {
+      "text": "What",
+      "start": 18.08,
+      "end": 18.24
+    },
+    {
+      "text": "leaves",
+      "start": 18.24,
+      "end": 18.56
+    },
+    {
+      "text": "one",
+      "start": 18.56,
+      "end": 18.8
+    },
+    {
+      "text": "building",
+      "start": 18.8,
+      "end": 19.2
+    },
+    {
+      "text": "does",
+      "start": 19.28,
+      "end": 19.44
+    },
+    {
+      "text": "not",
+      "start": 19.44,
+      "end": 19.6
+    },
+    {
+      "text": "necessarily",
+      "start": 19.6,
+      "end": 20.24
+    },
+    {
+      "text": "stay",
+      "start": 20.24,
+      "end": 20.56
+    },
+    {
+      "text": "within",
+      "start": 20.56,
+      "end": 20.8
+    },
+    {
+      "text": "the",
+      "start": 20.8,
+      "end": 20.88
+    },
+    {
+      "text": "boundaries",
+      "start": 20.88,
+      "end": 21.44
+    },
+    {
+      "text": "of",
+      "start": 21.44,
+      "end": 21.52
+    },
+    {
+      "text": "that",
+      "start": 21.52,
+      "end": 21.68
+    },
+    {
+      "text": "building",
+      "start": 21.68,
+      "end": 22.08
+    }
+  ],
+  "alignment_method": "Fish timing with acoustically matched repairs",
+  "repaired_word_indices": [
+    6
+  ]
+}

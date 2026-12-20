@@ -1,0 +1,858 @@
+{
+  "duration": 31.86,
+  "words": [
+    {
+      "text": "Why",
+      "start": 0.03,
+      "end": 0.21
+    },
+    {
+      "text": "was",
+      "start": 0.21,
+      "end": 0.39
+    },
+    {
+      "text": "London's",
+      "start": 0.39,
+      "end": 0.81
+    },
+    {
+      "text": "Great",
+      "start": 0.81,
+      "end": 1.14
+    },
+    {
+      "text": "Smog",
+      "start": 1.14,
+      "end": 1.62
+    },
+    {
+      "text": "so",
+      "start": 1.62,
+      "end": 1.89
+    },
+    {
+      "text": "dangerous?",
+      "start": 1.89,
+      "end": 2.55
+    },
+    {
+      "text": "Ordinary",
+      "start": 3.18,
+      "end": 3.66
+    },
+    {
+      "text": "fog",
+      "start": 3.66,
+      "end": 4.02
+    },
+    {
+      "text": "is",
+      "start": 4.02,
+      "end": 4.11
+    },
+    {
+      "text": "made",
+      "start": 4.11,
+      "end": 4.29
+    },
+    {
+      "text": "of",
+      "start": 4.29,
+      "end": 4.38
+    },
+    {
+      "text": "tiny",
+      "start": 4.38,
+      "end": 4.77
+    },
+    {
+      "text": "water",
+      "start": 4.77,
+      "end": 5.07
+    },
+    {
+      "text": "droplets.",
+      "start": 5.07,
+      "end": 5.64
+    },
+    {
+      "text": "In",
+      "start": 6.15,
+      "end": 6.3
+    },
+    {
+      "text": "December",
+      "start": 6.3,
+      "end": 6.69
+    },
+    {
+      "text": "nineteen",
+      "start": 6.69,
+      "end": 7.05
+    },
+    {
+      "text": "fifty-two,",
+      "start": 7.05,
+      "end": 7.71
+    },
+    {
+      "text": "those",
+      "start": 8.01,
+      "end": 8.28
+    },
+    {
+      "text": "droplets",
+      "start": 8.28,
+      "end": 8.73
+    },
+    {
+      "text": "mixed",
+      "start": 8.73,
+      "end": 9.06
+    },
+    {
+      "text": "with",
+      "start": 9.06,
+      "end": 9.18
+    },
+    {
+      "text": "pollution",
+      "start": 9.18,
+      "end": 9.72
+    },
+    {
+      "text": "from",
+      "start": 9.72,
+      "end": 9.9
+    },
+    {
+      "text": "coal",
+      "start": 9.9,
+      "end": 10.2
+    },
+    {
+      "text": "fires",
+      "start": 10.2,
+      "end": 10.59
+    },
+    {
+      "text": "and",
+      "start": 10.59,
+      "end": 10.71
+    },
+    {
+      "text": "industry.",
+      "start": 10.71,
+      "end": 11.25
+    },
+    {
+      "text": "The",
+      "start": 11.76,
+      "end": 11.91
+    },
+    {
+      "text": "resulting",
+      "start": 11.91,
+      "end": 12.39
+    },
+    {
+      "text": "air",
+      "start": 12.39,
+      "end": 12.6
+    },
+    {
+      "text": "was",
+      "start": 12.6,
+      "end": 12.78
+    },
+    {
+      "text": "dirty,",
+      "start": 12.78,
+      "end": 13.35
+    },
+    {
+      "text": "yellowish",
+      "start": 13.41,
+      "end": 14.07
+    },
+    {
+      "text": "or",
+      "start": 14.1,
+      "end": 14.19
+    },
+    {
+      "text": "brownish,",
+      "start": 14.19,
+      "end": 14.82
+    },
+    {
+      "text": "and",
+      "start": 14.85,
+      "end": 15.0
+    },
+    {
+      "text": "foul",
+      "start": 15.0,
+      "end": 15.42
+    },
+    {
+      "text": "smelling.",
+      "start": 15.42,
+      "end": 15.9
+    },
+    {
+      "text": "Still",
+      "start": 16.44,
+      "end": 16.83
+    },
+    {
+      "text": "weather",
+      "start": 16.83,
+      "end": 17.16
+    },
+    {
+      "text": "and",
+      "start": 17.16,
+      "end": 17.31
+    },
+    {
+      "text": "a",
+      "start": 17.31,
+      "end": 17.34
+    },
+    {
+      "text": "temperature",
+      "start": 17.34,
+      "end": 17.82
+    },
+    {
+      "text": "inversion",
+      "start": 17.82,
+      "end": 18.27
+    },
+    {
+      "text": "prevented",
+      "start": 18.27,
+      "end": 18.75
+    },
+    {
+      "text": "it",
+      "start": 18.75,
+      "end": 18.84
+    },
+    {
+      "text": "from",
+      "start": 18.84,
+      "end": 18.99
+    },
+    {
+      "text": "dispersing",
+      "start": 18.99,
+      "end": 19.59
+    },
+    {
+      "text": "easily.",
+      "start": 19.62,
+      "end": 20.04
+    },
+    {
+      "text": "Calling",
+      "start": 20.61,
+      "end": 20.97
+    },
+    {
+      "text": "it",
+      "start": 20.97,
+      "end": 21.06
+    },
+    {
+      "text": "fog",
+      "start": 21.06,
+      "end": 21.39
+    },
+    {
+      "text": "alone",
+      "start": 21.39,
+      "end": 21.78
+    },
+    {
+      "text": "misses",
+      "start": 21.81,
+      "end": 22.14
+    },
+    {
+      "text": "the",
+      "start": 22.14,
+      "end": 22.26
+    },
+    {
+      "text": "central",
+      "start": 22.26,
+      "end": 22.62
+    },
+    {
+      "text": "point.",
+      "start": 22.62,
+      "end": 23.01
+    },
+    {
+      "text": "Moisture",
+      "start": 23.49,
+      "end": 23.97
+    },
+    {
+      "text": "helped",
+      "start": 23.97,
+      "end": 24.24
+    },
+    {
+      "text": "hide",
+      "start": 24.24,
+      "end": 24.51
+    },
+    {
+      "text": "the",
+      "start": 24.51,
+      "end": 24.57
+    },
+    {
+      "text": "city,",
+      "start": 24.57,
+      "end": 24.96
+    },
+    {
+      "text": "but",
+      "start": 25.2,
+      "end": 25.38
+    },
+    {
+      "text": "the",
+      "start": 25.38,
+      "end": 25.47
+    },
+    {
+      "text": "polluted",
+      "start": 25.47,
+      "end": 25.92
+    },
+    {
+      "text": "mixture",
+      "start": 25.92,
+      "end": 26.31
+    },
+    {
+      "text": "threatened",
+      "start": 26.31,
+      "end": 26.76
+    },
+    {
+      "text": "its",
+      "start": 26.76,
+      "end": 26.91
+    },
+    {
+      "text": "people.",
+      "start": 26.91,
+      "end": 27.36
+    },
+    {
+      "text": "What",
+      "start": 27.84,
+      "end": 28.05
+    },
+    {
+      "text": "looked",
+      "start": 28.05,
+      "end": 28.32
+    },
+    {
+      "text": "like",
+      "start": 28.32,
+      "end": 28.5
+    },
+    {
+      "text": "weather",
+      "start": 28.5,
+      "end": 28.89
+    },
+    {
+      "text": "was",
+      "start": 28.92,
+      "end": 29.16
+    },
+    {
+      "text": "also",
+      "start": 29.16,
+      "end": 29.46
+    },
+    {
+      "text": "the",
+      "start": 29.46,
+      "end": 29.55
+    },
+    {
+      "text": "consequence",
+      "start": 29.55,
+      "end": 30.18
+    },
+    {
+      "text": "of",
+      "start": 30.18,
+      "end": 30.27
+    },
+    {
+      "text": "the",
+      "start": 30.27,
+      "end": 30.36
+    },
+    {
+      "text": "fuels",
+      "start": 30.36,
+      "end": 30.84
+    },
+    {
+      "text": "London",
+      "start": 30.84,
+      "end": 31.2
+    },
+    {
+      "text": "burned.",
+      "start": 31.2,
+      "end": 31.65
+    }
+  ],
+  "text": "Why was London's Great Smog so dangerous? Ordinary fog is made of tiny water droplets. In December nineteen fifty-two, those droplets mixed with pollution from coal fires and industry. The resulting air was dirty, yellowish or brownish, and foul smelling. Still weather and a temperature inversion prevented it from dispersing easily. Calling it fog alone misses the central point. Moisture helped hide the city, but the polluted mixture threatened its people. What looked like weather was also the consequence of the fuels London burned.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "14c4f05e319af37a9683cfa2925ef5c192a1332e284949e264b6730fd0d5da29",
+  "original_fish_words": [
+    {
+      "text": "Why",
+      "start": 0.0,
+      "end": 0.16
+    },
+    {
+      "text": "was",
+      "start": 0.16,
+      "end": 0.32
+    },
+    {
+      "text": "London's",
+      "start": 0.32,
+      "end": 0.8
+    },
+    {
+      "text": "Great",
+      "start": 0.8,
+      "end": 1.12
+    },
+    {
+      "text": "Smog",
+      "start": 1.12,
+      "end": 1.6
+    },
+    {
+      "text": "so",
+      "start": 1.6,
+      "end": 1.84
+    },
+    {
+      "text": "dangerous",
+      "start": 1.84,
+      "end": 2.56
+    },
+    {
+      "text": "Ordinary",
+      "start": 3.2,
+      "end": 3.68
+    },
+    {
+      "text": "fog",
+      "start": 3.68,
+      "end": 4.0
+    },
+    {
+      "text": "is",
+      "start": 4.0,
+      "end": 4.08
+    },
+    {
+      "text": "made",
+      "start": 4.08,
+      "end": 4.32
+    },
+    {
+      "text": "of",
+      "start": 4.32,
+      "end": 4.4
+    },
+    {
+      "text": "tiny",
+      "start": 4.4,
+      "end": 4.72
+    },
+    {
+      "text": "water",
+      "start": 4.72,
+      "end": 5.04
+    },
+    {
+      "text": "droplets",
+      "start": 5.04,
+      "end": 5.6
+    },
+    {
+      "text": "In",
+      "start": 6.16,
+      "end": 6.24
+    },
+    {
+      "text": "December",
+      "start": 6.24,
+      "end": 6.64
+    },
+    {
+      "text": "nineteen",
+      "start": 6.64,
+      "end": 7.04
+    },
+    {
+      "text": "fifty",
+      "start": 7.04,
+      "end": 7.28
+    },
+    {
+      "text": "two",
+      "start": 7.28,
+      "end": 7.68
+    },
+    {
+      "text": "those",
+      "start": 8.0,
+      "end": 8.24
+    },
+    {
+      "text": "droplets",
+      "start": 8.24,
+      "end": 8.72
+    },
+    {
+      "text": "mixed",
+      "start": 8.72,
+      "end": 9.04
+    },
+    {
+      "text": "with",
+      "start": 9.04,
+      "end": 9.2
+    },
+    {
+      "text": "pollution",
+      "start": 9.2,
+      "end": 9.68
+    },
+    {
+      "text": "from",
+      "start": 9.68,
+      "end": 9.84
+    },
+    {
+      "text": "coal",
+      "start": 9.84,
+      "end": 10.16
+    },
+    {
+      "text": "fires",
+      "start": 10.16,
+      "end": 10.56
+    },
+    {
+      "text": "and",
+      "start": 10.56,
+      "end": 10.72
+    },
+    {
+      "text": "industry",
+      "start": 10.72,
+      "end": 11.2
+    },
+    {
+      "text": "The",
+      "start": 11.84,
+      "end": 11.92
+    },
+    {
+      "text": "resulting",
+      "start": 11.92,
+      "end": 12.4
+    },
+    {
+      "text": "air",
+      "start": 12.4,
+      "end": 12.56
+    },
+    {
+      "text": "was",
+      "start": 12.56,
+      "end": 12.8
+    },
+    {
+      "text": "dirty",
+      "start": 12.8,
+      "end": 13.36
+    },
+    {
+      "text": "yellowish",
+      "start": 13.44,
+      "end": 14.0
+    },
+    {
+      "text": "or",
+      "start": 14.0,
+      "end": 14.16
+    },
+    {
+      "text": "brownish",
+      "start": 14.16,
+      "end": 14.8
+    },
+    {
+      "text": "and",
+      "start": 14.88,
+      "end": 14.96
+    },
+    {
+      "text": "foul",
+      "start": 14.96,
+      "end": 15.36
+    },
+    {
+      "text": "smelling",
+      "start": 15.36,
+      "end": 15.84
+    },
+    {
+      "text": "Still",
+      "start": 16.48,
+      "end": 16.8
+    },
+    {
+      "text": "weather",
+      "start": 16.8,
+      "end": 17.12
+    },
+    {
+      "text": "and",
+      "start": 17.12,
+      "end": 17.28
+    },
+    {
+      "text": "a",
+      "start": 17.28,
+      "end": 17.28
+    },
+    {
+      "text": "temperature",
+      "start": 17.28,
+      "end": 17.76
+    },
+    {
+      "text": "inversion",
+      "start": 17.76,
+      "end": 18.24
+    },
+    {
+      "text": "prevented",
+      "start": 18.24,
+      "end": 18.72
+    },
+    {
+      "text": "it",
+      "start": 18.72,
+      "end": 18.8
+    },
+    {
+      "text": "from",
+      "start": 18.8,
+      "end": 18.96
+    },
+    {
+      "text": "dispersing",
+      "start": 18.96,
+      "end": 19.6
+    },
+    {
+      "text": "easily",
+      "start": 19.6,
+      "end": 20.0
+    },
+    {
+      "text": "Calling",
+      "start": 20.64,
+      "end": 20.96
+    },
+    {
+      "text": "it",
+      "start": 20.96,
+      "end": 21.04
+    },
+    {
+      "text": "fog",
+      "start": 21.04,
+      "end": 21.36
+    },
+    {
+      "text": "alone",
+      "start": 21.36,
+      "end": 21.84
+    },
+    {
+      "text": "misses",
+      "start": 21.84,
+      "end": 22.16
+    },
+    {
+      "text": "the",
+      "start": 22.16,
+      "end": 22.24
+    },
+    {
+      "text": "central",
+      "start": 22.24,
+      "end": 22.56
+    },
+    {
+      "text": "point",
+      "start": 22.56,
+      "end": 22.96
+    },
+    {
+      "text": "Moisture",
+      "start": 23.52,
+      "end": 23.92
+    },
+    {
+      "text": "helped",
+      "start": 23.92,
+      "end": 24.16
+    },
+    {
+      "text": "hide",
+      "start": 24.16,
+      "end": 24.48
+    },
+    {
+      "text": "the",
+      "start": 24.48,
+      "end": 24.56
+    },
+    {
+      "text": "city",
+      "start": 24.56,
+      "end": 24.96
+    },
+    {
+      "text": "but",
+      "start": 25.28,
+      "end": 25.36
+    },
+    {
+      "text": "the",
+      "start": 25.36,
+      "end": 25.44
+    },
+    {
+      "text": "polluted",
+      "start": 25.44,
+      "end": 25.92
+    },
+    {
+      "text": "mixture",
+      "start": 25.92,
+      "end": 26.24
+    },
+    {
+      "text": "threatened",
+      "start": 26.24,
+      "end": 26.72
+    },
+    {
+      "text": "its",
+      "start": 26.72,
+      "end": 26.88
+    },
+    {
+      "text": "people",
+      "start": 26.88,
+      "end": 27.36
+    },
+    {
+      "text": "What",
+      "start": 27.84,
+      "end": 28.0
+    },
+    {
+      "text": "looked",
+      "start": 28.0,
+      "end": 28.32
+    },
+    {
+      "text": "like",
+      "start": 28.32,
+      "end": 28.48
+    },
+    {
+      "text": "weather",
+      "start": 28.48,
+      "end": 28.88
+    },
+    {
+      "text": "was",
+      "start": 28.96,
+      "end": 29.12
+    },
+    {
+      "text": "also",
+      "start": 29.12,
+      "end": 29.44
+    },
+    {
+      "text": "the",
+      "start": 29.44,
+      "end": 29.52
+    },
+    {
+      "text": "consequence",
+      "start": 29.52,
+      "end": 30.16
+    },
+    {
+      "text": "of",
+      "start": 30.16,
+      "end": 30.24
+    },
+    {
+      "text": "the",
+      "start": 30.24,
+      "end": 30.32
+    },
+    {
+      "text": "fuels",
+      "start": 30.32,
+      "end": 30.88
+    },
+    {
+      "text": "London",
+      "start": 30.88,
+      "end": 31.2
+    },
+    {
+      "text": "burned",
+      "start": 31.2,
+      "end": 31.6
+    }
+  ],
+  "alignment_method": "Vosk transcript-constrained acoustic recognition; exact lexical match"
+}

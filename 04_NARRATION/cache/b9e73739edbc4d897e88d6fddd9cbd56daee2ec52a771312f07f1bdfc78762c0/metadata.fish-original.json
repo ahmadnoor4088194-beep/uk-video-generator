@@ -1,0 +1,455 @@
+{
+  "duration": 29.58,
+  "words": [
+    {
+      "text": "When",
+      "start": 0.0,
+      "end": 0.16
+    },
+    {
+      "text": "London's",
+      "start": 0.16,
+      "end": 0.56
+    },
+    {
+      "text": "Great",
+      "start": 0.56,
+      "end": 0.88
+    },
+    {
+      "text": "Smog",
+      "start": 0.88,
+      "end": 1.36
+    },
+    {
+      "text": "lifted",
+      "start": 1.36,
+      "end": 1.76
+    },
+    {
+      "text": "on",
+      "start": 1.76,
+      "end": 1.84
+    },
+    {
+      "text": "the",
+      "start": 1.84,
+      "end": 1.92
+    },
+    {
+      "text": "ninth",
+      "start": 1.92,
+      "end": 2.24
+    },
+    {
+      "text": "of",
+      "start": 2.24,
+      "end": 2.32
+    },
+    {
+      "text": "December",
+      "start": 2.32,
+      "end": 2.8
+    },
+    {
+      "text": "nineteen",
+      "start": 2.8,
+      "end": 3.28
+    },
+    {
+      "text": "fifty",
+      "start": 3.28,
+      "end": 3.6
+    },
+    {
+      "text": "two",
+      "start": 3.6,
+      "end": 3.92
+    },
+    {
+      "text": "the",
+      "start": 4.32,
+      "end": 4.32
+    },
+    {
+      "text": "city",
+      "start": 4.32,
+      "end": 4.64
+    },
+    {
+      "text": "became",
+      "start": 4.64,
+      "end": 5.04
+    },
+    {
+      "text": "visible",
+      "start": 5.04,
+      "end": 5.52
+    },
+    {
+      "text": "again",
+      "start": 5.52,
+      "end": 5.84
+    },
+    {
+      "text": "The",
+      "start": 6.4,
+      "end": 6.48
+    },
+    {
+      "text": "lives",
+      "start": 6.48,
+      "end": 6.88
+    },
+    {
+      "text": "lost",
+      "start": 6.88,
+      "end": 7.28
+    },
+    {
+      "text": "did",
+      "start": 7.36,
+      "end": 7.44
+    },
+    {
+      "text": "not",
+      "start": 7.44,
+      "end": 7.68
+    },
+    {
+      "text": "return",
+      "start": 7.68,
+      "end": 8.16
+    },
+    {
+      "text": "with",
+      "start": 8.16,
+      "end": 8.24
+    },
+    {
+      "text": "the",
+      "start": 8.24,
+      "end": 8.4
+    },
+    {
+      "text": "view",
+      "start": 8.4,
+      "end": 8.72
+    },
+    {
+      "text": "About",
+      "start": 9.2,
+      "end": 9.44
+    },
+    {
+      "text": "four",
+      "start": 9.44,
+      "end": 9.76
+    },
+    {
+      "text": "thousand",
+      "start": 9.76,
+      "end": 10.32
+    },
+    {
+      "text": "known",
+      "start": 10.32,
+      "end": 10.56
+    },
+    {
+      "text": "deaths",
+      "start": 10.56,
+      "end": 10.96
+    },
+    {
+      "text": "were",
+      "start": 10.96,
+      "end": 11.04
+    },
+    {
+      "text": "recorded",
+      "start": 11.04,
+      "end": 11.6
+    },
+    {
+      "text": "and",
+      "start": 11.84,
+      "end": 12.0
+    },
+    {
+      "text": "the",
+      "start": 12.0,
+      "end": 12.0
+    },
+    {
+      "text": "true",
+      "start": 12.0,
+      "end": 12.32
+    },
+    {
+      "text": "total",
+      "start": 12.32,
+      "end": 12.72
+    },
+    {
+      "text": "may",
+      "start": 12.72,
+      "end": 12.96
+    },
+    {
+      "text": "have",
+      "start": 12.96,
+      "end": 13.04
+    },
+    {
+      "text": "been",
+      "start": 13.04,
+      "end": 13.2
+    },
+    {
+      "text": "much",
+      "start": 13.2,
+      "end": 13.52
+    },
+    {
+      "text": "higher",
+      "start": 13.52,
+      "end": 13.92
+    },
+    {
+      "text": "Cleaner",
+      "start": 14.4,
+      "end": 14.8
+    },
+    {
+      "text": "air",
+      "start": 14.8,
+      "end": 15.04
+    },
+    {
+      "text": "demanded",
+      "start": 15.04,
+      "end": 15.52
+    },
+    {
+      "text": "a",
+      "start": 15.52,
+      "end": 15.52
+    },
+    {
+      "text": "longer",
+      "start": 15.52,
+      "end": 15.92
+    },
+    {
+      "text": "response",
+      "start": 15.92,
+      "end": 16.64
+    },
+    {
+      "text": "including",
+      "start": 16.8,
+      "end": 17.2
+    },
+    {
+      "text": "the",
+      "start": 17.2,
+      "end": 17.28
+    },
+    {
+      "text": "Clean",
+      "start": 17.28,
+      "end": 17.68
+    },
+    {
+      "text": "Air",
+      "start": 17.68,
+      "end": 17.84
+    },
+    {
+      "text": "Act",
+      "start": 17.84,
+      "end": 18.16
+    },
+    {
+      "text": "of",
+      "start": 18.16,
+      "end": 18.24
+    },
+    {
+      "text": "nineteen",
+      "start": 18.24,
+      "end": 18.72
+    },
+    {
+      "text": "fifty",
+      "start": 18.72,
+      "end": 18.96
+    },
+    {
+      "text": "six",
+      "start": 18.96,
+      "end": 19.44
+    },
+    {
+      "text": "The",
+      "start": 19.92,
+      "end": 20.0
+    },
+    {
+      "text": "story",
+      "start": 20.0,
+      "end": 20.4
+    },
+    {
+      "text": "belongs",
+      "start": 20.4,
+      "end": 20.8
+    },
+    {
+      "text": "to",
+      "start": 20.8,
+      "end": 20.88
+    },
+    {
+      "text": "people",
+      "start": 20.88,
+      "end": 21.2
+    },
+    {
+      "text": "who",
+      "start": 21.2,
+      "end": 21.28
+    },
+    {
+      "text": "needed",
+      "start": 21.28,
+      "end": 21.6
+    },
+    {
+      "text": "warmth",
+      "start": 21.6,
+      "end": 22.0
+    },
+    {
+      "text": "movement",
+      "start": 22.24,
+      "end": 22.8
+    },
+    {
+      "text": "and",
+      "start": 22.8,
+      "end": 22.96
+    },
+    {
+      "text": "safe",
+      "start": 22.96,
+      "end": 23.36
+    },
+    {
+      "text": "air",
+      "start": 23.36,
+      "end": 23.6
+    },
+    {
+      "text": "at",
+      "start": 23.6,
+      "end": 23.68
+    },
+    {
+      "text": "the",
+      "start": 23.68,
+      "end": 23.84
+    },
+    {
+      "text": "same",
+      "start": 23.84,
+      "end": 24.16
+    },
+    {
+      "text": "time",
+      "start": 24.16,
+      "end": 24.48
+    },
+    {
+      "text": "How",
+      "start": 24.96,
+      "end": 25.2
+    },
+    {
+      "text": "should",
+      "start": 25.2,
+      "end": 25.36
+    },
+    {
+      "text": "a",
+      "start": 25.36,
+      "end": 25.44
+    },
+    {
+      "text": "city",
+      "start": 25.44,
+      "end": 25.68
+    },
+    {
+      "text": "provide",
+      "start": 25.68,
+      "end": 26.16
+    },
+    {
+      "text": "those",
+      "start": 26.16,
+      "end": 26.32
+    },
+    {
+      "text": "necessities",
+      "start": 26.32,
+      "end": 26.96
+    },
+    {
+      "text": "without",
+      "start": 27.04,
+      "end": 27.28
+    },
+    {
+      "text": "making",
+      "start": 27.28,
+      "end": 27.6
+    },
+    {
+      "text": "its",
+      "start": 27.6,
+      "end": 27.76
+    },
+    {
+      "text": "neighbours",
+      "start": 27.76,
+      "end": 28.24
+    },
+    {
+      "text": "pay",
+      "start": 28.24,
+      "end": 28.48
+    },
+    {
+      "text": "a",
+      "start": 28.48,
+      "end": 28.48
+    },
+    {
+      "text": "hidden",
+      "start": 28.48,
+      "end": 28.8
+    },
+    {
+      "text": "price",
+      "start": 28.8,
+      "end": 29.28
+    }
+  ],
+  "text": "When London's Great Smog lifted on the ninth of December, nineteen fifty-two, the city became visible again. The lives lost did not return with the view. About four thousand known deaths were recorded, and the true total may have been much higher. Cleaner air demanded a longer response, including the Clean Air Act of nineteen fifty-six. The story belongs to people who needed warmth, movement and safe air at the same time. How should a city provide those necessities without making its neighbours pay a hidden price?",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "329f13226e21d1cf88f2f5f79fac2176aa2ab1bb3cd73dc437432c5ce4b4acb4"
+}

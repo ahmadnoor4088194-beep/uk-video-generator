@@ -1,0 +1,17 @@
+{
+  "type": "AI-generated historical reconstructions; not archival photographs",
+  "generator": "OpenAI image_gen",
+  "story": "Great Smog London1952",
+  "review": "Illustrative scene setting only; not evidence of specific people, buildings, journeys or patient experiences. Parliament represents later legislation. No modern skyline in selected frames.",
+  "assets": {
+    "street": "0cdbc050-372c-41e9-954d-0c9f56bcfd0a",
+    "roofs": "51075c06-fda6-4e10-8020-8dea05bacb63",
+    "coal": "97a09ae1-2199-4586-8311-c0cd6da229ec",
+    "pedestrian": "1c3566a5-a3da-426c-8cc6-00ed6a4f7a31",
+    "factory": "8fef0afb-ff1e-41a6-af57-b63d1d7c860f",
+    "home": "5ace6ba1-7536-4be1-afdc-3f1ed595c306",
+    "bus": "97e09b2e-55f2-4b1f-b5e6-d38f0c4d223b",
+    "parliament": "f956b6b1-b47b-491c-ad50-477fb083b4d7",
+    "ward": "92eb4fd0-4aff-4194-915f-99976394c1e9"
+  }
+}

@@ -1,0 +1,673 @@
+{
+  "duration": 23.5,
+  "words": [
+    {
+      "text": "Fog",
+      "start": 0.03,
+      "end": 0.36
+    },
+    {
+      "text": "itself",
+      "start": 0.36,
+      "end": 0.81
+    },
+    {
+      "text": "is",
+      "start": 0.81,
+      "end": 0.9
+    },
+    {
+      "text": "made",
+      "start": 0.9,
+      "end": 1.08
+    },
+    {
+      "text": "of",
+      "start": 1.08,
+      "end": 1.2
+    },
+    {
+      "text": "tiny",
+      "start": 1.2,
+      "end": 1.59
+    },
+    {
+      "text": "water",
+      "start": 1.59,
+      "end": 1.92
+    },
+    {
+      "text": "droplets",
+      "start": 1.92,
+      "end": 2.4
+    },
+    {
+      "text": "suspended",
+      "start": 2.4,
+      "end": 2.94
+    },
+    {
+      "text": "in",
+      "start": 2.94,
+      "end": 3.03
+    },
+    {
+      "text": "the",
+      "start": 3.03,
+      "end": 3.15
+    },
+    {
+      "text": "air.",
+      "start": 3.15,
+      "end": 3.45
+    },
+    {
+      "text": "In",
+      "start": 4.02,
+      "end": 4.23
+    },
+    {
+      "text": "London,",
+      "start": 4.23,
+      "end": 4.71
+    },
+    {
+      "text": "those",
+      "start": 4.89,
+      "end": 5.16
+    },
+    {
+      "text": "droplets",
+      "start": 5.16,
+      "end": 5.61
+    },
+    {
+      "text": "formed",
+      "start": 5.61,
+      "end": 5.97
+    },
+    {
+      "text": "among",
+      "start": 5.97,
+      "end": 6.15
+    },
+    {
+      "text": "the",
+      "start": 6.15,
+      "end": 6.24
+    },
+    {
+      "text": "products",
+      "start": 6.24,
+      "end": 6.66
+    },
+    {
+      "text": "of",
+      "start": 6.66,
+      "end": 6.78
+    },
+    {
+      "text": "combustion.",
+      "start": 6.78,
+      "end": 7.44
+    },
+    {
+      "text": "The",
+      "start": 7.92,
+      "end": 8.04
+    },
+    {
+      "text": "mixture",
+      "start": 8.04,
+      "end": 8.43
+    },
+    {
+      "text": "was",
+      "start": 8.43,
+      "end": 8.58
+    },
+    {
+      "text": "dirty,",
+      "start": 8.58,
+      "end": 9.15
+    },
+    {
+      "text": "yellowish",
+      "start": 9.24,
+      "end": 9.87
+    },
+    {
+      "text": "or",
+      "start": 9.87,
+      "end": 9.96
+    },
+    {
+      "text": "brownish,",
+      "start": 9.96,
+      "end": 10.59
+    },
+    {
+      "text": "and",
+      "start": 10.62,
+      "end": 10.77
+    },
+    {
+      "text": "foul",
+      "start": 10.77,
+      "end": 11.19
+    },
+    {
+      "text": "smelling.",
+      "start": 11.19,
+      "end": 11.67
+    },
+    {
+      "text": "Sulphur",
+      "start": 12.15,
+      "end": 12.66
+    },
+    {
+      "text": "pollution",
+      "start": 12.66,
+      "end": 13.14
+    },
+    {
+      "text": "added",
+      "start": 13.17,
+      "end": 13.47
+    },
+    {
+      "text": "to",
+      "start": 13.47,
+      "end": 13.62
+    },
+    {
+      "text": "its",
+      "start": 13.62,
+      "end": 13.74
+    },
+    {
+      "text": "harmful",
+      "start": 13.74,
+      "end": 14.16
+    },
+    {
+      "text": "effects.",
+      "start": 14.16,
+      "end": 14.73
+    },
+    {
+      "text": "This",
+      "start": 15.21,
+      "end": 15.42
+    },
+    {
+      "text": "was",
+      "start": 15.42,
+      "end": 15.54
+    },
+    {
+      "text": "more",
+      "start": 15.54,
+      "end": 15.81
+    },
+    {
+      "text": "than",
+      "start": 15.81,
+      "end": 15.96
+    },
+    {
+      "text": "a",
+      "start": 15.96,
+      "end": 16.02
+    },
+    {
+      "text": "thick",
+      "start": 16.02,
+      "end": 16.38
+    },
+    {
+      "text": "white",
+      "start": 16.38,
+      "end": 16.65
+    },
+    {
+      "text": "mist",
+      "start": 16.65,
+      "end": 17.04
+    },
+    {
+      "text": "hiding",
+      "start": 17.04,
+      "end": 17.37
+    },
+    {
+      "text": "the",
+      "start": 17.37,
+      "end": 17.46
+    },
+    {
+      "text": "skyline.",
+      "start": 17.46,
+      "end": 18.06
+    },
+    {
+      "text": "The",
+      "start": 18.48,
+      "end": 18.6
+    },
+    {
+      "text": "weather",
+      "start": 18.6,
+      "end": 19.02
+    },
+    {
+      "text": "and",
+      "start": 19.02,
+      "end": 19.14
+    },
+    {
+      "text": "the",
+      "start": 19.14,
+      "end": 19.23
+    },
+    {
+      "text": "city's",
+      "start": 19.23,
+      "end": 19.59
+    },
+    {
+      "text": "emissions",
+      "start": 19.59,
+      "end": 20.1
+    },
+    {
+      "text": "had",
+      "start": 20.16,
+      "end": 20.25
+    },
+    {
+      "text": "combined",
+      "start": 20.25,
+      "end": 20.73
+    },
+    {
+      "text": "to",
+      "start": 20.73,
+      "end": 20.85
+    },
+    {
+      "text": "produce",
+      "start": 20.85,
+      "end": 21.18
+    },
+    {
+      "text": "an",
+      "start": 21.18,
+      "end": 21.27
+    },
+    {
+      "text": "atmosphere",
+      "start": 21.27,
+      "end": 21.93
+    },
+    {
+      "text": "that",
+      "start": 21.93,
+      "end": 22.08
+    },
+    {
+      "text": "threatened",
+      "start": 22.08,
+      "end": 22.59
+    },
+    {
+      "text": "human",
+      "start": 22.59,
+      "end": 22.92
+    },
+    {
+      "text": "health.",
+      "start": 22.92,
+      "end": 23.34
+    }
+  ],
+  "text": "Fog itself is made of tiny water droplets suspended in the air. In London, those droplets formed among the products of combustion. The mixture was dirty, yellowish or brownish, and foul smelling. Sulphur pollution added to its harmful effects. This was more than a thick white mist hiding the skyline. The weather and the city's emissions had combined to produce an atmosphere that threatened human health.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "0ac01bf557a2c32e47747e8b8ebf6e9973a1a46e011fd00ca3ad9d3c89dd7a6e",
+  "original_fish_words": [
+    {
+      "text": "Fog",
+      "start": 0.0,
+      "end": 0.32
+    },
+    {
+      "text": "itself",
+      "start": 0.32,
+      "end": 0.8
+    },
+    {
+      "text": "is",
+      "start": 0.8,
+      "end": 0.88
+    },
+    {
+      "text": "made",
+      "start": 0.88,
+      "end": 1.04
+    },
+    {
+      "text": "of",
+      "start": 1.04,
+      "end": 1.2
+    },
+    {
+      "text": "tiny",
+      "start": 1.2,
+      "end": 1.6
+    },
+    {
+      "text": "water",
+      "start": 1.6,
+      "end": 1.92
+    },
+    {
+      "text": "droplets",
+      "start": 1.92,
+      "end": 2.4
+    },
+    {
+      "text": "suspended",
+      "start": 2.4,
+      "end": 2.88
+    },
+    {
+      "text": "in",
+      "start": 2.88,
+      "end": 3.04
+    },
+    {
+      "text": "the",
+      "start": 3.04,
+      "end": 3.2
+    },
+    {
+      "text": "air",
+      "start": 3.2,
+      "end": 3.44
+    },
+    {
+      "text": "In",
+      "start": 4.0,
+      "end": 4.24
+    },
+    {
+      "text": "London",
+      "start": 4.24,
+      "end": 4.64
+    },
+    {
+      "text": "those",
+      "start": 4.96,
+      "end": 5.12
+    },
+    {
+      "text": "droplets",
+      "start": 5.12,
+      "end": 5.6
+    },
+    {
+      "text": "formed",
+      "start": 5.6,
+      "end": 5.92
+    },
+    {
+      "text": "among",
+      "start": 5.92,
+      "end": 6.16
+    },
+    {
+      "text": "the",
+      "start": 6.16,
+      "end": 6.24
+    },
+    {
+      "text": "products",
+      "start": 6.24,
+      "end": 6.64
+    },
+    {
+      "text": "of",
+      "start": 6.64,
+      "end": 6.72
+    },
+    {
+      "text": "combustion",
+      "start": 6.72,
+      "end": 7.36
+    },
+    {
+      "text": "The",
+      "start": 7.92,
+      "end": 8.0
+    },
+    {
+      "text": "mixture",
+      "start": 8.0,
+      "end": 8.4
+    },
+    {
+      "text": "was",
+      "start": 8.4,
+      "end": 8.56
+    },
+    {
+      "text": "dirty",
+      "start": 8.56,
+      "end": 9.12
+    },
+    {
+      "text": "yellowish",
+      "start": 9.2,
+      "end": 9.84
+    },
+    {
+      "text": "or",
+      "start": 9.84,
+      "end": 9.92
+    },
+    {
+      "text": "brownish",
+      "start": 9.92,
+      "end": 10.56
+    },
+    {
+      "text": "and",
+      "start": 10.64,
+      "end": 10.72
+    },
+    {
+      "text": "foul",
+      "start": 10.72,
+      "end": 11.2
+    },
+    {
+      "text": "smelling",
+      "start": 11.2,
+      "end": 11.68
+    },
+    {
+      "text": "Sulphur",
+      "start": 12.16,
+      "end": 12.64
+    },
+    {
+      "text": "pollution",
+      "start": 12.64,
+      "end": 13.12
+    },
+    {
+      "text": "added",
+      "start": 13.12,
+      "end": 13.52
+    },
+    {
+      "text": "to",
+      "start": 13.52,
+      "end": 13.6
+    },
+    {
+      "text": "its",
+      "start": 13.6,
+      "end": 13.68
+    },
+    {
+      "text": "harmful",
+      "start": 13.68,
+      "end": 14.16
+    },
+    {
+      "text": "effects",
+      "start": 14.16,
+      "end": 14.72
+    },
+    {
+      "text": "This",
+      "start": 15.2,
+      "end": 15.36
+    },
+    {
+      "text": "was",
+      "start": 15.36,
+      "end": 15.52
+    },
+    {
+      "text": "more",
+      "start": 15.52,
+      "end": 15.76
+    },
+    {
+      "text": "than",
+      "start": 15.76,
+      "end": 15.92
+    },
+    {
+      "text": "a",
+      "start": 15.92,
+      "end": 16.0
+    },
+    {
+      "text": "thick",
+      "start": 16.16,
+      "end": 16.32
+    },
+    {
+      "text": "white",
+      "start": 16.32,
+      "end": 16.64
+    },
+    {
+      "text": "mist",
+      "start": 16.64,
+      "end": 17.04
+    },
+    {
+      "text": "hiding",
+      "start": 17.04,
+      "end": 17.36
+    },
+    {
+      "text": "the",
+      "start": 17.36,
+      "end": 17.44
+    },
+    {
+      "text": "skyline",
+      "start": 17.44,
+      "end": 18.08
+    },
+    {
+      "text": "The",
+      "start": 18.48,
+      "end": 18.56
+    },
+    {
+      "text": "weather",
+      "start": 18.56,
+      "end": 18.96
+    },
+    {
+      "text": "and",
+      "start": 18.96,
+      "end": 19.12
+    },
+    {
+      "text": "the",
+      "start": 19.12,
+      "end": 19.2
+    },
+    {
+      "text": "city's",
+      "start": 19.2,
+      "end": 19.52
+    },
+    {
+      "text": "emissions",
+      "start": 19.52,
+      "end": 20.08
+    },
+    {
+      "text": "had",
+      "start": 20.08,
+      "end": 20.24
+    },
+    {
+      "text": "combined",
+      "start": 20.24,
+      "end": 20.8
+    },
+    {
+      "text": "to",
+      "start": 20.8,
+      "end": 20.8
+    },
+    {
+      "text": "produce",
+      "start": 20.8,
+      "end": 21.12
+    },
+    {
+      "text": "an",
+      "start": 21.12,
+      "end": 21.28
+    },
+    {
+      "text": "atmosphere",
+      "start": 21.28,
+      "end": 21.92
+    },
+    {
+      "text": "that",
+      "start": 21.92,
+      "end": 22.08
+    },
+    {
+      "text": "threatened",
+      "start": 22.16,
+      "end": 22.56
+    },
+    {
+      "text": "human",
+      "start": 22.56,
+      "end": 22.88
+    },
+    {
+      "text": "health",
+      "start": 22.88,
+      "end": 23.2
+    }
+  ],
+  "alignment_method": "Vosk transcript-constrained acoustic recognition; exact lexical match"
+}

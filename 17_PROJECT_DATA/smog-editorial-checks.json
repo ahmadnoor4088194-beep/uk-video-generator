@@ -1,0 +1,29 @@
+[
+  {
+    "id": "SMOG-C01-S01",
+    "caption_text_matches_script": true,
+    "frame_times": [
+      2,
+      20.0,
+      38.0
+    ]
+  },
+  {
+    "id": "SMOG-C01-S02",
+    "caption_text_matches_script": true,
+    "frame_times": [
+      2,
+      20.0,
+      38.0
+    ]
+  },
+  {
+    "id": "SMOG-C01-S03",
+    "caption_text_matches_script": true,
+    "frame_times": [
+      2,
+      20.0,
+      38.0
+    ]
+  }
+]

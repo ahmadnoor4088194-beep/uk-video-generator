@@ -157,6 +157,13 @@ def visual_render(project,path,production=True):
     path=Path(path);path.parent.mkdir(parents=True,exist_ok=True)
     cmd=['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{w}x{h}','-r','30','-i','pipe:0','-an','-c:v','libx264','-preset','veryfast','-crf','19','-threads','3','-pix_fmt','yuv420p','-movflags','+faststart',str(path)]
     process=subprocess.Popen(cmd,stdin=subprocess.PIPE);cached={};overlay_cache={}
+    disclosure=None
+    if project.get('visual_disclosure'):
+        f=font(21 if short else 22);label=project['visual_disclosure']
+        width=round(f.getlength(label))+30
+        badge=Image.new('RGB',(width,38),P['navy']);d=ImageDraw.Draw(badge)
+        d.text((15,5),label,font=f,fill=P['gold'])
+        disclosure=np.asarray(badge)
     def scene_frame(i,t):
         s=scenes[i];p=s['image']
         if p not in cached:
@@ -176,6 +183,9 @@ def visual_render(project,path,production=True):
                 else:frame=cv2.addWeighted(prev,1-f,frame,f,0)
             if short:
                 canvas=base.copy();canvas[320:1640]=frame;frame=canvas
+            if disclosure is not None:
+                dh,dw=disclosure.shape[:2];dy=343 if short else 78;dx=50 if short else w-dw-65
+                frame[dy:dy+dh,dx:dx+dw]=disclosure
             idx=bisect.bisect_right(word_starts,t)-1
             if idx>=0 and t<words[idx]['end']:
                 if idx not in overlay_cache:

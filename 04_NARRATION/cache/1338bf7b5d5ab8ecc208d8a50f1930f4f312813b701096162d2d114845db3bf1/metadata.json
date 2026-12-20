@@ -1,0 +1,653 @@
+{
+  "duration": 24.72,
+  "words": [
+    {
+      "text": "Transport",
+      "start": 0.03,
+      "end": 0.54
+    },
+    {
+      "text": "disruption",
+      "start": 0.54,
+      "end": 1.05
+    },
+    {
+      "text": "meant",
+      "start": 1.05,
+      "end": 1.26
+    },
+    {
+      "text": "more",
+      "start": 1.26,
+      "end": 1.56
+    },
+    {
+      "text": "than",
+      "start": 1.56,
+      "end": 1.71
+    },
+    {
+      "text": "inconvenience.",
+      "start": 1.71,
+      "end": 2.55
+    },
+    {
+      "text": "Daily",
+      "start": 3.09,
+      "end": 3.45
+    },
+    {
+      "text": "life",
+      "start": 3.45,
+      "end": 3.72
+    },
+    {
+      "text": "depends",
+      "start": 3.72,
+      "end": 4.17
+    },
+    {
+      "text": "on",
+      "start": 4.17,
+      "end": 4.29
+    },
+    {
+      "text": "other",
+      "start": 4.32,
+      "end": 4.53
+    },
+    {
+      "text": "people",
+      "start": 4.53,
+      "end": 4.86
+    },
+    {
+      "text": "arriving,",
+      "start": 4.86,
+      "end": 5.4
+    },
+    {
+      "text": "on",
+      "start": 5.49,
+      "end": 5.67
+    },
+    {
+      "text": "supplies",
+      "start": 5.67,
+      "end": 6.21
+    },
+    {
+      "text": "moving,",
+      "start": 6.21,
+      "end": 6.6
+    },
+    {
+      "text": "and",
+      "start": 6.81,
+      "end": 6.99
+    },
+    {
+      "text": "on",
+      "start": 6.99,
+      "end": 7.11
+    },
+    {
+      "text": "journeys",
+      "start": 7.11,
+      "end": 7.53
+    },
+    {
+      "text": "being",
+      "start": 7.53,
+      "end": 7.77
+    },
+    {
+      "text": "possible.",
+      "start": 7.77,
+      "end": 8.37
+    },
+    {
+      "text": "The",
+      "start": 8.88,
+      "end": 9.0
+    },
+    {
+      "text": "Great",
+      "start": 9.0,
+      "end": 9.3
+    },
+    {
+      "text": "Smog",
+      "start": 9.3,
+      "end": 9.75
+    },
+    {
+      "text": "interfered",
+      "start": 9.78,
+      "end": 10.32
+    },
+    {
+      "text": "with",
+      "start": 10.32,
+      "end": 10.44
+    },
+    {
+      "text": "that",
+      "start": 10.44,
+      "end": 10.62
+    },
+    {
+      "text": "network.",
+      "start": 10.62,
+      "end": 11.13
+    },
+    {
+      "text": "The",
+      "start": 11.61,
+      "end": 11.73
+    },
+    {
+      "text": "surviving",
+      "start": 11.73,
+      "end": 12.24
+    },
+    {
+      "text": "accounts",
+      "start": 12.24,
+      "end": 12.63
+    },
+    {
+      "text": "do",
+      "start": 12.63,
+      "end": 12.78
+    },
+    {
+      "text": "not",
+      "start": 12.78,
+      "end": 13.05
+    },
+    {
+      "text": "let",
+      "start": 13.05,
+      "end": 13.23
+    },
+    {
+      "text": "us",
+      "start": 13.23,
+      "end": 13.32
+    },
+    {
+      "text": "recover",
+      "start": 13.32,
+      "end": 13.8
+    },
+    {
+      "text": "every",
+      "start": 13.8,
+      "end": 14.19
+    },
+    {
+      "text": "interrupted",
+      "start": 14.19,
+      "end": 14.7
+    },
+    {
+      "text": "visit",
+      "start": 14.7,
+      "end": 15.06
+    },
+    {
+      "text": "or",
+      "start": 15.09,
+      "end": 15.24
+    },
+    {
+      "text": "abandoned",
+      "start": 15.24,
+      "end": 15.69
+    },
+    {
+      "text": "errand.",
+      "start": 15.69,
+      "end": 16.14
+    },
+    {
+      "text": "They",
+      "start": 16.53,
+      "end": 16.71
+    },
+    {
+      "text": "do",
+      "start": 16.71,
+      "end": 16.95
+    },
+    {
+      "text": "show",
+      "start": 16.95,
+      "end": 17.22
+    },
+    {
+      "text": "that",
+      "start": 17.22,
+      "end": 17.37
+    },
+    {
+      "text": "the",
+      "start": 17.37,
+      "end": 17.46
+    },
+    {
+      "text": "crisis",
+      "start": 17.46,
+      "end": 17.94
+    },
+    {
+      "text": "entered",
+      "start": 17.94,
+      "end": 18.27
+    },
+    {
+      "text": "ordinary",
+      "start": 18.3,
+      "end": 18.81
+    },
+    {
+      "text": "routines,",
+      "start": 18.81,
+      "end": 19.47
+    },
+    {
+      "text": "making",
+      "start": 19.71,
+      "end": 20.04
+    },
+    {
+      "text": "a",
+      "start": 20.04,
+      "end": 20.13
+    },
+    {
+      "text": "vast",
+      "start": 20.16,
+      "end": 20.55
+    },
+    {
+      "text": "city",
+      "start": 20.55,
+      "end": 20.82
+    },
+    {
+      "text": "feel",
+      "start": 20.82,
+      "end": 21.03
+    },
+    {
+      "text": "difficult",
+      "start": 21.03,
+      "end": 21.57
+    },
+    {
+      "text": "to",
+      "start": 21.57,
+      "end": 21.66
+    },
+    {
+      "text": "cross",
+      "start": 21.66,
+      "end": 22.14
+    },
+    {
+      "text": "and",
+      "start": 22.38,
+      "end": 22.53
+    },
+    {
+      "text": "strangely",
+      "start": 22.53,
+      "end": 23.07
+    },
+    {
+      "text": "disconnected",
+      "start": 23.07,
+      "end": 23.79
+    },
+    {
+      "text": "from",
+      "start": 23.79,
+      "end": 23.97
+    },
+    {
+      "text": "itself.",
+      "start": 23.97,
+      "end": 24.48
+    }
+  ],
+  "text": "Transport disruption meant more than inconvenience. Daily life depends on other people arriving, on supplies moving, and on journeys being possible. The Great Smog interfered with that network. The surviving accounts do not let us recover every interrupted visit or abandoned errand. They do show that the crisis entered ordinary routines, making a vast city feel difficult to cross and strangely disconnected from itself.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "8d13f07cf5d0e01a7430a3534f5346e8cb437e6af5db5fd6ec8b9ae328fe82c5",
+  "original_fish_words": [
+    {
+      "text": "Transport",
+      "start": 0.0,
+      "end": 0.48
+    },
+    {
+      "text": "disruption",
+      "start": 0.48,
+      "end": 1.04
+    },
+    {
+      "text": "meant",
+      "start": 1.04,
+      "end": 1.2
+    },
+    {
+      "text": "more",
+      "start": 1.2,
+      "end": 1.52
+    },
+    {
+      "text": "than",
+      "start": 1.52,
+      "end": 1.68
+    },
+    {
+      "text": "inconvenience",
+      "start": 1.68,
+      "end": 2.56
+    },
+    {
+      "text": "Daily",
+      "start": 3.12,
+      "end": 3.36
+    },
+    {
+      "text": "life",
+      "start": 3.36,
+      "end": 3.68
+    },
+    {
+      "text": "depends",
+      "start": 3.68,
+      "end": 4.16
+    },
+    {
+      "text": "on",
+      "start": 4.16,
+      "end": 4.24
+    },
+    {
+      "text": "other",
+      "start": 4.32,
+      "end": 4.48
+    },
+    {
+      "text": "people",
+      "start": 4.48,
+      "end": 4.8
+    },
+    {
+      "text": "arriving",
+      "start": 4.8,
+      "end": 5.36
+    },
+    {
+      "text": "on",
+      "start": 5.52,
+      "end": 5.6
+    },
+    {
+      "text": "supplies",
+      "start": 5.6,
+      "end": 6.16
+    },
+    {
+      "text": "moving",
+      "start": 6.16,
+      "end": 6.56
+    },
+    {
+      "text": "and",
+      "start": 6.8,
+      "end": 6.96
+    },
+    {
+      "text": "on",
+      "start": 6.96,
+      "end": 7.12
+    },
+    {
+      "text": "journeys",
+      "start": 7.12,
+      "end": 7.52
+    },
+    {
+      "text": "being",
+      "start": 7.52,
+      "end": 7.76
+    },
+    {
+      "text": "possible",
+      "start": 7.76,
+      "end": 8.32
+    },
+    {
+      "text": "The",
+      "start": 8.88,
+      "end": 8.96
+    },
+    {
+      "text": "Great",
+      "start": 8.96,
+      "end": 9.28
+    },
+    {
+      "text": "Smog",
+      "start": 9.28,
+      "end": 9.76
+    },
+    {
+      "text": "interfered",
+      "start": 9.76,
+      "end": 10.24
+    },
+    {
+      "text": "with",
+      "start": 10.24,
+      "end": 10.48
+    },
+    {
+      "text": "that",
+      "start": 10.48,
+      "end": 10.56
+    },
+    {
+      "text": "network",
+      "start": 10.56,
+      "end": 11.12
+    },
+    {
+      "text": "The",
+      "start": 11.68,
+      "end": 11.68
+    },
+    {
+      "text": "surviving",
+      "start": 11.68,
+      "end": 12.24
+    },
+    {
+      "text": "accounts",
+      "start": 12.24,
+      "end": 12.64
+    },
+    {
+      "text": "do",
+      "start": 12.64,
+      "end": 12.72
+    },
+    {
+      "text": "not",
+      "start": 12.72,
+      "end": 13.04
+    },
+    {
+      "text": "let",
+      "start": 13.04,
+      "end": 13.2
+    },
+    {
+      "text": "us",
+      "start": 13.2,
+      "end": 13.36
+    },
+    {
+      "text": "recover",
+      "start": 13.36,
+      "end": 13.76
+    },
+    {
+      "text": "every",
+      "start": 13.84,
+      "end": 14.16
+    },
+    {
+      "text": "interrupted",
+      "start": 14.16,
+      "end": 14.64
+    },
+    {
+      "text": "visit",
+      "start": 14.64,
+      "end": 15.04
+    },
+    {
+      "text": "or",
+      "start": 15.04,
+      "end": 15.2
+    },
+    {
+      "text": "abandoned",
+      "start": 15.2,
+      "end": 15.68
+    },
+    {
+      "text": "errand",
+      "start": 15.68,
+      "end": 16.08
+    },
+    {
+      "text": "They",
+      "start": 16.56,
+      "end": 16.72
+    },
+    {
+      "text": "do",
+      "start": 16.72,
+      "end": 16.96
+    },
+    {
+      "text": "show",
+      "start": 16.96,
+      "end": 17.2
+    },
+    {
+      "text": "that",
+      "start": 17.2,
+      "end": 17.36
+    },
+    {
+      "text": "the",
+      "start": 17.36,
+      "end": 17.44
+    },
+    {
+      "text": "crisis",
+      "start": 17.44,
+      "end": 17.92
+    },
+    {
+      "text": "entered",
+      "start": 17.92,
+      "end": 18.24
+    },
+    {
+      "text": "ordinary",
+      "start": 18.32,
+      "end": 18.8
+    },
+    {
+      "text": "routines",
+      "start": 18.8,
+      "end": 19.44
+    },
+    {
+      "text": "making",
+      "start": 19.76,
+      "end": 20.0
+    },
+    {
+      "text": "a",
+      "start": 20.0,
+      "end": 20.08
+    },
+    {
+      "text": "vast",
+      "start": 20.08,
+      "end": 20.56
+    },
+    {
+      "text": "city",
+      "start": 20.56,
+      "end": 20.8
+    },
+    {
+      "text": "feel",
+      "start": 20.8,
+      "end": 21.04
+    },
+    {
+      "text": "difficult",
+      "start": 21.12,
+      "end": 21.6
+    },
+    {
+      "text": "to",
+      "start": 21.6,
+      "end": 21.6
+    },
+    {
+      "text": "cross",
+      "start": 21.6,
+      "end": 22.16
+    },
+    {
+      "text": "and",
+      "start": 22.4,
+      "end": 22.48
+    },
+    {
+      "text": "strangely",
+      "start": 22.48,
+      "end": 23.04
+    },
+    {
+      "text": "disconnected",
+      "start": 23.04,
+      "end": 23.76
+    },
+    {
+      "text": "from",
+      "start": 23.76,
+      "end": 23.92
+    },
+    {
+      "text": "itself",
+      "start": 23.92,
+      "end": 24.48
+    }
+  ],
+  "alignment_method": "Vosk transcript-constrained acoustic recognition; exact lexical match"
+}
