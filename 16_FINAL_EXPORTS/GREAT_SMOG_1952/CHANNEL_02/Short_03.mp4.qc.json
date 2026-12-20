@@ -1,0 +1,39 @@
+{
+  "file": "/workspace/work/uk-video-generator/16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_02/Short_03.mp4",
+  "duration": 40.0,
+  "checks": {
+    "resolution": true,
+    "fps": true,
+    "h264": true,
+    "aac_48k": true,
+    "duration": true,
+    "full_decode": true,
+    "no_black_intervals": true,
+    "loudness": true,
+    "true_peak": true
+  },
+  "black_intervals": [],
+  "loudness": {
+    "input_i": "-15.78",
+    "input_tp": "-1.89",
+    "input_lra": "14.10",
+    "input_thresh": "-27.20",
+    "output_i": "-15.30",
+    "output_tp": "-1.50",
+    "output_lra": "6.80",
+    "output_thresh": "-26.33",
+    "normalization_type": "dynamic",
+    "target_offset": "0.30"
+  },
+  "automated_pass": true,
+  "manual_review_required": [
+    "Word sync and exact spoken text",
+    "British pronunciation and historical names",
+    "Historical accuracy and reconstruction disclosure",
+    "Character consistency and architecture",
+    "Motion, transitions, artifacts and watermarks",
+    "Music/SFX balance by ear",
+    "Opening hook and clean ending"
+  ],
+  "sample_approved": false
+}

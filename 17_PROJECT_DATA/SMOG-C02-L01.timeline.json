@@ -1,7 +1,7 @@
 {
   "format": "long",
-  "heading": "Four Days That Changed London",
-  "opening_label": "LONDON \u00b7 SEPTEMBER 1666",
+  "heading": "The Fog London Thought It Knew",
+  "opening_label": "LONDON \u00b7 DECEMBER 1952",
   "duration": 309.4,
   "narration": "04_NARRATION/SMOG-C02-L01.wav",
   "words": [
@@ -4037,14 +4037,20 @@
       "end": 256.0999999999999
     }
   ],
-  "music": null,
-  "sfx": [],
-  "historical_reviewed": false,
+  "music": "07_BACKGROUND_MUSIC/imported/ElevenLabs_audio_elevenlabs-music-v2-5_Original Middle_2026-12-08T17_25_30.mp3",
+  "sfx": [
+    {
+      "path": "08_SOUND_EFFECTS/imported/soundreality-wind-blowing-457954.mp3",
+      "start": 0,
+      "gain_db": -27
+    }
+  ],
+  "historical_reviewed": true,
   "scenes": [
     {
       "start": 0.0,
       "end": 3.487142857142856,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/street.png",
       "narration_reference": "The most unsettling thing about London's Great Smog was that fog",
       "montage": false,
       "motion": "push",
@@ -4058,21 +4064,21 @@
     {
       "start": 3.487142857142856,
       "end": 6.974285714285712,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/pedestrian.png",
       "narration_reference": "was not a stranger. Londoners had seen streets disappear",
       "montage": false,
       "motion": "track",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.43,
         0.5
       ]
     },
     {
       "start": 6.974285714285712,
       "end": 10.46142857142857,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/roofs.png",
       "narration_reference": "into dirty air before. In December nineteen fifty-two,",
       "montage": false,
       "motion": "pull",
@@ -4086,7 +4092,7 @@
     {
       "start": 10.46142857142857,
       "end": 13.948571428571425,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/street.png",
       "narration_reference": "that familiar sight became an extraordinary disaster.",
       "montage": false,
       "motion": "vertical",
@@ -4100,21 +4106,21 @@
     {
       "start": 13.948571428571425,
       "end": 17.435714285714283,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/pedestrian.png",
       "narration_reference": "The mystery is not whether something supernatural hid the city.",
       "montage": false,
       "motion": "drift",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.43,
         0.5
       ]
     },
     {
       "start": 17.435714285714283,
       "end": 20.92285714285714,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/roofs.png",
       "narration_reference": "It is how an everyday feature of urban life could conceal",
       "montage": false,
       "motion": "push",
@@ -4128,7 +4134,7 @@
     {
       "start": 20.92285714285714,
       "end": 24.409999999999993,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/street.png",
       "narration_reference": "a danger on such a devastating scale. Start with the word",
       "montage": false,
       "motion": "track",
@@ -4142,7 +4148,7 @@
     {
       "start": 24.409999999999993,
       "end": 27.89714285714285,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/factory.png",
       "narration_reference": "fog. Clean fog consists of tiny water droplets",
       "montage": false,
       "motion": "pull",
@@ -4156,7 +4162,7 @@
     {
       "start": 27.89714285714285,
       "end": 31.38428571428571,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/roofs.png",
       "narration_reference": "suspended near the ground. It can reduce visibility without",
       "montage": false,
       "motion": "vertical",
@@ -4170,7 +4176,7 @@
     {
       "start": 31.38428571428571,
       "end": 34.87142857142857,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/factory.png",
       "narration_reference": "containing the same burden of pollution as London's smoky air.",
       "montage": false,
       "motion": "drift",
@@ -4184,7 +4190,7 @@
     {
       "start": 34.87142857142857,
       "end": 38.35857142857142,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/street.png",
       "narration_reference": "The capital's notorious fogs mixed moisture with the products",
       "montage": false,
       "motion": "push",
@@ -4198,7 +4204,7 @@
     {
       "start": 38.35857142857142,
       "end": 41.84571428571428,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/roofs.png",
       "narration_reference": "of burning fuel. Their yellow or brown colour and unpleasant",
       "montage": false,
       "motion": "track",
@@ -4212,7 +4218,7 @@
     {
       "start": 41.84571428571428,
       "end": 45.33285714285713,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/factory.png",
       "narration_reference": "smell were clues that the atmosphere contained much more than water.",
       "montage": false,
       "motion": "pull",
@@ -4226,7 +4232,7 @@
     {
       "start": 45.33285714285713,
       "end": 48.819999999999986,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/street.png",
       "narration_reference": "The distinction is central to understanding what happened.",
       "montage": false,
       "motion": "vertical",
@@ -4240,7 +4246,7 @@
     {
       "start": 48.819999999999986,
       "end": 52.30714285714284,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/roofs.png",
       "narration_reference": "Coal smoke had shaped London's air for generations Factories",
       "montage": false,
       "motion": "drift",
@@ -4254,21 +4260,21 @@
     {
       "start": 52.30714285714284,
       "end": 55.7942857142857,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/coal.png",
       "narration_reference": "burned fuel and domestic fires warmed houses",
       "montage": false,
       "motion": "push",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.46,
         0.5
       ]
     },
     {
       "start": 55.7942857142857,
       "end": 59.281428571428556,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/factory.png",
       "narration_reference": "Long before nineteen fifty two severe fogs had been linked",
       "montage": false,
       "motion": "track",
@@ -4282,7 +4288,7 @@
     {
       "start": 59.281428571428556,
       "end": 62.76857142857142,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/roofs.png",
       "narration_reference": "with deaths in the city The Great Smog was therefore not the beginning",
       "montage": false,
       "motion": "pull",
@@ -4296,21 +4302,21 @@
     {
       "start": 62.76857142857142,
       "end": 66.25571428571426,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/coal.png",
       "narration_reference": "of the problem It was a particularly destructive meeting",
       "montage": false,
       "motion": "vertical",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.46,
         0.5
       ]
     },
     {
       "start": 66.25571428571426,
       "end": 69.74285714285713,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/factory.png",
       "narration_reference": "of an established source of pollution with weather that allowed those emissions",
       "montage": false,
       "motion": "drift",
@@ -4324,7 +4330,7 @@
     {
       "start": 69.74285714285713,
       "end": 73.22999999999998,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/roofs.png",
       "narration_reference": "to accumulate instead of dispersing The cold weather before",
       "montage": false,
       "motion": "push",
@@ -4338,35 +4344,35 @@
     {
       "start": 73.22999999999998,
       "end": 76.71714285714285,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/home.png",
       "narration_reference": "the event increased the need for heating. From a household's",
       "montage": false,
       "motion": "track",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.52,
         0.5
       ]
     },
     {
       "start": 76.71714285714285,
       "end": 80.20428571428569,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/coal.png",
       "narration_reference": "perspective, feeding a fire was a sensible response to winter.",
       "montage": false,
       "motion": "pull",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.46,
         0.5
       ]
     },
     {
       "start": 80.20428571428569,
       "end": 83.69142857142856,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/roofs.png",
       "narration_reference": "Across an entire city, those individual fires",
       "montage": false,
       "motion": "vertical",
@@ -4380,35 +4386,35 @@
     {
       "start": 83.69142857142856,
       "end": 87.1785714285714,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/home.png",
       "narration_reference": "contributed to a much larger burden of smoke. This",
       "montage": false,
       "motion": "drift",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.52,
         0.5
       ]
     },
     {
       "start": 87.1785714285714,
       "end": 90.66571428571426,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/coal.png",
       "narration_reference": "is an important distinction. Understanding the disaster does not require",
       "montage": false,
       "motion": "push",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.46,
         0.5
       ]
     },
     {
       "start": 90.66571428571426,
       "end": 94.15285714285712,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/roofs.png",
       "narration_reference": "blaming families for wanting warmth. It requires asking",
       "montage": false,
       "motion": "track",
@@ -4422,21 +4428,21 @@
     {
       "start": 94.15285714285712,
       "end": 97.63999999999997,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/home.png",
       "narration_reference": "what happens when essential needs depend on a polluting system.",
       "montage": false,
       "motion": "pull",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.52,
         0.5
       ]
     },
     {
       "start": 97.63999999999997,
       "end": 101.12714285714283,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/roofs.png",
       "narration_reference": "On the fifth of December an area of high pressure helped create",
       "montage": false,
       "motion": "vertical",
@@ -4450,7 +4456,7 @@
     {
       "start": 101.12714285714283,
       "end": 104.61428571428569,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/factory.png",
       "narration_reference": "the conditions for persistent fog The air near the surface",
       "montage": false,
       "motion": "drift",
@@ -4464,10 +4470,10 @@
     {
       "start": 104.61428571428569,
       "end": 108.10142857142854,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/inversion.png",
       "narration_reference": "cooled while warmer air remained above it This temperature",
       "montage": false,
-      "motion": "push",
+      "motion": "pull",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
@@ -4478,7 +4484,7 @@
     {
       "start": 108.10142857142854,
       "end": 111.5885714285714,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/roofs.png",
       "narration_reference": "inversion restricted vertical mixing Light winds offered",
       "montage": false,
       "motion": "track",
@@ -4492,7 +4498,7 @@
     {
       "start": 111.5885714285714,
       "end": 115.07571428571426,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/factory.png",
       "narration_reference": "little help Picture an invisible boundary above the streets",
       "montage": false,
       "motion": "pull",
@@ -4506,10 +4512,10 @@
     {
       "start": 115.07571428571426,
       "end": 118.56285714285711,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/inversion.png",
       "narration_reference": "making it harder for polluted surface air to escape",
       "montage": false,
-      "motion": "vertical",
+      "motion": "pull",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
@@ -4520,7 +4526,7 @@
     {
       "start": 118.56285714285711,
       "end": 122.04999999999997,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/roofs.png",
       "narration_reference": "It was a weather pattern not a physical lid but its consequences",
       "montage": false,
       "motion": "drift",
@@ -4534,7 +4540,7 @@
     {
       "start": 122.04999999999997,
       "end": 125.53714285714284,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/street.png",
       "narration_reference": "were very real Darkness made the fog thicker The",
       "montage": false,
       "motion": "push",
@@ -4548,21 +4554,21 @@
     {
       "start": 125.53714285714284,
       "end": 129.02428571428567,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/pedestrian.png",
       "narration_reference": "next day's weak winter sun did not disperse it and successive",
       "montage": false,
       "motion": "track",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.43,
         0.5
       ]
     },
     {
       "start": 129.02428571428567,
       "end": 132.51142857142852,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/bus.png",
       "narration_reference": "nights allowed conditions to worsen Accounts describe",
       "montage": false,
       "motion": "pull",
@@ -4576,7 +4582,7 @@
     {
       "start": 132.51142857142852,
       "end": 135.9985714285714,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/street.png",
       "narration_reference": "visibility reduced to a few metres Even familiar streets",
       "montage": false,
       "motion": "vertical",
@@ -4590,21 +4596,21 @@
     {
       "start": 135.9985714285714,
       "end": 139.48571428571427,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/pedestrian.png",
       "narration_reference": "became difficult to navigate The evidence is striking without",
       "montage": false,
       "motion": "drift",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.43,
         0.5
       ]
     },
     {
       "start": 139.48571428571427,
       "end": 142.9728571428571,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/bus.png",
       "narration_reference": "embellishment We do not need to invent a lost commuter's diary",
       "montage": false,
       "motion": "push",
@@ -4618,7 +4624,7 @@
     {
       "start": 142.9728571428571,
       "end": 146.45999999999995,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/street.png",
       "narration_reference": "or an imagined conversation to understand what that loss of visibility",
       "montage": false,
       "motion": "track",
@@ -4632,21 +4638,21 @@
     {
       "start": 146.45999999999995,
       "end": 149.9471428571428,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/ward.png",
       "narration_reference": "could mean The visible fog and the invisible health",
       "montage": false,
       "motion": "pull",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.52,
         0.5
       ]
     },
     {
       "start": 149.9471428571428,
       "end": 153.4342857142857,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/street.png",
       "narration_reference": "damage were connected, but they were not the same thing.",
       "montage": false,
       "motion": "vertical",
@@ -4660,7 +4666,7 @@
     {
       "start": 153.4342857142857,
       "end": 156.92142857142852,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/factory.png",
       "narration_reference": "A photograph can show a street disappearing into haze. It",
       "montage": false,
       "motion": "drift",
@@ -4674,7 +4680,7 @@
     {
       "start": 156.92142857142852,
       "end": 160.40857142857138,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/street.png",
       "narration_reference": "cannot by itself measure the mixture entering someone's lungs,",
       "montage": false,
       "motion": "push",
@@ -4688,21 +4694,21 @@
     {
       "start": 160.40857142857138,
       "end": 163.89571428571423,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/ward.png",
       "narration_reference": "or establish the number of deaths caused by exposure.",
       "montage": false,
       "motion": "track",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.52,
         0.5
       ]
     },
     {
       "start": 163.89571428571423,
       "end": 167.38285714285712,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/factory.png",
       "narration_reference": "Reconstructing the event requires weather records, evidence of pollution,",
       "montage": false,
       "motion": "pull",
@@ -4716,7 +4722,7 @@
     {
       "start": 167.38285714285712,
       "end": 170.86999999999998,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/street.png",
       "narration_reference": "and mortality information. Each source answers",
       "montage": false,
       "motion": "vertical",
@@ -4730,21 +4736,21 @@
     {
       "start": 170.86999999999998,
       "end": 174.3571428571428,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/ward.png",
       "narration_reference": "a different part of the question. This is why the death toll needs careful",
       "montage": false,
       "motion": "drift",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.52,
         0.5
       ]
     },
     {
       "start": 174.3571428571428,
       "end": 177.84428571428566,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/roofs.png",
       "narration_reference": "language The Met Office gives about four thousand known",
       "montage": false,
       "motion": "push",
@@ -4758,35 +4764,35 @@
     {
       "start": 177.84428571428566,
       "end": 181.33142857142852,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/ward.png",
       "narration_reference": "deaths and notes that there could have been many more Higher",
       "montage": false,
       "motion": "track",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.52,
         0.5
       ]
     },
     {
       "start": 181.33142857142852,
       "end": 184.8185714285714,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/home.png",
       "narration_reference": "totals discussed in accounts of the disaster reflect wider investigations",
       "montage": false,
       "motion": "pull",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.52,
         0.5
       ]
     },
     {
       "start": 184.8185714285714,
       "end": 188.30571428571423,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/roofs.png",
       "narration_reference": "of its consequences Choosing a larger number",
       "montage": false,
       "motion": "vertical",
@@ -4800,35 +4806,35 @@
     {
       "start": 188.30571428571423,
       "end": 191.7928571428571,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/ward.png",
       "narration_reference": "simply because it sounds more dramatic would obscure that work",
       "montage": false,
       "motion": "drift",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.52,
         0.5
       ]
     },
     {
       "start": 191.7928571428571,
       "end": 195.27999999999994,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/home.png",
       "narration_reference": "The reliable conclusion is already grave the polluted",
       "montage": false,
       "motion": "push",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.52,
         0.5
       ]
     },
     {
       "start": 195.27999999999994,
       "end": 198.76714285714283,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/roofs.png",
       "narration_reference": "atmosphere caused an enormous loss of life The fog",
       "montage": false,
       "motion": "track",
@@ -4842,7 +4848,7 @@
     {
       "start": 198.76714285714283,
       "end": 202.25428571428566,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/factory.png",
       "narration_reference": "cleared on the ninth of December Yet clearing weather is not",
       "montage": false,
       "motion": "pull",
@@ -4856,7 +4862,7 @@
     {
       "start": 202.25428571428566,
       "end": 205.74142857142851,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/roofs.png",
       "narration_reference": "the same as removing the sources of a hazard Domestic fires",
       "montage": false,
       "motion": "vertical",
@@ -4870,21 +4876,21 @@
     {
       "start": 205.74142857142851,
       "end": 209.22857142857137,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/coal.png",
       "narration_reference": "and industrial chimneys remained The event exposed a gap",
       "montage": false,
       "motion": "drift",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.46,
         0.5
       ]
     },
     {
       "start": 209.22857142857137,
       "end": 212.71571428571423,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/roofs.png",
       "narration_reference": "between being able to see the street again and being protected against",
       "montage": false,
       "motion": "push",
@@ -4898,7 +4904,7 @@
     {
       "start": 212.71571428571423,
       "end": 216.20285714285708,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/factory.png",
       "narration_reference": "another episode That gap would have to be addressed through changes",
       "montage": false,
       "motion": "track",
@@ -4912,49 +4918,49 @@
     {
       "start": 216.20285714285708,
       "end": 219.68999999999994,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/coal.png",
       "narration_reference": "in policy technology and the fuels on which everyday",
       "montage": false,
       "motion": "pull",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.46,
         0.5
       ]
     },
     {
       "start": 219.68999999999994,
       "end": 223.1771428571428,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/parliament.png",
       "narration_reference": "life depended The Clean Air Act of nineteen fifty-six",
       "montage": false,
       "motion": "vertical",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.68,
         0.5
       ]
     },
     {
       "start": 223.1771428571428,
       "end": 226.66428571428565,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/coal.png",
       "narration_reference": "is often treated as the neat final scene. In practice,",
       "montage": false,
       "motion": "drift",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.46,
         0.5
       ]
     },
     {
       "start": 226.66428571428565,
       "end": 230.1514285714285,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/roofs.png",
       "narration_reference": "legislation opened a longer process. Local smoke",
       "montage": false,
       "motion": "push",
@@ -4968,35 +4974,35 @@
     {
       "start": 230.1514285714285,
       "end": 233.63857142857137,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/parliament.png",
       "narration_reference": "control areas were one tool, and the transition required changes in",
       "montage": false,
       "motion": "track",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.68,
         0.5
       ]
     },
     {
       "start": 233.63857142857137,
       "end": 237.12571428571422,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/coal.png",
       "narration_reference": "heating and fuel use. Britain did not wake the next morning",
       "montage": false,
       "motion": "pull",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.46,
         0.5
       ]
     },
     {
       "start": 237.12571428571422,
       "end": 240.61285714285705,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/roofs.png",
       "narration_reference": "with every chimney clean. Serious smog could still occur,",
       "montage": false,
       "motion": "vertical",
@@ -5010,50 +5016,50 @@
     {
       "start": 240.61285714285705,
       "end": 244.09999999999994,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/parliament.png",
       "narration_reference": "and further clean air legislation followed in nineteen sixty-eight.",
       "montage": false,
       "motion": "drift",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.68,
         0.5
       ]
     },
     {
       "start": 244.09999999999994,
       "end": 246.09999999999994,
-      "image": "MISSING_ASSET",
-      "narration_reference": "",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/home.png",
+      "narration_reference": "The Clean Air Act of nineteen fifty-six is often treated as the neat final scene. In practice, legislation opened a longer process. Local smoke control areas were one tool, and the transition required changes in heating and fuel use. Britain did not wake the next morning with every chimney clean. Serious smog could still occur, and further clean air legislation followed in nineteen sixty-eight.",
       "montage": true,
       "motion": "push",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.52,
         0.5
       ]
     },
     {
       "start": 246.09999999999994,
       "end": 248.09999999999994,
-      "image": "MISSING_ASSET",
-      "narration_reference": "",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/parliament.png",
+      "narration_reference": "The Clean Air Act of nineteen fifty-six is often treated as the neat final scene. In practice, legislation opened a longer process. Local smoke control areas were one tool, and the transition required changes in heating and fuel use. Britain did not wake the next morning with every chimney clean. Serious smog could still occur, and further clean air legislation followed in nineteen sixty-eight.",
       "montage": true,
       "motion": "track",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.68,
         0.5
       ]
     },
     {
       "start": 248.09999999999994,
       "end": 250.0999999999999,
-      "image": "MISSING_ASSET",
-      "narration_reference": "",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/roofs.png",
+      "narration_reference": "The Clean Air Act of nineteen fifty-six is often treated as the neat final scene. In practice, legislation opened a longer process. Local smoke control areas were one tool, and the transition required changes in heating and fuel use. Britain did not wake the next morning with every chimney clean. Serious smog could still occur, and further clean air legislation followed in nineteen sixty-eight.",
       "montage": true,
       "motion": "pull",
       "transition": "dissolve",
@@ -5066,22 +5072,22 @@
     {
       "start": 250.0999999999999,
       "end": 252.0999999999999,
-      "image": "MISSING_ASSET",
-      "narration_reference": "",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/coal.png",
+      "narration_reference": "There is another distinction worth carrying into any retelling of this story. The images in this film are historical reconstructions, created to illustrate the setting. They are not photographs taken during the disaster. They can help us picture a coal fire, a dim street or a line of chimneys. The factual claims must still rest on documented evidence, not on how convincing an illustration appears.",
       "montage": true,
       "motion": "vertical",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.46,
         0.5
       ]
     },
     {
       "start": 252.0999999999999,
       "end": 254.0999999999999,
-      "image": "MISSING_ASSET",
-      "narration_reference": "",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/factory.png",
+      "narration_reference": "There is another distinction worth carrying into any retelling of this story. The images in this film are historical reconstructions, created to illustrate the setting. They are not photographs taken during the disaster. They can help us picture a coal fire, a dim street or a line of chimneys. The factual claims must still rest on documented evidence, not on how convincing an illustration appears.",
       "montage": true,
       "motion": "drift",
       "transition": "dissolve",
@@ -5094,8 +5100,8 @@
     {
       "start": 254.0999999999999,
       "end": 256.0999999999999,
-      "image": "MISSING_ASSET",
-      "narration_reference": "",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/street.png",
+      "narration_reference": "There is another distinction worth carrying into any retelling of this story. The images in this film are historical reconstructions, created to illustrate the setting. They are not photographs taken during the disaster. They can help us picture a coal fire, a dim street or a line of chimneys. The factual claims must still rest on documented evidence, not on how convincing an illustration appears.",
       "montage": true,
       "motion": "push",
       "transition": "dissolve",
@@ -5108,49 +5114,49 @@
     {
       "start": 256.0999999999999,
       "end": 259.65333333333325,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/home.png",
       "narration_reference": "There is another distinction worth carrying into any retelling of this story.",
       "montage": false,
       "motion": "track",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.52,
         0.5
       ]
     },
     {
       "start": 259.65333333333325,
       "end": 263.2066666666666,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/pedestrian.png",
       "narration_reference": "The images in this film are historical reconstructions, created",
       "montage": false,
       "motion": "pull",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.43,
         0.5
       ]
     },
     {
       "start": 263.2066666666666,
       "end": 266.75999999999993,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/home.png",
       "narration_reference": "to illustrate the setting. They are not photographs taken during",
       "montage": false,
       "motion": "vertical",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.52,
         0.5
       ]
     },
     {
       "start": 266.75999999999993,
       "end": 270.3133333333333,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/street.png",
       "narration_reference": "the disaster. They can help us picture a coal fire, a dim",
       "montage": false,
       "motion": "drift",
@@ -5164,35 +5170,35 @@
     {
       "start": 270.3133333333333,
       "end": 273.8666666666666,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/pedestrian.png",
       "narration_reference": "street or a line of chimneys. The factual claims must still",
       "montage": false,
       "motion": "push",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.43,
         0.5
       ]
     },
     {
       "start": 273.8666666666666,
       "end": 277.41999999999996,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/home.png",
       "narration_reference": "rest on documented evidence, not on how convincing an illustration",
       "montage": false,
       "motion": "track",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.52,
         0.5
       ]
     },
     {
       "start": 277.41999999999996,
       "end": 280.9733333333333,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/street.png",
       "narration_reference": "appears. The Great Smog challenges a comforting assumption:",
       "montage": false,
       "motion": "pull",
@@ -5206,21 +5212,21 @@
     {
       "start": 280.9733333333333,
       "end": 284.5266666666666,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/parliament.png",
       "narration_reference": "that a familiar danger must be a manageable one.",
       "montage": false,
       "motion": "vertical",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.68,
         0.5
       ]
     },
     {
       "start": 284.5266666666666,
       "end": 288.0799999999999,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/roofs.png",
       "narration_reference": "London had lived with smoke for so long that it formed part of",
       "montage": false,
       "motion": "drift",
@@ -5234,7 +5240,7 @@
     {
       "start": 288.0799999999999,
       "end": 291.63333333333327,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/street.png",
       "narration_reference": "the city's identity. In nineteen fifty-two, the consequences",
       "montage": false,
       "motion": "push",
@@ -5248,21 +5254,21 @@
     {
       "start": 291.63333333333327,
       "end": 295.1866666666666,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/parliament.png",
       "narration_reference": "could no longer be separated from the lives beneath it. When",
       "montage": false,
       "motion": "track",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.68,
         0.5
       ]
     },
     {
       "start": 295.1866666666666,
       "end": 298.73999999999995,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/roofs.png",
       "narration_reference": "we look back through that fog, the important question is not what mystery",
       "montage": false,
       "motion": "pull",
@@ -5276,7 +5282,7 @@
     {
       "start": 298.73999999999995,
       "end": 302.2933333333333,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/street.png",
       "narration_reference": "it hides, but what familiarity had allowed people to overlook.",
       "montage": false,
       "motion": "vertical",
@@ -5290,22 +5296,22 @@
     {
       "start": 302.2933333333333,
       "end": 305.84666666666664,
-      "image": "MISSING_ASSET",
-      "narration_reference": "",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/parliament.png",
+      "narration_reference": "The Great Smog challenges a comforting assumption: that a familiar danger must be a manageable one. London had lived with smoke for so long that it formed part of the city's identity. In nineteen fifty-two, the consequences could no longer be separated from the lives beneath it. When we look back through that fog, the important question is not what mystery it hides, but what familiarity had allowed people to overlook.",
       "montage": false,
       "motion": "drift",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.68,
         0.5
       ]
     },
     {
       "start": 305.84666666666664,
       "end": 309.4,
-      "image": "MISSING_ASSET",
-      "narration_reference": "",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/roofs.png",
+      "narration_reference": "The Great Smog challenges a comforting assumption: that a familiar danger must be a manageable one. London had lived with smoke for so long that it formed part of the city's identity. In nineteen fifty-two, the consequences could no longer be separated from the lives beneath it. When we look back through that fog, the important question is not what mystery it hides, but what familiarity had allowed people to overlook.",
       "montage": false,
       "motion": "push",
       "transition": "dissolve",
@@ -5315,5 +5321,19 @@
         0.5
       ]
     }
+  ],
+  "id": "SMOG-C02-L01",
+  "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_02/Long_Video.mp4",
+  "production_type": "batch",
+  "visual_disclosure": "AI HISTORICAL ILLUSTRATIONS",
+  "title_lines": [
+    "THE FOG LONDON",
+    "THOUGHT IT KNEW"
+  ],
+  "montage_label": "A SHARED ATMOSPHERE",
+  "music_sequence": [
+    "07_BACKGROUND_MUSIC/imported/ElevenLabs_audio_elevenlabs-music-v2-5_Original Middle_2026-12-08T17_24_33.mp3",
+    "07_BACKGROUND_MUSIC/imported/ElevenLabs_audio_elevenlabs-music-v2-5_Original Middle_2026-12-08T17_25_30.mp3",
+    "07_BACKGROUND_MUSIC/imported/ElevenLabs_audio_elevenlabs-music-v2-5_Original Middle_2026-12-08T17_27_06.mp3"
   ]
 }

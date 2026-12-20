@@ -25,5 +25,59 @@
       20.0,
       38.0
     ]
+  },
+  {
+    "id": "SMOG-C02-S01",
+    "caption_text_matches_script": true,
+    "frame_times": [
+      2,
+      20.0,
+      38.0
+    ]
+  },
+  {
+    "id": "SMOG-C02-S02",
+    "caption_text_matches_script": true,
+    "frame_times": [
+      2,
+      20.0,
+      38.0
+    ]
+  },
+  {
+    "id": "SMOG-C02-S03",
+    "caption_text_matches_script": true,
+    "frame_times": [
+      2,
+      20.0,
+      38.0
+    ]
+  },
+  {
+    "id": "SMOG-C03-S01",
+    "caption_text_matches_script": true,
+    "frame_times": [
+      2,
+      20.0,
+      38.0
+    ]
+  },
+  {
+    "id": "SMOG-C03-S02",
+    "caption_text_matches_script": true,
+    "frame_times": [
+      2,
+      20.0,
+      38.0
+    ]
+  },
+  {
+    "id": "SMOG-C03-S03",
+    "caption_text_matches_script": true,
+    "frame_times": [
+      2,
+      20.0,
+      38.0
+    ]
   }
 ]

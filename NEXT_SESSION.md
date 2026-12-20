@@ -1,5 +1,7 @@
 # Studio handoff
 
+Current task: Great Smog of London, 1952. Read `17_PROJECT_DATA/GREAT-SMOG-HANDOFF.md` and `17_PROJECT_DATA/batch-great-smog.json` for its progress. This new batch is separate from the previously completed Great Fire films below.
+
 All 12 Great Fire MP4s are complete in 16_FINAL_EXPORTS/GREAT_FIRE_1666. Technical QC, caption text, browser playback and seeking passed. Two initial samples were approved. No YouTube publication is authorised.
 
 After cloning run git lfs install and git lfs pull. Install FFmpeg, FFprobe, Chromium and Python dependencies from requirements.txt in a virtual environment. The Vosk model is included under models/. Supply FISH_API_KEY securely through the environment only for new generation. Existing narration is cached. Run python tools/review_server.py for the review page on port 3000.

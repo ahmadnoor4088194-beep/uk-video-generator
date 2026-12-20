@@ -1,0 +1,14 @@
+{
+  "review_scope": "Opening, midpoint and closing frame samples; not exhaustive frame-by-frame viewing or an auditory review",
+  "reviewed_ids": [
+    "SMOG-C01-S01",
+    "SMOG-C01-S02",
+    "SMOG-C01-S03",
+    "SMOG-C02-S01",
+    "SMOG-C02-S02",
+    "SMOG-C02-S03",
+    "SMOG-C03-S01"
+  ],
+  "findings": "Titles and caption panels readable; no observed clipping of captions; AI illustration disclosure visible; no modern skyline or medieval assets; portrait crops preserve narrative subject. Inversion diagram labels fit central crop.",
+  "audio_review": "Technical loudness and peak checks in individual QC reports. Final listening approval remains with the user."
+}

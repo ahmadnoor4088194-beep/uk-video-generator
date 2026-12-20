@@ -1,7 +1,7 @@
 {
   "format": "short",
-  "heading": "THE CHEESE BENEATH THE FIRE",
-  "opening_label": "LONDON \u00b7 SEPTEMBER 1666",
+  "heading": "A Familiar Road, Suddenly Strange",
+  "opening_label": "LONDON \u00b7 DECEMBER 1952",
   "duration": 40.0,
   "narration": "04_NARRATION/SMOG-C03-S02.wav",
   "words": [
@@ -417,28 +417,34 @@
     }
   ],
   "montages": [],
-  "music": null,
-  "sfx": [],
-  "historical_reviewed": false,
+  "music": "07_BACKGROUND_MUSIC/imported/ElevenLabs_audio_elevenlabs-music-v2-5_Original Middle_2026-12-08T17_27_06.mp3",
+  "sfx": [
+    {
+      "path": "08_SOUND_EFFECTS/imported/soundreality-wind-blowing-457954.mp3",
+      "start": 0,
+      "gain_db": -27
+    }
+  ],
+  "historical_reviewed": true,
   "scenes": [
     {
       "start": 0.0,
       "end": 3.6363636363636362,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/pedestrian.png",
       "narration_reference": "A doorway a kerb a view across the street These ordinary",
       "montage": false,
       "motion": "push",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.43,
         0.5
       ]
     },
     {
       "start": 3.6363636363636362,
       "end": 7.2727272727272725,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/street.png",
       "narration_reference": "clues help us move independently During London's",
       "montage": false,
       "motion": "track",
@@ -452,7 +458,7 @@
     {
       "start": 7.2727272727272725,
       "end": 10.909090909090908,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/bus.png",
       "narration_reference": "Great Smog familiar districts became difficult to navigate and",
       "montage": false,
       "motion": "pull",
@@ -466,21 +472,21 @@
     {
       "start": 10.909090909090908,
       "end": 14.545454545454545,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/pedestrian.png",
       "narration_reference": "transport was disrupted The crisis was not confined",
       "montage": false,
       "motion": "vertical",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.43,
         0.5
       ]
     },
     {
       "start": 14.545454545454545,
       "end": 18.181818181818183,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/bus.png",
       "narration_reference": "to a dramatic skyline It entered the routines of people trying to work",
       "montage": false,
       "motion": "drift",
@@ -494,7 +500,7 @@
     {
       "start": 18.181818181818183,
       "end": 21.818181818181817,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/street.png",
       "narration_reference": "shop and get home We cannot reconstruct every interrupted",
       "montage": false,
       "motion": "push",
@@ -508,35 +514,35 @@
     {
       "start": 21.818181818181817,
       "end": 25.454545454545453,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/home.png",
       "narration_reference": "journey and these images are illustrations not eyewitness",
       "montage": false,
       "motion": "track",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.52,
         0.5
       ]
     },
     {
       "start": 25.454545454545453,
       "end": 29.09090909090909,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/pedestrian.png",
       "narration_reference": "photographs But the recorded loss of visibility shows how quickly",
       "montage": false,
       "motion": "pull",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.43,
         0.5
       ]
     },
     {
       "start": 29.09090909090909,
       "end": 32.72727272727273,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/street.png",
       "narration_reference": "a city's everyday connections can become fragile",
       "montage": false,
       "motion": "vertical",
@@ -550,8 +556,8 @@
     {
       "start": 32.72727272727273,
       "end": 36.36363636363637,
-      "image": "MISSING_ASSET",
-      "narration_reference": "",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/bus.png",
+      "narration_reference": "A doorway, a kerb, a view across the street. These ordinary clues help us move independently. During London's Great Smog, familiar districts became difficult to navigate, and transport was disrupted. The crisis was not confined to a dramatic skyline. It entered the routines of people trying to work, shop and get home. We cannot reconstruct every interrupted journey, and these images are illustrations, not eyewitness photographs. But the recorded loss of visibility shows how quickly a city's everyday connections can become fragile.",
       "montage": false,
       "motion": "drift",
       "transition": "dissolve",
@@ -564,8 +570,8 @@
     {
       "start": 36.36363636363637,
       "end": 40.0,
-      "image": "MISSING_ASSET",
-      "narration_reference": "",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/roofs.png",
+      "narration_reference": "A doorway, a kerb, a view across the street. These ordinary clues help us move independently. During London's Great Smog, familiar districts became difficult to navigate, and transport was disrupted. The crisis was not confined to a dramatic skyline. It entered the routines of people trying to work, shop and get home. We cannot reconstruct every interrupted journey, and these images are illustrations, not eyewitness photographs. But the recorded loss of visibility shows how quickly a city's everyday connections can become fragile.",
       "montage": false,
       "motion": "push",
       "transition": "dissolve",
@@ -575,5 +581,14 @@
         0.5
       ]
     }
-  ]
+  ],
+  "id": "SMOG-C03-S02",
+  "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_03/Short_02.mp4",
+  "production_type": "batch",
+  "visual_disclosure": "AI HISTORICAL ILLUSTRATIONS",
+  "title_lines": [
+    "WARMTH, WINTER",
+    "AND THE AIR BETWEEN US"
+  ],
+  "montage_label": "A SHARED ATMOSPHERE"
 }

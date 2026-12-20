@@ -7,7 +7,7 @@
       "channel": "CHANNEL_01",
       "format": "long",
       "title": "The City That Could Not Breathe",
-      "status": "pending",
+      "status": "rendering",
       "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_01/Long_Video.mp4"
     },
     {
@@ -15,7 +15,7 @@
       "channel": "CHANNEL_02",
       "format": "long",
       "title": "The Fog London Thought It Knew",
-      "status": "pending",
+      "status": "rendering",
       "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_02/Long_Video.mp4"
     },
     {
@@ -65,49 +65,67 @@
       "channel": "CHANNEL_02",
       "format": "short",
       "title": "Fog Was Only Half the Story",
-      "status": "rendering",
-      "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_02/Short_01.mp4"
+      "status": "complete",
+      "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_02/Short_01.mp4",
+      "duration": 40.0,
+      "timeline": "17_PROJECT_DATA/SMOG-C02-S01.timeline.json",
+      "script": "03_SCRIPTS/GREAT_SMOG_1952/SMOG-C02-S01.txt"
     },
     {
       "id": "SMOG-C02-S02",
       "channel": "CHANNEL_02",
       "format": "short",
       "title": "The Number Needs Care",
-      "status": "rendering",
-      "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_02/Short_02.mp4"
+      "status": "complete",
+      "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_02/Short_02.mp4",
+      "duration": 40.0,
+      "timeline": "17_PROJECT_DATA/SMOG-C02-S02.timeline.json",
+      "script": "03_SCRIPTS/GREAT_SMOG_1952/SMOG-C02-S02.txt"
     },
     {
       "id": "SMOG-C02-S03",
       "channel": "CHANNEL_02",
       "format": "short",
       "title": "Familiar Did Not Mean Safe",
-      "status": "pending",
-      "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_02/Short_03.mp4"
+      "status": "complete",
+      "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_02/Short_03.mp4",
+      "duration": 40.0,
+      "timeline": "17_PROJECT_DATA/SMOG-C02-S03.timeline.json",
+      "script": "03_SCRIPTS/GREAT_SMOG_1952/SMOG-C02-S03.txt"
     },
     {
       "id": "SMOG-C03-S01",
       "channel": "CHANNEL_03",
       "format": "short",
       "title": "The Fire and the Window",
-      "status": "pending",
-      "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_03/Short_01.mp4"
+      "status": "complete",
+      "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_03/Short_01.mp4",
+      "duration": 40.0,
+      "timeline": "17_PROJECT_DATA/SMOG-C03-S01.timeline.json",
+      "script": "03_SCRIPTS/GREAT_SMOG_1952/SMOG-C03-S01.txt"
     },
     {
       "id": "SMOG-C03-S02",
       "channel": "CHANNEL_03",
       "format": "short",
       "title": "A Familiar Road, Suddenly Strange",
-      "status": "pending",
-      "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_03/Short_02.mp4"
+      "status": "complete",
+      "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_03/Short_02.mp4",
+      "duration": 40.0,
+      "timeline": "17_PROJECT_DATA/SMOG-C03-S02.timeline.json",
+      "script": "03_SCRIPTS/GREAT_SMOG_1952/SMOG-C03-S02.txt"
     },
     {
       "id": "SMOG-C03-S03",
       "channel": "CHANNEL_03",
       "format": "short",
       "title": "What the Fog Left Behind",
-      "status": "pending",
-      "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_03/Short_03.mp4"
+      "status": "complete",
+      "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_03/Short_03.mp4",
+      "duration": 40.0,
+      "timeline": "17_PROJECT_DATA/SMOG-C03-S03.timeline.json",
+      "script": "03_SCRIPTS/GREAT_SMOG_1952/SMOG-C03-S03.txt"
     }
   ],
-  "completed": 3
+  "completed": 9
 }

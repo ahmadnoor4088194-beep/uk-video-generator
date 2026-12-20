@@ -1,7 +1,7 @@
 {
   "format": "short",
-  "heading": "THE CHEESE BENEATH THE FIRE",
-  "opening_label": "LONDON \u00b7 SEPTEMBER 1666",
+  "heading": "The Fire and the Window",
+  "opening_label": "LONDON \u00b7 DECEMBER 1952",
   "duration": 40.0,
   "narration": "04_NARRATION/SMOG-C03-S01.wav",
   "words": [
@@ -417,42 +417,48 @@
     }
   ],
   "montages": [],
-  "music": null,
-  "sfx": [],
-  "historical_reviewed": false,
+  "music": "07_BACKGROUND_MUSIC/imported/ElevenLabs_audio_elevenlabs-music-v2-5_Original Middle_2026-12-08T17_27_06.mp3",
+  "sfx": [
+    {
+      "path": "08_SOUND_EFFECTS/imported/soundreality-wind-blowing-457954.mp3",
+      "start": 0,
+      "gain_db": -27
+    }
+  ],
+  "historical_reviewed": true,
   "scenes": [
     {
       "start": 0.0,
       "end": 3.6363636363636362,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/coal.png",
       "narration_reference": "Inside a London home a coal fire meant warmth Outside",
       "montage": false,
       "motion": "push",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.46,
         0.5
       ]
     },
     {
       "start": 3.6363636363636362,
       "end": 7.2727272727272725,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/home.png",
       "narration_reference": "its smoke joined emissions from countless other buildings",
       "montage": false,
       "motion": "track",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.52,
         0.5
       ]
     },
     {
       "start": 7.2727272727272725,
       "end": 10.909090909090908,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/roofs.png",
       "narration_reference": "In December nineteen fifty two cold still weather trapped",
       "montage": false,
       "motion": "pull",
@@ -466,7 +472,7 @@
     {
       "start": 10.909090909090908,
       "end": 14.545454545454545,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/factory.png",
       "narration_reference": "that pollution near the ground The Great Smog exposed a cruel",
       "montage": false,
       "motion": "vertical",
@@ -480,10 +486,10 @@
     {
       "start": 14.545454545454545,
       "end": 18.181818181818183,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/inversion.png",
       "narration_reference": "connection between an essential need and a shared danger",
       "montage": false,
-      "motion": "drift",
+      "motion": "pull",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
@@ -494,7 +500,7 @@
     {
       "start": 18.181818181818183,
       "end": 21.818181818181817,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/roofs.png",
       "narration_reference": "Blaming families for wanting a warm room misses the problem",
       "montage": false,
       "motion": "push",
@@ -508,35 +514,35 @@
     {
       "start": 21.818181818181817,
       "end": 25.454545454545453,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/home.png",
       "narration_reference": "Cleaner air required better ways to heat homes alongside changes in",
       "montage": false,
       "motion": "track",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.52,
         0.5
       ]
     },
     {
       "start": 25.454545454545453,
       "end": 29.09090909090909,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/coal.png",
       "narration_reference": "industry The smoke did not respect property lines Everyone",
       "montage": false,
       "motion": "pull",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.46,
         0.5
       ]
     },
     {
       "start": 29.09090909090909,
       "end": 32.72727272727273,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/factory.png",
       "narration_reference": "depended on the same atmosphere",
       "montage": false,
       "motion": "vertical",
@@ -550,22 +556,22 @@
     {
       "start": 32.72727272727273,
       "end": 36.36363636363637,
-      "image": "MISSING_ASSET",
-      "narration_reference": "",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/home.png",
+      "narration_reference": "Inside a London home, a coal fire meant warmth. Outside, its smoke joined emissions from countless other buildings. In December nineteen fifty-two, cold, still weather trapped that pollution near the ground. The Great Smog exposed a cruel connection between an essential need and a shared danger. Blaming families for wanting a warm room misses the problem. Cleaner air required better ways to heat homes, alongside changes in industry. The smoke did not respect property lines. Everyone depended on the same atmosphere.",
       "montage": false,
       "motion": "drift",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.52,
         0.5
       ]
     },
     {
       "start": 36.36363636363637,
       "end": 40.0,
-      "image": "MISSING_ASSET",
-      "narration_reference": "",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/roofs.png",
+      "narration_reference": "Inside a London home, a coal fire meant warmth. Outside, its smoke joined emissions from countless other buildings. In December nineteen fifty-two, cold, still weather trapped that pollution near the ground. The Great Smog exposed a cruel connection between an essential need and a shared danger. Blaming families for wanting a warm room misses the problem. Cleaner air required better ways to heat homes, alongside changes in industry. The smoke did not respect property lines. Everyone depended on the same atmosphere.",
       "montage": false,
       "motion": "push",
       "transition": "dissolve",
@@ -575,5 +581,14 @@
         0.5
       ]
     }
-  ]
+  ],
+  "id": "SMOG-C03-S01",
+  "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_03/Short_01.mp4",
+  "production_type": "batch",
+  "visual_disclosure": "AI HISTORICAL ILLUSTRATIONS",
+  "title_lines": [
+    "WARMTH, WINTER",
+    "AND THE AIR BETWEEN US"
+  ],
+  "montage_label": "A SHARED ATMOSPHERE"
 }

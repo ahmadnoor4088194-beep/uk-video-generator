@@ -1,15 +1,16 @@
 """Exercise each delivered MP4 in Chromium, including seeking and playback."""
-import json
+import json,argparse
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 ROOT=Path(__file__).resolve().parents[1]
 results=[]
+parser=argparse.ArgumentParser();parser.add_argument('--expected-videos',type=int,default=12);args=parser.parse_args()
 with sync_playwright() as p:
     browser=p.chromium.launch(executable_path='/usr/bin/chromium',headless=True,args=['--no-sandbox'])
     page=browser.new_page(viewport={'width':1440,'height':1000})
     page.goto('http://127.0.0.1:3000/great-smog.html',wait_until='domcontentloaded')
-    assert page.locator('video').count()==12
-    for index in range(12):
+    assert page.locator('video').count()==args.expected_videos
+    for index in range(args.expected_videos):
         result=page.evaluate('''async i => {
           const v=document.querySelectorAll('video')[i];v.muted=true;v.preload='auto';v.load();
           const wait=(name)=>new Promise((resolve,reject)=>{let timer=setTimeout(()=>reject(new Error(name+' timeout')),30000);v.addEventListener(name,()=>{clearTimeout(timer);resolve()}, {once:true});v.addEventListener('error',()=>reject(new Error('media error')),{once:true})});

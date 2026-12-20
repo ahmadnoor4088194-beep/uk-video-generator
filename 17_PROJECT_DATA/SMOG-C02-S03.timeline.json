@@ -1,7 +1,7 @@
 {
   "format": "short",
-  "heading": "THE CHEESE BENEATH THE FIRE",
-  "opening_label": "LONDON \u00b7 SEPTEMBER 1666",
+  "heading": "Familiar Did Not Mean Safe",
+  "opening_label": "LONDON \u00b7 DECEMBER 1952",
   "duration": 40.0,
   "narration": "04_NARRATION/SMOG-C02-S03.wav",
   "words": [
@@ -432,14 +432,20 @@
     }
   ],
   "montages": [],
-  "music": null,
-  "sfx": [],
-  "historical_reviewed": false,
+  "music": "07_BACKGROUND_MUSIC/imported/ElevenLabs_audio_elevenlabs-music-v2-5_Original Middle_2026-12-08T17_25_30.mp3",
+  "sfx": [
+    {
+      "path": "08_SOUND_EFFECTS/imported/soundreality-wind-blowing-457954.mp3",
+      "start": 0,
+      "gain_db": -27
+    }
+  ],
+  "historical_reviewed": true,
   "scenes": [
     {
       "start": 0.0,
       "end": 3.6363636363636362,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/street.png",
       "narration_reference": "London had experienced deadly fogs before nineteen fifty-two.",
       "montage": false,
       "motion": "push",
@@ -453,7 +459,7 @@
     {
       "start": 3.6363636363636362,
       "end": 7.2727272727272725,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/roofs.png",
       "narration_reference": "Coal smoke was familiar, and winter fires were part of everyday life.",
       "montage": false,
       "motion": "track",
@@ -467,8 +473,36 @@
     {
       "start": 7.2727272727272725,
       "end": 10.909090909090908,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/coal.png",
       "narration_reference": "That is what makes the Great Smog so unsettling.",
+      "montage": false,
+      "motion": "pull",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.46,
+        0.5
+      ]
+    },
+    {
+      "start": 10.909090909090908,
+      "end": 14.545454545454545,
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/home.png",
+      "narration_reference": "An established problem met weather that trapped pollution near the",
+      "montage": false,
+      "motion": "vertical",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.52,
+        0.5
+      ]
+    },
+    {
+      "start": 14.545454545454545,
+      "end": 18.181818181818183,
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/inversion.png",
+      "narration_reference": "ground, and a familiar sight became a public health catastrophe.",
       "montage": false,
       "motion": "pull",
       "transition": "dissolve",
@@ -479,37 +513,9 @@
       ]
     },
     {
-      "start": 10.909090909090908,
-      "end": 14.545454545454545,
-      "image": "MISSING_ASSET",
-      "narration_reference": "An established problem met weather that trapped pollution near the",
-      "montage": false,
-      "motion": "vertical",
-      "transition": "dissolve",
-      "atmosphere": "none",
-      "focus": [
-        0.5,
-        0.5
-      ]
-    },
-    {
-      "start": 14.545454545454545,
-      "end": 18.181818181818183,
-      "image": "MISSING_ASSET",
-      "narration_reference": "ground, and a familiar sight became a public health catastrophe.",
-      "montage": false,
-      "motion": "drift",
-      "transition": "dissolve",
-      "atmosphere": "none",
-      "focus": [
-        0.5,
-        0.5
-      ]
-    },
-    {
       "start": 18.181818181818183,
       "end": 21.818181818181817,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/factory.png",
       "narration_reference": "The disaster did not reveal a mysterious new substance.",
       "montage": false,
       "motion": "push",
@@ -523,7 +529,7 @@
     {
       "start": 21.818181818181817,
       "end": 25.454545454545453,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/street.png",
       "narration_reference": "It revealed the consequences of living with polluted air.",
       "montage": false,
       "motion": "track",
@@ -537,21 +543,21 @@
     {
       "start": 25.454545454545453,
       "end": 29.09090909090909,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/ward.png",
       "narration_reference": "Sometimes the danger we most need to confront is the one",
       "montage": false,
       "motion": "pull",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.52,
         0.5
       ]
     },
     {
       "start": 29.09090909090909,
       "end": 32.72727272727273,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/roofs.png",
       "narration_reference": "that has become part of the background.",
       "montage": false,
       "motion": "vertical",
@@ -565,8 +571,8 @@
     {
       "start": 32.72727272727273,
       "end": 36.36363636363637,
-      "image": "MISSING_ASSET",
-      "narration_reference": "",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/street.png",
+      "narration_reference": "London had experienced deadly fogs before nineteen fifty-two. Coal smoke was familiar, and winter fires were part of everyday life. That is what makes the Great Smog so unsettling. An established problem met weather that trapped pollution near the ground, and a familiar sight became a public health catastrophe. The disaster did not reveal a mysterious new substance. It revealed the consequences of living with polluted air. Sometimes the danger we most need to confront is the one that has become part of the background.",
       "montage": false,
       "motion": "drift",
       "transition": "dissolve",
@@ -579,8 +585,8 @@
     {
       "start": 36.36363636363637,
       "end": 40.0,
-      "image": "MISSING_ASSET",
-      "narration_reference": "",
+      "image": "05_GENERATED_IMAGES/GREAT_SMOG_1952/factory.png",
+      "narration_reference": "London had experienced deadly fogs before nineteen fifty-two. Coal smoke was familiar, and winter fires were part of everyday life. That is what makes the Great Smog so unsettling. An established problem met weather that trapped pollution near the ground, and a familiar sight became a public health catastrophe. The disaster did not reveal a mysterious new substance. It revealed the consequences of living with polluted air. Sometimes the danger we most need to confront is the one that has become part of the background.",
       "montage": false,
       "motion": "push",
       "transition": "dissolve",
@@ -590,5 +596,14 @@
         0.5
       ]
     }
-  ]
+  ],
+  "id": "SMOG-C02-S03",
+  "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_02/Short_03.mp4",
+  "production_type": "batch",
+  "visual_disclosure": "AI HISTORICAL ILLUSTRATIONS",
+  "title_lines": [
+    "THE FOG LONDON",
+    "THOUGHT IT KNEW"
+  ],
+  "montage_label": "A SHARED ATMOSPHERE"
 }
