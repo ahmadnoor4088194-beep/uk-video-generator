@@ -1,0 +1,1108 @@
+{
+  "duration": 42.12,
+  "words": [
+    {
+      "text": "London",
+      "start": 0.03,
+      "end": 0.39
+    },
+    {
+      "text": "did",
+      "start": 0.39,
+      "end": 0.57
+    },
+    {
+      "text": "not",
+      "start": 0.57,
+      "end": 0.78
+    },
+    {
+      "text": "rise",
+      "start": 0.78,
+      "end": 1.14
+    },
+    {
+      "text": "from",
+      "start": 1.14,
+      "end": 1.29
+    },
+    {
+      "text": "the",
+      "start": 1.29,
+      "end": 1.38
+    },
+    {
+      "text": "ashes",
+      "start": 1.38,
+      "end": 1.77
+    },
+    {
+      "text": "overnight.",
+      "start": 1.77,
+      "end": 2.28
+    },
+    {
+      "text": "After",
+      "start": 2.79,
+      "end": 3.09
+    },
+    {
+      "text": "the",
+      "start": 3.09,
+      "end": 3.21
+    },
+    {
+      "text": "Great",
+      "start": 3.21,
+      "end": 3.48
+    },
+    {
+      "text": "Fire",
+      "start": 3.48,
+      "end": 3.84
+    },
+    {
+      "text": "of",
+      "start": 3.84,
+      "end": 3.93
+    },
+    {
+      "text": "sixteen",
+      "start": 3.93,
+      "end": 4.44
+    },
+    {
+      "text": "sixty-six,",
+      "start": 4.44,
+      "end": 5.25
+    },
+    {
+      "text": "rebuilding",
+      "start": 5.46,
+      "end": 6.03
+    },
+    {
+      "text": "took",
+      "start": 6.03,
+      "end": 6.3
+    },
+    {
+      "text": "years.",
+      "start": 6.3,
+      "end": 6.93
+    },
+    {
+      "text": "New",
+      "start": 7.35,
+      "end": 7.62
+    },
+    {
+      "text": "rules",
+      "start": 7.62,
+      "end": 8.01
+    },
+    {
+      "text": "favoured",
+      "start": 8.01,
+      "end": 8.37
+    },
+    {
+      "text": "brick",
+      "start": 8.37,
+      "end": 8.73
+    },
+    {
+      "text": "and",
+      "start": 8.73,
+      "end": 8.88
+    },
+    {
+      "text": "stone",
+      "start": 8.88,
+      "end": 9.33
+    },
+    {
+      "text": "over",
+      "start": 9.33,
+      "end": 9.54
+    },
+    {
+      "text": "timber,",
+      "start": 9.54,
+      "end": 10.02
+    },
+    {
+      "text": "and",
+      "start": 10.26,
+      "end": 10.41
+    },
+    {
+      "text": "some",
+      "start": 10.41,
+      "end": 10.65
+    },
+    {
+      "text": "streets",
+      "start": 10.65,
+      "end": 10.98
+    },
+    {
+      "text": "became",
+      "start": 10.98,
+      "end": 11.34
+    },
+    {
+      "text": "wider.",
+      "start": 11.34,
+      "end": 11.82
+    },
+    {
+      "text": "Christopher",
+      "start": 12.48,
+      "end": 12.96
+    },
+    {
+      "text": "Wren",
+      "start": 12.96,
+      "end": 13.26
+    },
+    {
+      "text": "proposed",
+      "start": 13.26,
+      "end": 13.71
+    },
+    {
+      "text": "an",
+      "start": 13.71,
+      "end": 13.8
+    },
+    {
+      "text": "ambitious",
+      "start": 13.8,
+      "end": 14.37
+    },
+    {
+      "text": "rearrangement",
+      "start": 14.37,
+      "end": 15.03
+    },
+    {
+      "text": "of",
+      "start": 15.03,
+      "end": 15.12
+    },
+    {
+      "text": "the",
+      "start": 15.12,
+      "end": 15.21
+    },
+    {
+      "text": "city,",
+      "start": 15.21,
+      "end": 15.57
+    },
+    {
+      "text": "but",
+      "start": 15.81,
+      "end": 15.96
+    },
+    {
+      "text": "his",
+      "start": 15.96,
+      "end": 16.08
+    },
+    {
+      "text": "grand",
+      "start": 16.08,
+      "end": 16.47
+    },
+    {
+      "text": "plan",
+      "start": 16.47,
+      "end": 16.83
+    },
+    {
+      "text": "was",
+      "start": 16.83,
+      "end": 16.98
+    },
+    {
+      "text": "not",
+      "start": 16.98,
+      "end": 17.28
+    },
+    {
+      "text": "adopted",
+      "start": 17.28,
+      "end": 17.76
+    },
+    {
+      "text": "in",
+      "start": 17.76,
+      "end": 17.88
+    },
+    {
+      "text": "full.",
+      "start": 17.88,
+      "end": 18.27
+    },
+    {
+      "text": "His",
+      "start": 18.78,
+      "end": 18.99
+    },
+    {
+      "text": "churches",
+      "start": 18.99,
+      "end": 19.56
+    },
+    {
+      "text": "and",
+      "start": 19.56,
+      "end": 19.68
+    },
+    {
+      "text": "the",
+      "start": 19.68,
+      "end": 19.74
+    },
+    {
+      "text": "new",
+      "start": 19.74,
+      "end": 19.95
+    },
+    {
+      "text": "Saint",
+      "start": 19.95,
+      "end": 20.16
+    },
+    {
+      "text": "Paul's",
+      "start": 20.22,
+      "end": 20.67
+    },
+    {
+      "text": "still",
+      "start": 20.7,
+      "end": 21.09
+    },
+    {
+      "text": "transformed",
+      "start": 21.09,
+      "end": 21.78
+    },
+    {
+      "text": "London's",
+      "start": 21.78,
+      "end": 22.2
+    },
+    {
+      "text": "skyline.",
+      "start": 22.2,
+      "end": 22.8
+    },
+    {
+      "text": "Later,",
+      "start": 23.31,
+      "end": 23.82
+    },
+    {
+      "text": "Wren",
+      "start": 23.97,
+      "end": 24.36
+    },
+    {
+      "text": "and",
+      "start": 24.36,
+      "end": 24.48
+    },
+    {
+      "text": "Robert",
+      "start": 24.48,
+      "end": 24.81
+    },
+    {
+      "text": "Hooke",
+      "start": 24.81,
+      "end": 25.14
+    },
+    {
+      "text": "designed",
+      "start": 25.14,
+      "end": 25.53
+    },
+    {
+      "text": "the",
+      "start": 25.53,
+      "end": 25.62
+    },
+    {
+      "text": "Monument",
+      "start": 25.62,
+      "end": 26.16
+    },
+    {
+      "text": "to",
+      "start": 26.19,
+      "end": 26.34
+    },
+    {
+      "text": "commemorate",
+      "start": 26.34,
+      "end": 26.85
+    },
+    {
+      "text": "the",
+      "start": 26.85,
+      "end": 26.94
+    },
+    {
+      "text": "catastrophe.",
+      "start": 26.94,
+      "end": 27.72
+    },
+    {
+      "text": "Behind",
+      "start": 28.23,
+      "end": 28.65
+    },
+    {
+      "text": "those",
+      "start": 28.65,
+      "end": 28.86
+    },
+    {
+      "text": "famous",
+      "start": 28.86,
+      "end": 29.22
+    },
+    {
+      "text": "landmarks",
+      "start": 29.22,
+      "end": 29.82
+    },
+    {
+      "text": "lay",
+      "start": 29.82,
+      "end": 30.0
+    },
+    {
+      "text": "thousands",
+      "start": 30.0,
+      "end": 30.6
+    },
+    {
+      "text": "of",
+      "start": 30.6,
+      "end": 30.69
+    },
+    {
+      "text": "smaller",
+      "start": 30.69,
+      "end": 31.2
+    },
+    {
+      "text": "acts",
+      "start": 31.2,
+      "end": 31.5
+    },
+    {
+      "text": "of",
+      "start": 31.5,
+      "end": 31.62
+    },
+    {
+      "text": "rebuilding.",
+      "start": 31.62,
+      "end": 32.22
+    },
+    {
+      "text": "Homes,",
+      "start": 32.61,
+      "end": 33.21
+    },
+    {
+      "text": "workplaces",
+      "start": 33.24,
+      "end": 33.99
+    },
+    {
+      "text": "and",
+      "start": 33.99,
+      "end": 34.08
+    },
+    {
+      "text": "streets",
+      "start": 34.08,
+      "end": 34.59
+    },
+    {
+      "text": "had",
+      "start": 34.59,
+      "end": 34.77
+    },
+    {
+      "text": "to",
+      "start": 34.77,
+      "end": 34.86
+    },
+    {
+      "text": "function",
+      "start": 34.86,
+      "end": 35.31
+    },
+    {
+      "text": "again.",
+      "start": 35.31,
+      "end": 35.64
+    },
+    {
+      "text": "The",
+      "start": 36.12,
+      "end": 36.24
+    },
+    {
+      "text": "fire",
+      "start": 36.24,
+      "end": 36.57
+    },
+    {
+      "text": "changed",
+      "start": 36.57,
+      "end": 37.11
+    },
+    {
+      "text": "what",
+      "start": 37.11,
+      "end": 37.23
+    },
+    {
+      "text": "London",
+      "start": 37.23,
+      "end": 37.59
+    },
+    {
+      "text": "looked",
+      "start": 37.59,
+      "end": 37.83
+    },
+    {
+      "text": "like.",
+      "start": 37.83,
+      "end": 38.16
+    },
+    {
+      "text": "Recovery",
+      "start": 38.49,
+      "end": 39.03
+    },
+    {
+      "text": "depended",
+      "start": 39.03,
+      "end": 39.48
+    },
+    {
+      "text": "on",
+      "start": 39.48,
+      "end": 39.6
+    },
+    {
+      "text": "making",
+      "start": 39.6,
+      "end": 39.93
+    },
+    {
+      "text": "it",
+      "start": 39.93,
+      "end": 40.02
+    },
+    {
+      "text": "somewhere",
+      "start": 40.02,
+      "end": 40.32
+    },
+    {
+      "text": "people",
+      "start": 40.38,
+      "end": 40.74
+    },
+    {
+      "text": "could",
+      "start": 40.74,
+      "end": 40.89
+    },
+    {
+      "text": "live",
+      "start": 40.89,
+      "end": 41.22
+    },
+    {
+      "text": "once",
+      "start": 41.22,
+      "end": 41.52
+    },
+    {
+      "text": "more.",
+      "start": 41.52,
+      "end": 41.88
+    }
+  ],
+  "text": "London did not rise from the ashes overnight. After the Great Fire of sixteen sixty-six, rebuilding took years. New rules favoured brick and stone over timber, and some streets became wider. Christopher Wren proposed an ambitious rearrangement of the city, but his grand plan was not adopted in full. His churches and the new Saint Paul's still transformed London's skyline. Later, Wren and Robert Hooke designed the Monument to commemorate the catastrophe. Behind those famous landmarks lay thousands of smaller acts of rebuilding. Homes, workplaces and streets had to function again. The fire changed what London looked like. Recovery depended on making it somewhere people could live once more.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "2dd0b9b5960d85352fe9a72d2658d7df5df41767d0eab2a68ada86d5c63f9f91",
+  "original_fish_words": [
+    {
+      "text": "London",
+      "start": 0.0,
+      "end": 0.4
+    },
+    {
+      "text": "did",
+      "start": 0.4,
+      "end": 0.48
+    },
+    {
+      "text": "not",
+      "start": 0.48,
+      "end": 0.72
+    },
+    {
+      "text": "rise",
+      "start": 0.8,
+      "end": 1.12
+    },
+    {
+      "text": "from",
+      "start": 1.12,
+      "end": 1.28
+    },
+    {
+      "text": "the",
+      "start": 1.28,
+      "end": 1.36
+    },
+    {
+      "text": "ashes",
+      "start": 1.36,
+      "end": 1.76
+    },
+    {
+      "text": "overnight",
+      "start": 1.76,
+      "end": 2.24
+    },
+    {
+      "text": "After",
+      "start": 2.8,
+      "end": 3.04
+    },
+    {
+      "text": "the",
+      "start": 3.04,
+      "end": 3.2
+    },
+    {
+      "text": "Great",
+      "start": 3.2,
+      "end": 3.44
+    },
+    {
+      "text": "Fire",
+      "start": 3.44,
+      "end": 3.84
+    },
+    {
+      "text": "of",
+      "start": 3.84,
+      "end": 3.92
+    },
+    {
+      "text": "sixteen",
+      "start": 3.92,
+      "end": 4.4
+    },
+    {
+      "text": "sixty",
+      "start": 4.4,
+      "end": 4.72
+    },
+    {
+      "text": "six",
+      "start": 4.72,
+      "end": 5.2
+    },
+    {
+      "text": "rebuilding",
+      "start": 5.44,
+      "end": 6.0
+    },
+    {
+      "text": "took",
+      "start": 6.0,
+      "end": 6.32
+    },
+    {
+      "text": "years",
+      "start": 6.32,
+      "end": 6.88
+    },
+    {
+      "text": "New",
+      "start": 7.36,
+      "end": 7.6
+    },
+    {
+      "text": "rules",
+      "start": 7.6,
+      "end": 8.0
+    },
+    {
+      "text": "favoured",
+      "start": 8.0,
+      "end": 8.4
+    },
+    {
+      "text": "brick",
+      "start": 8.4,
+      "end": 8.72
+    },
+    {
+      "text": "and",
+      "start": 8.72,
+      "end": 8.8
+    },
+    {
+      "text": "stone",
+      "start": 8.8,
+      "end": 9.28
+    },
+    {
+      "text": "over",
+      "start": 9.28,
+      "end": 9.52
+    },
+    {
+      "text": "timber",
+      "start": 9.52,
+      "end": 10.0
+    },
+    {
+      "text": "and",
+      "start": 10.24,
+      "end": 10.4
+    },
+    {
+      "text": "some",
+      "start": 10.4,
+      "end": 10.64
+    },
+    {
+      "text": "streets",
+      "start": 10.64,
+      "end": 10.96
+    },
+    {
+      "text": "became",
+      "start": 10.96,
+      "end": 11.36
+    },
+    {
+      "text": "wider",
+      "start": 11.36,
+      "end": 11.76
+    },
+    {
+      "text": "Christopher",
+      "start": 12.48,
+      "end": 12.88
+    },
+    {
+      "text": "Wren",
+      "start": 12.88,
+      "end": 13.28
+    },
+    {
+      "text": "proposed",
+      "start": 13.28,
+      "end": 13.68
+    },
+    {
+      "text": "an",
+      "start": 13.68,
+      "end": 13.76
+    },
+    {
+      "text": "ambitious",
+      "start": 13.76,
+      "end": 14.4
+    },
+    {
+      "text": "rearrangement",
+      "start": 14.4,
+      "end": 15.04
+    },
+    {
+      "text": "of",
+      "start": 15.04,
+      "end": 15.12
+    },
+    {
+      "text": "the",
+      "start": 15.12,
+      "end": 15.2
+    },
+    {
+      "text": "city",
+      "start": 15.2,
+      "end": 15.52
+    },
+    {
+      "text": "but",
+      "start": 15.84,
+      "end": 15.92
+    },
+    {
+      "text": "his",
+      "start": 15.92,
+      "end": 16.08
+    },
+    {
+      "text": "grand",
+      "start": 16.08,
+      "end": 16.48
+    },
+    {
+      "text": "plan",
+      "start": 16.48,
+      "end": 16.8
+    },
+    {
+      "text": "was",
+      "start": 16.8,
+      "end": 16.96
+    },
+    {
+      "text": "not",
+      "start": 16.96,
+      "end": 17.2
+    },
+    {
+      "text": "adopted",
+      "start": 17.2,
+      "end": 17.68
+    },
+    {
+      "text": "in",
+      "start": 17.68,
+      "end": 17.84
+    },
+    {
+      "text": "full",
+      "start": 17.84,
+      "end": 18.24
+    },
+    {
+      "text": "His",
+      "start": 18.8,
+      "end": 18.96
+    },
+    {
+      "text": "churches",
+      "start": 18.96,
+      "end": 19.52
+    },
+    {
+      "text": "and",
+      "start": 19.52,
+      "end": 19.68
+    },
+    {
+      "text": "the",
+      "start": 19.68,
+      "end": 19.68
+    },
+    {
+      "text": "new",
+      "start": 19.68,
+      "end": 19.92
+    },
+    {
+      "text": "Saint",
+      "start": 19.92,
+      "end": 20.24
+    },
+    {
+      "text": "Paul's",
+      "start": 20.24,
+      "end": 20.64
+    },
+    {
+      "text": "still",
+      "start": 20.72,
+      "end": 21.04
+    },
+    {
+      "text": "transformed",
+      "start": 21.04,
+      "end": 21.76
+    },
+    {
+      "text": "London's",
+      "start": 21.76,
+      "end": 22.16
+    },
+    {
+      "text": "skyline",
+      "start": 22.16,
+      "end": 22.8
+    },
+    {
+      "text": "Later",
+      "start": 23.36,
+      "end": 23.76
+    },
+    {
+      "text": "Wren",
+      "start": 24.0,
+      "end": 24.32
+    },
+    {
+      "text": "and",
+      "start": 24.32,
+      "end": 24.48
+    },
+    {
+      "text": "Robert",
+      "start": 24.48,
+      "end": 24.8
+    },
+    {
+      "text": "Hooke",
+      "start": 24.8,
+      "end": 25.12
+    },
+    {
+      "text": "designed",
+      "start": 25.12,
+      "end": 25.52
+    },
+    {
+      "text": "the",
+      "start": 25.52,
+      "end": 25.6
+    },
+    {
+      "text": "Monument",
+      "start": 25.6,
+      "end": 26.08
+    },
+    {
+      "text": "to",
+      "start": 26.24,
+      "end": 26.32
+    },
+    {
+      "text": "commemorate",
+      "start": 26.32,
+      "end": 26.88
+    },
+    {
+      "text": "the",
+      "start": 26.88,
+      "end": 26.88
+    },
+    {
+      "text": "catastrophe",
+      "start": 26.88,
+      "end": 27.68
+    },
+    {
+      "text": "Behind",
+      "start": 28.24,
+      "end": 28.64
+    },
+    {
+      "text": "those",
+      "start": 28.64,
+      "end": 28.8
+    },
+    {
+      "text": "famous",
+      "start": 28.8,
+      "end": 29.2
+    },
+    {
+      "text": "landmarks",
+      "start": 29.2,
+      "end": 29.84
+    },
+    {
+      "text": "lay",
+      "start": 29.84,
+      "end": 30.0
+    },
+    {
+      "text": "thousands",
+      "start": 30.0,
+      "end": 30.56
+    },
+    {
+      "text": "of",
+      "start": 30.56,
+      "end": 30.64
+    },
+    {
+      "text": "smaller",
+      "start": 30.64,
+      "end": 31.12
+    },
+    {
+      "text": "acts",
+      "start": 31.12,
+      "end": 31.52
+    },
+    {
+      "text": "of",
+      "start": 31.52,
+      "end": 31.6
+    },
+    {
+      "text": "rebuilding",
+      "start": 31.6,
+      "end": 32.08
+    },
+    {
+      "text": "Homes",
+      "start": 32.64,
+      "end": 33.2
+    },
+    {
+      "text": "workplaces",
+      "start": 33.2,
+      "end": 34.0
+    },
+    {
+      "text": "and",
+      "start": 34.0,
+      "end": 34.08
+    },
+    {
+      "text": "streets",
+      "start": 34.08,
+      "end": 34.56
+    },
+    {
+      "text": "had",
+      "start": 34.56,
+      "end": 34.8
+    },
+    {
+      "text": "to",
+      "start": 34.8,
+      "end": 34.8
+    },
+    {
+      "text": "function",
+      "start": 34.8,
+      "end": 35.28
+    },
+    {
+      "text": "again",
+      "start": 35.28,
+      "end": 35.6
+    },
+    {
+      "text": "The",
+      "start": 36.16,
+      "end": 36.24
+    },
+    {
+      "text": "fire",
+      "start": 36.24,
+      "end": 36.56
+    },
+    {
+      "text": "changed",
+      "start": 36.56,
+      "end": 37.04
+    },
+    {
+      "text": "what",
+      "start": 37.04,
+      "end": 37.2
+    },
+    {
+      "text": "London",
+      "start": 37.2,
+      "end": 37.6
+    },
+    {
+      "text": "looked",
+      "start": 37.6,
+      "end": 37.84
+    },
+    {
+      "text": "like",
+      "start": 37.84,
+      "end": 38.08
+    },
+    {
+      "text": "Recovery",
+      "start": 38.48,
+      "end": 39.04
+    },
+    {
+      "text": "depended",
+      "start": 39.04,
+      "end": 39.44
+    },
+    {
+      "text": "on",
+      "start": 39.44,
+      "end": 39.6
+    },
+    {
+      "text": "making",
+      "start": 39.6,
+      "end": 39.92
+    },
+    {
+      "text": "it",
+      "start": 39.92,
+      "end": 40.0
+    },
+    {
+      "text": "somewhere",
+      "start": 40.0,
+      "end": 40.32
+    },
+    {
+      "text": "people",
+      "start": 40.32,
+      "end": 40.72
+    },
+    {
+      "text": "could",
+      "start": 40.72,
+      "end": 40.88
+    },
+    {
+      "text": "live",
+      "start": 40.88,
+      "end": 41.2
+    },
+    {
+      "text": "once",
+      "start": 41.2,
+      "end": 41.52
+    },
+    {
+      "text": "more",
+      "start": 41.52,
+      "end": 41.84
+    }
+  ],
+  "alignment_method": "Vosk transcript-constrained acoustic recognition; exact lexical match"
+}

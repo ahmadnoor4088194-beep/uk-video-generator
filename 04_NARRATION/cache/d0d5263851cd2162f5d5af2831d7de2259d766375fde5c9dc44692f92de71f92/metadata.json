@@ -1,0 +1,460 @@
+{
+  "duration": 35.42,
+  "words": [
+    {
+      "text": "Today",
+      "start": 0.16,
+      "end": 0.64
+    },
+    {
+      "text": "Skara",
+      "start": 0.72,
+      "end": 1.2
+    },
+    {
+      "text": "Brae",
+      "start": 1.2,
+      "end": 1.44
+    },
+    {
+      "text": "stands",
+      "start": 1.44,
+      "end": 1.84
+    },
+    {
+      "text": "close",
+      "start": 1.84,
+      "end": 2.32
+    },
+    {
+      "text": "to",
+      "start": 2.32,
+      "end": 2.4
+    },
+    {
+      "text": "the",
+      "start": 2.4,
+      "end": 2.48
+    },
+    {
+      "text": "Bay",
+      "start": 2.48,
+      "end": 2.8
+    },
+    {
+      "text": "of",
+      "start": 2.8,
+      "end": 2.88
+    },
+    {
+      "text": "Skaill",
+      "start": 2.88,
+      "end": 3.52
+    },
+    {
+      "text": "on",
+      "start": 3.6,
+      "end": 3.84
+    },
+    {
+      "text": "Mainland",
+      "start": 3.84,
+      "end": 4.4
+    },
+    {
+      "text": "the",
+      "start": 4.72,
+      "end": 4.8
+    },
+    {
+      "text": "largest",
+      "start": 4.8,
+      "end": 5.44
+    },
+    {
+      "text": "island",
+      "start": 5.44,
+      "end": 5.84
+    },
+    {
+      "text": "of",
+      "start": 5.84,
+      "end": 5.92
+    },
+    {
+      "text": "Orkney",
+      "start": 5.92,
+      "end": 6.48
+    },
+    {
+      "text": "But",
+      "start": 7.2,
+      "end": 7.36
+    },
+    {
+      "text": "the",
+      "start": 7.36,
+      "end": 7.44
+    },
+    {
+      "text": "landscape",
+      "start": 7.44,
+      "end": 8.08
+    },
+    {
+      "text": "occupied",
+      "start": 8.08,
+      "end": 8.8
+    },
+    {
+      "text": "by",
+      "start": 8.8,
+      "end": 8.96
+    },
+    {
+      "text": "its",
+      "start": 8.96,
+      "end": 9.12
+    },
+    {
+      "text": "earliest",
+      "start": 9.2,
+      "end": 9.76
+    },
+    {
+      "text": "inhabitants",
+      "start": 9.76,
+      "end": 10.56
+    },
+    {
+      "text": "was",
+      "start": 10.56,
+      "end": 10.72
+    },
+    {
+      "text": "different",
+      "start": 10.72,
+      "end": 11.28
+    },
+    {
+      "text": "The",
+      "start": 12.0,
+      "end": 12.08
+    },
+    {
+      "text": "settlement",
+      "start": 12.08,
+      "end": 12.64
+    },
+    {
+      "text": "stood",
+      "start": 12.64,
+      "end": 13.12
+    },
+    {
+      "text": "inland",
+      "start": 13.12,
+      "end": 13.6
+    },
+    {
+      "text": "near",
+      "start": 13.76,
+      "end": 14.0
+    },
+    {
+      "text": "a",
+      "start": 14.0,
+      "end": 14.0
+    },
+    {
+      "text": "body",
+      "start": 14.0,
+      "end": 14.48
+    },
+    {
+      "text": "of",
+      "start": 14.48,
+      "end": 14.56
+    },
+    {
+      "text": "fresh",
+      "start": 14.56,
+      "end": 14.96
+    },
+    {
+      "text": "water",
+      "start": 14.96,
+      "end": 15.44
+    },
+    {
+      "text": "and",
+      "start": 15.76,
+      "end": 15.92
+    },
+    {
+      "text": "a",
+      "start": 15.92,
+      "end": 15.92
+    },
+    {
+      "text": "system",
+      "start": 15.92,
+      "end": 16.48
+    },
+    {
+      "text": "of",
+      "start": 16.48,
+      "end": 16.64
+    },
+    {
+      "text": "dunes",
+      "start": 16.64,
+      "end": 17.2
+    },
+    {
+      "text": "separated",
+      "start": 17.2,
+      "end": 17.92
+    },
+    {
+      "text": "it",
+      "start": 17.92,
+      "end": 18.0
+    },
+    {
+      "text": "from",
+      "start": 18.0,
+      "end": 18.24
+    },
+    {
+      "text": "the",
+      "start": 18.24,
+      "end": 18.32
+    },
+    {
+      "text": "sea",
+      "start": 18.32,
+      "end": 18.72
+    },
+    {
+      "text": "The",
+      "start": 19.44,
+      "end": 19.52
+    },
+    {
+      "text": "coastline",
+      "start": 19.52,
+      "end": 20.24
+    },
+    {
+      "text": "that",
+      "start": 20.24,
+      "end": 20.32
+    },
+    {
+      "text": "we",
+      "start": 20.32,
+      "end": 20.48
+    },
+    {
+      "text": "recognise",
+      "start": 20.48,
+      "end": 21.12
+    },
+    {
+      "text": "today",
+      "start": 21.12,
+      "end": 21.68
+    },
+    {
+      "text": "had",
+      "start": 21.76,
+      "end": 21.92
+    },
+    {
+      "text": "not",
+      "start": 21.92,
+      "end": 22.24
+    },
+    {
+      "text": "yet",
+      "start": 22.24,
+      "end": 22.4
+    },
+    {
+      "text": "formed",
+      "start": 22.4,
+      "end": 22.96
+    },
+    {
+      "text": "Remember",
+      "start": 23.68,
+      "end": 24.16
+    },
+    {
+      "text": "that",
+      "start": 24.16,
+      "end": 24.4
+    },
+    {
+      "text": "difference",
+      "start": 24.4,
+      "end": 24.88
+    },
+    {
+      "text": "when",
+      "start": 24.88,
+      "end": 25.12
+    },
+    {
+      "text": "looking",
+      "start": 25.12,
+      "end": 25.44
+    },
+    {
+      "text": "at",
+      "start": 25.44,
+      "end": 25.52
+    },
+    {
+      "text": "an",
+      "start": 25.52,
+      "end": 25.68
+    },
+    {
+      "text": "illustration",
+      "start": 25.68,
+      "end": 26.48
+    },
+    {
+      "text": "of",
+      "start": 26.48,
+      "end": 26.56
+    },
+    {
+      "text": "the",
+      "start": 26.56,
+      "end": 26.64
+    },
+    {
+      "text": "prehistoric",
+      "start": 26.64,
+      "end": 27.44
+    },
+    {
+      "text": "village",
+      "start": 27.44,
+      "end": 28.0
+    },
+    {
+      "text": "We",
+      "start": 28.56,
+      "end": 28.64
+    },
+    {
+      "text": "cannot",
+      "start": 28.64,
+      "end": 29.12
+    },
+    {
+      "text": "simply",
+      "start": 29.12,
+      "end": 29.52
+    },
+    {
+      "text": "put",
+      "start": 29.52,
+      "end": 29.68
+    },
+    {
+      "text": "a",
+      "start": 29.68,
+      "end": 29.76
+    },
+    {
+      "text": "roof",
+      "start": 29.76,
+      "end": 30.32
+    },
+    {
+      "text": "over",
+      "start": 30.32,
+      "end": 30.56
+    },
+    {
+      "text": "the",
+      "start": 30.56,
+      "end": 30.64
+    },
+    {
+      "text": "present",
+      "start": 30.64,
+      "end": 31.12
+    },
+    {
+      "text": "ruins",
+      "start": 31.12,
+      "end": 31.68
+    },
+    {
+      "text": "and",
+      "start": 31.92,
+      "end": 32.08
+    },
+    {
+      "text": "assume",
+      "start": 32.08,
+      "end": 32.48
+    },
+    {
+      "text": "that",
+      "start": 32.48,
+      "end": 32.64
+    },
+    {
+      "text": "everything",
+      "start": 32.64,
+      "end": 33.2
+    },
+    {
+      "text": "beyond",
+      "start": 33.2,
+      "end": 33.68
+    },
+    {
+      "text": "them",
+      "start": 33.68,
+      "end": 33.92
+    },
+    {
+      "text": "looked",
+      "start": 34.0,
+      "end": 34.24
+    },
+    {
+      "text": "as",
+      "start": 34.24,
+      "end": 34.4
+    },
+    {
+      "text": "it",
+      "start": 34.4,
+      "end": 34.56
+    },
+    {
+      "text": "does",
+      "start": 34.56,
+      "end": 34.8
+    },
+    {
+      "text": "now",
+      "start": 34.8,
+      "end": 35.28
+    }
+  ],
+  "text": "Today, Skara Brae stands close to the Bay of Skaill, on Mainland, the largest island of Orkney. But the landscape occupied by its earliest inhabitants was different. The settlement stood inland, near a body of fresh water, and a system of dunes separated it from the sea. The coastline that we recognise today had not yet formed. Remember that difference when looking at an illustration of the prehistoric village. We cannot simply put a roof over the present ruins and assume that everything beyond them looked as it does now.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "93c9da32762277807aebbfdc51775110225cebb43e63bf3405f5f55eddd5bac5"
+}

@@ -1,0 +1,773 @@
+{
+  "duration": 24.1,
+  "words": [
+    {
+      "text": "Another",
+      "start": 0.06,
+      "end": 0.33
+    },
+    {
+      "text": "famous",
+      "start": 0.33,
+      "end": 0.69
+    },
+    {
+      "text": "detail",
+      "start": 0.69,
+      "end": 1.11
+    },
+    {
+      "text": "takes",
+      "start": 1.11,
+      "end": 1.38
+    },
+    {
+      "text": "us",
+      "start": 1.38,
+      "end": 1.53
+    },
+    {
+      "text": "into",
+      "start": 1.53,
+      "end": 1.74
+    },
+    {
+      "text": "a",
+      "start": 1.74,
+      "end": 1.8
+    },
+    {
+      "text": "garden.",
+      "start": 1.8,
+      "end": 2.28
+    },
+    {
+      "text": "On",
+      "start": 2.82,
+      "end": 2.97
+    },
+    {
+      "text": "the",
+      "start": 2.97,
+      "end": 3.03
+    },
+    {
+      "text": "fourth",
+      "start": 3.03,
+      "end": 3.36
+    },
+    {
+      "text": "of",
+      "start": 3.36,
+      "end": 3.45
+    },
+    {
+      "text": "September,",
+      "start": 3.45,
+      "end": 4.05
+    },
+    {
+      "text": "Pepys",
+      "start": 4.29,
+      "end": 4.62
+    },
+    {
+      "text": "recorded",
+      "start": 4.62,
+      "end": 5.04
+    },
+    {
+      "text": "office",
+      "start": 5.07,
+      "end": 5.46
+    },
+    {
+      "text": "papers",
+      "start": 5.46,
+      "end": 5.85
+    },
+    {
+      "text": "being",
+      "start": 5.85,
+      "end": 6.09
+    },
+    {
+      "text": "placed",
+      "start": 6.09,
+      "end": 6.48
+    },
+    {
+      "text": "in",
+      "start": 6.48,
+      "end": 6.57
+    },
+    {
+      "text": "a",
+      "start": 6.57,
+      "end": 6.63
+    },
+    {
+      "text": "pit.",
+      "start": 6.63,
+      "end": 7.02
+    },
+    {
+      "text": "Later,",
+      "start": 7.53,
+      "end": 7.95
+    },
+    {
+      "text": "he",
+      "start": 8.16,
+      "end": 8.37
+    },
+    {
+      "text": "and",
+      "start": 8.37,
+      "end": 8.49
+    },
+    {
+      "text": "Sir",
+      "start": 8.49,
+      "end": 8.7
+    },
+    {
+      "text": "William",
+      "start": 8.7,
+      "end": 9.03
+    },
+    {
+      "text": "Penn",
+      "start": 9.03,
+      "end": 9.36
+    },
+    {
+      "text": "dug",
+      "start": 9.39,
+      "end": 9.63
+    },
+    {
+      "text": "another",
+      "start": 9.63,
+      "end": 10.08
+    },
+    {
+      "text": "and",
+      "start": 10.14,
+      "end": 10.29
+    },
+    {
+      "text": "put",
+      "start": 10.29,
+      "end": 10.5
+    },
+    {
+      "text": "wine",
+      "start": 10.5,
+      "end": 10.86
+    },
+    {
+      "text": "into",
+      "start": 10.86,
+      "end": 11.13
+    },
+    {
+      "text": "it.",
+      "start": 11.13,
+      "end": 11.31
+    },
+    {
+      "text": "Pepys",
+      "start": 11.73,
+      "end": 12.06
+    },
+    {
+      "text": "added",
+      "start": 12.06,
+      "end": 12.36
+    },
+    {
+      "text": "Parmesan",
+      "start": 12.36,
+      "end": 12.93
+    },
+    {
+      "text": "cheese",
+      "start": 12.93,
+      "end": 13.41
+    },
+    {
+      "text": "and",
+      "start": 13.41,
+      "end": 13.53
+    },
+    {
+      "text": "other",
+      "start": 13.53,
+      "end": 13.74
+    },
+    {
+      "text": "things.",
+      "start": 13.74,
+      "end": 14.16
+    },
+    {
+      "text": "The",
+      "start": 14.58,
+      "end": 14.7
+    },
+    {
+      "text": "cheese",
+      "start": 14.7,
+      "end": 15.12
+    },
+    {
+      "text": "is",
+      "start": 15.12,
+      "end": 15.21
+    },
+    {
+      "text": "documented",
+      "start": 15.21,
+      "end": 15.87
+    },
+    {
+      "text": "in",
+      "start": 15.87,
+      "end": 15.96
+    },
+    {
+      "text": "the",
+      "start": 15.96,
+      "end": 16.02
+    },
+    {
+      "text": "diary.",
+      "start": 16.02,
+      "end": 16.5
+    },
+    {
+      "text": "It",
+      "start": 16.83,
+      "end": 16.95
+    },
+    {
+      "text": "is",
+      "start": 16.95,
+      "end": 17.04
+    },
+    {
+      "text": "not",
+      "start": 17.04,
+      "end": 17.31
+    },
+    {
+      "text": "an",
+      "start": 17.31,
+      "end": 17.4
+    },
+    {
+      "text": "invention",
+      "start": 17.4,
+      "end": 17.97
+    },
+    {
+      "text": "added",
+      "start": 17.97,
+      "end": 18.27
+    },
+    {
+      "text": "to",
+      "start": 18.27,
+      "end": 18.36
+    },
+    {
+      "text": "make",
+      "start": 18.36,
+      "end": 18.54
+    },
+    {
+      "text": "the",
+      "start": 18.54,
+      "end": 18.63
+    },
+    {
+      "text": "story",
+      "start": 18.63,
+      "end": 18.99
+    },
+    {
+      "text": "entertaining.",
+      "start": 18.99,
+      "end": 19.62
+    },
+    {
+      "text": "But",
+      "start": 20.01,
+      "end": 20.16
+    },
+    {
+      "text": "a",
+      "start": 20.19,
+      "end": 20.25
+    },
+    {
+      "text": "genuine",
+      "start": 20.25,
+      "end": 20.76
+    },
+    {
+      "text": "detail",
+      "start": 20.76,
+      "end": 21.24
+    },
+    {
+      "text": "can",
+      "start": 21.24,
+      "end": 21.42
+    },
+    {
+      "text": "still",
+      "start": 21.42,
+      "end": 21.72
+    },
+    {
+      "text": "be",
+      "start": 21.72,
+      "end": 21.84
+    },
+    {
+      "text": "distorted",
+      "start": 21.84,
+      "end": 22.44
+    },
+    {
+      "text": "by",
+      "start": 22.44,
+      "end": 22.56
+    },
+    {
+      "text": "the",
+      "start": 22.56,
+      "end": 22.68
+    },
+    {
+      "text": "way",
+      "start": 22.68,
+      "end": 22.83
+    },
+    {
+      "text": "we",
+      "start": 22.83,
+      "end": 22.98
+    },
+    {
+      "text": "choose",
+      "start": 22.98,
+      "end": 23.34
+    },
+    {
+      "text": "to",
+      "start": 23.34,
+      "end": 23.46
+    },
+    {
+      "text": "tell",
+      "start": 23.46,
+      "end": 23.73
+    },
+    {
+      "text": "it.",
+      "start": 23.73,
+      "end": 23.91
+    }
+  ],
+  "text": "Another famous detail takes us into a garden. On the fourth of September, Pepys recorded office papers being placed in a pit. Later, he and Sir William Penn dug another and put wine into it. Pepys added Parmesan cheese and other things. The cheese is documented in the diary. It is not an invention added to make the story entertaining. But a genuine detail can still be distorted by the way we choose to tell it.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "54fde99caabbe8ea484fb64f218376d63bd60427dab68af65bdfd6c63a613d3c",
+  "original_fish_words": [
+    {
+      "text": "Another",
+      "start": 0.0,
+      "end": 0.32
+    },
+    {
+      "text": "famous",
+      "start": 0.32,
+      "end": 0.64
+    },
+    {
+      "text": "detail",
+      "start": 0.64,
+      "end": 1.04
+    },
+    {
+      "text": "takes",
+      "start": 1.04,
+      "end": 1.36
+    },
+    {
+      "text": "us",
+      "start": 1.36,
+      "end": 1.52
+    },
+    {
+      "text": "into",
+      "start": 1.52,
+      "end": 1.76
+    },
+    {
+      "text": "a",
+      "start": 1.76,
+      "end": 1.76
+    },
+    {
+      "text": "garden",
+      "start": 1.76,
+      "end": 2.24
+    },
+    {
+      "text": "On",
+      "start": 2.8,
+      "end": 2.96
+    },
+    {
+      "text": "the",
+      "start": 2.96,
+      "end": 2.96
+    },
+    {
+      "text": "fourth",
+      "start": 2.96,
+      "end": 3.36
+    },
+    {
+      "text": "of",
+      "start": 3.36,
+      "end": 3.44
+    },
+    {
+      "text": "September",
+      "start": 3.44,
+      "end": 4.0
+    },
+    {
+      "text": "Pepys",
+      "start": 4.32,
+      "end": 4.64
+    },
+    {
+      "text": "recorded",
+      "start": 4.64,
+      "end": 5.04
+    },
+    {
+      "text": "office",
+      "start": 5.04,
+      "end": 5.44
+    },
+    {
+      "text": "papers",
+      "start": 5.44,
+      "end": 5.84
+    },
+    {
+      "text": "being",
+      "start": 5.84,
+      "end": 6.08
+    },
+    {
+      "text": "placed",
+      "start": 6.08,
+      "end": 6.48
+    },
+    {
+      "text": "in",
+      "start": 6.48,
+      "end": 6.56
+    },
+    {
+      "text": "a",
+      "start": 6.56,
+      "end": 6.56
+    },
+    {
+      "text": "pit",
+      "start": 6.56,
+      "end": 7.04
+    },
+    {
+      "text": "Later",
+      "start": 7.52,
+      "end": 7.92
+    },
+    {
+      "text": "he",
+      "start": 8.16,
+      "end": 8.32
+    },
+    {
+      "text": "and",
+      "start": 8.32,
+      "end": 8.48
+    },
+    {
+      "text": "Sir",
+      "start": 8.48,
+      "end": 8.64
+    },
+    {
+      "text": "William",
+      "start": 8.64,
+      "end": 8.96
+    },
+    {
+      "text": "Penn",
+      "start": 8.96,
+      "end": 9.36
+    },
+    {
+      "text": "dug",
+      "start": 9.36,
+      "end": 9.6
+    },
+    {
+      "text": "another",
+      "start": 9.6,
+      "end": 10.08
+    },
+    {
+      "text": "and",
+      "start": 10.16,
+      "end": 10.24
+    },
+    {
+      "text": "put",
+      "start": 10.24,
+      "end": 10.4
+    },
+    {
+      "text": "wine",
+      "start": 10.4,
+      "end": 10.8
+    },
+    {
+      "text": "into",
+      "start": 10.8,
+      "end": 11.12
+    },
+    {
+      "text": "it",
+      "start": 11.12,
+      "end": 11.28
+    },
+    {
+      "text": "Pepys",
+      "start": 11.76,
+      "end": 12.0
+    },
+    {
+      "text": "added",
+      "start": 12.08,
+      "end": 12.32
+    },
+    {
+      "text": "Parmesan",
+      "start": 12.32,
+      "end": 12.96
+    },
+    {
+      "text": "cheese",
+      "start": 12.96,
+      "end": 13.36
+    },
+    {
+      "text": "and",
+      "start": 13.36,
+      "end": 13.52
+    },
+    {
+      "text": "other",
+      "start": 13.52,
+      "end": 13.68
+    },
+    {
+      "text": "things",
+      "start": 13.68,
+      "end": 14.16
+    },
+    {
+      "text": "The",
+      "start": 14.56,
+      "end": 14.64
+    },
+    {
+      "text": "cheese",
+      "start": 14.64,
+      "end": 15.04
+    },
+    {
+      "text": "is",
+      "start": 15.04,
+      "end": 15.2
+    },
+    {
+      "text": "documented",
+      "start": 15.2,
+      "end": 15.84
+    },
+    {
+      "text": "in",
+      "start": 15.84,
+      "end": 15.92
+    },
+    {
+      "text": "the",
+      "start": 15.92,
+      "end": 16.0
+    },
+    {
+      "text": "diary",
+      "start": 16.0,
+      "end": 16.48
+    },
+    {
+      "text": "It",
+      "start": 16.8,
+      "end": 16.96
+    },
+    {
+      "text": "is",
+      "start": 16.96,
+      "end": 17.04
+    },
+    {
+      "text": "not",
+      "start": 17.04,
+      "end": 17.28
+    },
+    {
+      "text": "an",
+      "start": 17.28,
+      "end": 17.36
+    },
+    {
+      "text": "invention",
+      "start": 17.36,
+      "end": 17.92
+    },
+    {
+      "text": "added",
+      "start": 18.0,
+      "end": 18.24
+    },
+    {
+      "text": "to",
+      "start": 18.32,
+      "end": 18.32
+    },
+    {
+      "text": "make",
+      "start": 18.32,
+      "end": 18.56
+    },
+    {
+      "text": "the",
+      "start": 18.56,
+      "end": 18.56
+    },
+    {
+      "text": "story",
+      "start": 18.56,
+      "end": 18.96
+    },
+    {
+      "text": "entertaining",
+      "start": 18.96,
+      "end": 19.6
+    },
+    {
+      "text": "But",
+      "start": 20.08,
+      "end": 20.16
+    },
+    {
+      "text": "a",
+      "start": 20.16,
+      "end": 20.24
+    },
+    {
+      "text": "genuine",
+      "start": 20.24,
+      "end": 20.8
+    },
+    {
+      "text": "detail",
+      "start": 20.8,
+      "end": 21.2
+    },
+    {
+      "text": "can",
+      "start": 21.2,
+      "end": 21.36
+    },
+    {
+      "text": "still",
+      "start": 21.36,
+      "end": 21.68
+    },
+    {
+      "text": "be",
+      "start": 21.68,
+      "end": 21.84
+    },
+    {
+      "text": "distorted",
+      "start": 21.84,
+      "end": 22.4
+    },
+    {
+      "text": "by",
+      "start": 22.4,
+      "end": 22.56
+    },
+    {
+      "text": "the",
+      "start": 22.56,
+      "end": 22.64
+    },
+    {
+      "text": "way",
+      "start": 22.64,
+      "end": 22.8
+    },
+    {
+      "text": "we",
+      "start": 22.8,
+      "end": 22.96
+    },
+    {
+      "text": "choose",
+      "start": 22.96,
+      "end": 23.36
+    },
+    {
+      "text": "to",
+      "start": 23.36,
+      "end": 23.44
+    },
+    {
+      "text": "tell",
+      "start": 23.44,
+      "end": 23.68
+    },
+    {
+      "text": "it",
+      "start": 23.68,
+      "end": 23.84
+    }
+  ],
+  "alignment_method": "Vosk transcript-constrained acoustic recognition; exact lexical match"
+}

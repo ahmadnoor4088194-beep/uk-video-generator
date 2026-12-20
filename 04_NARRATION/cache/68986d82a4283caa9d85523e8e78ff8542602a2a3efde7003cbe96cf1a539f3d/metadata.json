@@ -1,0 +1,55 @@
+{
+  "duration": 4.0,
+  "words": [
+    {
+      "text": "London",
+      "start": 0.0,
+      "end": 0.4
+    },
+    {
+      "text": "was",
+      "start": 0.4,
+      "end": 0.56
+    },
+    {
+      "text": "burning",
+      "start": 0.56,
+      "end": 1.12
+    },
+    {
+      "text": "Samuel",
+      "start": 1.44,
+      "end": 1.92
+    },
+    {
+      "text": "Pepys",
+      "start": 1.92,
+      "end": 2.32
+    },
+    {
+      "text": "was",
+      "start": 2.32,
+      "end": 2.48
+    },
+    {
+      "text": "burying",
+      "start": 2.48,
+      "end": 3.04
+    },
+    {
+      "text": "his",
+      "start": 3.04,
+      "end": 3.2
+    },
+    {
+      "text": "cheese",
+      "start": 3.2,
+      "end": 3.76
+    }
+  ],
+  "text": "London was burning. Samuel Pepys was burying his cheese.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "b2eef5ff57cf47dded6507ebce701fee9082f8a99f61ce48feb8514ccce922d0"
+}

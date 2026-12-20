@@ -1,0 +1,16 @@
+{
+  "id": "S03",
+  "filename": "S03.wav",
+  "title": "Inside a 5,000-Year-Old Bedroom",
+  "duration": 41.88,
+  "word_count": 93,
+  "native_prosody_speed": 0.82,
+  "script": "Would you recognise a five-thousand-year-old bedroom? Look inside a stone house at Skara Brae. Beside the hearth are enclosures made from upright slabs, usually interpreted as beds. Another piece of stone furniture resembles a dresser, with spaces that might have held important possessions. But the objects that once made the room comfortable, such as soft bedding and clothing, have largely vanished. We cannot tell exactly who slept on each side. What survived is not an entire prehistoric home, but its extraordinary stone framework. It is a room from a world without written records.",
+  "sha256": "9549c75eebdf7dd3eb4c7a804a14387d23c0a148207b2448a6e648d5dd425979",
+  "peak_dbfs": -1.2096149000212513,
+  "peak_attenuation_db": -1.344057286416391,
+  "warnings": [
+    "Raw Fish word timings invalid in paragraph 1"
+  ],
+  "timings_available": false
+}

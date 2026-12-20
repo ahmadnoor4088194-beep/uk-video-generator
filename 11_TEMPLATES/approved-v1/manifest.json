@@ -1,0 +1,131 @@
+{
+  "version": "approved-v1",
+  "approval": {
+    "samples_approved": true,
+    "batch_allowed": true,
+    "user_message": "approved",
+    "recorded_at": "2026-12-19T11:24:01.804953+00:00",
+    "standard_version": "approved-v1"
+  },
+  "files": [
+    {
+      "path": "17_PROJECT_DATA/settings.json",
+      "sha256": "0f0b379e87542c0cc1618b2fe6b29d1f9f811fd11b15566941d7fcdb65d0b661"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "83a7fac6b950d9f18d881f1329b79d45d6d16a2762076bac9721412db5ea5ac1"
+    },
+    {
+      "path": "tools/fish_audio.py",
+      "sha256": "f9b789969154a4110176a49f7c79e20dc30f0fbf5cb37f9158264bf8b4c21975"
+    },
+    {
+      "path": "tools/qc.py",
+      "sha256": "81316011472698129d278280dd0f0c83ad40d312c9461a7e0d3aeb5c853b0f2d"
+    },
+    {
+      "path": "tools/realign.py",
+      "sha256": "ea4624dabc5b1c10bafc4b1ab90f3db4c07721e5f1806cf607aa1ab3f1dda0ab"
+    },
+    {
+      "path": "tools/review_server.py",
+      "sha256": "aa1b8cab6639e353047c160f2a6b9187535d0e2eaeebcdfde739bd8491577904"
+    },
+    {
+      "path": "tools/publish_review.py",
+      "sha256": "5b59a5deb7ae2bd79a81a3ebb184778bf4a984e3fc86d8fd66e24af5a3db07b0"
+    },
+    {
+      "path": "tools/record_approval.py",
+      "sha256": "8bb18319ac2d295cfae859ad0ddc0f0e0b928051055b8979bd6d3c7a83c8228c"
+    },
+    {
+      "path": "tools/finish_samples.py",
+      "sha256": "73e23c3a353a92e7c6e0dab773e032ffe37a56649a15335df57665c5448866b9"
+    },
+    {
+      "path": "tools/assets.py",
+      "sha256": "ba5aaa68ff42854b74931732cbc9ad286fa622af2c9e0c4054f594cdcacb1892"
+    },
+    {
+      "path": "tools/check_exports.py",
+      "sha256": "8691d0a56843e6446fbbda387d12549dea0f2feb0153f24c10196776c44cba0a"
+    },
+    {
+      "path": "tools/contact_sheet.py",
+      "sha256": "2f4f9f816c198a0fe5d6d40579a1f373f85ffa4c7c5596fc53013478b1bda8a8"
+    },
+    {
+      "path": "tools/resume_samples.py",
+      "sha256": "fdcde36c796bb09798ad7d825113ef6f4b2c0643b1f2c734ad54fbe386fd4119"
+    },
+    {
+      "path": "tools/render.py",
+      "sha256": "3bc1a536f8a6db2e6299e5fbb6531bfe17aa09189fc1593c67e123fd5b42ad0e"
+    },
+    {
+      "path": "tools/prepare.py",
+      "sha256": "c2b143ba44c758294f42054f22cd59a2aa0a9d7330149586f3d68e10bf54ba33"
+    },
+    {
+      "path": "tools/catalog_generated.py",
+      "sha256": "9e9e6fd6b9bc3166a1e08075742dab4ca121fe6deb5f4d0346c85333535fbac0"
+    },
+    {
+      "path": "11_TEMPLATES/fonts/Manrope-OFL.txt",
+      "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b"
+    },
+    {
+      "path": "11_TEMPLATES/fonts/Cinzel-OFL.txt",
+      "sha256": "f2b3029aba64c378bf0963b62945eee15e564fe4330b934c8f2eb058282b5e83"
+    },
+    {
+      "path": "11_TEMPLATES/fonts/Manrope.ttf",
+      "sha256": "3ae11c49db0455a3cc33e37d380f20fdb8c7f8b41dc07625c177e3d87a9d6ae6"
+    },
+    {
+      "path": "11_TEMPLATES/fonts/Cinzel.ttf",
+      "sha256": "f4d83d34d1f6c741193e4acf4b3dff9531e5a67b6aa65228d00a7db72a4e0f34"
+    },
+    {
+      "path": "03_SCRIPTS/sample-long.txt",
+      "sha256": "0e0aa6f348fccbd56872537e1343802cd6991b61d0c425c70fe2e6259a1279a2"
+    },
+    {
+      "path": "03_SCRIPTS/sample-short.txt",
+      "sha256": "1d1c0b5c246bc9141561a825fcd09cb7febea70af4997411c22205eb1507b040"
+    },
+    {
+      "path": "09_TIMESTAMPS/sample-long.json",
+      "sha256": "808922faf7554f5f6ad5d36b2bd4b57979cd5b1cfbfba7424cea4302f964028b"
+    },
+    {
+      "path": "09_TIMESTAMPS/sample-short.json",
+      "sha256": "ae6bb6d033531ae4e4a692f3e9653535c474b4007332f96ab39b0d2bd0ae6c44"
+    },
+    {
+      "path": "17_PROJECT_DATA/sample-long.timeline.json",
+      "sha256": "cfab69c77d7adac09648ad9be2b1465bccd15468f9769e245d91a78532a86e4c"
+    },
+    {
+      "path": "17_PROJECT_DATA/sample-short.timeline.json",
+      "sha256": "7b40e3ba0275c53acb5ff0d4d43db27b161f3e47dd2ee65ab2e53f1bd2c74946"
+    }
+  ],
+  "approved_films": [
+    {
+      "path": "16_FINAL_EXPORTS/SAMPLES/Sample_Short.mp4",
+      "sha256": "cd5fe218e7666f0074c452cf89059e2c41b2ab7060c3749f4b67480e0f2bba73"
+    },
+    {
+      "path": "16_FINAL_EXPORTS/SAMPLES/Sample_Long.mp4",
+      "sha256": "4803e5eabc267558096bbc2e89bc5b1b60eb127a8d6cc0261e836c29e9ec8a4f"
+    }
+  ],
+  "mastering": {
+    "short": "Post-mix +1.2 dB with 0.79 limiter ceiling, attack 5 ms, release 50 ms, latency compensation",
+    "long": "Post-mix +1.4 dB with 0.76 limiter ceiling, then +0.65 dB; attack 5 ms, release 50 ms, latency compensation",
+    "delivery_check": "Measure encoded AAC loudness and true peak; -14 to -16 LUFS and below -1 dBTP"
+  }
+}

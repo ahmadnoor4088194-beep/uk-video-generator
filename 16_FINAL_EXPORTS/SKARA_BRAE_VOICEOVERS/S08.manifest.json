@@ -1,0 +1,16 @@
+{
+  "id": "S08",
+  "filename": "S08.wav",
+  "title": "Did Skara Brae Really Vanish in One Night?",
+  "duration": 48.1,
+  "word_count": 95,
+  "native_prosody_speed": 0.82,
+  "script": "Did everyone at Skara Brae vanish in a single night? The evidence tells a more complicated story. Researchers studying radiocarbon dates and occupation layers identified a temporary interruption around twenty-eight hundred before Christ, possibly caused by accumulating sand. Later, people returned and remodelled the village. The principal settlement was finally abandoned roughly around twenty-five hundred before Christ. Changing environmental conditions and shifts in society may have contributed, but no one knows the exact reason. A dramatic final storm makes a compelling legend. The real mystery is a village that changed, adapted and eventually fell silent.",
+  "sha256": "64c8c89c2ebd495b6fb63f7cab93a2536b47f0a59004e2e11c30428ee33f1571",
+  "peak_dbfs": -1.2096149000212513,
+  "peak_attenuation_db": -1.53493141829854,
+  "warnings": [
+    "Raw Fish word timings invalid in paragraph 1"
+  ],
+  "timings_available": false
+}

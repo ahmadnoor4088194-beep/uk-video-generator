@@ -1,0 +1,380 @@
+{
+  "duration": 24.8,
+  "words": [
+    {
+      "text": "By",
+      "start": 0.0,
+      "end": 0.16
+    },
+    {
+      "text": "morning",
+      "start": 0.16,
+      "end": 0.64
+    },
+    {
+      "text": "reports",
+      "start": 0.72,
+      "end": 1.12
+    },
+    {
+      "text": "of",
+      "start": 1.12,
+      "end": 1.2
+    },
+    {
+      "text": "destruction",
+      "start": 1.2,
+      "end": 1.84
+    },
+    {
+      "text": "had",
+      "start": 1.84,
+      "end": 2.0
+    },
+    {
+      "text": "changed",
+      "start": 2.0,
+      "end": 2.4
+    },
+    {
+      "text": "his",
+      "start": 2.4,
+      "end": 2.56
+    },
+    {
+      "text": "understanding",
+      "start": 2.56,
+      "end": 3.2
+    },
+    {
+      "text": "Pepys",
+      "start": 3.92,
+      "end": 4.16
+    },
+    {
+      "text": "went",
+      "start": 4.16,
+      "end": 4.4
+    },
+    {
+      "text": "to",
+      "start": 4.4,
+      "end": 4.48
+    },
+    {
+      "text": "the",
+      "start": 4.48,
+      "end": 4.56
+    },
+    {
+      "text": "Tower",
+      "start": 4.56,
+      "end": 5.04
+    },
+    {
+      "text": "then",
+      "start": 5.2,
+      "end": 5.36
+    },
+    {
+      "text": "took",
+      "start": 5.36,
+      "end": 5.6
+    },
+    {
+      "text": "to",
+      "start": 5.6,
+      "end": 5.68
+    },
+    {
+      "text": "the",
+      "start": 5.68,
+      "end": 5.76
+    },
+    {
+      "text": "Thames",
+      "start": 5.76,
+      "end": 6.16
+    },
+    {
+      "text": "in",
+      "start": 6.16,
+      "end": 6.24
+    },
+    {
+      "text": "a",
+      "start": 6.24,
+      "end": 6.32
+    },
+    {
+      "text": "boat",
+      "start": 6.32,
+      "end": 6.72
+    },
+    {
+      "text": "Here",
+      "start": 7.36,
+      "end": 7.6
+    },
+    {
+      "text": "the",
+      "start": 7.6,
+      "end": 7.68
+    },
+    {
+      "text": "account",
+      "start": 7.68,
+      "end": 8.08
+    },
+    {
+      "text": "becomes",
+      "start": 8.08,
+      "end": 8.32
+    },
+    {
+      "text": "a",
+      "start": 8.32,
+      "end": 8.4
+    },
+    {
+      "text": "moving",
+      "start": 8.4,
+      "end": 8.88
+    },
+    {
+      "text": "observation",
+      "start": 8.88,
+      "end": 9.52
+    },
+    {
+      "text": "of",
+      "start": 9.52,
+      "end": 9.6
+    },
+    {
+      "text": "the",
+      "start": 9.6,
+      "end": 9.68
+    },
+    {
+      "text": "city",
+      "start": 9.68,
+      "end": 10.08
+    },
+    {
+      "text": "The",
+      "start": 10.56,
+      "end": 10.72
+    },
+    {
+      "text": "places",
+      "start": 10.72,
+      "end": 11.12
+    },
+    {
+      "text": "he",
+      "start": 11.12,
+      "end": 11.2
+    },
+    {
+      "text": "could",
+      "start": 11.2,
+      "end": 11.36
+    },
+    {
+      "text": "see",
+      "start": 11.36,
+      "end": 11.84
+    },
+    {
+      "text": "and",
+      "start": 11.84,
+      "end": 12.0
+    },
+    {
+      "text": "the",
+      "start": 12.0,
+      "end": 12.08
+    },
+    {
+      "text": "routes",
+      "start": 12.08,
+      "end": 12.4
+    },
+    {
+      "text": "he",
+      "start": 12.4,
+      "end": 12.48
+    },
+    {
+      "text": "followed",
+      "start": 12.48,
+      "end": 12.96
+    },
+    {
+      "text": "shaped",
+      "start": 13.04,
+      "end": 13.44
+    },
+    {
+      "text": "what",
+      "start": 13.44,
+      "end": 13.6
+    },
+    {
+      "text": "he",
+      "start": 13.6,
+      "end": 13.68
+    },
+    {
+      "text": "could",
+      "start": 13.68,
+      "end": 13.84
+    },
+    {
+      "text": "report",
+      "start": 13.84,
+      "end": 14.32
+    },
+    {
+      "text": "His",
+      "start": 14.96,
+      "end": 15.2
+    },
+    {
+      "text": "diary",
+      "start": 15.2,
+      "end": 15.6
+    },
+    {
+      "text": "is",
+      "start": 15.6,
+      "end": 15.68
+    },
+    {
+      "text": "valuable",
+      "start": 15.68,
+      "end": 16.16
+    },
+    {
+      "text": "precisely",
+      "start": 16.16,
+      "end": 16.88
+    },
+    {
+      "text": "because",
+      "start": 16.88,
+      "end": 17.2
+    },
+    {
+      "text": "it",
+      "start": 17.2,
+      "end": 17.28
+    },
+    {
+      "text": "is",
+      "start": 17.28,
+      "end": 17.36
+    },
+    {
+      "text": "particular",
+      "start": 17.36,
+      "end": 18.08
+    },
+    {
+      "text": "It",
+      "start": 18.56,
+      "end": 18.72
+    },
+    {
+      "text": "is",
+      "start": 18.72,
+      "end": 18.8
+    },
+    {
+      "text": "also",
+      "start": 18.8,
+      "end": 19.04
+    },
+    {
+      "text": "limited",
+      "start": 19.04,
+      "end": 19.52
+    },
+    {
+      "text": "for",
+      "start": 19.52,
+      "end": 19.68
+    },
+    {
+      "text": "the",
+      "start": 19.68,
+      "end": 19.76
+    },
+    {
+      "text": "same",
+      "start": 19.76,
+      "end": 20.08
+    },
+    {
+      "text": "reason",
+      "start": 20.08,
+      "end": 20.48
+    },
+    {
+      "text": "One",
+      "start": 20.96,
+      "end": 21.2
+    },
+    {
+      "text": "person's",
+      "start": 21.2,
+      "end": 21.6
+    },
+    {
+      "text": "viewpoint",
+      "start": 21.6,
+      "end": 22.16
+    },
+    {
+      "text": "could",
+      "start": 22.16,
+      "end": 22.24
+    },
+    {
+      "text": "never",
+      "start": 22.24,
+      "end": 22.64
+    },
+    {
+      "text": "contain",
+      "start": 22.64,
+      "end": 23.04
+    },
+    {
+      "text": "everything",
+      "start": 23.2,
+      "end": 23.6
+    },
+    {
+      "text": "happening",
+      "start": 23.6,
+      "end": 24.08
+    },
+    {
+      "text": "in",
+      "start": 24.08,
+      "end": 24.16
+    },
+    {
+      "text": "London",
+      "start": 24.16,
+      "end": 24.56
+    }
+  ],
+  "text": "By morning, reports of destruction had changed his understanding. Pepys went to the Tower, then took to the Thames in a boat. Here the account becomes a moving observation of the city. The places he could see and the routes he followed shaped what he could report. His diary is valuable precisely because it is particular. It is also limited for the same reason. One person's viewpoint could never contain everything happening in London.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "bd090e02186ccc27767fe59f4de2342438542310c4ed7ccd0eab44dce05f59e9"
+}

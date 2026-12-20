@@ -1,0 +1,243 @@
+{
+  "duration": 6.92,
+  "words": [
+    {
+      "text": "It",
+      "start": 0.03,
+      "end": 0.12
+    },
+    {
+      "text": "sounds",
+      "start": 0.12,
+      "end": 0.45
+    },
+    {
+      "text": "like",
+      "start": 0.45,
+      "end": 0.57
+    },
+    {
+      "text": "a",
+      "start": 0.57,
+      "end": 0.63
+    },
+    {
+      "text": "joke,",
+      "start": 0.63,
+      "end": 1.2
+    },
+    {
+      "text": "until",
+      "start": 1.29,
+      "end": 1.62
+    },
+    {
+      "text": "you",
+      "start": 1.62,
+      "end": 1.74
+    },
+    {
+      "text": "remember",
+      "start": 1.74,
+      "end": 2.07
+    },
+    {
+      "text": "the",
+      "start": 2.07,
+      "end": 2.19
+    },
+    {
+      "text": "burning",
+      "start": 2.19,
+      "end": 2.61
+    },
+    {
+      "text": "streets",
+      "start": 2.61,
+      "end": 3.09
+    },
+    {
+      "text": "around",
+      "start": 3.09,
+      "end": 3.39
+    },
+    {
+      "text": "them.",
+      "start": 3.39,
+      "end": 3.6
+    },
+    {
+      "text": "This",
+      "start": 4.17,
+      "end": 4.38
+    },
+    {
+      "text": "was",
+      "start": 4.38,
+      "end": 4.53
+    },
+    {
+      "text": "one",
+      "start": 4.53,
+      "end": 4.83
+    },
+    {
+      "text": "household",
+      "start": 4.83,
+      "end": 5.37
+    },
+    {
+      "text": "trying",
+      "start": 5.37,
+      "end": 5.64
+    },
+    {
+      "text": "to",
+      "start": 5.64,
+      "end": 5.73
+    },
+    {
+      "text": "save",
+      "start": 5.73,
+      "end": 6.12
+    },
+    {
+      "text": "what",
+      "start": 6.12,
+      "end": 6.27
+    },
+    {
+      "text": "it",
+      "start": 6.27,
+      "end": 6.36
+    },
+    {
+      "text": "could.",
+      "start": 6.36,
+      "end": 6.75
+    }
+  ],
+  "text": "It sounds like a joke, until you remember the burning streets around them. This was one household trying to save what it could.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "d2e5d0eced4c23c2020ed615eca0d04cbfac0345f334f703c979f1aafb3dceb1",
+  "original_fish_words": [
+    {
+      "text": "It",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "sounds",
+      "start": 0.08,
+      "end": 0.4
+    },
+    {
+      "text": "like",
+      "start": 0.4,
+      "end": 0.56
+    },
+    {
+      "text": "a",
+      "start": 0.56,
+      "end": 0.64
+    },
+    {
+      "text": "joke",
+      "start": 0.64,
+      "end": 1.12
+    },
+    {
+      "text": "until",
+      "start": 1.28,
+      "end": 1.6
+    },
+    {
+      "text": "you",
+      "start": 1.6,
+      "end": 1.76
+    },
+    {
+      "text": "remember",
+      "start": 1.76,
+      "end": 2.08
+    },
+    {
+      "text": "the",
+      "start": 2.08,
+      "end": 2.16
+    },
+    {
+      "text": "burning",
+      "start": 2.16,
+      "end": 2.56
+    },
+    {
+      "text": "streets",
+      "start": 2.56,
+      "end": 3.04
+    },
+    {
+      "text": "around",
+      "start": 3.04,
+      "end": 3.36
+    },
+    {
+      "text": "them",
+      "start": 3.36,
+      "end": 3.6
+    },
+    {
+      "text": "This",
+      "start": 4.16,
+      "end": 4.32
+    },
+    {
+      "text": "was",
+      "start": 4.32,
+      "end": 4.48
+    },
+    {
+      "text": "one",
+      "start": 4.48,
+      "end": 4.8
+    },
+    {
+      "text": "household",
+      "start": 4.8,
+      "end": 5.36
+    },
+    {
+      "text": "trying",
+      "start": 5.36,
+      "end": 5.68
+    },
+    {
+      "text": "to",
+      "start": 5.68,
+      "end": 5.68
+    },
+    {
+      "text": "save",
+      "start": 5.68,
+      "end": 6.08
+    },
+    {
+      "text": "what",
+      "start": 6.08,
+      "end": 6.24
+    },
+    {
+      "text": "it",
+      "start": 6.24,
+      "end": 6.32
+    },
+    {
+      "text": "could",
+      "start": 6.32,
+      "end": 6.72
+    }
+  ],
+  "alignment_method": "Vosk transcript-constrained acoustic recognition; exact lexical match"
+}

@@ -1,0 +1,598 @@
+{
+  "duration": 20.02,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "Thames",
+      "start": 0.08,
+      "end": 0.48
+    },
+    {
+      "text": "became",
+      "start": 0.48,
+      "end": 0.8
+    },
+    {
+      "text": "both",
+      "start": 0.8,
+      "end": 0.96
+    },
+    {
+      "text": "a",
+      "start": 0.96,
+      "end": 1.04
+    },
+    {
+      "text": "refuge",
+      "start": 1.04,
+      "end": 1.68
+    },
+    {
+      "text": "and",
+      "start": 1.76,
+      "end": 1.84
+    },
+    {
+      "text": "a",
+      "start": 1.84,
+      "end": 1.92
+    },
+    {
+      "text": "crowded",
+      "start": 1.92,
+      "end": 2.4
+    },
+    {
+      "text": "moving",
+      "start": 2.4,
+      "end": 2.8
+    },
+    {
+      "text": "storehouse",
+      "start": 2.8,
+      "end": 3.52
+    },
+    {
+      "text": "Boats",
+      "start": 4.08,
+      "end": 4.32
+    },
+    {
+      "text": "carried",
+      "start": 4.32,
+      "end": 4.64
+    },
+    {
+      "text": "household",
+      "start": 4.64,
+      "end": 5.12
+    },
+    {
+      "text": "goods",
+      "start": 5.12,
+      "end": 5.44
+    },
+    {
+      "text": "away",
+      "start": 5.44,
+      "end": 5.68
+    },
+    {
+      "text": "from",
+      "start": 5.68,
+      "end": 5.84
+    },
+    {
+      "text": "the",
+      "start": 5.84,
+      "end": 5.92
+    },
+    {
+      "text": "burning",
+      "start": 5.92,
+      "end": 6.32
+    },
+    {
+      "text": "waterfront",
+      "start": 6.32,
+      "end": 6.88
+    },
+    {
+      "text": "Pepys",
+      "start": 7.44,
+      "end": 7.76
+    },
+    {
+      "text": "noticed",
+      "start": 7.76,
+      "end": 8.08
+    },
+    {
+      "text": "possessions",
+      "start": 8.08,
+      "end": 8.64
+    },
+    {
+      "text": "floating",
+      "start": 8.64,
+      "end": 9.04
+    },
+    {
+      "text": "in",
+      "start": 9.04,
+      "end": 9.12
+    },
+    {
+      "text": "the",
+      "start": 9.12,
+      "end": 9.2
+    },
+    {
+      "text": "river",
+      "start": 9.2,
+      "end": 9.6
+    },
+    {
+      "text": "His",
+      "start": 10.0,
+      "end": 10.24
+    },
+    {
+      "text": "diary",
+      "start": 10.24,
+      "end": 10.64
+    },
+    {
+      "text": "keeps",
+      "start": 10.64,
+      "end": 10.88
+    },
+    {
+      "text": "returning",
+      "start": 10.88,
+      "end": 11.34
+    },
+    {
+      "text": "to",
+      "start": 11.34,
+      "end": 11.43
+    },
+    {
+      "text": "things",
+      "start": 11.43,
+      "end": 11.68
+    },
+    {
+      "text": "being",
+      "start": 11.68,
+      "end": 11.92
+    },
+    {
+      "text": "carried",
+      "start": 11.92,
+      "end": 12.48
+    },
+    {
+      "text": "loaded",
+      "start": 12.56,
+      "end": 12.96
+    },
+    {
+      "text": "and",
+      "start": 12.96,
+      "end": 13.12
+    },
+    {
+      "text": "moved",
+      "start": 13.12,
+      "end": 13.44
+    },
+    {
+      "text": "again",
+      "start": 13.44,
+      "end": 13.84
+    },
+    {
+      "text": "A",
+      "start": 14.32,
+      "end": 14.4
+    },
+    {
+      "text": "bed",
+      "start": 14.4,
+      "end": 14.72
+    },
+    {
+      "text": "or",
+      "start": 14.72,
+      "end": 14.96
+    },
+    {
+      "text": "a",
+      "start": 14.97,
+      "end": 15.03
+    },
+    {
+      "text": "chest",
+      "start": 15.03,
+      "end": 15.52
+    },
+    {
+      "text": "could",
+      "start": 15.52,
+      "end": 15.6
+    },
+    {
+      "text": "represent",
+      "start": 15.6,
+      "end": 16.08
+    },
+    {
+      "text": "years",
+      "start": 16.08,
+      "end": 16.48
+    },
+    {
+      "text": "of",
+      "start": 16.48,
+      "end": 16.56
+    },
+    {
+      "text": "work",
+      "start": 16.56,
+      "end": 16.96
+    },
+    {
+      "text": "Saving",
+      "start": 17.36,
+      "end": 17.76
+    },
+    {
+      "text": "it",
+      "start": 17.76,
+      "end": 17.92
+    },
+    {
+      "text": "might",
+      "start": 17.92,
+      "end": 18.08
+    },
+    {
+      "text": "mean",
+      "start": 18.08,
+      "end": 18.32
+    },
+    {
+      "text": "delaying",
+      "start": 18.32,
+      "end": 18.75
+    },
+    {
+      "text": "the",
+      "start": 18.75,
+      "end": 18.84
+    },
+    {
+      "text": "moment",
+      "start": 18.84,
+      "end": 19.12
+    },
+    {
+      "text": "of",
+      "start": 19.12,
+      "end": 19.2
+    },
+    {
+      "text": "departure",
+      "start": 19.2,
+      "end": 19.84
+    }
+  ],
+  "text": "The Thames became both a refuge and a crowded moving storehouse. Boats carried household goods away from the burning waterfront. Pepys noticed possessions floating in the river. His diary keeps returning to things being carried, loaded and moved again. A bed or a chest could represent years of work. Saving it might mean delaying the moment of departure.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "38c1ceef8b3c1b0109c1c944831c0b7751eaf45b3173419bc8eb6f63aa290f9f",
+  "original_fish_words": [
+    {
+      "text": "The",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "Thames",
+      "start": 0.08,
+      "end": 0.48
+    },
+    {
+      "text": "became",
+      "start": 0.48,
+      "end": 0.8
+    },
+    {
+      "text": "both",
+      "start": 0.8,
+      "end": 0.96
+    },
+    {
+      "text": "a",
+      "start": 0.96,
+      "end": 1.04
+    },
+    {
+      "text": "refuge",
+      "start": 1.04,
+      "end": 1.68
+    },
+    {
+      "text": "and",
+      "start": 1.76,
+      "end": 1.84
+    },
+    {
+      "text": "a",
+      "start": 1.84,
+      "end": 1.92
+    },
+    {
+      "text": "crowded",
+      "start": 1.92,
+      "end": 2.4
+    },
+    {
+      "text": "moving",
+      "start": 2.4,
+      "end": 2.8
+    },
+    {
+      "text": "storehouse",
+      "start": 2.8,
+      "end": 3.52
+    },
+    {
+      "text": "Boats",
+      "start": 4.08,
+      "end": 4.32
+    },
+    {
+      "text": "carried",
+      "start": 4.32,
+      "end": 4.64
+    },
+    {
+      "text": "household",
+      "start": 4.64,
+      "end": 5.12
+    },
+    {
+      "text": "goods",
+      "start": 5.12,
+      "end": 5.44
+    },
+    {
+      "text": "away",
+      "start": 5.44,
+      "end": 5.68
+    },
+    {
+      "text": "from",
+      "start": 5.68,
+      "end": 5.84
+    },
+    {
+      "text": "the",
+      "start": 5.84,
+      "end": 5.92
+    },
+    {
+      "text": "burning",
+      "start": 5.92,
+      "end": 6.32
+    },
+    {
+      "text": "waterfront",
+      "start": 6.32,
+      "end": 6.88
+    },
+    {
+      "text": "Pepys",
+      "start": 7.44,
+      "end": 7.76
+    },
+    {
+      "text": "noticed",
+      "start": 7.76,
+      "end": 8.08
+    },
+    {
+      "text": "possessions",
+      "start": 8.08,
+      "end": 8.64
+    },
+    {
+      "text": "floating",
+      "start": 8.64,
+      "end": 9.04
+    },
+    {
+      "text": "in",
+      "start": 9.04,
+      "end": 9.12
+    },
+    {
+      "text": "the",
+      "start": 9.12,
+      "end": 9.2
+    },
+    {
+      "text": "river",
+      "start": 9.2,
+      "end": 9.6
+    },
+    {
+      "text": "His",
+      "start": 10.0,
+      "end": 10.24
+    },
+    {
+      "text": "diary",
+      "start": 10.24,
+      "end": 10.64
+    },
+    {
+      "text": "keeps",
+      "start": 10.64,
+      "end": 10.88
+    },
+    {
+      "text": "returning",
+      "start": 10.88,
+      "end": 11.36
+    },
+    {
+      "text": "to",
+      "start": 11.36,
+      "end": 11.36
+    },
+    {
+      "text": "things",
+      "start": 11.36,
+      "end": 11.68
+    },
+    {
+      "text": "being",
+      "start": 11.68,
+      "end": 11.92
+    },
+    {
+      "text": "carried",
+      "start": 11.92,
+      "end": 12.48
+    },
+    {
+      "text": "loaded",
+      "start": 12.56,
+      "end": 12.96
+    },
+    {
+      "text": "and",
+      "start": 12.96,
+      "end": 13.12
+    },
+    {
+      "text": "moved",
+      "start": 13.12,
+      "end": 13.44
+    },
+    {
+      "text": "again",
+      "start": 13.44,
+      "end": 13.84
+    },
+    {
+      "text": "A",
+      "start": 14.32,
+      "end": 14.4
+    },
+    {
+      "text": "bed",
+      "start": 14.4,
+      "end": 14.72
+    },
+    {
+      "text": "or",
+      "start": 14.72,
+      "end": 14.96
+    },
+    {
+      "text": "a",
+      "start": 14.96,
+      "end": 14.96
+    },
+    {
+      "text": "chest",
+      "start": 14.96,
+      "end": 15.52
+    },
+    {
+      "text": "could",
+      "start": 15.52,
+      "end": 15.6
+    },
+    {
+      "text": "represent",
+      "start": 15.6,
+      "end": 16.08
+    },
+    {
+      "text": "years",
+      "start": 16.08,
+      "end": 16.48
+    },
+    {
+      "text": "of",
+      "start": 16.48,
+      "end": 16.56
+    },
+    {
+      "text": "work",
+      "start": 16.56,
+      "end": 16.96
+    },
+    {
+      "text": "Saving",
+      "start": 17.36,
+      "end": 17.76
+    },
+    {
+      "text": "it",
+      "start": 17.76,
+      "end": 17.92
+    },
+    {
+      "text": "might",
+      "start": 17.92,
+      "end": 18.08
+    },
+    {
+      "text": "mean",
+      "start": 18.08,
+      "end": 18.32
+    },
+    {
+      "text": "delaying",
+      "start": 18.32,
+      "end": 18.8
+    },
+    {
+      "text": "the",
+      "start": 18.8,
+      "end": 18.8
+    },
+    {
+      "text": "moment",
+      "start": 18.8,
+      "end": 19.12
+    },
+    {
+      "text": "of",
+      "start": 19.12,
+      "end": 19.2
+    },
+    {
+      "text": "departure",
+      "start": 19.2,
+      "end": 19.84
+    }
+  ],
+  "alignment_method": "Fish timing with acoustically matched repairs",
+  "repaired_word_indices": [
+    31,
+    42,
+    54
+  ]
+}

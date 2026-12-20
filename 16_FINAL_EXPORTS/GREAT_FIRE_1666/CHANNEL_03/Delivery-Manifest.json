@@ -1,0 +1,52 @@
+[
+  {
+    "id": "CHANNEL_03_Long_Video",
+    "channel": "CHANNEL_03",
+    "perspective": "Emotional Human Stories from History",
+    "title": "What Would You Save?",
+    "format": "long",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/GREAT_FIRE_1666/CHANNEL_03/Long_Video.mp4",
+    "duration": 370.069,
+    "script": "03_SCRIPTS/CHANNEL_03_Long_Video.txt",
+    "timeline": "17_PROJECT_DATA/CHANNEL_03_Long_Video.timeline.json",
+    "sha256": "d78f25fb8355fe2f574ef76e8035f1a28a8d02e8988c7c4757c4b85927b176bd"
+  },
+  {
+    "id": "CHANNEL_03_Short_01",
+    "channel": "CHANNEL_03",
+    "perspective": "Emotional Human Stories from History",
+    "title": "The Cheese Beneath the Fire",
+    "format": "short",
+    "status": "approved_sample_carried_forward",
+    "output": "16_FINAL_EXPORTS/GREAT_FIRE_1666/CHANNEL_03/Short_01.mp4",
+    "sha256": "cd5fe218e7666f0074c452cf89059e2c41b2ab7060c3749f4b67480e0f2bba73",
+    "duration": 46.272
+  },
+  {
+    "id": "CHANNEL_03_Short_02",
+    "channel": "CHANNEL_03",
+    "perspective": "Emotional Human Stories from History",
+    "title": "A Home Carried onto a Boat",
+    "format": "short",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/GREAT_FIRE_1666/CHANNEL_03/Short_02.mp4",
+    "duration": 40.0,
+    "script": "03_SCRIPTS/CHANNEL_03_Short_02.txt",
+    "timeline": "17_PROJECT_DATA/CHANNEL_03_Short_02.timeline.json",
+    "sha256": "8609616d4df5d0b7f895c6b2a02480b51535ade6ae49b04b8f103f0db772569e"
+  },
+  {
+    "id": "CHANNEL_03_Short_03",
+    "channel": "CHANNEL_03",
+    "perspective": "Emotional Human Stories from History",
+    "title": "Life Beyond the Burning City",
+    "format": "short",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/GREAT_FIRE_1666/CHANNEL_03/Short_03.mp4",
+    "duration": 40.0,
+    "script": "03_SCRIPTS/CHANNEL_03_Short_03.txt",
+    "timeline": "17_PROJECT_DATA/CHANNEL_03_Short_03.timeline.json",
+    "sha256": "06410aaaa2df5c4066886ae04009e1faff794b0b9bc55751a35d95e1d55dbe3a"
+  }
+]

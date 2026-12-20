@@ -1,0 +1,385 @@
+{
+  "duration": 25.92,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "same",
+      "start": 0.08,
+      "end": 0.4
+    },
+    {
+      "text": "care",
+      "start": 0.4,
+      "end": 0.64
+    },
+    {
+      "text": "is",
+      "start": 0.64,
+      "end": 0.8
+    },
+    {
+      "text": "needed",
+      "start": 0.8,
+      "end": 1.12
+    },
+    {
+      "text": "with",
+      "start": 1.12,
+      "end": 1.28
+    },
+    {
+      "text": "the",
+      "start": 1.28,
+      "end": 1.36
+    },
+    {
+      "text": "cathedral",
+      "start": 1.36,
+      "end": 1.92
+    },
+    {
+      "text": "Pepys",
+      "start": 2.64,
+      "end": 2.88
+    },
+    {
+      "text": "recorded",
+      "start": 2.88,
+      "end": 3.36
+    },
+    {
+      "text": "news",
+      "start": 3.36,
+      "end": 3.68
+    },
+    {
+      "text": "that",
+      "start": 3.68,
+      "end": 3.84
+    },
+    {
+      "text": "Saint",
+      "start": 3.84,
+      "end": 4.08
+    },
+    {
+      "text": "Paul's",
+      "start": 4.08,
+      "end": 4.48
+    },
+    {
+      "text": "had",
+      "start": 4.48,
+      "end": 4.56
+    },
+    {
+      "text": "burned",
+      "start": 4.56,
+      "end": 4.96
+    },
+    {
+      "text": "The",
+      "start": 5.6,
+      "end": 5.68
+    },
+    {
+      "text": "building",
+      "start": 5.68,
+      "end": 6.08
+    },
+    {
+      "text": "was",
+      "start": 6.08,
+      "end": 6.24
+    },
+    {
+      "text": "the",
+      "start": 6.24,
+      "end": 6.32
+    },
+    {
+      "text": "medieval",
+      "start": 6.32,
+      "end": 6.8
+    },
+    {
+      "text": "cathedral",
+      "start": 6.8,
+      "end": 7.52
+    },
+    {
+      "text": "rather",
+      "start": 7.6,
+      "end": 7.92
+    },
+    {
+      "text": "than",
+      "start": 7.92,
+      "end": 8.08
+    },
+    {
+      "text": "the",
+      "start": 8.08,
+      "end": 8.16
+    },
+    {
+      "text": "familiar",
+      "start": 8.16,
+      "end": 8.64
+    },
+    {
+      "text": "domed",
+      "start": 8.64,
+      "end": 9.12
+    },
+    {
+      "text": "cathedral",
+      "start": 9.12,
+      "end": 9.6
+    },
+    {
+      "text": "that",
+      "start": 9.6,
+      "end": 9.68
+    },
+    {
+      "text": "belongs",
+      "start": 9.68,
+      "end": 10.16
+    },
+    {
+      "text": "to",
+      "start": 10.16,
+      "end": 10.16
+    },
+    {
+      "text": "the",
+      "start": 10.16,
+      "end": 10.24
+    },
+    {
+      "text": "rebuilding",
+      "start": 10.24,
+      "end": 10.88
+    },
+    {
+      "text": "Even",
+      "start": 11.52,
+      "end": 11.76
+    },
+    {
+      "text": "its",
+      "start": 11.76,
+      "end": 11.84
+    },
+    {
+      "text": "old",
+      "start": 11.84,
+      "end": 12.16
+    },
+    {
+      "text": "spire",
+      "start": 12.16,
+      "end": 12.64
+    },
+    {
+      "text": "had",
+      "start": 12.64,
+      "end": 12.8
+    },
+    {
+      "text": "disappeared",
+      "start": 12.8,
+      "end": 13.28
+    },
+    {
+      "text": "before",
+      "start": 13.28,
+      "end": 13.6
+    },
+    {
+      "text": "the",
+      "start": 13.6,
+      "end": 13.68
+    },
+    {
+      "text": "Great",
+      "start": 13.68,
+      "end": 13.92
+    },
+    {
+      "text": "Fire",
+      "start": 13.92,
+      "end": 14.4
+    },
+    {
+      "text": "A",
+      "start": 15.04,
+      "end": 15.12
+    },
+    {
+      "text": "recognisable",
+      "start": 15.12,
+      "end": 15.84
+    },
+    {
+      "text": "skyline",
+      "start": 15.84,
+      "end": 16.48
+    },
+    {
+      "text": "can",
+      "start": 16.48,
+      "end": 16.64
+    },
+    {
+      "text": "therefore",
+      "start": 16.64,
+      "end": 16.96
+    },
+    {
+      "text": "be",
+      "start": 16.96,
+      "end": 17.2
+    },
+    {
+      "text": "a",
+      "start": 17.2,
+      "end": 17.2
+    },
+    {
+      "text": "convincing",
+      "start": 17.2,
+      "end": 17.84
+    },
+    {
+      "text": "mistake",
+      "start": 17.84,
+      "end": 18.4
+    },
+    {
+      "text": "When",
+      "start": 19.04,
+      "end": 19.12
+    },
+    {
+      "text": "an",
+      "start": 19.12,
+      "end": 19.28
+    },
+    {
+      "text": "image",
+      "start": 19.28,
+      "end": 19.6
+    },
+    {
+      "text": "is",
+      "start": 19.6,
+      "end": 19.68
+    },
+    {
+      "text": "reconstructed",
+      "start": 19.68,
+      "end": 20.48
+    },
+    {
+      "text": "today",
+      "start": 20.48,
+      "end": 20.88
+    },
+    {
+      "text": "architecture",
+      "start": 21.2,
+      "end": 21.76
+    },
+    {
+      "text": "must",
+      "start": 21.76,
+      "end": 22.08
+    },
+    {
+      "text": "be",
+      "start": 22.08,
+      "end": 22.16
+    },
+    {
+      "text": "checked",
+      "start": 22.16,
+      "end": 22.56
+    },
+    {
+      "text": "against",
+      "start": 22.56,
+      "end": 22.88
+    },
+    {
+      "text": "the",
+      "start": 22.88,
+      "end": 22.96
+    },
+    {
+      "text": "date",
+      "start": 22.96,
+      "end": 23.28
+    },
+    {
+      "text": "of",
+      "start": 23.28,
+      "end": 23.36
+    },
+    {
+      "text": "the",
+      "start": 23.36,
+      "end": 23.44
+    },
+    {
+      "text": "scene",
+      "start": 23.44,
+      "end": 23.84
+    },
+    {
+      "text": "not",
+      "start": 24.08,
+      "end": 24.32
+    },
+    {
+      "text": "just",
+      "start": 24.32,
+      "end": 24.56
+    },
+    {
+      "text": "the",
+      "start": 24.56,
+      "end": 24.64
+    },
+    {
+      "text": "name",
+      "start": 24.64,
+      "end": 24.96
+    },
+    {
+      "text": "of",
+      "start": 24.96,
+      "end": 25.04
+    },
+    {
+      "text": "the",
+      "start": 25.04,
+      "end": 25.12
+    },
+    {
+      "text": "place",
+      "start": 25.12,
+      "end": 25.68
+    }
+  ],
+  "text": "The same care is needed with the cathedral. Pepys recorded news that Saint Paul's had burned. The building was the medieval cathedral, rather than the familiar domed cathedral that belongs to the rebuilding. Even its old spire had disappeared before the Great Fire. A recognisable skyline can therefore be a convincing mistake. When an image is reconstructed today, architecture must be checked against the date of the scene, not just the name of the place.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "1fd612b80ab1e6a6a5205e683ada9945fc9adf9b42725f606200085014e2f600"
+}

@@ -1,0 +1,475 @@
+{
+  "duration": 37.34,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.16,
+      "end": 0.24
+    },
+    {
+      "text": "word",
+      "start": 0.24,
+      "end": 0.56
+    },
+    {
+      "text": "dresser",
+      "start": 0.56,
+      "end": 1.2
+    },
+    {
+      "text": "evokes",
+      "start": 1.28,
+      "end": 1.6
+    },
+    {
+      "text": "a",
+      "start": 1.68,
+      "end": 1.68
+    },
+    {
+      "text": "piece",
+      "start": 1.68,
+      "end": 2.08
+    },
+    {
+      "text": "of",
+      "start": 2.08,
+      "end": 2.16
+    },
+    {
+      "text": "furniture",
+      "start": 2.16,
+      "end": 2.8
+    },
+    {
+      "text": "in",
+      "start": 2.8,
+      "end": 2.96
+    },
+    {
+      "text": "a",
+      "start": 2.96,
+      "end": 2.96
+    },
+    {
+      "text": "modern",
+      "start": 2.96,
+      "end": 3.52
+    },
+    {
+      "text": "kitchen",
+      "start": 3.52,
+      "end": 4.0
+    },
+    {
+      "text": "But",
+      "start": 4.56,
+      "end": 4.64
+    },
+    {
+      "text": "the",
+      "start": 4.64,
+      "end": 4.8
+    },
+    {
+      "text": "exact",
+      "start": 4.8,
+      "end": 5.36
+    },
+    {
+      "text": "purpose",
+      "start": 5.36,
+      "end": 5.92
+    },
+    {
+      "text": "of",
+      "start": 5.92,
+      "end": 6.0
+    },
+    {
+      "text": "Skara",
+      "start": 6.0,
+      "end": 6.48
+    },
+    {
+      "text": "Brae's",
+      "start": 6.48,
+      "end": 6.8
+    },
+    {
+      "text": "stone",
+      "start": 6.8,
+      "end": 7.28
+    },
+    {
+      "text": "dressers",
+      "start": 7.28,
+      "end": 7.84
+    },
+    {
+      "text": "is",
+      "start": 7.84,
+      "end": 8.08
+    },
+    {
+      "text": "not",
+      "start": 8.08,
+      "end": 8.4
+    },
+    {
+      "text": "certain",
+      "start": 8.4,
+      "end": 8.96
+    },
+    {
+      "text": "They",
+      "start": 9.52,
+      "end": 9.6
+    },
+    {
+      "text": "may",
+      "start": 9.6,
+      "end": 9.92
+    },
+    {
+      "text": "have",
+      "start": 9.92,
+      "end": 10.0
+    },
+    {
+      "text": "been",
+      "start": 10.0,
+      "end": 10.16
+    },
+    {
+      "text": "used",
+      "start": 10.16,
+      "end": 10.48
+    },
+    {
+      "text": "for",
+      "start": 10.48,
+      "end": 10.64
+    },
+    {
+      "text": "storage",
+      "start": 10.64,
+      "end": 11.36
+    },
+    {
+      "text": "or",
+      "start": 11.36,
+      "end": 11.44
+    },
+    {
+      "text": "display",
+      "start": 11.44,
+      "end": 12.16
+    },
+    {
+      "text": "perhaps",
+      "start": 12.56,
+      "end": 12.96
+    },
+    {
+      "text": "including",
+      "start": 12.96,
+      "end": 13.44
+    },
+    {
+      "text": "particularly",
+      "start": 13.44,
+      "end": 14.24
+    },
+    {
+      "text": "valued",
+      "start": 14.24,
+      "end": 14.8
+    },
+    {
+      "text": "possessions",
+      "start": 14.8,
+      "end": 15.6
+    },
+    {
+      "text": "Their",
+      "start": 16.16,
+      "end": 16.24
+    },
+    {
+      "text": "position",
+      "start": 16.24,
+      "end": 16.88
+    },
+    {
+      "text": "suggests",
+      "start": 16.88,
+      "end": 17.52
+    },
+    {
+      "text": "that",
+      "start": 17.52,
+      "end": 17.6
+    },
+    {
+      "text": "they",
+      "start": 17.6,
+      "end": 17.76
+    },
+    {
+      "text": "mattered",
+      "start": 17.76,
+      "end": 18.24
+    },
+    {
+      "text": "within",
+      "start": 18.24,
+      "end": 18.64
+    },
+    {
+      "text": "the",
+      "start": 18.64,
+      "end": 18.8
+    },
+    {
+      "text": "arrangement",
+      "start": 18.8,
+      "end": 19.28
+    },
+    {
+      "text": "of",
+      "start": 19.28,
+      "end": 19.44
+    },
+    {
+      "text": "the",
+      "start": 19.44,
+      "end": 19.52
+    },
+    {
+      "text": "room",
+      "start": 19.52,
+      "end": 19.92
+    },
+    {
+      "text": "It",
+      "start": 20.32,
+      "end": 20.48
+    },
+    {
+      "text": "does",
+      "start": 20.48,
+      "end": 20.64
+    },
+    {
+      "text": "not",
+      "start": 20.64,
+      "end": 20.96
+    },
+    {
+      "text": "tell",
+      "start": 20.96,
+      "end": 21.2
+    },
+    {
+      "text": "us",
+      "start": 21.2,
+      "end": 21.28
+    },
+    {
+      "text": "precisely",
+      "start": 21.28,
+      "end": 22.08
+    },
+    {
+      "text": "what",
+      "start": 22.08,
+      "end": 22.32
+    },
+    {
+      "text": "was",
+      "start": 22.32,
+      "end": 22.48
+    },
+    {
+      "text": "placed",
+      "start": 22.48,
+      "end": 22.88
+    },
+    {
+      "text": "on",
+      "start": 22.88,
+      "end": 23.04
+    },
+    {
+      "text": "each",
+      "start": 23.04,
+      "end": 23.28
+    },
+    {
+      "text": "shelf",
+      "start": 23.28,
+      "end": 23.84
+    },
+    {
+      "text": "Likewise",
+      "start": 24.32,
+      "end": 25.04
+    },
+    {
+      "text": "we",
+      "start": 25.28,
+      "end": 25.36
+    },
+    {
+      "text": "cannot",
+      "start": 25.36,
+      "end": 25.76
+    },
+    {
+      "text": "assign",
+      "start": 25.76,
+      "end": 26.16
+    },
+    {
+      "text": "the",
+      "start": 26.16,
+      "end": 26.24
+    },
+    {
+      "text": "beds",
+      "start": 26.24,
+      "end": 26.72
+    },
+    {
+      "text": "to",
+      "start": 26.72,
+      "end": 26.8
+    },
+    {
+      "text": "particular",
+      "start": 26.8,
+      "end": 27.36
+    },
+    {
+      "text": "people",
+      "start": 27.36,
+      "end": 27.84
+    },
+    {
+      "text": "simply",
+      "start": 27.84,
+      "end": 28.32
+    },
+    {
+      "text": "from",
+      "start": 28.32,
+      "end": 28.56
+    },
+    {
+      "text": "their",
+      "start": 28.56,
+      "end": 28.64
+    },
+    {
+      "text": "size",
+      "start": 28.64,
+      "end": 29.28
+    },
+    {
+      "text": "or",
+      "start": 29.28,
+      "end": 29.36
+    },
+    {
+      "text": "location",
+      "start": 29.36,
+      "end": 30.08
+    },
+    {
+      "text": "An",
+      "start": 30.48,
+      "end": 30.72
+    },
+    {
+      "text": "honest",
+      "start": 30.72,
+      "end": 31.12
+    },
+    {
+      "text": "reconstruction",
+      "start": 31.12,
+      "end": 32.0
+    },
+    {
+      "text": "can",
+      "start": 32.0,
+      "end": 32.16
+    },
+    {
+      "text": "make",
+      "start": 32.16,
+      "end": 32.4
+    },
+    {
+      "text": "the",
+      "start": 32.4,
+      "end": 32.48
+    },
+    {
+      "text": "room",
+      "start": 32.48,
+      "end": 32.8
+    },
+    {
+      "text": "feel",
+      "start": 32.8,
+      "end": 33.04
+    },
+    {
+      "text": "inhabited",
+      "start": 33.04,
+      "end": 33.76
+    },
+    {
+      "text": "without",
+      "start": 34.0,
+      "end": 34.4
+    },
+    {
+      "text": "pretending",
+      "start": 34.4,
+      "end": 34.96
+    },
+    {
+      "text": "to",
+      "start": 35.04,
+      "end": 35.12
+    },
+    {
+      "text": "identify",
+      "start": 35.12,
+      "end": 35.76
+    },
+    {
+      "text": "its",
+      "start": 35.76,
+      "end": 35.92
+    },
+    {
+      "text": "former",
+      "start": 35.92,
+      "end": 36.32
+    },
+    {
+      "text": "occupants",
+      "start": 36.32,
+      "end": 37.12
+    }
+  ],
+  "text": "The word dresser evokes a piece of furniture in a modern kitchen. But the exact purpose of Skara Brae's stone dressers is not certain. They may have been used for storage or display, perhaps including particularly valued possessions. Their position suggests that they mattered within the arrangement of the room. It does not tell us precisely what was placed on each shelf. Likewise, we cannot assign the beds to particular people simply from their size or location. An honest reconstruction can make the room feel inhabited without pretending to identify its former occupants.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "9d11a0132de60f0fc08fa67f7bb733712b4307f4332f2863bffccf2b3bfb2d35"
+}

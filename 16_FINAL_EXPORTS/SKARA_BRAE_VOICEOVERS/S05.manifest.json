@@ -1,0 +1,16 @@
+{
+  "id": "S05",
+  "filename": "S05.wav",
+  "title": "Did Stone Age Britain Have Plumbing?",
+  "duration": 37.74,
+  "word_count": 89,
+  "native_prosody_speed": 0.82,
+  "script": "Did a Stone Age village have plumbing? Beneath some of the rooms at Skara Brae, archaeologists have recorded channels interpreted as drains. Small stone boxes were also set into floors. Some might have been used for activities connected with fishing. These features show that Neolithic builders thought carefully about the practical use of their houses. But a drain is not proof that they possessed a modern flushing toilet. Archaeologists distinguish the channel they can examine from the purpose they infer. That difference makes the village more fascinating, not less.",
+  "sha256": "96bde2cd2b6e8bfd2e4b7046ed8a0a2539e47276af327b9d1166f8c3a18fd3dc",
+  "peak_dbfs": -1.2096154951009999,
+  "peak_attenuation_db": -1.3356828654055262,
+  "warnings": [
+    "Raw Fish word timings invalid in paragraph 1"
+  ],
+  "timings_available": false
+}

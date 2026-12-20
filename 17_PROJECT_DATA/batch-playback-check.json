@@ -1,0 +1,98 @@
+[
+  {
+    "src": "media/GREAT_FIRE_1666/CHANNEL_01/Long_Video.mp4",
+    "duration": 303,
+    "width": 1920,
+    "height": 1080,
+    "advanced": 1.160285999999985,
+    "error": null
+  },
+  {
+    "src": "media/GREAT_FIRE_1666/CHANNEL_01/Short_01.mp4",
+    "duration": 40,
+    "width": 1080,
+    "height": 1920,
+    "advanced": 1.1577550000000016,
+    "error": null
+  },
+  {
+    "src": "media/GREAT_FIRE_1666/CHANNEL_01/Short_02.mp4",
+    "duration": 40,
+    "width": 1080,
+    "height": 1920,
+    "advanced": 1.1450460000000007,
+    "error": null
+  },
+  {
+    "src": "media/GREAT_FIRE_1666/CHANNEL_01/Short_03.mp4",
+    "duration": 42.133333,
+    "width": 1080,
+    "height": 1920,
+    "advanced": 1.1601980000000012,
+    "error": null
+  },
+  {
+    "src": "media/GREAT_FIRE_1666/CHANNEL_02/Long_Video.mp4",
+    "duration": 380.885,
+    "width": 1920,
+    "height": 1080,
+    "advanced": 1.0395269999999925,
+    "error": null
+  },
+  {
+    "src": "media/GREAT_FIRE_1666/CHANNEL_02/Short_01.mp4",
+    "duration": 40,
+    "width": 1080,
+    "height": 1920,
+    "advanced": 1.1367919999999998,
+    "error": null
+  },
+  {
+    "src": "media/GREAT_FIRE_1666/CHANNEL_02/Short_02.mp4",
+    "duration": 40,
+    "width": 1080,
+    "height": 1920,
+    "advanced": 1.1010950000000008,
+    "error": null
+  },
+  {
+    "src": "media/GREAT_FIRE_1666/CHANNEL_02/Short_03.mp4",
+    "duration": 41.77,
+    "width": 1080,
+    "height": 1920,
+    "advanced": 1.1629180000000012,
+    "error": null
+  },
+  {
+    "src": "media/GREAT_FIRE_1666/CHANNEL_03/Long_Video.mp4",
+    "duration": 370.069,
+    "width": 1920,
+    "height": 1080,
+    "advanced": 1.062152999999995,
+    "error": null
+  },
+  {
+    "src": "media/GREAT_FIRE_1666/CHANNEL_03/Short_01.mp4",
+    "duration": 46.272,
+    "width": 1080,
+    "height": 1920,
+    "advanced": 1.0625859999999996,
+    "error": null
+  },
+  {
+    "src": "media/GREAT_FIRE_1666/CHANNEL_03/Short_02.mp4",
+    "duration": 40,
+    "width": 1080,
+    "height": 1920,
+    "advanced": 0.9796420000000019,
+    "error": null
+  },
+  {
+    "src": "media/GREAT_FIRE_1666/CHANNEL_03/Short_03.mp4",
+    "duration": 40,
+    "width": 1080,
+    "height": 1920,
+    "advanced": 1.1422129999999981,
+    "error": null
+  }
+]

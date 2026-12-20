@@ -1,0 +1,1 @@
+Read NEXT_SESSION.md first. Preserve approved identity and final exports. Use the specified Fish voice and s3-pro-free only. Read FISH_API_KEY from the environment. Never commit credentials. Check delivery records before uploading to prevent duplicates. Use work/ for temporary files.

@@ -1,0 +1,310 @@
+{
+  "duration": 21.36,
+  "words": [
+    {
+      "text": "There",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "was",
+      "start": 0.08,
+      "end": 0.24
+    },
+    {
+      "text": "no",
+      "start": 0.24,
+      "end": 0.48
+    },
+    {
+      "text": "modern",
+      "start": 0.48,
+      "end": 0.8
+    },
+    {
+      "text": "fire",
+      "start": 0.8,
+      "end": 1.12
+    },
+    {
+      "text": "brigade",
+      "start": 1.12,
+      "end": 1.6
+    },
+    {
+      "text": "to",
+      "start": 1.6,
+      "end": 1.68
+    },
+    {
+      "text": "arrive",
+      "start": 1.68,
+      "end": 2.0
+    },
+    {
+      "text": "with",
+      "start": 2.0,
+      "end": 2.16
+    },
+    {
+      "text": "engines",
+      "start": 2.16,
+      "end": 2.64
+    },
+    {
+      "text": "and",
+      "start": 2.64,
+      "end": 2.8
+    },
+    {
+      "text": "breathing",
+      "start": 2.8,
+      "end": 3.2
+    },
+    {
+      "text": "equipment",
+      "start": 3.2,
+      "end": 3.6
+    },
+    {
+      "text": "Londoners",
+      "start": 4.24,
+      "end": 4.72
+    },
+    {
+      "text": "worked",
+      "start": 4.72,
+      "end": 4.96
+    },
+    {
+      "text": "with",
+      "start": 4.96,
+      "end": 5.12
+    },
+    {
+      "text": "the",
+      "start": 5.12,
+      "end": 5.2
+    },
+    {
+      "text": "means",
+      "start": 5.2,
+      "end": 5.52
+    },
+    {
+      "text": "they",
+      "start": 5.52,
+      "end": 5.6
+    },
+    {
+      "text": "had",
+      "start": 5.6,
+      "end": 6.0
+    },
+    {
+      "text": "buckets",
+      "start": 6.48,
+      "end": 7.04
+    },
+    {
+      "text": "water",
+      "start": 7.12,
+      "end": 7.36
+    },
+    {
+      "text": "squirts",
+      "start": 7.36,
+      "end": 7.92
+    },
+    {
+      "text": "and",
+      "start": 7.92,
+      "end": 8.08
+    },
+    {
+      "text": "tools",
+      "start": 8.08,
+      "end": 8.48
+    },
+    {
+      "text": "for",
+      "start": 8.48,
+      "end": 8.64
+    },
+    {
+      "text": "pulling",
+      "start": 8.64,
+      "end": 8.96
+    },
+    {
+      "text": "buildings",
+      "start": 8.96,
+      "end": 9.36
+    },
+    {
+      "text": "apart",
+      "start": 9.36,
+      "end": 9.76
+    },
+    {
+      "text": "Soldiers",
+      "start": 10.32,
+      "end": 10.8
+    },
+    {
+      "text": "also",
+      "start": 10.8,
+      "end": 11.12
+    },
+    {
+      "text": "helped",
+      "start": 11.12,
+      "end": 11.52
+    },
+    {
+      "text": "Firebreaks",
+      "start": 11.92,
+      "end": 12.56
+    },
+    {
+      "text": "could",
+      "start": 12.56,
+      "end": 12.72
+    },
+    {
+      "text": "fail",
+      "start": 12.72,
+      "end": 13.04
+    },
+    {
+      "text": "when",
+      "start": 13.04,
+      "end": 13.28
+    },
+    {
+      "text": "wind",
+      "start": 13.28,
+      "end": 13.6
+    },
+    {
+      "text": "carried",
+      "start": 13.6,
+      "end": 13.92
+    },
+    {
+      "text": "burning",
+      "start": 13.92,
+      "end": 14.24
+    },
+    {
+      "text": "material",
+      "start": 14.24,
+      "end": 14.72
+    },
+    {
+      "text": "beyond",
+      "start": 14.72,
+      "end": 15.12
+    },
+    {
+      "text": "them",
+      "start": 15.12,
+      "end": 15.28
+    },
+    {
+      "text": "Pepys",
+      "start": 15.76,
+      "end": 16.08
+    },
+    {
+      "text": "described",
+      "start": 16.08,
+      "end": 16.56
+    },
+    {
+      "text": "showers",
+      "start": 16.56,
+      "end": 17.04
+    },
+    {
+      "text": "of",
+      "start": 17.04,
+      "end": 17.2
+    },
+    {
+      "text": "embers",
+      "start": 17.2,
+      "end": 17.6
+    },
+    {
+      "text": "over",
+      "start": 17.6,
+      "end": 17.76
+    },
+    {
+      "text": "the",
+      "start": 17.76,
+      "end": 17.92
+    },
+    {
+      "text": "Thames",
+      "start": 17.92,
+      "end": 18.4
+    },
+    {
+      "text": "Even",
+      "start": 18.8,
+      "end": 19.04
+    },
+    {
+      "text": "the",
+      "start": 19.04,
+      "end": 19.12
+    },
+    {
+      "text": "river",
+      "start": 19.12,
+      "end": 19.52
+    },
+    {
+      "text": "did",
+      "start": 19.52,
+      "end": 19.6
+    },
+    {
+      "text": "not",
+      "start": 19.6,
+      "end": 19.84
+    },
+    {
+      "text": "make",
+      "start": 19.84,
+      "end": 20.0
+    },
+    {
+      "text": "the",
+      "start": 20.0,
+      "end": 20.08
+    },
+    {
+      "text": "heat",
+      "start": 20.08,
+      "end": 20.32
+    },
+    {
+      "text": "feel",
+      "start": 20.32,
+      "end": 20.56
+    },
+    {
+      "text": "distant",
+      "start": 20.56,
+      "end": 21.12
+    }
+  ],
+  "text": "There was no modern fire brigade to arrive with engines and breathing equipment. Londoners worked with the means they had: buckets, water squirts and tools for pulling buildings apart. Soldiers also helped. Firebreaks could fail when wind carried burning material beyond them. Pepys described showers of embers over the Thames. Even the river did not make the heat feel distant.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "649e980f14712e352a81ed4869eb82e75fe574e4f2396d7d891e76f22ee8793b"
+}

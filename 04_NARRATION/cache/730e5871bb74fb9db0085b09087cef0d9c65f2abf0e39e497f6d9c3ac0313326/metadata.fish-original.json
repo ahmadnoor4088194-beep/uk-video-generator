@@ -1,0 +1,125 @@
+{
+  "duration": 6.92,
+  "words": [
+    {
+      "text": "It",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "sounds",
+      "start": 0.08,
+      "end": 0.4
+    },
+    {
+      "text": "like",
+      "start": 0.4,
+      "end": 0.56
+    },
+    {
+      "text": "a",
+      "start": 0.56,
+      "end": 0.64
+    },
+    {
+      "text": "joke",
+      "start": 0.64,
+      "end": 1.12
+    },
+    {
+      "text": "until",
+      "start": 1.28,
+      "end": 1.6
+    },
+    {
+      "text": "you",
+      "start": 1.6,
+      "end": 1.76
+    },
+    {
+      "text": "remember",
+      "start": 1.76,
+      "end": 2.08
+    },
+    {
+      "text": "the",
+      "start": 2.08,
+      "end": 2.16
+    },
+    {
+      "text": "burning",
+      "start": 2.16,
+      "end": 2.56
+    },
+    {
+      "text": "streets",
+      "start": 2.56,
+      "end": 3.04
+    },
+    {
+      "text": "around",
+      "start": 3.04,
+      "end": 3.36
+    },
+    {
+      "text": "them",
+      "start": 3.36,
+      "end": 3.6
+    },
+    {
+      "text": "This",
+      "start": 4.16,
+      "end": 4.32
+    },
+    {
+      "text": "was",
+      "start": 4.32,
+      "end": 4.48
+    },
+    {
+      "text": "one",
+      "start": 4.48,
+      "end": 4.8
+    },
+    {
+      "text": "household",
+      "start": 4.8,
+      "end": 5.36
+    },
+    {
+      "text": "trying",
+      "start": 5.36,
+      "end": 5.68
+    },
+    {
+      "text": "to",
+      "start": 5.68,
+      "end": 5.68
+    },
+    {
+      "text": "save",
+      "start": 5.68,
+      "end": 6.08
+    },
+    {
+      "text": "what",
+      "start": 6.08,
+      "end": 6.24
+    },
+    {
+      "text": "it",
+      "start": 6.24,
+      "end": 6.32
+    },
+    {
+      "text": "could",
+      "start": 6.32,
+      "end": 6.72
+    }
+  ],
+  "text": "It sounds like a joke, until you remember the burning streets around them. This was one household trying to save what it could.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "d2e5d0eced4c23c2020ed615eca0d04cbfac0345f334f703c979f1aafb3dceb1"
+}

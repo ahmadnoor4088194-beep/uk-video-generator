@@ -1,0 +1,480 @@
+{
+  "duration": 40.78,
+  "words": [
+    {
+      "text": "In",
+      "start": 0.16,
+      "end": 0.32
+    },
+    {
+      "text": "nineteen",
+      "start": 0.32,
+      "end": 0.72
+    },
+    {
+      "text": "twenty",
+      "start": 0.72,
+      "end": 1.12
+    },
+    {
+      "text": "eight",
+      "start": 1.12,
+      "end": 1.36
+    },
+    {
+      "text": "detailed",
+      "start": 1.76,
+      "end": 2.24
+    },
+    {
+      "text": "investigations",
+      "start": 2.24,
+      "end": 3.2
+    },
+    {
+      "text": "began",
+      "start": 3.2,
+      "end": 3.68
+    },
+    {
+      "text": "under",
+      "start": 3.68,
+      "end": 3.92
+    },
+    {
+      "text": "the",
+      "start": 3.92,
+      "end": 4.08
+    },
+    {
+      "text": "archaeologist",
+      "start": 4.08,
+      "end": 4.96
+    },
+    {
+      "text": "Vere",
+      "start": 4.96,
+      "end": 5.36
+    },
+    {
+      "text": "Gordon",
+      "start": 5.36,
+      "end": 5.84
+    },
+    {
+      "text": "Childe",
+      "start": 5.84,
+      "end": 6.4
+    },
+    {
+      "text": "His",
+      "start": 7.04,
+      "end": 7.2
+    },
+    {
+      "text": "team",
+      "start": 7.2,
+      "end": 7.52
+    },
+    {
+      "text": "included",
+      "start": 7.52,
+      "end": 8.0
+    },
+    {
+      "text": "local",
+      "start": 8.0,
+      "end": 8.4
+    },
+    {
+      "text": "workers",
+      "start": 8.4,
+      "end": 8.96
+    },
+    {
+      "text": "and",
+      "start": 8.96,
+      "end": 9.12
+    },
+    {
+      "text": "trained",
+      "start": 9.12,
+      "end": 9.52
+    },
+    {
+      "text": "researchers",
+      "start": 9.52,
+      "end": 10.32
+    },
+    {
+      "text": "among",
+      "start": 10.64,
+      "end": 11.04
+    },
+    {
+      "text": "them",
+      "start": 11.04,
+      "end": 11.36
+    },
+    {
+      "text": "Margaret",
+      "start": 11.36,
+      "end": 11.84
+    },
+    {
+      "text": "Simpson",
+      "start": 11.84,
+      "end": 12.48
+    },
+    {
+      "text": "who",
+      "start": 12.8,
+      "end": 12.88
+    },
+    {
+      "text": "would",
+      "start": 12.88,
+      "end": 13.04
+    },
+    {
+      "text": "go",
+      "start": 13.04,
+      "end": 13.28
+    },
+    {
+      "text": "on",
+      "start": 13.28,
+      "end": 13.44
+    },
+    {
+      "text": "to",
+      "start": 13.44,
+      "end": 13.44
+    },
+    {
+      "text": "become",
+      "start": 13.52,
+      "end": 13.84
+    },
+    {
+      "text": "a",
+      "start": 13.84,
+      "end": 13.92
+    },
+    {
+      "text": "professional",
+      "start": 13.92,
+      "end": 14.56
+    },
+    {
+      "text": "archaeologist",
+      "start": 14.56,
+      "end": 15.52
+    },
+    {
+      "text": "in",
+      "start": 15.52,
+      "end": 15.6
+    },
+    {
+      "text": "Scotland",
+      "start": 15.6,
+      "end": 16.24
+    },
+    {
+      "text": "More",
+      "start": 16.96,
+      "end": 17.2
+    },
+    {
+      "text": "structures",
+      "start": 17.2,
+      "end": 17.84
+    },
+    {
+      "text": "and",
+      "start": 17.84,
+      "end": 18.0
+    },
+    {
+      "text": "passages",
+      "start": 18.0,
+      "end": 18.64
+    },
+    {
+      "text": "were",
+      "start": 18.64,
+      "end": 18.8
+    },
+    {
+      "text": "uncovered",
+      "start": 18.8,
+      "end": 19.44
+    },
+    {
+      "text": "The",
+      "start": 20.0,
+      "end": 20.08
+    },
+    {
+      "text": "emerging",
+      "start": 20.08,
+      "end": 20.64
+    },
+    {
+      "text": "picture",
+      "start": 20.64,
+      "end": 20.96
+    },
+    {
+      "text": "was",
+      "start": 20.96,
+      "end": 21.2
+    },
+    {
+      "text": "not",
+      "start": 21.2,
+      "end": 21.52
+    },
+    {
+      "text": "of",
+      "start": 21.52,
+      "end": 21.6
+    },
+    {
+      "text": "a",
+      "start": 21.6,
+      "end": 21.6
+    },
+    {
+      "text": "collection",
+      "start": 21.6,
+      "end": 22.24
+    },
+    {
+      "text": "of",
+      "start": 22.24,
+      "end": 22.4
+    },
+    {
+      "text": "isolated",
+      "start": 22.4,
+      "end": 22.96
+    },
+    {
+      "text": "ruins",
+      "start": 22.96,
+      "end": 23.6
+    },
+    {
+      "text": "but",
+      "start": 23.84,
+      "end": 24.0
+    },
+    {
+      "text": "of",
+      "start": 24.0,
+      "end": 24.08
+    },
+    {
+      "text": "a",
+      "start": 24.08,
+      "end": 24.16
+    },
+    {
+      "text": "settlement",
+      "start": 24.16,
+      "end": 24.8
+    },
+    {
+      "text": "with",
+      "start": 24.8,
+      "end": 24.96
+    },
+    {
+      "text": "a",
+      "start": 24.96,
+      "end": 25.04
+    },
+    {
+      "text": "recognisable",
+      "start": 25.04,
+      "end": 26.0
+    },
+    {
+      "text": "internal",
+      "start": 26.0,
+      "end": 26.64
+    },
+    {
+      "text": "layout",
+      "start": 26.64,
+      "end": 27.12
+    },
+    {
+      "text": "House",
+      "start": 27.68,
+      "end": 28.08
+    },
+    {
+      "text": "followed",
+      "start": 28.08,
+      "end": 28.48
+    },
+    {
+      "text": "house",
+      "start": 28.48,
+      "end": 29.04
+    },
+    {
+      "text": "and",
+      "start": 29.36,
+      "end": 29.52
+    },
+    {
+      "text": "the",
+      "start": 29.52,
+      "end": 29.52
+    },
+    {
+      "text": "spaces",
+      "start": 29.52,
+      "end": 30.08
+    },
+    {
+      "text": "between",
+      "start": 30.08,
+      "end": 30.64
+    },
+    {
+      "text": "them",
+      "start": 30.64,
+      "end": 30.88
+    },
+    {
+      "text": "mattered",
+      "start": 30.88,
+      "end": 31.28
+    },
+    {
+      "text": "as",
+      "start": 31.28,
+      "end": 31.44
+    },
+    {
+      "text": "much",
+      "start": 31.44,
+      "end": 31.68
+    },
+    {
+      "text": "as",
+      "start": 31.68,
+      "end": 31.84
+    },
+    {
+      "text": "the",
+      "start": 31.84,
+      "end": 32.0
+    },
+    {
+      "text": "individual",
+      "start": 32.0,
+      "end": 32.64
+    },
+    {
+      "text": "rooms",
+      "start": 32.64,
+      "end": 33.2
+    },
+    {
+      "text": "The",
+      "start": 33.76,
+      "end": 33.76
+    },
+    {
+      "text": "surviving",
+      "start": 33.76,
+      "end": 34.48
+    },
+    {
+      "text": "beds",
+      "start": 34.48,
+      "end": 35.04
+    },
+    {
+      "text": "hearths",
+      "start": 35.04,
+      "end": 35.68
+    },
+    {
+      "text": "and",
+      "start": 35.68,
+      "end": 35.76
+    },
+    {
+      "text": "storage",
+      "start": 35.76,
+      "end": 36.32
+    },
+    {
+      "text": "spaces",
+      "start": 36.32,
+      "end": 36.88
+    },
+    {
+      "text": "offered",
+      "start": 37.12,
+      "end": 37.44
+    },
+    {
+      "text": "a",
+      "start": 37.44,
+      "end": 37.44
+    },
+    {
+      "text": "rare",
+      "start": 37.44,
+      "end": 37.92
+    },
+    {
+      "text": "connection",
+      "start": 37.92,
+      "end": 38.56
+    },
+    {
+      "text": "to",
+      "start": 38.56,
+      "end": 38.64
+    },
+    {
+      "text": "the",
+      "start": 38.64,
+      "end": 38.8
+    },
+    {
+      "text": "activities",
+      "start": 38.8,
+      "end": 39.44
+    },
+    {
+      "text": "of",
+      "start": 39.44,
+      "end": 39.6
+    },
+    {
+      "text": "the",
+      "start": 39.6,
+      "end": 39.68
+    },
+    {
+      "text": "inhabitants",
+      "start": 39.68,
+      "end": 40.56
+    }
+  ],
+  "text": "In nineteen twenty-eight, detailed investigations began under the archaeologist Vere Gordon Childe. His team included local workers and trained researchers, among them Margaret Simpson, who would go on to become a professional archaeologist in Scotland. More structures and passages were uncovered. The emerging picture was not of a collection of isolated ruins but of a settlement with a recognisable internal layout. House followed house, and the spaces between them mattered as much as the individual rooms. The surviving beds, hearths and storage spaces offered a rare connection to the activities of the inhabitants.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "a9c5be5c9cf35bb8f36c60572cdcc3a98bfeb439a7d705c64641d3c2af7bfd4e"
+}

@@ -1,0 +1,227 @@
+{
+  "voice_id": "542fc7aab61e4561bae5ebd536d717c0",
+  "model": "s3-pro-free",
+  "sample_rate": 48000,
+  "channels": 1,
+  "format": "PCM WAV 24-bit",
+  "files": [
+    {
+      "id": "L01",
+      "filename": "L01.wav",
+      "title": "Skara Brae: The Storm That Revealed a Village Older Than the Pyramids",
+      "duration": 407.3,
+      "word_count": 975,
+      "native_prosody_speed": 0.85,
+      "script": "The sea is restless on the western shore of Orkney. Beyond the breakers lies a landscape of grass, sand and low stone walls. Look down into one of the walls, though, and something extraordinary appears. There is a bed beside a hearth. There is a piece of furniture resembling a dresser. There is a doorway into a home whose builders never knew the Roman Empire, the Vikings, or the kingdom of Scotland. This is Skara Brae, and its story begins with a question. How did a village from the New Stone Age survive long enough for us to walk among its rooms?\n\nToday, Skara Brae stands close to the Bay of Skaill, on Mainland, the largest island of Orkney. But the landscape occupied by its earliest inhabitants was different. The settlement stood inland, near a body of fresh water, and a system of dunes separated it from the sea. The coastline that we recognise today had not yet formed. Remember that difference when looking at an illustration of the prehistoric village. We cannot simply put a roof over the present ruins and assume that everything beyond them looked as it does now.\n\nFor centuries, the visible remains were concealed beneath sand and vegetation. In eighteen fifty, stormy weather removed part of that covering. Stone structures emerged through the exposed ground. To someone looking at them for the first time, the discovery would have raised countless questions. Were they shelters, storerooms, or the remains of a much older settlement? The answer was not immediately apparent. There were no written records from the people who had occupied them, and no inscription that simply gave away the date of the buildings.\n\nWilliam Watt investigated the site in the years after that storm. Early excavators exposed several houses and a connecting passage, and collected objects from the ruins. Each room contained clues that could be compared with discoveries elsewhere. Yet the early work belonged to an age when archaeology was still developing its methods. A beautiful object could attract considerable attention, while the soil around it might receive far less careful recording than would be expected today. As a result, part of the story depends on what survived in the ground and part on what the excavators chose to document.\n\nThe sea had not finished with the village. In nineteen twenty-four, another serious storm destroyed what was left of one of the houses, known to archaeologists as House Three. The site entered State care, and a protective wall was built along the shore during the following years. Work to protect and present the remains also led to further discoveries. There was a striking paradox here. The weather that first revealed the settlement could also remove it for ever. The task was now to understand the site while preserving as much of it as possible.\n\nIn nineteen twenty-eight, detailed investigations began under the archaeologist Vere Gordon Childe. His team included local workers and trained researchers, among them Margaret Simpson, who would go on to become a professional archaeologist in Scotland. More structures and passages were uncovered. The emerging picture was not of a collection of isolated ruins but of a settlement with a recognisable internal layout. House followed house, and the spaces between them mattered as much as the individual rooms. The surviving beds, hearths and storage spaces offered a rare connection to the activities of the inhabitants.\n\nChilde's excavations were immensely important, but even an experienced archaeologist could be wrong about the village's age. He originally interpreted it as Pictish, a much later period of Scottish history. Comparisons with ancient pottery subsequently helped challenge that interpretation. In the early nineteen seventies, new investigations led by David Clarke and Anna Ritchie brought more evidence, including radiocarbon dating, to the study of the site. The settlement belonged to the Neolithic, thousands of years earlier than the society Childe had imagined.\n\nRadiocarbon dates are not simply numbers stamped on the walls. They are estimates derived from suitable ancient material. Archaeologists also consider the relationship between the objects, deposits and structures from which the material came. More recent statistical study of the dates, discussed in Historic Environment Scotland's detailed account of Skara Brae, indicates occupation on the site in the later fourth millennium before Christ. The earliest houses which survive today appear to have been constructed near the beginning of the third millennium. There was a period of interruption, followed by rebuilding and further occupation.\n\nThat is a remarkable timescale. Well before the familiar monuments of Roman Britain, generations of people in Orkney were shaping their homes from carefully selected stone. The village is often described as being older than the Egyptian pyramids. It is an effective way of placing its origins in a world very different from our own. But the comparison should not suggest that every visible wall is the same age. Skara Brae changed as different generations built, altered and occupied the settlement.\n\nIn nineteen ninety-nine, Skara Brae became part of the Heart of Neolithic Orkney World Heritage Site. Its companions include a great tomb at Maeshowe and the monumental stone circles at Stenness and Brodgar. These places reveal different aspects of an extraordinary prehistoric landscape. At Skara Brae, we encounter something especially intimate: the physical setting of ordinary actions, the places people stored possessions, prepared food, rested and worked.\n\nFour and a half thousand years after its principal settlement was abandoned, the village is still teaching us how to read the past. A storm brought it back into view. Excavators followed the evidence, and later scientists revised the story. We may never know the names of the people who once entered its low stone doorways. Yet their houses have survived to challenge our picture of prehistoric Britain. They remind us that history is not only the story of kings and battles. Sometimes its most astonishing discovery is a home.",
+      "sha256": "94369f64aa77bf49069c94b993ce8b5a23035bb1f09adcb1248f5c1d476b009a",
+      "peak_dbfs": -1.2096149000212513,
+      "peak_attenuation_db": -1.637168714243737,
+      "warnings": [
+        "Raw Fish word timings invalid in paragraph 1",
+        "Raw Fish word timings invalid in paragraph 2",
+        "Raw Fish word timings invalid in paragraph 3",
+        "Raw Fish word timings invalid in paragraph 4",
+        "Raw Fish word timings invalid in paragraph 5",
+        "Raw Fish word timings invalid in paragraph 6",
+        "Raw Fish word timings invalid in paragraph 7",
+        "Raw Fish word timings invalid in paragraph 9",
+        "Raw Fish word timings invalid in paragraph 11"
+      ],
+      "timings_available": false
+    },
+    {
+      "id": "L02",
+      "filename": "L02.wav",
+      "title": "How Stone Age Britain Built Homes That Survived 5,000 Years",
+      "duration": 416.52,
+      "word_count": 971,
+      "native_prosody_speed": 0.85,
+      "script": "Imagine a home with no electric light, no metal nails and no glass windows. Now imagine that, thousands of years after the family has gone, an archaeologist can still recognise the place where they slept, the space where they kept possessions and the hearth around which they gathered. That is the extraordinary architectural achievement of Skara Brae. On the island of Mainland in Orkney, prehistoric builders created houses so enduring that the surviving stone interiors remain astonishingly familiar. How did they do it, and what can those rooms really tell us?\n\nFirst, consider the material beneath their feet. Orkney offers abundant stone that can be broken into relatively flat pieces. Such slabs can be placed in courses, set upright as partitions, or used to create shelves and compartments. Carefully arranged pieces of stone can form stable walls without the cement mortar familiar to modern builders. The achievement required observation, knowledge of the material and considerable labour. A wall that looks simple in a photograph contains the accumulated decisions of people who understood how individual pieces behaved under pressure.\n\nThe houses at Skara Brae were not a single building project frozen in time. They developed through successive periods of occupation. Earlier buildings were more independent, with spaces between them. Later, some passageways were enclosed and buildings were remodelled. What visitors see now is the result of that evolution. It is tempting to imagine an architect drawing the entire settlement in one design, but the evidence instead points towards a community that kept adapting the place in which it lived.\n\nOne important feature was the wall itself. Builders created inner and outer faces from stone, with material packed between them. Clay and various other substances, including sand, ash and the accumulated debris of human occupation, helped form the core. Archaeologists call accumulated domestic waste midden. The houses were also surrounded by deposits that supported and sheltered their structures. This was not simply a matter of building a wall and walking away. The surrounding material, the shape of the walls and the relationship between neighbouring buildings formed part of the way the settlement worked.\n\nStep through a reconstructed entrance and imagine arriving inside a single main room. In several houses, a central hearth defines the interior. Stone-built enclosures on either side are generally identified as beds. A stone object commonly known as a dresser stands prominently within the room. There are also compartments within the walls. These are not complete household inventories. Any soft bedding, wooden containers or clothing would have been much less likely to survive. Stone furniture is conspicuous because it is the material that has endured.\n\nThe word dresser evokes a piece of furniture in a modern kitchen. But the exact purpose of Skara Brae's stone dressers is not certain. They may have been used for storage or display, perhaps including particularly valued possessions. Their position suggests that they mattered within the arrangement of the room. It does not tell us precisely what was placed on each shelf. Likewise, we cannot assign the beds to particular people simply from their size or location. An honest reconstruction can make the room feel inhabited without pretending to identify its former occupants.\n\nLook towards the middle of the floor. A hearth offered a place to create heat, prepare food and provide light. The archaeological remains tell us where fires burned, not every detail of how they were managed. A reconstruction must consider ventilation, particularly because the original roofs have largely disappeared. What shape those roofs took, and how they were supported, remains uncertain. Various materials have been suggested, including types of thatch and structural supports made from available resources. No single imagined roof should be presented as an archaeological certainty.\n\nThere are other, less immediately recognisable details. Some stone boxes were built into the floors and may have served practical purposes, such as storing or preparing fishing bait. Archaeologists have recorded drains beneath parts of the village. Such features demonstrate thoughtful management of the spaces in and around the houses. They invite fascinating comparisons with modern household arrangements, but those comparisons have limits. A channel beneath a floor does not, on its own, establish that every house enjoyed a modern-style bathroom or flushing toilet.\n\nNot every structure followed the same pattern. One larger building, commonly called Structure Eight, differs from the typical houses. It has a distinctive hearth and lacks the usual arrangement of bed enclosures. Researchers have suggested a workshop or some other special activity. This is a useful reminder that a prehistoric settlement contained spaces for more than sleeping and cooking. People made tools, worked materials and learned skills from one another. The remains of their buildings give us an opportunity to ask where that work took place.\n\nThe landscape was important too. The houses were originally inland beside fresh water, not perched on the edge of the same open bay that visitors see today. We can imagine people tending animals, gathering materials and moving between their homes and the surrounding land. Bones and plant remains provide evidence of a farming community, supplemented by other resources. Those activities required tools, storage and practical knowledge developed over generations. A well-built home was part of a much larger system.\n\nThousands of years later, the survival of these stone rooms presents an architectural lesson. The arrangement of spaces, the choice of materials and the repeated alteration of buildings tell us far more than an impressive monument alone. Here is a place shaped by human needs, by knowledge of stone and by the practical challenges of living together. Skara Brae does not reveal every aspect of a Neolithic household. The missing roofs, organic possessions and countless unrecorded decisions are part of the mystery. But the enduring walls give us an extraordinary glimpse of something we understand today: the art of making a place into a home.",
+      "sha256": "88d1b3229ab7e5b8e379649d518fcfaab757a976e5c4913eb649b778664309d0",
+      "peak_dbfs": -1.2096149000212513,
+      "peak_attenuation_db": -1.5746407690434114,
+      "warnings": [
+        "Raw Fish word timings invalid in paragraph 1",
+        "Raw Fish word timings invalid in paragraph 2",
+        "Raw Fish word timings invalid in paragraph 3",
+        "Raw Fish word timings invalid in paragraph 4",
+        "Raw Fish word timings invalid in paragraph 5",
+        "Raw Fish word timings invalid in paragraph 6",
+        "Raw Fish word timings invalid in paragraph 7",
+        "Raw Fish word timings invalid in paragraph 9",
+        "Raw Fish word timings invalid in paragraph 10",
+        "Raw Fish word timings invalid in paragraph 11"
+      ],
+      "timings_available": false
+    },
+    {
+      "id": "L03",
+      "filename": "L03.wav",
+      "title": "Why Did Skara Brae Disappear? The Truth Behind the Mystery",
+      "duration": 431.24,
+      "word_count": 992,
+      "native_prosody_speed": 0.85,
+      "script": "Sometimes the most unsettling mystery is not what archaeologists find, but what they cannot find. At Skara Brae, stone rooms still contain the familiar outline of a household. Beds, hearths and compartments remain, but the people who used them have gone. It is easy to imagine a sudden catastrophe: a terrible storm, a frantic departure, a village lost in a single night. Such a story is dramatic. Yet the scientific evidence tells us something more complicated, and perhaps even more fascinating. The disappearance of Skara Brae was not necessarily one event.\n\nTo understand the puzzle, begin with time. The settlement belongs to the Neolithic, the period in which farming communities established an increasingly monumental stone-built landscape in Orkney. But people did not occupy Skara Brae continuously from its beginnings to its end. Recent analysis of radiocarbon dates indicates that there was activity on the site in the later fourth millennium before Christ. The surviving early houses were built near the beginning of the third millennium. Close study of layers in and around the buildings reveals changes that could never be understood by looking at a single ruined wall.\n\nAn interruption appears to have occurred around twenty-eight hundred before Christ. The precise range is uncertain, because dates derived from archaeological material are estimates. An accumulation of sand between phases of occupation suggests that encroaching sand may have played an important part in that temporary abandonment. People later returned. Houses were constructed, older rooms were altered, and parts of the settlement were used again. The existence of this earlier interruption is a vital clue. It shows that a community could face environmental problems, leave a place, and subsequently re-establish itself there.\n\nThe later village continued in use into the middle of the third millennium. Estimates place its final principal abandonment somewhere around twenty-five hundred before Christ. That does not mean there was a recorded day when every household left. Some later activity has been detected, including evidence from long after the main Neolithic settlement had ceased to function. The archaeological distinction is important. The end of the village as a living community is not necessarily the end of all human presence on the site.\n\nWhat might have changed in those centuries? The surroundings of Skara Brae were once very different from the coastline we see today. Sand could move across the landscape, and the relationship between fresh water, usable agricultural land and the sea could alter. Environmental deterioration is one explanation discussed by researchers. But there are several possible contributing factors. Changes in the wider society of Neolithic Orkney may also have affected the settlement. Neither an environmental crisis nor a social transformation can be reconstructed in its full detail from the abandoned rooms.\n\nThe people who lived here were not simply surviving on whatever they could find on the shore. Remains of cattle, sheep or goats, pigs and barley indicate the importance of farming. Fish remains include species such as cod and saithe, which could be taken relatively close to land. Hunting and gathering added to the resources available to the community. These discoveries tell us about food, work and the surrounding environment. They also suggest that any substantial changes to the landscape would have mattered to a settlement whose livelihood depended on it.\n\nOther clues come from the smaller objects. Archaeologists recovered pottery, bone tools, ornaments and elaborately shaped stones. Some have patterns that required careful craftsmanship. Decorated pottery known as Grooved Ware links Skara Brae to broader developments in Neolithic Britain and Ireland. Jewellery and carved stone objects have been interpreted as hints of wealth and status. This raises a provocative possibility. Perhaps at least some residents occupied a privileged position in Orkney's society. The interpretation is plausible, but we cannot prove the identity or rank of an individual from a single object.\n\nLook beyond Skara Brae towards the other extraordinary monuments of Mainland Orkney. At the Stones of Stenness and the Ring of Brodgar, communities created immense arrangements of upright stone. Maeshowe contains a carefully constructed burial chamber whose passage is illuminated by the setting sun at midwinter. At the Ness of Brodgar, archaeological remains reveal a complex landscape of buildings and activity. These sites were not necessarily all built or used at the same moment. Together, however, they show that Skara Brae belonged to a wider world, with shared ideas and changing social relationships.\n\nOne of the greatest temptations in prehistoric archaeology is to turn a striking object into proof of a dramatic event. A piece of jewellery cannot demonstrate that its owner fled in terror. A room filled with sand cannot, by itself, tell us exactly when the sand entered it. An unusual building does not reveal its precise purpose without further evidence. At Skara Brae, different interpretations of the final abandonment remain possible. The strongest story is not an invented last night, but the patient process of distinguishing what is known from what is suspected.\n\nThere is an uncomfortable modern parallel. Since the great storm of eighteen fifty exposed part of the site, the sea has remained a major threat. Another storm damaged it in nineteen twenty-four. A sea wall was constructed, and the condition of the monument continues to be monitored. Historic Environment Scotland identifies coastal erosion and rising sea levels as serious long-term risks. Conservation itself has become an ongoing effort to preserve the evidence before more of it disappears.\n\nToday, the empty rooms of Skara Brae are neither a complete record of an ancient society nor a puzzle with one obvious solution. They are fragments of a world in motion. People arrived, built homes, faced changing conditions, left, returned and eventually abandoned the settlement. The exact reasons for that final departure are still unknown. We should resist the urge to fill the silence with a legend. The truth that remains is remarkable enough. A village survived beneath the sand for millennia, and its unfinished story continues to change the way we understand prehistoric Britain.",
+      "sha256": "f208c6172f3165b585bfcf490ac8c6fe4a0d852b4d9bfcfd3941c59384b9dfb4",
+      "peak_dbfs": -1.2096149000212513,
+      "peak_attenuation_db": -1.6691736575034286,
+      "warnings": [
+        "Raw Fish word timings invalid in paragraph 1",
+        "Raw Fish word timings invalid in paragraph 2",
+        "Raw Fish word timings invalid in paragraph 4",
+        "Raw Fish word timings invalid in paragraph 5",
+        "Raw Fish word timings invalid in paragraph 6",
+        "Raw Fish word timings invalid in paragraph 7",
+        "Raw Fish word timings invalid in paragraph 8",
+        "Raw Fish word timings invalid in paragraph 9",
+        "Raw Fish word timings invalid in paragraph 10",
+        "Raw Fish word timings invalid in paragraph 11"
+      ],
+      "timings_available": false
+    },
+    {
+      "id": "S01",
+      "filename": "S01.wav",
+      "title": "The Storm That Revealed a Stone Age Village",
+      "duration": 43.46,
+      "word_count": 95,
+      "native_prosody_speed": 0.82,
+      "script": "A storm revealed an entire prehistoric village in Scotland. In eighteen fifty, fierce weather stripped sand and vegetation from part of the Bay of Skaill in Orkney. Beneath it were stone rooms with passages, beds and hearths. The discovery became known as Skara Brae. Archaeologists later found evidence that people had lived on the site around five thousand years ago. But the storm that exposed the village also revealed its greatest danger. Another storm in nineteen twenty-four destroyed the remains of one house. The sea had uncovered a treasure, and could take it away again.",
+      "sha256": "a89663452385a708d758261c1eda8a317bd581366b4d1bb187c06e22f3f7bb77",
+      "peak_dbfs": -1.2096149000212513,
+      "peak_attenuation_db": -1.5064115791263888,
+      "warnings": [],
+      "timings_available": true
+    },
+    {
+      "id": "S02",
+      "filename": "S02.wav",
+      "title": "Britain\u2019s Village Older Than the Pyramids",
+      "duration": 40.58,
+      "word_count": 95,
+      "native_prosody_speed": 0.82,
+      "script": "These houses in Orkney are older than the world of pharaohs that built the Great Pyramid. Archaeological evidence indicates that occupation began at Skara Brae in the later fourth millennium before Christ. The earliest houses still surviving were constructed near the beginning of the third millennium. People then remodelled the settlement and built new rooms. So it would be wrong to give every visible wall the same birthday. What makes the site remarkable is the preservation of the interiors. Stone beds, hearths and storage spaces connect us directly to the everyday world of prehistoric Britain.",
+      "sha256": "c75dcd2610e2d4bd9e56f62ca752caa912f1dccdda3ceb99d1eb22c287c3d8e1",
+      "peak_dbfs": -1.2096154951009999,
+      "peak_attenuation_db": -1.3110094691218308,
+      "warnings": [
+        "Raw Fish word timings invalid in paragraph 1"
+      ],
+      "timings_available": false
+    },
+    {
+      "id": "S03",
+      "filename": "S03.wav",
+      "title": "Inside a 5,000-Year-Old Bedroom",
+      "duration": 41.88,
+      "word_count": 93,
+      "native_prosody_speed": 0.82,
+      "script": "Would you recognise a five-thousand-year-old bedroom? Look inside a stone house at Skara Brae. Beside the hearth are enclosures made from upright slabs, usually interpreted as beds. Another piece of stone furniture resembles a dresser, with spaces that might have held important possessions. But the objects that once made the room comfortable, such as soft bedding and clothing, have largely vanished. We cannot tell exactly who slept on each side. What survived is not an entire prehistoric home, but its extraordinary stone framework. It is a room from a world without written records.",
+      "sha256": "9549c75eebdf7dd3eb4c7a804a14387d23c0a148207b2448a6e648d5dd425979",
+      "peak_dbfs": -1.2096149000212513,
+      "peak_attenuation_db": -1.344057286416391,
+      "warnings": [
+        "Raw Fish word timings invalid in paragraph 1"
+      ],
+      "timings_available": false
+    },
+    {
+      "id": "S04",
+      "filename": "S04.wav",
+      "title": "Why Skara Brae Was Built with Midden",
+      "duration": 44.76,
+      "word_count": 97,
+      "native_prosody_speed": 0.82,
+      "script": "Prehistoric builders in Orkney had an ingenious way to make their stone houses more substantial. At Skara Brae, many walls were constructed with two stone faces. The space between them was packed with materials including clay, sand and traces of domestic rubbish. Archaeologists call accumulated household waste midden. Deposits around the buildings also helped shelter the structures. The village grew and changed through different phases, rather than appearing from one single plan. We may not know exactly how every roof was built, but the surviving walls show a community adapting its architecture to local materials and conditions.",
+      "sha256": "632d199c1dd24ff6b4c899227bd8b67be32f1a164e330a1097fabd81c89bbeb1",
+      "peak_dbfs": -1.2096149000212513,
+      "peak_attenuation_db": -1.6244655275707953,
+      "warnings": [
+        "Raw Fish word timings invalid in paragraph 1"
+      ],
+      "timings_available": false
+    },
+    {
+      "id": "S05",
+      "filename": "S05.wav",
+      "title": "Did Stone Age Britain Have Plumbing?",
+      "duration": 37.74,
+      "word_count": 89,
+      "native_prosody_speed": 0.82,
+      "script": "Did a Stone Age village have plumbing? Beneath some of the rooms at Skara Brae, archaeologists have recorded channels interpreted as drains. Small stone boxes were also set into floors. Some might have been used for activities connected with fishing. These features show that Neolithic builders thought carefully about the practical use of their houses. But a drain is not proof that they possessed a modern flushing toilet. Archaeologists distinguish the channel they can examine from the purpose they infer. That difference makes the village more fascinating, not less.",
+      "sha256": "96bde2cd2b6e8bfd2e4b7046ed8a0a2539e47276af327b9d1166f8c3a18fd3dc",
+      "peak_dbfs": -1.2096154951009999,
+      "peak_attenuation_db": -1.3356828654055262,
+      "warnings": [
+        "Raw Fish word timings invalid in paragraph 1"
+      ],
+      "timings_available": false
+    },
+    {
+      "id": "S06",
+      "filename": "S06.wav",
+      "title": "The Ancient Stone Objects Nobody Can Fully Explain",
+      "duration": 46.28,
+      "word_count": 96,
+      "native_prosody_speed": 0.82,
+      "script": "What was this beautifully carved stone object used for? At Skara Brae, archaeologists found shaped and decorated stones alongside jewellery, pottery and tools. Making them required care and skill. Some of the unusual objects have been interpreted as signs of power or prestige, suggesting that certain villagers may have occupied an important position in society. But no surviving label explains exactly what they meant. Avoid assuming every carved stone was a weapon, a religious object or a toy. It is the mystery of an ancient possession, and the human craftsmanship behind it, that makes it extraordinary.",
+      "sha256": "f163caef7c613ec825959f02703b6e0b5e94bfda460e7a456d6faf2b58d69f84",
+      "peak_dbfs": -1.2096149000212513,
+      "peak_attenuation_db": -1.070740865916331,
+      "warnings": [
+        "Raw Fish word timings invalid in paragraph 1"
+      ],
+      "timings_available": false
+    },
+    {
+      "id": "S07",
+      "filename": "S07.wav",
+      "title": "What Did Stone Age Orcadians Eat?",
+      "duration": 44.08,
+      "word_count": 97,
+      "native_prosody_speed": 0.82,
+      "script": "What did people eat in prehistoric Orkney? Archaeologists at Skara Brae discovered bones from domestic animals, including cattle, pigs and sheep or goats, as well as remains of barley. Fish bones include cod and saithe. The evidence suggests that farming formed an important part of life, supplemented by fishing, hunting and gathering. It does not reveal the precise recipe served beside any particular hearth. Still, every recovered grain or fragment of bone helps rebuild a picture of daily life. Five thousand years ago, this was a community that knew its land, its animals and its surrounding waters.",
+      "sha256": "85f96a00ee38ffe2ba99ac956676f4ca9a61007906d20e1dc3ff325e12715808",
+      "peak_dbfs": -1.2096149000212513,
+      "peak_attenuation_db": -1.472344587516551,
+      "warnings": [
+        "Raw Fish word timings invalid in paragraph 1"
+      ],
+      "timings_available": false
+    },
+    {
+      "id": "S08",
+      "filename": "S08.wav",
+      "title": "Did Skara Brae Really Vanish in One Night?",
+      "duration": 48.1,
+      "word_count": 95,
+      "native_prosody_speed": 0.82,
+      "script": "Did everyone at Skara Brae vanish in a single night? The evidence tells a more complicated story. Researchers studying radiocarbon dates and occupation layers identified a temporary interruption around twenty-eight hundred before Christ, possibly caused by accumulating sand. Later, people returned and remodelled the village. The principal settlement was finally abandoned roughly around twenty-five hundred before Christ. Changing environmental conditions and shifts in society may have contributed, but no one knows the exact reason. A dramatic final storm makes a compelling legend. The real mystery is a village that changed, adapted and eventually fell silent.",
+      "sha256": "64c8c89c2ebd495b6fb63f7cab93a2536b47f0a59004e2e11c30428ee33f1571",
+      "peak_dbfs": -1.2096149000212513,
+      "peak_attenuation_db": -1.53493141829854,
+      "warnings": [
+        "Raw Fish word timings invalid in paragraph 1"
+      ],
+      "timings_available": false
+    },
+    {
+      "id": "S09",
+      "filename": "S09.wav",
+      "title": "Why a 5,000-Year-Old House Needed a New Roof",
+      "duration": 43.68,
+      "word_count": 94,
+      "native_prosody_speed": 0.82,
+      "script": "Even a five-thousand-year-old house needs a roof. At Skara Brae, the well-preserved structure known as House Seven received a glass covering in nineteen thirty-two. It was intended to protect fragile stone carvings. But the glass caused troublesome changes in temperature and moisture, damaging the delicate stone. In two thousand and seven, conservation specialists replaced it with a lighter, vegetation-covered roof designed to create a more stable environment. This is not a reconstruction of the original Neolithic roof. It is modern protection for ancient evidence. Sometimes preserving history means changing the way we shelter it.",
+      "sha256": "873fe13366694d441cf1f397f2e13ed2e9eb962f1843b8907ba3d48b28b1949f",
+      "peak_dbfs": -1.2096149000212513,
+      "peak_attenuation_db": -1.2376910030685995,
+      "warnings": [
+        "Raw Fish word timings invalid in paragraph 1"
+      ],
+      "timings_available": false
+    }
+  ],
+  "text_modifications": null,
+  "delivery": "Dry narration only; native Fish prosody speed 0.85 for long and 0.82 for short; no post-production time stretching."
+}

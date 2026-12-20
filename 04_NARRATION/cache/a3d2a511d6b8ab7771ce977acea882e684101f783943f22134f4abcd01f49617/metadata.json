@@ -1,0 +1,779 @@
+{
+  "duration": 29.26,
+  "words": [
+    {
+      "text": "That",
+      "start": 0.0,
+      "end": 0.24
+    },
+    {
+      "text": "is",
+      "start": 0.24,
+      "end": 0.32
+    },
+    {
+      "text": "the",
+      "start": 0.32,
+      "end": 0.48
+    },
+    {
+      "text": "real",
+      "start": 0.48,
+      "end": 0.8
+    },
+    {
+      "text": "revelation",
+      "start": 0.8,
+      "end": 1.44
+    },
+    {
+      "text": "in",
+      "start": 1.44,
+      "end": 1.52
+    },
+    {
+      "text": "Pepys's",
+      "start": 1.52,
+      "end": 1.92
+    },
+    {
+      "text": "account",
+      "start": 1.92,
+      "end": 2.24
+    },
+    {
+      "text": "The",
+      "start": 2.88,
+      "end": 2.96
+    },
+    {
+      "text": "Great",
+      "start": 2.96,
+      "end": 3.2
+    },
+    {
+      "text": "Fire",
+      "start": 3.2,
+      "end": 3.52
+    },
+    {
+      "text": "was",
+      "start": 3.52,
+      "end": 3.76
+    },
+    {
+      "text": "not",
+      "start": 3.76,
+      "end": 4.0
+    },
+    {
+      "text": "experienced",
+      "start": 4.0,
+      "end": 4.64
+    },
+    {
+      "text": "as",
+      "start": 4.64,
+      "end": 4.8
+    },
+    {
+      "text": "a",
+      "start": 4.83,
+      "end": 4.86
+    },
+    {
+      "text": "completed",
+      "start": 4.86,
+      "end": 5.44
+    },
+    {
+      "text": "chapter",
+      "start": 5.44,
+      "end": 5.92
+    },
+    {
+      "text": "with",
+      "start": 5.92,
+      "end": 6.08
+    },
+    {
+      "text": "a",
+      "start": 6.12,
+      "end": 6.15
+    },
+    {
+      "text": "clear",
+      "start": 6.15,
+      "end": 6.48
+    },
+    {
+      "text": "beginning",
+      "start": 6.48,
+      "end": 7.12
+    },
+    {
+      "text": "middle",
+      "start": 7.12,
+      "end": 7.52
+    },
+    {
+      "text": "and",
+      "start": 7.52,
+      "end": 7.6
+    },
+    {
+      "text": "end",
+      "start": 7.68,
+      "end": 8.0
+    },
+    {
+      "text": "It",
+      "start": 8.56,
+      "end": 8.64
+    },
+    {
+      "text": "arrived",
+      "start": 8.64,
+      "end": 9.04
+    },
+    {
+      "text": "through",
+      "start": 9.04,
+      "end": 9.28
+    },
+    {
+      "text": "warnings",
+      "start": 9.28,
+      "end": 10.0
+    },
+    {
+      "text": "changing",
+      "start": 10.0,
+      "end": 10.56
+    },
+    {
+      "text": "views",
+      "start": 10.56,
+      "end": 11.04
+    },
+    {
+      "text": "rumours",
+      "start": 11.2,
+      "end": 11.84
+    },
+    {
+      "text": "journeys",
+      "start": 11.92,
+      "end": 12.56
+    },
+    {
+      "text": "decisions",
+      "start": 12.56,
+      "end": 13.2
+    },
+    {
+      "text": "and",
+      "start": 13.2,
+      "end": 13.36
+    },
+    {
+      "text": "frightening",
+      "start": 13.36,
+      "end": 13.92
+    },
+    {
+      "text": "discoveries",
+      "start": 13.92,
+      "end": 14.64
+    },
+    {
+      "text": "The",
+      "start": 15.15,
+      "end": 15.27
+    },
+    {
+      "text": "witness",
+      "start": 15.27,
+      "end": 15.6
+    },
+    {
+      "text": "could",
+      "start": 15.6,
+      "end": 15.76
+    },
+    {
+      "text": "be",
+      "start": 15.76,
+      "end": 15.92
+    },
+    {
+      "text": "observant",
+      "start": 15.92,
+      "end": 16.48
+    },
+    {
+      "text": "and",
+      "start": 16.48,
+      "end": 16.72
+    },
+    {
+      "text": "mistaken",
+      "start": 16.72,
+      "end": 17.28
+    },
+    {
+      "text": "active",
+      "start": 17.6,
+      "end": 18.08
+    },
+    {
+      "text": "and",
+      "start": 18.08,
+      "end": 18.16
+    },
+    {
+      "text": "exhausted",
+      "start": 18.16,
+      "end": 18.88
+    },
+    {
+      "text": "serious",
+      "start": 19.12,
+      "end": 19.76
+    },
+    {
+      "text": "and",
+      "start": 19.76,
+      "end": 19.92
+    },
+    {
+      "text": "unexpectedly",
+      "start": 20.0,
+      "end": 20.72
+    },
+    {
+      "text": "funny",
+      "start": 20.72,
+      "end": 21.12
+    },
+    {
+      "text": "Reading",
+      "start": 21.68,
+      "end": 22.0
+    },
+    {
+      "text": "him",
+      "start": 22.0,
+      "end": 22.16
+    },
+    {
+      "text": "carefully",
+      "start": 22.16,
+      "end": 22.64
+    },
+    {
+      "text": "gives",
+      "start": 22.64,
+      "end": 22.88
+    },
+    {
+      "text": "us",
+      "start": 22.88,
+      "end": 23.04
+    },
+    {
+      "text": "more",
+      "start": 23.04,
+      "end": 23.36
+    },
+    {
+      "text": "than",
+      "start": 23.36,
+      "end": 23.52
+    },
+    {
+      "text": "a",
+      "start": 23.55,
+      "end": 23.61
+    },
+    {
+      "text": "dramatic",
+      "start": 23.61,
+      "end": 24.0
+    },
+    {
+      "text": "story",
+      "start": 24.0,
+      "end": 24.48
+    },
+    {
+      "text": "It",
+      "start": 24.8,
+      "end": 24.96
+    },
+    {
+      "text": "shows",
+      "start": 24.96,
+      "end": 25.28
+    },
+    {
+      "text": "how",
+      "start": 25.28,
+      "end": 25.44
+    },
+    {
+      "text": "history",
+      "start": 25.44,
+      "end": 25.92
+    },
+    {
+      "text": "is",
+      "start": 25.92,
+      "end": 26.08
+    },
+    {
+      "text": "built",
+      "start": 26.08,
+      "end": 26.4
+    },
+    {
+      "text": "from",
+      "start": 26.4,
+      "end": 26.56
+    },
+    {
+      "text": "human",
+      "start": 26.56,
+      "end": 26.96
+    },
+    {
+      "text": "knowledge",
+      "start": 26.96,
+      "end": 27.44
+    },
+    {
+      "text": "that",
+      "start": 27.44,
+      "end": 27.52
+    },
+    {
+      "text": "was",
+      "start": 27.52,
+      "end": 27.68
+    },
+    {
+      "text": "incomplete",
+      "start": 27.76,
+      "end": 28.4
+    },
+    {
+      "text": "at",
+      "start": 28.4,
+      "end": 28.56
+    },
+    {
+      "text": "the",
+      "start": 28.56,
+      "end": 28.64
+    },
+    {
+      "text": "time",
+      "start": 28.64,
+      "end": 29.04
+    }
+  ],
+  "text": "That is the real revelation in Pepys's account. The Great Fire was not experienced as a completed chapter with a clear beginning, middle and end. It arrived through warnings, changing views, rumours, journeys, decisions and frightening discoveries. The witness could be observant and mistaken, active and exhausted, serious and unexpectedly funny. Reading him carefully gives us more than a dramatic story. It shows how history is built from human knowledge that was incomplete at the time.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "f8620a972f653fc76bf4585e60642abe7240a9e020cd51a0375fc1a0fce76e27",
+  "original_fish_words": [
+    {
+      "text": "That",
+      "start": 0.0,
+      "end": 0.24
+    },
+    {
+      "text": "is",
+      "start": 0.24,
+      "end": 0.32
+    },
+    {
+      "text": "the",
+      "start": 0.32,
+      "end": 0.48
+    },
+    {
+      "text": "real",
+      "start": 0.48,
+      "end": 0.8
+    },
+    {
+      "text": "revelation",
+      "start": 0.8,
+      "end": 1.44
+    },
+    {
+      "text": "in",
+      "start": 1.44,
+      "end": 1.52
+    },
+    {
+      "text": "Pepys's",
+      "start": 1.52,
+      "end": 1.92
+    },
+    {
+      "text": "account",
+      "start": 1.92,
+      "end": 2.24
+    },
+    {
+      "text": "The",
+      "start": 2.88,
+      "end": 2.96
+    },
+    {
+      "text": "Great",
+      "start": 2.96,
+      "end": 3.2
+    },
+    {
+      "text": "Fire",
+      "start": 3.2,
+      "end": 3.52
+    },
+    {
+      "text": "was",
+      "start": 3.52,
+      "end": 3.76
+    },
+    {
+      "text": "not",
+      "start": 3.76,
+      "end": 4.0
+    },
+    {
+      "text": "experienced",
+      "start": 4.0,
+      "end": 4.64
+    },
+    {
+      "text": "as",
+      "start": 4.64,
+      "end": 4.8
+    },
+    {
+      "text": "a",
+      "start": 4.8,
+      "end": 4.8
+    },
+    {
+      "text": "completed",
+      "start": 4.8,
+      "end": 5.44
+    },
+    {
+      "text": "chapter",
+      "start": 5.44,
+      "end": 5.92
+    },
+    {
+      "text": "with",
+      "start": 5.92,
+      "end": 6.08
+    },
+    {
+      "text": "a",
+      "start": 6.08,
+      "end": 6.08
+    },
+    {
+      "text": "clear",
+      "start": 6.08,
+      "end": 6.48
+    },
+    {
+      "text": "beginning",
+      "start": 6.48,
+      "end": 7.12
+    },
+    {
+      "text": "middle",
+      "start": 7.12,
+      "end": 7.52
+    },
+    {
+      "text": "and",
+      "start": 7.52,
+      "end": 7.6
+    },
+    {
+      "text": "end",
+      "start": 7.68,
+      "end": 8.0
+    },
+    {
+      "text": "It",
+      "start": 8.56,
+      "end": 8.64
+    },
+    {
+      "text": "arrived",
+      "start": 8.64,
+      "end": 9.04
+    },
+    {
+      "text": "through",
+      "start": 9.04,
+      "end": 9.28
+    },
+    {
+      "text": "warnings",
+      "start": 9.28,
+      "end": 10.0
+    },
+    {
+      "text": "changing",
+      "start": 10.0,
+      "end": 10.56
+    },
+    {
+      "text": "views",
+      "start": 10.56,
+      "end": 11.04
+    },
+    {
+      "text": "rumours",
+      "start": 11.2,
+      "end": 11.84
+    },
+    {
+      "text": "journeys",
+      "start": 11.92,
+      "end": 12.56
+    },
+    {
+      "text": "decisions",
+      "start": 12.56,
+      "end": 13.2
+    },
+    {
+      "text": "and",
+      "start": 13.2,
+      "end": 13.36
+    },
+    {
+      "text": "frightening",
+      "start": 13.36,
+      "end": 13.92
+    },
+    {
+      "text": "discoveries",
+      "start": 13.92,
+      "end": 14.64
+    },
+    {
+      "text": "The",
+      "start": 15.2,
+      "end": 15.2
+    },
+    {
+      "text": "witness",
+      "start": 15.2,
+      "end": 15.6
+    },
+    {
+      "text": "could",
+      "start": 15.6,
+      "end": 15.76
+    },
+    {
+      "text": "be",
+      "start": 15.76,
+      "end": 15.92
+    },
+    {
+      "text": "observant",
+      "start": 15.92,
+      "end": 16.48
+    },
+    {
+      "text": "and",
+      "start": 16.48,
+      "end": 16.72
+    },
+    {
+      "text": "mistaken",
+      "start": 16.72,
+      "end": 17.28
+    },
+    {
+      "text": "active",
+      "start": 17.6,
+      "end": 18.08
+    },
+    {
+      "text": "and",
+      "start": 18.08,
+      "end": 18.16
+    },
+    {
+      "text": "exhausted",
+      "start": 18.16,
+      "end": 18.88
+    },
+    {
+      "text": "serious",
+      "start": 19.12,
+      "end": 19.76
+    },
+    {
+      "text": "and",
+      "start": 19.76,
+      "end": 19.92
+    },
+    {
+      "text": "unexpectedly",
+      "start": 20.0,
+      "end": 20.72
+    },
+    {
+      "text": "funny",
+      "start": 20.72,
+      "end": 21.12
+    },
+    {
+      "text": "Reading",
+      "start": 21.68,
+      "end": 22.0
+    },
+    {
+      "text": "him",
+      "start": 22.0,
+      "end": 22.16
+    },
+    {
+      "text": "carefully",
+      "start": 22.16,
+      "end": 22.64
+    },
+    {
+      "text": "gives",
+      "start": 22.64,
+      "end": 22.88
+    },
+    {
+      "text": "us",
+      "start": 22.88,
+      "end": 23.04
+    },
+    {
+      "text": "more",
+      "start": 23.04,
+      "end": 23.36
+    },
+    {
+      "text": "than",
+      "start": 23.36,
+      "end": 23.52
+    },
+    {
+      "text": "a",
+      "start": 23.52,
+      "end": 23.52
+    },
+    {
+      "text": "dramatic",
+      "start": 23.52,
+      "end": 24.0
+    },
+    {
+      "text": "story",
+      "start": 24.0,
+      "end": 24.48
+    },
+    {
+      "text": "It",
+      "start": 24.8,
+      "end": 24.96
+    },
+    {
+      "text": "shows",
+      "start": 24.96,
+      "end": 25.28
+    },
+    {
+      "text": "how",
+      "start": 25.28,
+      "end": 25.44
+    },
+    {
+      "text": "history",
+      "start": 25.44,
+      "end": 25.92
+    },
+    {
+      "text": "is",
+      "start": 25.92,
+      "end": 26.08
+    },
+    {
+      "text": "built",
+      "start": 26.08,
+      "end": 26.4
+    },
+    {
+      "text": "from",
+      "start": 26.4,
+      "end": 26.56
+    },
+    {
+      "text": "human",
+      "start": 26.56,
+      "end": 26.96
+    },
+    {
+      "text": "knowledge",
+      "start": 26.96,
+      "end": 27.44
+    },
+    {
+      "text": "that",
+      "start": 27.44,
+      "end": 27.52
+    },
+    {
+      "text": "was",
+      "start": 27.52,
+      "end": 27.68
+    },
+    {
+      "text": "incomplete",
+      "start": 27.76,
+      "end": 28.4
+    },
+    {
+      "text": "at",
+      "start": 28.4,
+      "end": 28.56
+    },
+    {
+      "text": "the",
+      "start": 28.56,
+      "end": 28.64
+    },
+    {
+      "text": "time",
+      "start": 28.64,
+      "end": 29.04
+    }
+  ],
+  "alignment_method": "Fish timing with acoustically matched repairs",
+  "repaired_word_indices": [
+    15,
+    19,
+    37,
+    58
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "folder_url": "https://drive.google.com/drive/folders/1vBjtsJPCWG9bbtGUMbFeSAbbff4Ld2_6",
+  "reason_for_parts": "Connector transfer limit is 100 MiB; original archive is 213633213 bytes.",
+  "original_wav_bytes_preserved": true,
+  "md5_readback_verified": true,
+  "files": [
+    {
+      "id": "1fjhYqrEAsjspGjGq--g1E5W-M5TD4mBU",
+      "name": "Skara-Brae-Voiceovers-Part-1.zip",
+      "url": "https://drive.google.com/file/d/1fjhYqrEAsjspGjGq--g1E5W-M5TD4mBU/view?usp=drivesdk"
+    },
+    {
+      "id": "1OX1dZb3Sgh7RCvSSmFqbdjbMuDeDMLY8",
+      "name": "Skara-Brae-Voiceovers-Part-2.zip",
+      "url": "https://drive.google.com/file/d/1OX1dZb3Sgh7RCvSSmFqbdjbMuDeDMLY8/view?usp=drivesdk"
+    },
+    {
+      "id": "15Ic9xMqBhznqQhf22i_GZEQh3sphB_qn",
+      "name": "Skara-Brae-Voiceovers-Part-3.zip",
+      "url": "https://drive.google.com/file/d/15Ic9xMqBhznqQhf22i_GZEQh3sphB_qn/view?usp=drivesdk"
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "status": "draft; narration timestamps required before final shot timing",
+  "sources": "01_RESEARCH/source-register.md",
+  "visual_policy": "All new imagery is labelled reconstruction; search asset index first; preserve imported assets; period review mandatory",
+  "sections": [
+    {
+      "paragraph": 1,
+      "narration": "What would you save if your city began to burn? In September sixteen sixty-six, Londoners faced that question in streets filling with smoke. Some carried bedding. Others dragged furniture towards the river. Samuel Pepys would eventually bury wine and Parmesan cheese. The small, almost absurd detail survives inside the record of an immense catastrophe.",
+      "visual_subjects": [
+        "Burning waterfront wide",
+        "Bedding carried down stairs",
+        "Household chest on cart",
+        "Wine and cheese still life"
+      ],
+      "timing": "derive from Fish word timestamps",
+      "asset_status": "missing except draft river reconstruction"
+    },
+    {
+      "paragraph": 2,
+      "narration": "The fire began in the early hours of Sunday, the second of September, at Thomas Farriner's bakery in Pudding Lane. Beyond that starting point lay a city dangerously ready to burn. Timber buildings crowded together. Narrow streets separated houses and shops. After a dry summer, a strong wind helped turn a local emergency into a spreading disaster.",
+      "visual_subjects": [
+        "Pudding Lane bakery exterior",
+        "Embers near oven",
+        "Close timber houses",
+        "Dry roof timbers",
+        "Windblown smoke"
+      ],
+      "timing": "derive from Fish word timestamps",
+      "asset_status": "missing except draft river reconstruction"
+    },
+    {
+      "paragraph": 3,
+      "narration": "At about three that morning, Pepys was woken by his servant Jane. He looked towards the fire, decided that it seemed far enough away, and went back to bed. This was not the calm of a man who knew what would happen. It was the ordinary mistake of believing that trouble, for the moment, belonged somewhere else.",
+      "visual_subjects": [
+        "Candlelit room",
+        "Anonymous servant at doorway",
+        "Distant fire through window",
+        "Quiet chamber"
+      ],
+      "timing": "derive from Fish word timestamps",
+      "asset_status": "missing except draft river reconstruction"
+    },
+    {
+      "paragraph": 4,
+      "narration": "By morning, that distance was shrinking. Pepys went to the Tower and then took a boat onto the Thames. From the water he saw people trying to move their possessions while the fire advanced. Some stayed until the flames reached their homes. Others climbed between riverside stairs or scrambled into boats. Escape depended on a route remaining open.",
+      "visual_subjects": [
+        "Tower vantage",
+        "Small Thames rowing boat",
+        "Riverside stairs",
+        "Families boarding boats",
+        "Goods on quay"
+      ],
+      "timing": "derive from Fish word timestamps",
+      "asset_status": "missing except draft river reconstruction"
+    },
+    {
+      "paragraph": 5,
+      "narration": "The Thames became both a refuge and a crowded moving storehouse. Boats carried household goods away from the burning waterfront. Pepys noticed possessions floating in the river. His diary keeps returning to things being carried, loaded and moved again. A bed or a chest could represent years of work. Saving it might mean delaying the moment of departure.",
+      "visual_subjects": [
+        "Cargo lighter",
+        "Household chest",
+        "Bedstead on boat",
+        "Floating objects",
+        "Crowded landing"
+      ],
+      "timing": "derive from Fish word timestamps",
+      "asset_status": "missing except draft river reconstruction"
+    },
+    {
+      "paragraph": 6,
+      "narration": "He travelled to Whitehall and described the danger to the king. In Pepys's account, he urged that houses should be pulled down to stop the fire. The logic was brutal: destroy some buildings before the flames could reach them, and create a gap that might protect the rest. But such a decision meant deliberately sacrificing somebody's home.",
+      "visual_subjects": [
+        "Whitehall exterior",
+        "Royal council room reconstruction",
+        "Hand-drawn firebreak diagram",
+        "Marked timber house"
+      ],
+      "timing": "derive from Fish word timestamps",
+      "asset_status": "missing except draft river reconstruction"
+    },
+    {
+      "paragraph": 7,
+      "narration": "Orders alone could not make the work easy. Pepys found the Lord Mayor exhausted. The fire was moving faster than houses could be brought down. Along the river stood warehouses containing materials that fed the flames. Meanwhile, the streets filled with carts, horses and people carrying goods. The struggle to save individual households unfolded inside the struggle to save the city.",
+      "visual_subjects": [
+        "Exhausted civic officer reconstruction",
+        "Workers with hooks",
+        "River warehouses",
+        "Casks and timber",
+        "Congested street"
+      ],
+      "timing": "derive from Fish word timestamps",
+      "asset_status": "missing except draft river reconstruction"
+    },
+    {
+      "paragraph": 8,
+      "narration": "There was no modern fire brigade to arrive with engines and breathing equipment. Londoners worked with the means they had: buckets, water squirts and tools for pulling buildings apart. Soldiers also helped. Firebreaks could fail when wind carried burning material beyond them. Pepys described showers of embers over the Thames. Even the river did not make the heat feel distant.",
+      "visual_subjects": [
+        "Leather buckets",
+        "Water squirt",
+        "Fire hooks",
+        "Soldiers helping civilians",
+        "Windblown embers"
+      ],
+      "timing": "derive from Fish word timestamps",
+      "asset_status": "missing except draft river reconstruction"
+    },
+    {
+      "paragraph": 9,
+      "narration": "By Tuesday, the fourth of September, the emergency was close to Pepys's own workplace and home. He spent hours getting possessions away by boat. Then he turned to the garden. His diary records papers being placed in one pit. Later, he and Sir William Penn dug another, putting wine into the ground. Pepys added his Parmesan cheese and other things.",
+      "visual_subjects": [
+        "Office papers",
+        "Boat being loaded",
+        "Garden pit",
+        "Wine vessels",
+        "Parmesan cheese"
+      ],
+      "timing": "derive from Fish word timestamps",
+      "asset_status": "missing except draft river reconstruction"
+    },
+    {
+      "paragraph": 10,
+      "narration": "It is tempting to tell that story only as a joke. Yet its setting changes its meaning. Around him, people were deciding what could be carried, what could be hidden, and what had to be abandoned. The cheese is memorable because it is so particular. It brings a vast historical event down to the scale of one household trying to preserve something familiar.",
+      "visual_subjects": [
+        "Garden at dusk",
+        "Hands with wrapped possessions",
+        "Abandoned household chair",
+        "Two figures digging"
+      ],
+      "timing": "derive from Fish word timestamps",
+      "asset_status": "missing except draft river reconstruction"
+    },
+    {
+      "paragraph": 11,
+      "narration": "That night, Pepys described the sky lit by fire. News reached him that old Saint Paul's had burned. This was the medieval cathedral, not the domed building we know today. In Tower Street, he also witnessed houses being blown up to create gaps. He wrote that the destruction frightened people, but that it stopped the fire where it was done.",
+      "visual_subjects": [
+        "Firelit skyline",
+        "Medieval St Paul silhouette without spire or dome",
+        "Tower Street clearance",
+        "Demolished houses; no spectacular invented blast"
+      ],
+      "timing": "derive from Fish word timestamps",
+      "asset_status": "missing except draft river reconstruction"
+    },
+    {
+      "paragraph": 12,
+      "narration": "Across four days, the fire devastated much of the City. For those who escaped, the ordeal did not end when the flames were checked. People had carried their lives onto boats or out towards open ground. Behind them were ruined homes, workplaces and churches. The scale of the loss belongs to history; the exhaustion of facing it belongs to human experience.",
+      "visual_subjects": [
+        "Smoke over ruins",
+        "Families leaving city",
+        "Shelter on open ground",
+        "Salvaged possessions"
+      ],
+      "timing": "derive from Fish word timestamps",
+      "asset_status": "missing except draft river reconstruction"
+    },
+    {
+      "paragraph": 13,
+      "narration": "Rebuilding took years. New rules favoured brick and stone over timber, and some streets were widened. Christopher Wren's grand plan for a completely rearranged city was not adopted in full, although his churches and new Saint Paul's transformed its skyline. The Monument, designed by Wren and Robert Hooke, later gave the disaster a permanent place in London's streets.",
+      "visual_subjects": [
+        "Brick wall construction",
+        "Wider street reconstruction",
+        "Wren plan treated as proposal",
+        "Later St Paul exterior clearly dated",
+        "Monument clearly dated after fire"
+      ],
+      "timing": "derive from Fish word timestamps",
+      "asset_status": "missing except draft river reconstruction"
+    },
+    {
+      "paragraph": 14,
+      "narration": "The fire is often remembered through those buildings. Pepys leaves another kind of memorial: people in motion, boats piled with belongings, and a garden used as a hiding place. His diary cannot tell us every Londoner's story. It can make one question feel immediate again. If the warning came tonight, what would you carry, and what would you leave behind?",
+      "visual_subjects": [
+        "River at dawn",
+        "Quiet ruined street",
+        "Saved household objects",
+        "Garden soil detail",
+        "Thames reflection"
+      ],
+      "timing": "derive from Fish word timestamps",
+      "asset_status": "missing except draft river reconstruction"
+    }
+  ]
+}

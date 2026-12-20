@@ -1,0 +1,410 @@
+{
+  "duration": 32.26,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.16,
+      "end": 0.24
+    },
+    {
+      "text": "houses",
+      "start": 0.24,
+      "end": 0.72
+    },
+    {
+      "text": "at",
+      "start": 0.72,
+      "end": 0.8
+    },
+    {
+      "text": "Skara",
+      "start": 0.8,
+      "end": 1.28
+    },
+    {
+      "text": "Brae",
+      "start": 1.28,
+      "end": 1.6
+    },
+    {
+      "text": "were",
+      "start": 1.6,
+      "end": 1.76
+    },
+    {
+      "text": "not",
+      "start": 1.76,
+      "end": 2.0
+    },
+    {
+      "text": "a",
+      "start": 2.0,
+      "end": 2.08
+    },
+    {
+      "text": "single",
+      "start": 2.08,
+      "end": 2.56
+    },
+    {
+      "text": "building",
+      "start": 2.56,
+      "end": 3.04
+    },
+    {
+      "text": "project",
+      "start": 3.04,
+      "end": 3.52
+    },
+    {
+      "text": "frozen",
+      "start": 3.52,
+      "end": 4.0
+    },
+    {
+      "text": "in",
+      "start": 4.0,
+      "end": 4.16
+    },
+    {
+      "text": "time",
+      "start": 4.16,
+      "end": 4.64
+    },
+    {
+      "text": "They",
+      "start": 5.28,
+      "end": 5.36
+    },
+    {
+      "text": "developed",
+      "start": 5.36,
+      "end": 5.92
+    },
+    {
+      "text": "through",
+      "start": 5.92,
+      "end": 6.08
+    },
+    {
+      "text": "successive",
+      "start": 6.08,
+      "end": 6.88
+    },
+    {
+      "text": "periods",
+      "start": 6.88,
+      "end": 7.36
+    },
+    {
+      "text": "of",
+      "start": 7.36,
+      "end": 7.44
+    },
+    {
+      "text": "occupation",
+      "start": 7.44,
+      "end": 8.24
+    },
+    {
+      "text": "Earlier",
+      "start": 8.96,
+      "end": 9.36
+    },
+    {
+      "text": "buildings",
+      "start": 9.36,
+      "end": 9.84
+    },
+    {
+      "text": "were",
+      "start": 9.84,
+      "end": 9.92
+    },
+    {
+      "text": "more",
+      "start": 9.92,
+      "end": 10.24
+    },
+    {
+      "text": "independent",
+      "start": 10.24,
+      "end": 10.96
+    },
+    {
+      "text": "with",
+      "start": 11.04,
+      "end": 11.2
+    },
+    {
+      "text": "spaces",
+      "start": 11.2,
+      "end": 11.76
+    },
+    {
+      "text": "between",
+      "start": 11.76,
+      "end": 12.24
+    },
+    {
+      "text": "them",
+      "start": 12.24,
+      "end": 12.48
+    },
+    {
+      "text": "Later",
+      "start": 13.04,
+      "end": 13.6
+    },
+    {
+      "text": "some",
+      "start": 13.6,
+      "end": 13.92
+    },
+    {
+      "text": "passageways",
+      "start": 13.92,
+      "end": 14.64
+    },
+    {
+      "text": "were",
+      "start": 14.64,
+      "end": 14.8
+    },
+    {
+      "text": "enclosed",
+      "start": 14.8,
+      "end": 15.52
+    },
+    {
+      "text": "and",
+      "start": 15.52,
+      "end": 15.68
+    },
+    {
+      "text": "buildings",
+      "start": 15.68,
+      "end": 16.16
+    },
+    {
+      "text": "were",
+      "start": 16.16,
+      "end": 16.24
+    },
+    {
+      "text": "remodelled",
+      "start": 16.32,
+      "end": 17.04
+    },
+    {
+      "text": "What",
+      "start": 17.6,
+      "end": 17.84
+    },
+    {
+      "text": "visitors",
+      "start": 17.84,
+      "end": 18.32
+    },
+    {
+      "text": "see",
+      "start": 18.32,
+      "end": 18.56
+    },
+    {
+      "text": "now",
+      "start": 18.56,
+      "end": 19.04
+    },
+    {
+      "text": "is",
+      "start": 19.04,
+      "end": 19.28
+    },
+    {
+      "text": "the",
+      "start": 19.28,
+      "end": 19.36
+    },
+    {
+      "text": "result",
+      "start": 19.36,
+      "end": 19.84
+    },
+    {
+      "text": "of",
+      "start": 19.84,
+      "end": 20.0
+    },
+    {
+      "text": "that",
+      "start": 20.0,
+      "end": 20.16
+    },
+    {
+      "text": "evolution",
+      "start": 20.16,
+      "end": 20.88
+    },
+    {
+      "text": "It",
+      "start": 21.44,
+      "end": 21.6
+    },
+    {
+      "text": "is",
+      "start": 21.6,
+      "end": 21.76
+    },
+    {
+      "text": "tempting",
+      "start": 21.76,
+      "end": 22.24
+    },
+    {
+      "text": "to",
+      "start": 22.24,
+      "end": 22.4
+    },
+    {
+      "text": "imagine",
+      "start": 22.4,
+      "end": 22.8
+    },
+    {
+      "text": "an",
+      "start": 22.8,
+      "end": 22.96
+    },
+    {
+      "text": "architect",
+      "start": 22.96,
+      "end": 23.68
+    },
+    {
+      "text": "drawing",
+      "start": 23.68,
+      "end": 24.08
+    },
+    {
+      "text": "the",
+      "start": 24.08,
+      "end": 24.16
+    },
+    {
+      "text": "entire",
+      "start": 24.16,
+      "end": 24.72
+    },
+    {
+      "text": "settlement",
+      "start": 24.72,
+      "end": 25.28
+    },
+    {
+      "text": "in",
+      "start": 25.28,
+      "end": 25.52
+    },
+    {
+      "text": "one",
+      "start": 25.52,
+      "end": 25.76
+    },
+    {
+      "text": "design",
+      "start": 25.76,
+      "end": 26.32
+    },
+    {
+      "text": "but",
+      "start": 26.72,
+      "end": 26.88
+    },
+    {
+      "text": "the",
+      "start": 26.88,
+      "end": 27.04
+    },
+    {
+      "text": "evidence",
+      "start": 27.04,
+      "end": 27.52
+    },
+    {
+      "text": "instead",
+      "start": 27.52,
+      "end": 28.16
+    },
+    {
+      "text": "points",
+      "start": 28.16,
+      "end": 28.48
+    },
+    {
+      "text": "towards",
+      "start": 28.48,
+      "end": 28.8
+    },
+    {
+      "text": "a",
+      "start": 28.8,
+      "end": 28.8
+    },
+    {
+      "text": "community",
+      "start": 28.8,
+      "end": 29.52
+    },
+    {
+      "text": "that",
+      "start": 29.52,
+      "end": 29.68
+    },
+    {
+      "text": "kept",
+      "start": 29.68,
+      "end": 30.0
+    },
+    {
+      "text": "adapting",
+      "start": 30.0,
+      "end": 30.64
+    },
+    {
+      "text": "the",
+      "start": 30.64,
+      "end": 30.72
+    },
+    {
+      "text": "place",
+      "start": 30.72,
+      "end": 31.12
+    },
+    {
+      "text": "in",
+      "start": 31.12,
+      "end": 31.2
+    },
+    {
+      "text": "which",
+      "start": 31.2,
+      "end": 31.44
+    },
+    {
+      "text": "it",
+      "start": 31.44,
+      "end": 31.52
+    },
+    {
+      "text": "lived",
+      "start": 31.52,
+      "end": 32.0
+    }
+  ],
+  "text": "The houses at Skara Brae were not a single building project frozen in time. They developed through successive periods of occupation. Earlier buildings were more independent, with spaces between them. Later, some passageways were enclosed and buildings were remodelled. What visitors see now is the result of that evolution. It is tempting to imagine an architect drawing the entire settlement in one design, but the evidence instead points towards a community that kept adapting the place in which it lived.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "83cd0cbe8b240bf5f3261be4d27d8c00160c766acbe9711c53058dec300c5eb4"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "S06",
+  "filename": "S06.wav",
+  "title": "The Ancient Stone Objects Nobody Can Fully Explain",
+  "duration": 46.28,
+  "word_count": 96,
+  "native_prosody_speed": 0.82,
+  "script": "What was this beautifully carved stone object used for? At Skara Brae, archaeologists found shaped and decorated stones alongside jewellery, pottery and tools. Making them required care and skill. Some of the unusual objects have been interpreted as signs of power or prestige, suggesting that certain villagers may have occupied an important position in society. But no surviving label explains exactly what they meant. Avoid assuming every carved stone was a weapon, a religious object or a toy. It is the mystery of an ancient possession, and the human craftsmanship behind it, that makes it extraordinary.",
+  "sha256": "f163caef7c613ec825959f02703b6e0b5e94bfda460e7a456d6faf2b58d69f84",
+  "peak_dbfs": -1.2096149000212513,
+  "peak_attenuation_db": -1.070740865916331,
+  "warnings": [
+    "Raw Fish word timings invalid in paragraph 1"
+  ],
+  "timings_available": false
+}

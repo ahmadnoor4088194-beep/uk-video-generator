@@ -1,0 +1,16 @@
+{
+  "id": "S09",
+  "filename": "S09.wav",
+  "title": "Why a 5,000-Year-Old House Needed a New Roof",
+  "duration": 43.68,
+  "word_count": 94,
+  "native_prosody_speed": 0.82,
+  "script": "Even a five-thousand-year-old house needs a roof. At Skara Brae, the well-preserved structure known as House Seven received a glass covering in nineteen thirty-two. It was intended to protect fragile stone carvings. But the glass caused troublesome changes in temperature and moisture, damaging the delicate stone. In two thousand and seven, conservation specialists replaced it with a lighter, vegetation-covered roof designed to create a more stable environment. This is not a reconstruction of the original Neolithic roof. It is modern protection for ancient evidence. Sometimes preserving history means changing the way we shelter it.",
+  "sha256": "873fe13366694d441cf1f397f2e13ed2e9eb962f1843b8907ba3d48b28b1949f",
+  "peak_dbfs": -1.2096149000212513,
+  "peak_attenuation_db": -1.2376910030685995,
+  "warnings": [
+    "Raw Fish word timings invalid in paragraph 1"
+  ],
+  "timings_available": false
+}

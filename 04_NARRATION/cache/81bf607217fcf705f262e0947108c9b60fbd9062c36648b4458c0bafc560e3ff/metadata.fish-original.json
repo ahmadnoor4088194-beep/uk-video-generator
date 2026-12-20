@@ -1,0 +1,80 @@
+{
+  "duration": 3.9,
+  "words": [
+    {
+      "text": "This",
+      "start": 0.0,
+      "end": 0.16
+    },
+    {
+      "text": "is",
+      "start": 0.16,
+      "end": 0.32
+    },
+    {
+      "text": "a",
+      "start": 0.32,
+      "end": 0.32
+    },
+    {
+      "text": "short",
+      "start": 0.32,
+      "end": 0.72
+    },
+    {
+      "text": "British",
+      "start": 0.8,
+      "end": 1.12
+    },
+    {
+      "text": "English",
+      "start": 1.12,
+      "end": 1.52
+    },
+    {
+      "text": "voice",
+      "start": 1.52,
+      "end": 1.84
+    },
+    {
+      "text": "test",
+      "start": 1.84,
+      "end": 2.16
+    },
+    {
+      "text": "for",
+      "start": 2.16,
+      "end": 2.32
+    },
+    {
+      "text": "the",
+      "start": 2.32,
+      "end": 2.4
+    },
+    {
+      "text": "Great",
+      "start": 2.4,
+      "end": 2.72
+    },
+    {
+      "text": "Fire",
+      "start": 2.72,
+      "end": 3.12
+    },
+    {
+      "text": "of",
+      "start": 3.12,
+      "end": 3.2
+    },
+    {
+      "text": "London",
+      "start": 3.2,
+      "end": 3.68
+    }
+  ],
+  "text": "This is a short British English voice test for the Great Fire of London.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "ced13d782006c00dd67a8fdca52367db8af4beaa9c5a4326ada86b58fe40f092"
+}

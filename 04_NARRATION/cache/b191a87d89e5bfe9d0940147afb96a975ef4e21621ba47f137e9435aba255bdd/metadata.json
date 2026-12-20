@@ -1,0 +1,490 @@
+{
+  "duration": 41.88,
+  "words": [
+    {
+      "text": "Would",
+      "start": 0.08,
+      "end": 0.32
+    },
+    {
+      "text": "you",
+      "start": 0.32,
+      "end": 0.48
+    },
+    {
+      "text": "recognise",
+      "start": 0.48,
+      "end": 1.12
+    },
+    {
+      "text": "a",
+      "start": 1.12,
+      "end": 1.2
+    },
+    {
+      "text": "five",
+      "start": 1.2,
+      "end": 1.76
+    },
+    {
+      "text": "thousand",
+      "start": 1.76,
+      "end": 2.16
+    },
+    {
+      "text": "year",
+      "start": 2.16,
+      "end": 2.32
+    },
+    {
+      "text": "old",
+      "start": 2.32,
+      "end": 2.56
+    },
+    {
+      "text": "bedroom",
+      "start": 2.56,
+      "end": 3.2
+    },
+    {
+      "text": "Look",
+      "start": 3.92,
+      "end": 4.16
+    },
+    {
+      "text": "inside",
+      "start": 4.16,
+      "end": 4.56
+    },
+    {
+      "text": "a",
+      "start": 4.56,
+      "end": 4.64
+    },
+    {
+      "text": "stone",
+      "start": 4.64,
+      "end": 5.12
+    },
+    {
+      "text": "house",
+      "start": 5.12,
+      "end": 5.52
+    },
+    {
+      "text": "at",
+      "start": 5.52,
+      "end": 5.6
+    },
+    {
+      "text": "Skara",
+      "start": 5.6,
+      "end": 6.08
+    },
+    {
+      "text": "Brae",
+      "start": 6.08,
+      "end": 6.56
+    },
+    {
+      "text": "Beside",
+      "start": 7.2,
+      "end": 7.6
+    },
+    {
+      "text": "the",
+      "start": 7.6,
+      "end": 7.68
+    },
+    {
+      "text": "hearth",
+      "start": 7.68,
+      "end": 8.16
+    },
+    {
+      "text": "are",
+      "start": 8.16,
+      "end": 8.32
+    },
+    {
+      "text": "enclosures",
+      "start": 8.32,
+      "end": 9.04
+    },
+    {
+      "text": "made",
+      "start": 9.04,
+      "end": 9.28
+    },
+    {
+      "text": "from",
+      "start": 9.28,
+      "end": 9.52
+    },
+    {
+      "text": "upright",
+      "start": 9.52,
+      "end": 10.08
+    },
+    {
+      "text": "slabs",
+      "start": 10.08,
+      "end": 10.72
+    },
+    {
+      "text": "usually",
+      "start": 11.12,
+      "end": 11.52
+    },
+    {
+      "text": "interpreted",
+      "start": 11.52,
+      "end": 12.16
+    },
+    {
+      "text": "as",
+      "start": 12.16,
+      "end": 12.32
+    },
+    {
+      "text": "beds",
+      "start": 12.32,
+      "end": 12.96
+    },
+    {
+      "text": "Another",
+      "start": 13.76,
+      "end": 14.16
+    },
+    {
+      "text": "piece",
+      "start": 14.16,
+      "end": 14.48
+    },
+    {
+      "text": "of",
+      "start": 14.48,
+      "end": 14.56
+    },
+    {
+      "text": "stone",
+      "start": 14.56,
+      "end": 14.96
+    },
+    {
+      "text": "furniture",
+      "start": 14.96,
+      "end": 15.44
+    },
+    {
+      "text": "resembles",
+      "start": 15.44,
+      "end": 16.08
+    },
+    {
+      "text": "a",
+      "start": 16.08,
+      "end": 16.08
+    },
+    {
+      "text": "dresser",
+      "start": 16.08,
+      "end": 16.8
+    },
+    {
+      "text": "with",
+      "start": 17.12,
+      "end": 17.28
+    },
+    {
+      "text": "spaces",
+      "start": 17.28,
+      "end": 17.92
+    },
+    {
+      "text": "that",
+      "start": 17.92,
+      "end": 18.0
+    },
+    {
+      "text": "might",
+      "start": 18.0,
+      "end": 18.24
+    },
+    {
+      "text": "have",
+      "start": 18.24,
+      "end": 18.4
+    },
+    {
+      "text": "held",
+      "start": 18.4,
+      "end": 18.64
+    },
+    {
+      "text": "important",
+      "start": 18.64,
+      "end": 19.28
+    },
+    {
+      "text": "possessions",
+      "start": 19.28,
+      "end": 20.08
+    },
+    {
+      "text": "But",
+      "start": 20.8,
+      "end": 20.96
+    },
+    {
+      "text": "the",
+      "start": 20.96,
+      "end": 21.12
+    },
+    {
+      "text": "objects",
+      "start": 21.12,
+      "end": 21.68
+    },
+    {
+      "text": "that",
+      "start": 21.68,
+      "end": 21.76
+    },
+    {
+      "text": "once",
+      "start": 21.76,
+      "end": 22.16
+    },
+    {
+      "text": "made",
+      "start": 22.16,
+      "end": 22.4
+    },
+    {
+      "text": "the",
+      "start": 22.4,
+      "end": 22.48
+    },
+    {
+      "text": "room",
+      "start": 22.48,
+      "end": 22.72
+    },
+    {
+      "text": "comfortable",
+      "start": 22.72,
+      "end": 23.44
+    },
+    {
+      "text": "such",
+      "start": 23.6,
+      "end": 23.92
+    },
+    {
+      "text": "as",
+      "start": 23.92,
+      "end": 24.0
+    },
+    {
+      "text": "soft",
+      "start": 24.0,
+      "end": 24.48
+    },
+    {
+      "text": "bedding",
+      "start": 24.48,
+      "end": 24.96
+    },
+    {
+      "text": "and",
+      "start": 24.96,
+      "end": 25.04
+    },
+    {
+      "text": "clothing",
+      "start": 25.04,
+      "end": 25.68
+    },
+    {
+      "text": "have",
+      "start": 26.0,
+      "end": 26.16
+    },
+    {
+      "text": "largely",
+      "start": 26.16,
+      "end": 26.72
+    },
+    {
+      "text": "vanished",
+      "start": 26.72,
+      "end": 27.36
+    },
+    {
+      "text": "We",
+      "start": 28.08,
+      "end": 28.16
+    },
+    {
+      "text": "cannot",
+      "start": 28.16,
+      "end": 28.64
+    },
+    {
+      "text": "tell",
+      "start": 28.64,
+      "end": 28.88
+    },
+    {
+      "text": "exactly",
+      "start": 28.88,
+      "end": 29.44
+    },
+    {
+      "text": "who",
+      "start": 29.44,
+      "end": 29.76
+    },
+    {
+      "text": "slept",
+      "start": 29.76,
+      "end": 30.24
+    },
+    {
+      "text": "on",
+      "start": 30.24,
+      "end": 30.32
+    },
+    {
+      "text": "each",
+      "start": 30.32,
+      "end": 30.56
+    },
+    {
+      "text": "side",
+      "start": 30.56,
+      "end": 31.04
+    },
+    {
+      "text": "What",
+      "start": 31.76,
+      "end": 32.0
+    },
+    {
+      "text": "survived",
+      "start": 32.0,
+      "end": 32.64
+    },
+    {
+      "text": "is",
+      "start": 32.64,
+      "end": 32.8
+    },
+    {
+      "text": "not",
+      "start": 32.8,
+      "end": 33.04
+    },
+    {
+      "text": "an",
+      "start": 33.04,
+      "end": 33.2
+    },
+    {
+      "text": "entire",
+      "start": 33.2,
+      "end": 33.76
+    },
+    {
+      "text": "prehistoric",
+      "start": 33.76,
+      "end": 34.56
+    },
+    {
+      "text": "home",
+      "start": 34.56,
+      "end": 35.04
+    },
+    {
+      "text": "but",
+      "start": 35.44,
+      "end": 35.52
+    },
+    {
+      "text": "its",
+      "start": 35.52,
+      "end": 35.68
+    },
+    {
+      "text": "extraordinary",
+      "start": 35.68,
+      "end": 36.72
+    },
+    {
+      "text": "stone",
+      "start": 36.72,
+      "end": 37.2
+    },
+    {
+      "text": "framework",
+      "start": 37.2,
+      "end": 37.92
+    },
+    {
+      "text": "It",
+      "start": 38.48,
+      "end": 38.56
+    },
+    {
+      "text": "is",
+      "start": 38.56,
+      "end": 38.72
+    },
+    {
+      "text": "a",
+      "start": 38.72,
+      "end": 38.8
+    },
+    {
+      "text": "room",
+      "start": 38.8,
+      "end": 39.28
+    },
+    {
+      "text": "from",
+      "start": 39.28,
+      "end": 39.52
+    },
+    {
+      "text": "a",
+      "start": 39.52,
+      "end": 39.52
+    },
+    {
+      "text": "world",
+      "start": 39.52,
+      "end": 40.0
+    },
+    {
+      "text": "without",
+      "start": 40.0,
+      "end": 40.56
+    },
+    {
+      "text": "written",
+      "start": 40.56,
+      "end": 40.96
+    },
+    {
+      "text": "records",
+      "start": 40.96,
+      "end": 41.6
+    }
+  ],
+  "text": "Would you recognise a five-thousand-year-old bedroom? Look inside a stone house at Skara Brae. Beside the hearth are enclosures made from upright slabs, usually interpreted as beds. Another piece of stone furniture resembles a dresser, with spaces that might have held important possessions. But the objects that once made the room comfortable, such as soft bedding and clothing, have largely vanished. We cannot tell exactly who slept on each side. What survived is not an entire prehistoric home, but its extraordinary stone framework. It is a room from a world without written records.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "e262a8d5a9537a1f2c4491ba9b3941263e6cc2ebfa30f2eb5f669cf2b3d1313c"
+}

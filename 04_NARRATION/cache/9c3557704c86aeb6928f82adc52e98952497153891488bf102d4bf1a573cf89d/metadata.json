@@ -1,0 +1,145 @@
+{
+  "duration": 9.48,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "same",
+      "start": 0.08,
+      "end": 0.4
+    },
+    {
+      "text": "diary",
+      "start": 0.4,
+      "end": 0.8
+    },
+    {
+      "text": "records",
+      "start": 0.8,
+      "end": 1.12
+    },
+    {
+      "text": "office",
+      "start": 1.12,
+      "end": 1.6
+    },
+    {
+      "text": "papers",
+      "start": 1.6,
+      "end": 1.92
+    },
+    {
+      "text": "being",
+      "start": 1.92,
+      "end": 2.24
+    },
+    {
+      "text": "buried",
+      "start": 2.24,
+      "end": 2.56
+    },
+    {
+      "text": "too",
+      "start": 2.56,
+      "end": 2.88
+    },
+    {
+      "text": "Behind",
+      "start": 3.6,
+      "end": 3.92
+    },
+    {
+      "text": "the",
+      "start": 3.92,
+      "end": 4.0
+    },
+    {
+      "text": "famous",
+      "start": 4.0,
+      "end": 4.4
+    },
+    {
+      "text": "detail",
+      "start": 4.4,
+      "end": 4.8
+    },
+    {
+      "text": "lay",
+      "start": 4.8,
+      "end": 5.04
+    },
+    {
+      "text": "hours",
+      "start": 5.12,
+      "end": 5.6
+    },
+    {
+      "text": "of",
+      "start": 5.6,
+      "end": 5.68
+    },
+    {
+      "text": "work",
+      "start": 5.68,
+      "end": 6.08
+    },
+    {
+      "text": "difficult",
+      "start": 6.32,
+      "end": 6.8
+    },
+    {
+      "text": "choices",
+      "start": 6.8,
+      "end": 7.36
+    },
+    {
+      "text": "and",
+      "start": 7.6,
+      "end": 7.68
+    },
+    {
+      "text": "fear",
+      "start": 7.68,
+      "end": 8.08
+    },
+    {
+      "text": "of",
+      "start": 8.08,
+      "end": 8.24
+    },
+    {
+      "text": "what",
+      "start": 8.24,
+      "end": 8.4
+    },
+    {
+      "text": "the",
+      "start": 8.4,
+      "end": 8.48
+    },
+    {
+      "text": "night",
+      "start": 8.48,
+      "end": 8.72
+    },
+    {
+      "text": "would",
+      "start": 8.72,
+      "end": 8.88
+    },
+    {
+      "text": "bring",
+      "start": 8.88,
+      "end": 9.2
+    }
+  ],
+  "text": "The same diary records office papers being buried too. Behind the famous detail lay hours of work, difficult choices, and fear of what the night would bring.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "c4f0e57d6de7ef77dfc70da4543877cd5de9ae938e5861a0ed179ce4ced3f303"
+}

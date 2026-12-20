@@ -1,0 +1,738 @@
+{
+  "duration": 23.22,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "diary",
+      "start": 0.08,
+      "end": 0.48
+    },
+    {
+      "text": "also",
+      "start": 0.48,
+      "end": 0.8
+    },
+    {
+      "text": "records",
+      "start": 0.8,
+      "end": 1.28
+    },
+    {
+      "text": "news",
+      "start": 1.28,
+      "end": 1.68
+    },
+    {
+      "text": "arriving",
+      "start": 1.68,
+      "end": 2.08
+    },
+    {
+      "text": "from",
+      "start": 2.08,
+      "end": 2.24
+    },
+    {
+      "text": "other",
+      "start": 2.24,
+      "end": 2.4
+    },
+    {
+      "text": "people",
+      "start": 2.4,
+      "end": 2.88
+    },
+    {
+      "text": "That",
+      "start": 3.36,
+      "end": 3.52
+    },
+    {
+      "text": "distinction",
+      "start": 3.52,
+      "end": 4.08
+    },
+    {
+      "text": "matters",
+      "start": 4.08,
+      "end": 4.56
+    },
+    {
+      "text": "When",
+      "start": 5.04,
+      "end": 5.12
+    },
+    {
+      "text": "the",
+      "start": 5.12,
+      "end": 5.2
+    },
+    {
+      "text": "writer",
+      "start": 5.2,
+      "end": 5.44
+    },
+    {
+      "text": "reports",
+      "start": 5.44,
+      "end": 5.92
+    },
+    {
+      "text": "something",
+      "start": 5.92,
+      "end": 6.24
+    },
+    {
+      "text": "he",
+      "start": 6.24,
+      "end": 6.4
+    },
+    {
+      "text": "has",
+      "start": 6.4,
+      "end": 6.48
+    },
+    {
+      "text": "been",
+      "start": 6.48,
+      "end": 6.72
+    },
+    {
+      "text": "told",
+      "start": 6.72,
+      "end": 7.2
+    },
+    {
+      "text": "we",
+      "start": 7.44,
+      "end": 7.52
+    },
+    {
+      "text": "should",
+      "start": 7.52,
+      "end": 7.76
+    },
+    {
+      "text": "preserve",
+      "start": 7.76,
+      "end": 8.16
+    },
+    {
+      "text": "the",
+      "start": 8.16,
+      "end": 8.24
+    },
+    {
+      "text": "fact",
+      "start": 8.24,
+      "end": 8.64
+    },
+    {
+      "text": "that",
+      "start": 8.64,
+      "end": 8.72
+    },
+    {
+      "text": "it",
+      "start": 8.72,
+      "end": 8.8
+    },
+    {
+      "text": "is",
+      "start": 8.8,
+      "end": 8.96
+    },
+    {
+      "text": "a",
+      "start": 8.96,
+      "end": 9.04
+    },
+    {
+      "text": "report",
+      "start": 9.04,
+      "end": 9.6
+    },
+    {
+      "text": "Historians",
+      "start": 10.08,
+      "end": 10.64
+    },
+    {
+      "text": "can",
+      "start": 10.64,
+      "end": 10.8
+    },
+    {
+      "text": "compare",
+      "start": 10.8,
+      "end": 11.2
+    },
+    {
+      "text": "it",
+      "start": 11.2,
+      "end": 11.28
+    },
+    {
+      "text": "with",
+      "start": 11.28,
+      "end": 11.44
+    },
+    {
+      "text": "other",
+      "start": 11.52,
+      "end": 11.68
+    },
+    {
+      "text": "evidence",
+      "start": 11.68,
+      "end": 12.16
+    },
+    {
+      "text": "rather",
+      "start": 12.48,
+      "end": 12.72
+    },
+    {
+      "text": "than",
+      "start": 12.72,
+      "end": 12.88
+    },
+    {
+      "text": "treating",
+      "start": 12.88,
+      "end": 13.2
+    },
+    {
+      "text": "every",
+      "start": 13.28,
+      "end": 13.52
+    },
+    {
+      "text": "sentence",
+      "start": 13.52,
+      "end": 14.0
+    },
+    {
+      "text": "as",
+      "start": 14.0,
+      "end": 14.08
+    },
+    {
+      "text": "an",
+      "start": 14.08,
+      "end": 14.24
+    },
+    {
+      "text": "eyewitness",
+      "start": 14.24,
+      "end": 14.8
+    },
+    {
+      "text": "description",
+      "start": 14.8,
+      "end": 15.36
+    },
+    {
+      "text": "This",
+      "start": 15.92,
+      "end": 16.08
+    },
+    {
+      "text": "is",
+      "start": 16.08,
+      "end": 16.16
+    },
+    {
+      "text": "not",
+      "start": 16.16,
+      "end": 16.4
+    },
+    {
+      "text": "a",
+      "start": 16.4,
+      "end": 16.48
+    },
+    {
+      "text": "reason",
+      "start": 16.48,
+      "end": 16.8
+    },
+    {
+      "text": "to",
+      "start": 16.83,
+      "end": 16.92
+    },
+    {
+      "text": "distrust",
+      "start": 16.92,
+      "end": 17.52
+    },
+    {
+      "text": "the",
+      "start": 17.52,
+      "end": 17.6
+    },
+    {
+      "text": "whole",
+      "start": 17.6,
+      "end": 17.76
+    },
+    {
+      "text": "document",
+      "start": 17.76,
+      "end": 18.4
+    },
+    {
+      "text": "It",
+      "start": 18.72,
+      "end": 18.8
+    },
+    {
+      "text": "is",
+      "start": 18.8,
+      "end": 18.96
+    },
+    {
+      "text": "the",
+      "start": 18.96,
+      "end": 19.12
+    },
+    {
+      "text": "ordinary",
+      "start": 19.12,
+      "end": 19.6
+    },
+    {
+      "text": "work",
+      "start": 19.6,
+      "end": 19.92
+    },
+    {
+      "text": "that",
+      "start": 19.92,
+      "end": 20.07
+    },
+    {
+      "text": "allows",
+      "start": 20.07,
+      "end": 20.32
+    },
+    {
+      "text": "a",
+      "start": 20.32,
+      "end": 20.4
+    },
+    {
+      "text": "primary",
+      "start": 20.4,
+      "end": 20.96
+    },
+    {
+      "text": "source",
+      "start": 20.96,
+      "end": 21.3
+    },
+    {
+      "text": "to",
+      "start": 21.3,
+      "end": 21.45
+    },
+    {
+      "text": "answer",
+      "start": 21.45,
+      "end": 21.76
+    },
+    {
+      "text": "questions",
+      "start": 21.76,
+      "end": 22.24
+    },
+    {
+      "text": "more",
+      "start": 22.24,
+      "end": 22.4
+    },
+    {
+      "text": "carefully",
+      "start": 22.4,
+      "end": 23.04
+    }
+  ],
+  "text": "The diary also records news arriving from other people. That distinction matters. When the writer reports something he has been told, we should preserve the fact that it is a report. Historians can compare it with other evidence, rather than treating every sentence as an eyewitness description. This is not a reason to distrust the whole document. It is the ordinary work that allows a primary source to answer questions more carefully.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "2fcc108053828e63a6b23b2956f84fd9e5fb245fb645725f2ba232cae64c89b4",
+  "original_fish_words": [
+    {
+      "text": "The",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "diary",
+      "start": 0.08,
+      "end": 0.48
+    },
+    {
+      "text": "also",
+      "start": 0.48,
+      "end": 0.8
+    },
+    {
+      "text": "records",
+      "start": 0.8,
+      "end": 1.28
+    },
+    {
+      "text": "news",
+      "start": 1.28,
+      "end": 1.68
+    },
+    {
+      "text": "arriving",
+      "start": 1.68,
+      "end": 2.08
+    },
+    {
+      "text": "from",
+      "start": 2.08,
+      "end": 2.24
+    },
+    {
+      "text": "other",
+      "start": 2.24,
+      "end": 2.4
+    },
+    {
+      "text": "people",
+      "start": 2.4,
+      "end": 2.88
+    },
+    {
+      "text": "That",
+      "start": 3.36,
+      "end": 3.52
+    },
+    {
+      "text": "distinction",
+      "start": 3.52,
+      "end": 4.08
+    },
+    {
+      "text": "matters",
+      "start": 4.08,
+      "end": 4.56
+    },
+    {
+      "text": "When",
+      "start": 5.04,
+      "end": 5.12
+    },
+    {
+      "text": "the",
+      "start": 5.12,
+      "end": 5.2
+    },
+    {
+      "text": "writer",
+      "start": 5.2,
+      "end": 5.44
+    },
+    {
+      "text": "reports",
+      "start": 5.44,
+      "end": 5.92
+    },
+    {
+      "text": "something",
+      "start": 5.92,
+      "end": 6.24
+    },
+    {
+      "text": "he",
+      "start": 6.24,
+      "end": 6.4
+    },
+    {
+      "text": "has",
+      "start": 6.4,
+      "end": 6.48
+    },
+    {
+      "text": "been",
+      "start": 6.48,
+      "end": 6.72
+    },
+    {
+      "text": "told",
+      "start": 6.72,
+      "end": 7.2
+    },
+    {
+      "text": "we",
+      "start": 7.44,
+      "end": 7.52
+    },
+    {
+      "text": "should",
+      "start": 7.52,
+      "end": 7.76
+    },
+    {
+      "text": "preserve",
+      "start": 7.76,
+      "end": 8.16
+    },
+    {
+      "text": "the",
+      "start": 8.16,
+      "end": 8.24
+    },
+    {
+      "text": "fact",
+      "start": 8.24,
+      "end": 8.64
+    },
+    {
+      "text": "that",
+      "start": 8.64,
+      "end": 8.72
+    },
+    {
+      "text": "it",
+      "start": 8.72,
+      "end": 8.8
+    },
+    {
+      "text": "is",
+      "start": 8.8,
+      "end": 8.96
+    },
+    {
+      "text": "a",
+      "start": 8.96,
+      "end": 9.04
+    },
+    {
+      "text": "report",
+      "start": 9.04,
+      "end": 9.6
+    },
+    {
+      "text": "Historians",
+      "start": 10.08,
+      "end": 10.64
+    },
+    {
+      "text": "can",
+      "start": 10.64,
+      "end": 10.8
+    },
+    {
+      "text": "compare",
+      "start": 10.8,
+      "end": 11.2
+    },
+    {
+      "text": "it",
+      "start": 11.2,
+      "end": 11.28
+    },
+    {
+      "text": "with",
+      "start": 11.28,
+      "end": 11.44
+    },
+    {
+      "text": "other",
+      "start": 11.52,
+      "end": 11.68
+    },
+    {
+      "text": "evidence",
+      "start": 11.68,
+      "end": 12.16
+    },
+    {
+      "text": "rather",
+      "start": 12.48,
+      "end": 12.72
+    },
+    {
+      "text": "than",
+      "start": 12.72,
+      "end": 12.88
+    },
+    {
+      "text": "treating",
+      "start": 12.88,
+      "end": 13.2
+    },
+    {
+      "text": "every",
+      "start": 13.28,
+      "end": 13.52
+    },
+    {
+      "text": "sentence",
+      "start": 13.52,
+      "end": 14.0
+    },
+    {
+      "text": "as",
+      "start": 14.0,
+      "end": 14.08
+    },
+    {
+      "text": "an",
+      "start": 14.08,
+      "end": 14.24
+    },
+    {
+      "text": "eyewitness",
+      "start": 14.24,
+      "end": 14.8
+    },
+    {
+      "text": "description",
+      "start": 14.8,
+      "end": 15.36
+    },
+    {
+      "text": "This",
+      "start": 15.92,
+      "end": 16.08
+    },
+    {
+      "text": "is",
+      "start": 16.08,
+      "end": 16.16
+    },
+    {
+      "text": "not",
+      "start": 16.16,
+      "end": 16.4
+    },
+    {
+      "text": "a",
+      "start": 16.4,
+      "end": 16.48
+    },
+    {
+      "text": "reason",
+      "start": 16.48,
+      "end": 16.8
+    },
+    {
+      "text": "to",
+      "start": 16.88,
+      "end": 16.88
+    },
+    {
+      "text": "distrust",
+      "start": 16.88,
+      "end": 17.52
+    },
+    {
+      "text": "the",
+      "start": 17.52,
+      "end": 17.6
+    },
+    {
+      "text": "whole",
+      "start": 17.6,
+      "end": 17.76
+    },
+    {
+      "text": "document",
+      "start": 17.76,
+      "end": 18.4
+    },
+    {
+      "text": "It",
+      "start": 18.72,
+      "end": 18.8
+    },
+    {
+      "text": "is",
+      "start": 18.8,
+      "end": 18.96
+    },
+    {
+      "text": "the",
+      "start": 18.96,
+      "end": 19.12
+    },
+    {
+      "text": "ordinary",
+      "start": 19.12,
+      "end": 19.6
+    },
+    {
+      "text": "work",
+      "start": 19.6,
+      "end": 19.92
+    },
+    {
+      "text": "that",
+      "start": 20.0,
+      "end": 20.0
+    },
+    {
+      "text": "allows",
+      "start": 20.0,
+      "end": 20.32
+    },
+    {
+      "text": "a",
+      "start": 20.32,
+      "end": 20.4
+    },
+    {
+      "text": "primary",
+      "start": 20.4,
+      "end": 20.96
+    },
+    {
+      "text": "source",
+      "start": 20.96,
+      "end": 21.36
+    },
+    {
+      "text": "to",
+      "start": 21.36,
+      "end": 21.36
+    },
+    {
+      "text": "answer",
+      "start": 21.44,
+      "end": 21.76
+    },
+    {
+      "text": "questions",
+      "start": 21.76,
+      "end": 22.24
+    },
+    {
+      "text": "more",
+      "start": 22.24,
+      "end": 22.4
+    },
+    {
+      "text": "carefully",
+      "start": 22.4,
+      "end": 23.04
+    }
+  ],
+  "alignment_method": "Fish timing with acoustically matched repairs",
+  "repaired_word_indices": [
+    52,
+    62,
+    67
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "S02",
+  "filename": "S02.wav",
+  "title": "Britain\u2019s Village Older Than the Pyramids",
+  "duration": 40.58,
+  "word_count": 95,
+  "native_prosody_speed": 0.82,
+  "script": "These houses in Orkney are older than the world of pharaohs that built the Great Pyramid. Archaeological evidence indicates that occupation began at Skara Brae in the later fourth millennium before Christ. The earliest houses still surviving were constructed near the beginning of the third millennium. People then remodelled the settlement and built new rooms. So it would be wrong to give every visible wall the same birthday. What makes the site remarkable is the preservation of the interiors. Stone beds, hearths and storage spaces connect us directly to the everyday world of prehistoric Britain.",
+  "sha256": "c75dcd2610e2d4bd9e56f62ca752caa912f1dccdda3ceb99d1eb22c287c3d8e1",
+  "peak_dbfs": -1.2096154951009999,
+  "peak_attenuation_db": -1.3110094691218308,
+  "warnings": [
+    "Raw Fish word timings invalid in paragraph 1"
+  ],
+  "timings_available": false
+}

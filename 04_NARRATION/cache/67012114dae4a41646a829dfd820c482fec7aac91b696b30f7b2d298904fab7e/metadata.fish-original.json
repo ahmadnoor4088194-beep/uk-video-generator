@@ -1,0 +1,140 @@
+{
+  "duration": 8.08,
+  "words": [
+    {
+      "text": "In",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "his",
+      "start": 0.08,
+      "end": 0.24
+    },
+    {
+      "text": "diary",
+      "start": 0.24,
+      "end": 0.72
+    },
+    {
+      "text": "he",
+      "start": 0.72,
+      "end": 0.88
+    },
+    {
+      "text": "records",
+      "start": 0.88,
+      "end": 1.28
+    },
+    {
+      "text": "digging",
+      "start": 1.28,
+      "end": 1.68
+    },
+    {
+      "text": "a",
+      "start": 1.68,
+      "end": 1.68
+    },
+    {
+      "text": "pit",
+      "start": 1.68,
+      "end": 2.0
+    },
+    {
+      "text": "with",
+      "start": 2.0,
+      "end": 2.16
+    },
+    {
+      "text": "Sir",
+      "start": 2.16,
+      "end": 2.32
+    },
+    {
+      "text": "William",
+      "start": 2.32,
+      "end": 2.72
+    },
+    {
+      "text": "Penn",
+      "start": 2.72,
+      "end": 3.12
+    },
+    {
+      "text": "They",
+      "start": 3.68,
+      "end": 3.76
+    },
+    {
+      "text": "put",
+      "start": 3.76,
+      "end": 3.92
+    },
+    {
+      "text": "wine",
+      "start": 3.92,
+      "end": 4.32
+    },
+    {
+      "text": "into",
+      "start": 4.32,
+      "end": 4.48
+    },
+    {
+      "text": "the",
+      "start": 4.48,
+      "end": 4.56
+    },
+    {
+      "text": "ground",
+      "start": 4.56,
+      "end": 4.96
+    },
+    {
+      "text": "Pepys",
+      "start": 5.44,
+      "end": 5.76
+    },
+    {
+      "text": "added",
+      "start": 5.76,
+      "end": 6.0
+    },
+    {
+      "text": "his",
+      "start": 6.0,
+      "end": 6.16
+    },
+    {
+      "text": "Parmesan",
+      "start": 6.16,
+      "end": 6.72
+    },
+    {
+      "text": "cheese",
+      "start": 6.72,
+      "end": 7.12
+    },
+    {
+      "text": "and",
+      "start": 7.12,
+      "end": 7.2
+    },
+    {
+      "text": "other",
+      "start": 7.2,
+      "end": 7.44
+    },
+    {
+      "text": "things",
+      "start": 7.44,
+      "end": 7.84
+    }
+  ],
+  "text": "In his diary, he records digging a pit with Sir William Penn. They put wine into the ground. Pepys added his Parmesan cheese and other things.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "863808d64cb7fcbd03fdc89a03cbc93e62544418c29d0037785336cac6c96897"
+}

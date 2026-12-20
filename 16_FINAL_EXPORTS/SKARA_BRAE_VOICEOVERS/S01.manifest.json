@@ -1,0 +1,14 @@
+{
+  "id": "S01",
+  "filename": "S01.wav",
+  "title": "The Storm That Revealed a Stone Age Village",
+  "duration": 43.46,
+  "word_count": 95,
+  "native_prosody_speed": 0.82,
+  "script": "A storm revealed an entire prehistoric village in Scotland. In eighteen fifty, fierce weather stripped sand and vegetation from part of the Bay of Skaill in Orkney. Beneath it were stone rooms with passages, beds and hearths. The discovery became known as Skara Brae. Archaeologists later found evidence that people had lived on the site around five thousand years ago. But the storm that exposed the village also revealed its greatest danger. Another storm in nineteen twenty-four destroyed the remains of one house. The sea had uncovered a treasure, and could take it away again.",
+  "sha256": "a89663452385a708d758261c1eda8a317bd581366b4d1bb187c06e22f3f7bb77",
+  "peak_dbfs": -1.2096149000212513,
+  "peak_attenuation_db": -1.5064115791263888,
+  "warnings": [],
+  "timings_available": true
+}

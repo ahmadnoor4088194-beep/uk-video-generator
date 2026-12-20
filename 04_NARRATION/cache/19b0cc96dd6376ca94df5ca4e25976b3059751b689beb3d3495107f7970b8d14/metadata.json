@@ -1,0 +1,485 @@
+{
+  "duration": 42.2,
+  "words": [
+    {
+      "text": "Today",
+      "start": 0.08,
+      "end": 0.64
+    },
+    {
+      "text": "the",
+      "start": 0.8,
+      "end": 0.96
+    },
+    {
+      "text": "empty",
+      "start": 0.96,
+      "end": 1.28
+    },
+    {
+      "text": "rooms",
+      "start": 1.28,
+      "end": 1.68
+    },
+    {
+      "text": "of",
+      "start": 1.68,
+      "end": 1.76
+    },
+    {
+      "text": "Skara",
+      "start": 1.76,
+      "end": 2.24
+    },
+    {
+      "text": "Brae",
+      "start": 2.24,
+      "end": 2.56
+    },
+    {
+      "text": "are",
+      "start": 2.56,
+      "end": 2.72
+    },
+    {
+      "text": "neither",
+      "start": 2.72,
+      "end": 3.04
+    },
+    {
+      "text": "a",
+      "start": 3.12,
+      "end": 3.12
+    },
+    {
+      "text": "complete",
+      "start": 3.12,
+      "end": 3.68
+    },
+    {
+      "text": "record",
+      "start": 3.68,
+      "end": 4.08
+    },
+    {
+      "text": "of",
+      "start": 4.08,
+      "end": 4.24
+    },
+    {
+      "text": "an",
+      "start": 4.24,
+      "end": 4.32
+    },
+    {
+      "text": "ancient",
+      "start": 4.32,
+      "end": 4.8
+    },
+    {
+      "text": "society",
+      "start": 4.8,
+      "end": 5.52
+    },
+    {
+      "text": "nor",
+      "start": 5.84,
+      "end": 6.16
+    },
+    {
+      "text": "a",
+      "start": 6.16,
+      "end": 6.24
+    },
+    {
+      "text": "puzzle",
+      "start": 6.24,
+      "end": 6.72
+    },
+    {
+      "text": "with",
+      "start": 6.72,
+      "end": 6.96
+    },
+    {
+      "text": "one",
+      "start": 6.96,
+      "end": 7.28
+    },
+    {
+      "text": "obvious",
+      "start": 7.28,
+      "end": 7.76
+    },
+    {
+      "text": "solution",
+      "start": 7.76,
+      "end": 8.48
+    },
+    {
+      "text": "They",
+      "start": 9.36,
+      "end": 9.44
+    },
+    {
+      "text": "are",
+      "start": 9.44,
+      "end": 9.6
+    },
+    {
+      "text": "fragments",
+      "start": 9.6,
+      "end": 10.32
+    },
+    {
+      "text": "of",
+      "start": 10.32,
+      "end": 10.4
+    },
+    {
+      "text": "a",
+      "start": 10.4,
+      "end": 10.4
+    },
+    {
+      "text": "world",
+      "start": 10.4,
+      "end": 10.88
+    },
+    {
+      "text": "in",
+      "start": 10.88,
+      "end": 11.04
+    },
+    {
+      "text": "motion",
+      "start": 11.04,
+      "end": 11.6
+    },
+    {
+      "text": "People",
+      "start": 12.32,
+      "end": 12.64
+    },
+    {
+      "text": "arrived",
+      "start": 12.64,
+      "end": 13.28
+    },
+    {
+      "text": "built",
+      "start": 13.52,
+      "end": 13.76
+    },
+    {
+      "text": "homes",
+      "start": 13.76,
+      "end": 14.4
+    },
+    {
+      "text": "faced",
+      "start": 14.72,
+      "end": 15.12
+    },
+    {
+      "text": "changing",
+      "start": 15.2,
+      "end": 15.68
+    },
+    {
+      "text": "conditions",
+      "start": 15.68,
+      "end": 16.4
+    },
+    {
+      "text": "left",
+      "start": 16.64,
+      "end": 17.2
+    },
+    {
+      "text": "returned",
+      "start": 17.52,
+      "end": 18.24
+    },
+    {
+      "text": "and",
+      "start": 18.56,
+      "end": 18.64
+    },
+    {
+      "text": "eventually",
+      "start": 18.64,
+      "end": 19.28
+    },
+    {
+      "text": "abandoned",
+      "start": 19.28,
+      "end": 19.92
+    },
+    {
+      "text": "the",
+      "start": 19.92,
+      "end": 20.0
+    },
+    {
+      "text": "settlement",
+      "start": 20.0,
+      "end": 20.64
+    },
+    {
+      "text": "The",
+      "start": 21.52,
+      "end": 21.6
+    },
+    {
+      "text": "exact",
+      "start": 21.6,
+      "end": 22.08
+    },
+    {
+      "text": "reasons",
+      "start": 22.08,
+      "end": 22.56
+    },
+    {
+      "text": "for",
+      "start": 22.64,
+      "end": 22.8
+    },
+    {
+      "text": "that",
+      "start": 22.8,
+      "end": 22.96
+    },
+    {
+      "text": "final",
+      "start": 22.96,
+      "end": 23.36
+    },
+    {
+      "text": "departure",
+      "start": 23.36,
+      "end": 24.0
+    },
+    {
+      "text": "are",
+      "start": 24.0,
+      "end": 24.16
+    },
+    {
+      "text": "still",
+      "start": 24.16,
+      "end": 24.56
+    },
+    {
+      "text": "unknown",
+      "start": 24.56,
+      "end": 25.2
+    },
+    {
+      "text": "We",
+      "start": 25.92,
+      "end": 26.08
+    },
+    {
+      "text": "should",
+      "start": 26.08,
+      "end": 26.24
+    },
+    {
+      "text": "resist",
+      "start": 26.24,
+      "end": 26.8
+    },
+    {
+      "text": "the",
+      "start": 26.8,
+      "end": 27.04
+    },
+    {
+      "text": "urge",
+      "start": 27.04,
+      "end": 27.44
+    },
+    {
+      "text": "to",
+      "start": 27.44,
+      "end": 27.44
+    },
+    {
+      "text": "fill",
+      "start": 27.44,
+      "end": 27.76
+    },
+    {
+      "text": "the",
+      "start": 27.76,
+      "end": 27.84
+    },
+    {
+      "text": "silence",
+      "start": 27.84,
+      "end": 28.48
+    },
+    {
+      "text": "with",
+      "start": 28.48,
+      "end": 28.56
+    },
+    {
+      "text": "a",
+      "start": 28.64,
+      "end": 28.64
+    },
+    {
+      "text": "legend",
+      "start": 28.64,
+      "end": 29.2
+    },
+    {
+      "text": "The",
+      "start": 29.92,
+      "end": 30.0
+    },
+    {
+      "text": "truth",
+      "start": 30.0,
+      "end": 30.48
+    },
+    {
+      "text": "that",
+      "start": 30.48,
+      "end": 30.56
+    },
+    {
+      "text": "remains",
+      "start": 30.56,
+      "end": 31.12
+    },
+    {
+      "text": "is",
+      "start": 31.12,
+      "end": 31.36
+    },
+    {
+      "text": "remarkable",
+      "start": 31.36,
+      "end": 32.08
+    },
+    {
+      "text": "enough",
+      "start": 32.08,
+      "end": 32.56
+    },
+    {
+      "text": "A",
+      "start": 33.2,
+      "end": 33.28
+    },
+    {
+      "text": "village",
+      "start": 33.28,
+      "end": 33.76
+    },
+    {
+      "text": "survived",
+      "start": 33.76,
+      "end": 34.48
+    },
+    {
+      "text": "beneath",
+      "start": 34.48,
+      "end": 34.8
+    },
+    {
+      "text": "the",
+      "start": 34.8,
+      "end": 34.88
+    },
+    {
+      "text": "sand",
+      "start": 34.88,
+      "end": 35.36
+    },
+    {
+      "text": "for",
+      "start": 35.36,
+      "end": 35.44
+    },
+    {
+      "text": "millennia",
+      "start": 35.44,
+      "end": 36.32
+    },
+    {
+      "text": "and",
+      "start": 36.64,
+      "end": 36.72
+    },
+    {
+      "text": "its",
+      "start": 36.72,
+      "end": 36.88
+    },
+    {
+      "text": "unfinished",
+      "start": 36.96,
+      "end": 37.6
+    },
+    {
+      "text": "story",
+      "start": 37.6,
+      "end": 38.16
+    },
+    {
+      "text": "continues",
+      "start": 38.16,
+      "end": 38.88
+    },
+    {
+      "text": "to",
+      "start": 38.88,
+      "end": 38.96
+    },
+    {
+      "text": "change",
+      "start": 38.96,
+      "end": 39.44
+    },
+    {
+      "text": "the",
+      "start": 39.44,
+      "end": 39.52
+    },
+    {
+      "text": "way",
+      "start": 39.52,
+      "end": 39.76
+    },
+    {
+      "text": "we",
+      "start": 39.76,
+      "end": 39.92
+    },
+    {
+      "text": "understand",
+      "start": 39.92,
+      "end": 40.72
+    },
+    {
+      "text": "prehistoric",
+      "start": 40.72,
+      "end": 41.6
+    },
+    {
+      "text": "Britain",
+      "start": 41.6,
+      "end": 42.0
+    }
+  ],
+  "text": "Today, the empty rooms of Skara Brae are neither a complete record of an ancient society nor a puzzle with one obvious solution. They are fragments of a world in motion. People arrived, built homes, faced changing conditions, left, returned and eventually abandoned the settlement. The exact reasons for that final departure are still unknown. We should resist the urge to fill the silence with a legend. The truth that remains is remarkable enough. A village survived beneath the sand for millennia, and its unfinished story continues to change the way we understand prehistoric Britain.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "d39e2ab97b966dd50d4c49090108dc6da02cd2337d4f72700fb95b67d28e5c98"
+}

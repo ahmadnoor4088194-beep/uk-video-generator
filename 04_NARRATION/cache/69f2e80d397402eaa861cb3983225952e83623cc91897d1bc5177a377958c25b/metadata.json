@@ -1,0 +1,787 @@
+{
+  "duration": 25.88,
+  "words": [
+    {
+      "text": "From",
+      "start": 0.0,
+      "end": 0.16
+    },
+    {
+      "text": "the",
+      "start": 0.16,
+      "end": 0.24
+    },
+    {
+      "text": "river",
+      "start": 0.24,
+      "end": 0.64
+    },
+    {
+      "text": "Pepys",
+      "start": 0.96,
+      "end": 1.28
+    },
+    {
+      "text": "went",
+      "start": 1.28,
+      "end": 1.44
+    },
+    {
+      "text": "to",
+      "start": 1.44,
+      "end": 1.52
+    },
+    {
+      "text": "Whitehall",
+      "start": 1.52,
+      "end": 2.08
+    },
+    {
+      "text": "He",
+      "start": 2.56,
+      "end": 2.64
+    },
+    {
+      "text": "described",
+      "start": 2.64,
+      "end": 3.12
+    },
+    {
+      "text": "what",
+      "start": 3.12,
+      "end": 3.28
+    },
+    {
+      "text": "he",
+      "start": 3.28,
+      "end": 3.36
+    },
+    {
+      "text": "had",
+      "start": 3.36,
+      "end": 3.44
+    },
+    {
+      "text": "seen",
+      "start": 3.44,
+      "end": 3.76
+    },
+    {
+      "text": "to",
+      "start": 3.76,
+      "end": 3.84
+    },
+    {
+      "text": "the",
+      "start": 3.84,
+      "end": 3.92
+    },
+    {
+      "text": "king",
+      "start": 3.92,
+      "end": 4.32
+    },
+    {
+      "text": "and",
+      "start": 4.4,
+      "end": 4.56
+    },
+    {
+      "text": "urged",
+      "start": 4.56,
+      "end": 4.96
+    },
+    {
+      "text": "the",
+      "start": 4.96,
+      "end": 5.04
+    },
+    {
+      "text": "demolition",
+      "start": 5.04,
+      "end": 5.6
+    },
+    {
+      "text": "of",
+      "start": 5.6,
+      "end": 5.68
+    },
+    {
+      "text": "houses",
+      "start": 5.68,
+      "end": 6.08
+    },
+    {
+      "text": "ahead",
+      "start": 6.08,
+      "end": 6.4
+    },
+    {
+      "text": "of",
+      "start": 6.4,
+      "end": 6.48
+    },
+    {
+      "text": "the",
+      "start": 6.48,
+      "end": 6.56
+    },
+    {
+      "text": "fire",
+      "start": 6.56,
+      "end": 6.96
+    },
+    {
+      "text": "In",
+      "start": 7.52,
+      "end": 7.68
+    },
+    {
+      "text": "his",
+      "start": 7.68,
+      "end": 7.84
+    },
+    {
+      "text": "account",
+      "start": 7.84,
+      "end": 8.24
+    },
+    {
+      "text": "royal",
+      "start": 8.56,
+      "end": 8.96
+    },
+    {
+      "text": "instructions",
+      "start": 8.96,
+      "end": 9.52
+    },
+    {
+      "text": "followed",
+      "start": 9.52,
+      "end": 10.0
+    },
+    {
+      "text": "This",
+      "start": 10.64,
+      "end": 10.8
+    },
+    {
+      "text": "is",
+      "start": 10.8,
+      "end": 10.96
+    },
+    {
+      "text": "an",
+      "start": 10.96,
+      "end": 11.04
+    },
+    {
+      "text": "important",
+      "start": 11.04,
+      "end": 11.52
+    },
+    {
+      "text": "intervention",
+      "start": 11.52,
+      "end": 12.16
+    },
+    {
+      "text": "but",
+      "start": 12.48,
+      "end": 12.56
+    },
+    {
+      "text": "it",
+      "start": 12.56,
+      "end": 12.64
+    },
+    {
+      "text": "should",
+      "start": 12.64,
+      "end": 12.8
+    },
+    {
+      "text": "not",
+      "start": 12.8,
+      "end": 13.04
+    },
+    {
+      "text": "become",
+      "start": 13.04,
+      "end": 13.35
+    },
+    {
+      "text": "a",
+      "start": 13.35,
+      "end": 13.41
+    },
+    {
+      "text": "story",
+      "start": 13.41,
+      "end": 13.84
+    },
+    {
+      "text": "in",
+      "start": 13.84,
+      "end": 13.92
+    },
+    {
+      "text": "which",
+      "start": 13.92,
+      "end": 14.08
+    },
+    {
+      "text": "one",
+      "start": 14.08,
+      "end": 14.48
+    },
+    {
+      "text": "man",
+      "start": 14.48,
+      "end": 14.72
+    },
+    {
+      "text": "single",
+      "start": 14.72,
+      "end": 15.12
+    },
+    {
+      "text": "handedly",
+      "start": 15.12,
+      "end": 15.6
+    },
+    {
+      "text": "saved",
+      "start": 15.6,
+      "end": 16.0
+    },
+    {
+      "text": "London",
+      "start": 16.0,
+      "end": 16.48
+    },
+    {
+      "text": "The",
+      "start": 17.04,
+      "end": 17.12
+    },
+    {
+      "text": "diary",
+      "start": 17.12,
+      "end": 17.52
+    },
+    {
+      "text": "follows",
+      "start": 17.52,
+      "end": 18.0
+    },
+    {
+      "text": "its",
+      "start": 18.0,
+      "end": 18.16
+    },
+    {
+      "text": "author",
+      "start": 18.16,
+      "end": 18.56
+    },
+    {
+      "text": "It",
+      "start": 18.88,
+      "end": 19.04
+    },
+    {
+      "text": "naturally",
+      "start": 19.04,
+      "end": 19.52
+    },
+    {
+      "text": "gives",
+      "start": 19.52,
+      "end": 19.68
+    },
+    {
+      "text": "space",
+      "start": 19.68,
+      "end": 20.08
+    },
+    {
+      "text": "to",
+      "start": 20.1,
+      "end": 20.16
+    },
+    {
+      "text": "his",
+      "start": 20.16,
+      "end": 20.32
+    },
+    {
+      "text": "movements",
+      "start": 20.32,
+      "end": 20.88
+    },
+    {
+      "text": "and",
+      "start": 20.88,
+      "end": 20.96
+    },
+    {
+      "text": "conversations",
+      "start": 20.96,
+      "end": 21.76
+    },
+    {
+      "text": "The",
+      "start": 22.24,
+      "end": 22.4
+    },
+    {
+      "text": "efforts",
+      "start": 22.4,
+      "end": 22.72
+    },
+    {
+      "text": "of",
+      "start": 22.72,
+      "end": 22.8
+    },
+    {
+      "text": "many",
+      "start": 22.8,
+      "end": 23.12
+    },
+    {
+      "text": "other",
+      "start": 23.12,
+      "end": 23.28
+    },
+    {
+      "text": "people",
+      "start": 23.28,
+      "end": 23.68
+    },
+    {
+      "text": "remain",
+      "start": 23.68,
+      "end": 24.0
+    },
+    {
+      "text": "outside",
+      "start": 24.08,
+      "end": 24.64
+    },
+    {
+      "text": "that",
+      "start": 24.64,
+      "end": 24.8
+    },
+    {
+      "text": "particular",
+      "start": 24.8,
+      "end": 25.28
+    },
+    {
+      "text": "view",
+      "start": 25.28,
+      "end": 25.6
+    }
+  ],
+  "text": "From the river, Pepys went to Whitehall. He described what he had seen to the king and urged the demolition of houses ahead of the fire. In his account, royal instructions followed. This is an important intervention, but it should not become a story in which one man single-handedly saved London. The diary follows its author. It naturally gives space to his movements and conversations. The efforts of many other people remain outside that particular view.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "f4afd9bae5f1eb1a427245d74cb01a74f20f4e711b9bc9c152943f7a048f0872",
+  "original_fish_words": [
+    {
+      "text": "From",
+      "start": 0.0,
+      "end": 0.16
+    },
+    {
+      "text": "the",
+      "start": 0.16,
+      "end": 0.24
+    },
+    {
+      "text": "river",
+      "start": 0.24,
+      "end": 0.64
+    },
+    {
+      "text": "Pepys",
+      "start": 0.96,
+      "end": 1.28
+    },
+    {
+      "text": "went",
+      "start": 1.28,
+      "end": 1.44
+    },
+    {
+      "text": "to",
+      "start": 1.44,
+      "end": 1.52
+    },
+    {
+      "text": "Whitehall",
+      "start": 1.52,
+      "end": 2.08
+    },
+    {
+      "text": "He",
+      "start": 2.56,
+      "end": 2.64
+    },
+    {
+      "text": "described",
+      "start": 2.64,
+      "end": 3.12
+    },
+    {
+      "text": "what",
+      "start": 3.12,
+      "end": 3.28
+    },
+    {
+      "text": "he",
+      "start": 3.28,
+      "end": 3.36
+    },
+    {
+      "text": "had",
+      "start": 3.36,
+      "end": 3.44
+    },
+    {
+      "text": "seen",
+      "start": 3.44,
+      "end": 3.76
+    },
+    {
+      "text": "to",
+      "start": 3.76,
+      "end": 3.84
+    },
+    {
+      "text": "the",
+      "start": 3.84,
+      "end": 3.92
+    },
+    {
+      "text": "king",
+      "start": 3.92,
+      "end": 4.32
+    },
+    {
+      "text": "and",
+      "start": 4.4,
+      "end": 4.56
+    },
+    {
+      "text": "urged",
+      "start": 4.56,
+      "end": 4.96
+    },
+    {
+      "text": "the",
+      "start": 4.96,
+      "end": 5.04
+    },
+    {
+      "text": "demolition",
+      "start": 5.04,
+      "end": 5.6
+    },
+    {
+      "text": "of",
+      "start": 5.6,
+      "end": 5.68
+    },
+    {
+      "text": "houses",
+      "start": 5.68,
+      "end": 6.08
+    },
+    {
+      "text": "ahead",
+      "start": 6.08,
+      "end": 6.4
+    },
+    {
+      "text": "of",
+      "start": 6.4,
+      "end": 6.48
+    },
+    {
+      "text": "the",
+      "start": 6.48,
+      "end": 6.56
+    },
+    {
+      "text": "fire",
+      "start": 6.56,
+      "end": 6.96
+    },
+    {
+      "text": "In",
+      "start": 7.52,
+      "end": 7.68
+    },
+    {
+      "text": "his",
+      "start": 7.68,
+      "end": 7.84
+    },
+    {
+      "text": "account",
+      "start": 7.84,
+      "end": 8.24
+    },
+    {
+      "text": "royal",
+      "start": 8.56,
+      "end": 8.96
+    },
+    {
+      "text": "instructions",
+      "start": 8.96,
+      "end": 9.52
+    },
+    {
+      "text": "followed",
+      "start": 9.52,
+      "end": 10.0
+    },
+    {
+      "text": "This",
+      "start": 10.64,
+      "end": 10.8
+    },
+    {
+      "text": "is",
+      "start": 10.8,
+      "end": 10.96
+    },
+    {
+      "text": "an",
+      "start": 10.96,
+      "end": 11.04
+    },
+    {
+      "text": "important",
+      "start": 11.04,
+      "end": 11.52
+    },
+    {
+      "text": "intervention",
+      "start": 11.52,
+      "end": 12.16
+    },
+    {
+      "text": "but",
+      "start": 12.48,
+      "end": 12.56
+    },
+    {
+      "text": "it",
+      "start": 12.56,
+      "end": 12.64
+    },
+    {
+      "text": "should",
+      "start": 12.64,
+      "end": 12.8
+    },
+    {
+      "text": "not",
+      "start": 12.8,
+      "end": 13.04
+    },
+    {
+      "text": "become",
+      "start": 13.04,
+      "end": 13.36
+    },
+    {
+      "text": "a",
+      "start": 13.36,
+      "end": 13.36
+    },
+    {
+      "text": "story",
+      "start": 13.36,
+      "end": 13.84
+    },
+    {
+      "text": "in",
+      "start": 13.84,
+      "end": 13.92
+    },
+    {
+      "text": "which",
+      "start": 13.92,
+      "end": 14.08
+    },
+    {
+      "text": "one",
+      "start": 14.08,
+      "end": 14.48
+    },
+    {
+      "text": "man",
+      "start": 14.48,
+      "end": 14.72
+    },
+    {
+      "text": "single",
+      "start": 14.72,
+      "end": 15.12
+    },
+    {
+      "text": "handedly",
+      "start": 15.12,
+      "end": 15.6
+    },
+    {
+      "text": "saved",
+      "start": 15.6,
+      "end": 16.0
+    },
+    {
+      "text": "London",
+      "start": 16.0,
+      "end": 16.48
+    },
+    {
+      "text": "The",
+      "start": 17.04,
+      "end": 17.12
+    },
+    {
+      "text": "diary",
+      "start": 17.12,
+      "end": 17.52
+    },
+    {
+      "text": "follows",
+      "start": 17.52,
+      "end": 18.0
+    },
+    {
+      "text": "its",
+      "start": 18.0,
+      "end": 18.16
+    },
+    {
+      "text": "author",
+      "start": 18.16,
+      "end": 18.56
+    },
+    {
+      "text": "It",
+      "start": 18.88,
+      "end": 19.04
+    },
+    {
+      "text": "naturally",
+      "start": 19.04,
+      "end": 19.52
+    },
+    {
+      "text": "gives",
+      "start": 19.52,
+      "end": 19.68
+    },
+    {
+      "text": "space",
+      "start": 19.68,
+      "end": 20.08
+    },
+    {
+      "text": "to",
+      "start": 20.16,
+      "end": 20.16
+    },
+    {
+      "text": "his",
+      "start": 20.16,
+      "end": 20.32
+    },
+    {
+      "text": "movements",
+      "start": 20.32,
+      "end": 20.88
+    },
+    {
+      "text": "and",
+      "start": 20.88,
+      "end": 20.96
+    },
+    {
+      "text": "conversations",
+      "start": 20.96,
+      "end": 21.76
+    },
+    {
+      "text": "The",
+      "start": 22.24,
+      "end": 22.4
+    },
+    {
+      "text": "efforts",
+      "start": 22.4,
+      "end": 22.72
+    },
+    {
+      "text": "of",
+      "start": 22.72,
+      "end": 22.8
+    },
+    {
+      "text": "many",
+      "start": 22.8,
+      "end": 23.12
+    },
+    {
+      "text": "other",
+      "start": 23.12,
+      "end": 23.28
+    },
+    {
+      "text": "people",
+      "start": 23.28,
+      "end": 23.68
+    },
+    {
+      "text": "remain",
+      "start": 23.68,
+      "end": 24.0
+    },
+    {
+      "text": "outside",
+      "start": 24.08,
+      "end": 24.64
+    },
+    {
+      "text": "that",
+      "start": 24.64,
+      "end": 24.8
+    },
+    {
+      "text": "particular",
+      "start": 24.8,
+      "end": 25.28
+    },
+    {
+      "text": "view",
+      "start": 25.28,
+      "end": 25.6
+    }
+  ],
+  "alignment_method": "Fish timing with acoustically matched repairs",
+  "repaired_word_indices": [
+    42,
+    61
+  ]
+}

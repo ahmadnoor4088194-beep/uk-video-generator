@@ -1,0 +1,465 @@
+{
+  "duration": 40.02,
+  "words": [
+    {
+      "text": "Sometimes",
+      "start": 0.08,
+      "end": 0.72
+    },
+    {
+      "text": "the",
+      "start": 0.72,
+      "end": 0.8
+    },
+    {
+      "text": "most",
+      "start": 0.8,
+      "end": 1.12
+    },
+    {
+      "text": "unsettling",
+      "start": 1.2,
+      "end": 1.92
+    },
+    {
+      "text": "mystery",
+      "start": 1.92,
+      "end": 2.4
+    },
+    {
+      "text": "is",
+      "start": 2.4,
+      "end": 2.64
+    },
+    {
+      "text": "not",
+      "start": 2.64,
+      "end": 2.88
+    },
+    {
+      "text": "what",
+      "start": 2.88,
+      "end": 3.04
+    },
+    {
+      "text": "archaeologists",
+      "start": 3.04,
+      "end": 4.0
+    },
+    {
+      "text": "find",
+      "start": 4.0,
+      "end": 4.48
+    },
+    {
+      "text": "but",
+      "start": 4.88,
+      "end": 4.96
+    },
+    {
+      "text": "what",
+      "start": 4.96,
+      "end": 5.2
+    },
+    {
+      "text": "they",
+      "start": 5.2,
+      "end": 5.36
+    },
+    {
+      "text": "cannot",
+      "start": 5.36,
+      "end": 5.84
+    },
+    {
+      "text": "find",
+      "start": 5.84,
+      "end": 6.16
+    },
+    {
+      "text": "At",
+      "start": 7.2,
+      "end": 7.36
+    },
+    {
+      "text": "Skara",
+      "start": 7.36,
+      "end": 7.76
+    },
+    {
+      "text": "Brae",
+      "start": 7.76,
+      "end": 8.24
+    },
+    {
+      "text": "stone",
+      "start": 8.48,
+      "end": 8.96
+    },
+    {
+      "text": "rooms",
+      "start": 8.96,
+      "end": 9.36
+    },
+    {
+      "text": "still",
+      "start": 9.36,
+      "end": 9.68
+    },
+    {
+      "text": "contain",
+      "start": 9.68,
+      "end": 10.16
+    },
+    {
+      "text": "the",
+      "start": 10.16,
+      "end": 10.24
+    },
+    {
+      "text": "familiar",
+      "start": 10.24,
+      "end": 10.8
+    },
+    {
+      "text": "outline",
+      "start": 10.8,
+      "end": 11.36
+    },
+    {
+      "text": "of",
+      "start": 11.36,
+      "end": 11.44
+    },
+    {
+      "text": "a",
+      "start": 11.44,
+      "end": 11.44
+    },
+    {
+      "text": "household",
+      "start": 11.44,
+      "end": 12.16
+    },
+    {
+      "text": "Beds",
+      "start": 12.88,
+      "end": 13.44
+    },
+    {
+      "text": "hearths",
+      "start": 13.52,
+      "end": 14.08
+    },
+    {
+      "text": "and",
+      "start": 14.08,
+      "end": 14.24
+    },
+    {
+      "text": "compartments",
+      "start": 14.24,
+      "end": 14.88
+    },
+    {
+      "text": "remain",
+      "start": 14.88,
+      "end": 15.36
+    },
+    {
+      "text": "but",
+      "start": 15.92,
+      "end": 16.0
+    },
+    {
+      "text": "the",
+      "start": 16.0,
+      "end": 16.08
+    },
+    {
+      "text": "people",
+      "start": 16.08,
+      "end": 16.48
+    },
+    {
+      "text": "who",
+      "start": 16.48,
+      "end": 16.56
+    },
+    {
+      "text": "used",
+      "start": 16.56,
+      "end": 17.04
+    },
+    {
+      "text": "them",
+      "start": 17.04,
+      "end": 17.36
+    },
+    {
+      "text": "have",
+      "start": 17.36,
+      "end": 17.52
+    },
+    {
+      "text": "gone",
+      "start": 17.52,
+      "end": 18.0
+    },
+    {
+      "text": "It",
+      "start": 18.8,
+      "end": 18.88
+    },
+    {
+      "text": "is",
+      "start": 18.88,
+      "end": 19.04
+    },
+    {
+      "text": "easy",
+      "start": 19.04,
+      "end": 19.44
+    },
+    {
+      "text": "to",
+      "start": 19.52,
+      "end": 19.6
+    },
+    {
+      "text": "imagine",
+      "start": 19.6,
+      "end": 20.0
+    },
+    {
+      "text": "a",
+      "start": 20.0,
+      "end": 20.08
+    },
+    {
+      "text": "sudden",
+      "start": 20.08,
+      "end": 20.48
+    },
+    {
+      "text": "catastrophe",
+      "start": 20.48,
+      "end": 21.44
+    },
+    {
+      "text": "a",
+      "start": 21.76,
+      "end": 21.84
+    },
+    {
+      "text": "terrible",
+      "start": 21.84,
+      "end": 22.32
+    },
+    {
+      "text": "storm",
+      "start": 22.32,
+      "end": 22.96
+    },
+    {
+      "text": "a",
+      "start": 23.2,
+      "end": 23.28
+    },
+    {
+      "text": "frantic",
+      "start": 23.28,
+      "end": 23.84
+    },
+    {
+      "text": "departure",
+      "start": 23.84,
+      "end": 24.48
+    },
+    {
+      "text": "a",
+      "start": 24.8,
+      "end": 24.88
+    },
+    {
+      "text": "village",
+      "start": 24.88,
+      "end": 25.36
+    },
+    {
+      "text": "lost",
+      "start": 25.36,
+      "end": 25.92
+    },
+    {
+      "text": "in",
+      "start": 25.92,
+      "end": 26.0
+    },
+    {
+      "text": "a",
+      "start": 26.0,
+      "end": 26.0
+    },
+    {
+      "text": "single",
+      "start": 26.0,
+      "end": 26.48
+    },
+    {
+      "text": "night",
+      "start": 26.48,
+      "end": 26.88
+    },
+    {
+      "text": "Such",
+      "start": 27.68,
+      "end": 27.92
+    },
+    {
+      "text": "a",
+      "start": 27.92,
+      "end": 28.0
+    },
+    {
+      "text": "story",
+      "start": 28.0,
+      "end": 28.4
+    },
+    {
+      "text": "is",
+      "start": 28.4,
+      "end": 28.56
+    },
+    {
+      "text": "dramatic",
+      "start": 28.56,
+      "end": 29.28
+    },
+    {
+      "text": "Yet",
+      "start": 29.68,
+      "end": 29.84
+    },
+    {
+      "text": "the",
+      "start": 29.84,
+      "end": 29.92
+    },
+    {
+      "text": "scientific",
+      "start": 29.92,
+      "end": 30.64
+    },
+    {
+      "text": "evidence",
+      "start": 30.64,
+      "end": 31.12
+    },
+    {
+      "text": "tells",
+      "start": 31.12,
+      "end": 31.44
+    },
+    {
+      "text": "us",
+      "start": 31.44,
+      "end": 31.52
+    },
+    {
+      "text": "something",
+      "start": 31.52,
+      "end": 31.84
+    },
+    {
+      "text": "more",
+      "start": 31.84,
+      "end": 32.16
+    },
+    {
+      "text": "complicated",
+      "start": 32.16,
+      "end": 32.96
+    },
+    {
+      "text": "and",
+      "start": 33.36,
+      "end": 33.44
+    },
+    {
+      "text": "perhaps",
+      "start": 33.44,
+      "end": 33.92
+    },
+    {
+      "text": "even",
+      "start": 33.92,
+      "end": 34.16
+    },
+    {
+      "text": "more",
+      "start": 34.16,
+      "end": 34.4
+    },
+    {
+      "text": "fascinating",
+      "start": 34.4,
+      "end": 35.28
+    },
+    {
+      "text": "The",
+      "start": 35.92,
+      "end": 36.0
+    },
+    {
+      "text": "disappearance",
+      "start": 36.0,
+      "end": 36.72
+    },
+    {
+      "text": "of",
+      "start": 36.72,
+      "end": 36.88
+    },
+    {
+      "text": "Skara",
+      "start": 36.88,
+      "end": 37.28
+    },
+    {
+      "text": "Brae",
+      "start": 37.28,
+      "end": 37.68
+    },
+    {
+      "text": "was",
+      "start": 37.68,
+      "end": 37.92
+    },
+    {
+      "text": "not",
+      "start": 37.92,
+      "end": 38.24
+    },
+    {
+      "text": "necessarily",
+      "start": 38.24,
+      "end": 38.96
+    },
+    {
+      "text": "one",
+      "start": 38.96,
+      "end": 39.28
+    },
+    {
+      "text": "event",
+      "start": 39.28,
+      "end": 39.76
+    }
+  ],
+  "text": "Sometimes the most unsettling mystery is not what archaeologists find, but what they cannot find. At Skara Brae, stone rooms still contain the familiar outline of a household. Beds, hearths and compartments remain, but the people who used them have gone. It is easy to imagine a sudden catastrophe: a terrible storm, a frantic departure, a village lost in a single night. Such a story is dramatic. Yet the scientific evidence tells us something more complicated, and perhaps even more fascinating. The disappearance of Skara Brae was not necessarily one event.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "886a345b1f8f1092bf3b35d717b412e25032b04257fcd466f7bd99f0ccad13c8"
+}

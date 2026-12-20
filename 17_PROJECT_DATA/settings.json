@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "approval": {
+    "samples_approved": true,
+    "batch_allowed": true,
+    "user_message": "approved",
+    "recorded_at": "2026-12-19T11:24:01.804953+00:00",
+    "standard_version": "approved-v1"
+  },
+  "channels": [
+    {
+      "id": "CHANNEL_01",
+      "name": null,
+      "perspective": "Cinematic British History"
+    },
+    {
+      "id": "CHANNEL_02",
+      "name": null,
+      "perspective": "Historical Mysteries and Untold Stories"
+    },
+    {
+      "id": "CHANNEL_03",
+      "name": null,
+      "perspective": "Emotional Human Stories from History"
+    }
+  ],
+  "fish": {
+    "endpoint": "https://api.fish.audio/v1/tts/stream/with-timestamp",
+    "model": "s3-pro-free",
+    "reference_id": "542fc7aab61e4561bae5ebd536d717c0",
+    "format": "opus",
+    "sample_rate": 48000,
+    "prosody": {
+      "speed": 1.0
+    },
+    "latency": "balanced",
+    "language_direction": "Natural British English; restrained historical documentary delivery"
+  },
+  "video": {
+    "fps": 30,
+    "long": [
+      1920,
+      1080
+    ],
+    "short": [
+      1080,
+      1920
+    ],
+    "short_banner": 320,
+    "short_visual": 1320,
+    "short_captions": 280,
+    "scene_seconds": [
+      3,
+      4
+    ],
+    "transition_seconds": 0.4,
+    "montage_seconds": 12,
+    "montage_shot_seconds": 2
+  },
+  "audio": {
+    "integrated_lufs": -15,
+    "true_peak_dbtp": -1.5,
+    "music_relative_db": -21
+  },
+  "palette": {
+    "navy": "#06192E",
+    "blue": "#123D5D",
+    "gold": "#D9B56D",
+    "ivory": "#FFF0D2",
+    "champagne": "#F5D69A",
+    "caption": "#83D4FF",
+    "active": "#C7EFFF",
+    "underline": "#7ED4FF"
+  },
+  "compute": {
+    "cpu_available": 5,
+    "encode_threads": 3,
+    "gpu": false,
+    "strategy": "Sequential scene rendering; cache narration; stream frames to FFmpeg; no full-film frame buffer"
+  }
+}

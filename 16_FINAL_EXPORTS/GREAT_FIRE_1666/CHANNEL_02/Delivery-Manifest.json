@@ -1,0 +1,54 @@
+[
+  {
+    "id": "CHANNEL_02_Long_Video",
+    "channel": "CHANNEL_02",
+    "perspective": "Historical Mysteries and Untold Stories",
+    "title": "What the Diary Really Reveals",
+    "format": "long",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/GREAT_FIRE_1666/CHANNEL_02/Long_Video.mp4",
+    "duration": 380.885,
+    "script": "03_SCRIPTS/CHANNEL_02_Long_Video.txt",
+    "timeline": "17_PROJECT_DATA/CHANNEL_02_Long_Video.timeline.json",
+    "sha256": "aca2d31493ac1cd2c633c9b322d2f5524b9553d9038679cb950e262098b9a0da"
+  },
+  {
+    "id": "CHANNEL_02_Short_01",
+    "channel": "CHANNEL_02",
+    "perspective": "Historical Mysteries and Untold Stories",
+    "title": "He Saw the Fire and Went Back to Bed",
+    "format": "short",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/GREAT_FIRE_1666/CHANNEL_02/Short_01.mp4",
+    "duration": 40.0,
+    "script": "03_SCRIPTS/CHANNEL_02_Short_01.txt",
+    "timeline": "17_PROJECT_DATA/CHANNEL_02_Short_01.timeline.json",
+    "sha256": "51191583d8c7ca84e052fa063c61b3a691ca6282f68476a8ea63b77da9b6f1fe"
+  },
+  {
+    "id": "CHANNEL_02_Short_02",
+    "channel": "CHANNEL_02",
+    "perspective": "Historical Mysteries and Untold Stories",
+    "title": "The Fire Seen from the Thames",
+    "format": "short",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/GREAT_FIRE_1666/CHANNEL_02/Short_02.mp4",
+    "duration": 40.0,
+    "script": "03_SCRIPTS/CHANNEL_02_Short_02.txt",
+    "timeline": "17_PROJECT_DATA/CHANNEL_02_Short_02.timeline.json",
+    "sha256": "cc3b099c51d52ba52495cd7c370df4ab210fa5ed96a74708ed43e13b42311818"
+  },
+  {
+    "id": "CHANNEL_02_Short_03",
+    "channel": "CHANNEL_02",
+    "perspective": "Historical Mysteries and Untold Stories",
+    "title": "Which Saint Paul\u2019s Burned?",
+    "format": "short",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/GREAT_FIRE_1666/CHANNEL_02/Short_03.mp4",
+    "duration": 41.77,
+    "script": "03_SCRIPTS/CHANNEL_02_Short_03.txt",
+    "timeline": "17_PROJECT_DATA/CHANNEL_02_Short_03.timeline.json",
+    "sha256": "e4d9f7afb17b4f48e50559524b76402b604d7b53adcacce4ea7acd2d920dd383"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "id": "S07",
+  "filename": "S07.wav",
+  "title": "What Did Stone Age Orcadians Eat?",
+  "duration": 44.08,
+  "word_count": 97,
+  "native_prosody_speed": 0.82,
+  "script": "What did people eat in prehistoric Orkney? Archaeologists at Skara Brae discovered bones from domestic animals, including cattle, pigs and sheep or goats, as well as remains of barley. Fish bones include cod and saithe. The evidence suggests that farming formed an important part of life, supplemented by fishing, hunting and gathering. It does not reveal the precise recipe served beside any particular hearth. Still, every recovered grain or fragment of bone helps rebuild a picture of daily life. Five thousand years ago, this was a community that knew its land, its animals and its surrounding waters.",
+  "sha256": "85f96a00ee38ffe2ba99ac956676f4ca9a61007906d20e1dc3ff325e12715808",
+  "peak_dbfs": -1.2096149000212513,
+  "peak_attenuation_db": -1.472344587516551,
+  "warnings": [
+    "Raw Fish word timings invalid in paragraph 1"
+  ],
+  "timings_available": false
+}

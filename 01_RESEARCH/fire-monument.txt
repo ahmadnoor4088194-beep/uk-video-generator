@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" prefix="content: http://purl.org/rss/1.0/modules/content/  dc: http://purl.org/dc/terms/  foaf: http://xmlns.com/foaf/0.1/  og: http://ogp.me/ns#  rdfs: http://www.w3.org/2000/01/rdf-schema#  schema: http://schema.org/  sioc: http://rdfs.org/sioc/ns#  sioct: http://rdfs.org/sioc/types#  skos: http://www.w3.org/2004/02/skos/core#  xsd: http://www.w3.org/2001/XMLSchema# ">
+  <head>
+    <meta charset="utf-8" />
+<style>/* @see https://github.com/aFarkas/lazysizes#broken-image-symbol */.js img.lazyload:not([src]) { visibility: hidden; }/* @see https://github.com/aFarkas/lazysizes#automatically-setting-the-sizes-attribute */.js img.lazyloaded[data-sizes=auto] { display: block; width: 100%; }</style>
+<meta name="description" content="Learn about the history of The Monument and how the the Great Fire began in a bakery just 202 feet away." />
+<meta name="abstract" content="Learn about the history of The Monument and how the the Great Fire began in a bakery just 202 feet away." />
+<meta name="keywords" content="the monument to the great fire of london" />
+<link rel="canonical" href="https://www.themonument.org.uk/history" />
+<meta property="og:site_name" content="The Monument" />
+<meta property="og:url" content="https://www.themonument.org.uk/history" />
+<meta property="og:title" content="History | The Monument" />
+<meta property="og:description" content="Learn about the history of The Monument and how the the Great Fire began in a bakery just 202 feet away." />
+<meta property="og:image" content="https://www.themonument.org.uk/sites/default/files/2020-04/2016-06-29-Monument-R2-61.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="History | The Monument" />
+<meta name="twitter:image" content="https://www.themonument.org.uk/sites/default/files/2020-04/2016-06-29-Monument-R2-61.jpg" />
+<meta name="twitter:image:alt" content="History" />
+<meta name="Generator" content="Drupal 11 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="c6da8070-ab7f-4c4a-a6e6-a86e5b75c5e3" data-blockingmode="auto" type="text/javascript"></script>
+<style>#paragraph-id-459 { background-color: rgb(95,95,95); }</style>
+<style>#paragraph-id-459 .field--name-field-title, #paragraph-id-459 .field--name-field-title .paragraph-field-title, #paragraph-id-459 .field--name-field-body, #paragraph-id-459 .field--name-field-body h1, #paragraph-id-459 .field--name-field-body h2, #paragraph-id-459 .field--name-field-body h3, #paragraph-id-459 .field--name-field-body h4, #paragraph-id-459 .field--name-field-body h5, #paragraph-id-459 .field--name-field-body h6, #paragraph-id-459 .field--name-field-body a { color: rgb(255,255,255); }</style>
+<style>#paragraph-id-456 { background-color: rgb(95,95,95); }</style>
+<style>#paragraph-id-456 .field--name-field-title, #paragraph-id-456 .field--name-field-title .paragraph-field-title, #paragraph-id-456 .field--name-field-body, #paragraph-id-456 .field--name-field-body h1, #paragraph-id-456 .field--name-field-body h2, #paragraph-id-456 .field--name-field-body h3, #paragraph-id-456 .field--name-field-body h4, #paragraph-id-456 .field--name-field-body h5, #paragraph-id-456 .field--name-field-body h6, #paragraph-id-456 .field--name-field-body a { color: rgb(255,255,255); }</style>
+<style>#paragraph-id-669 { background-color: rgb(12,16,100); }</style>
+<style>#paragraph-id-669 .field--name-field-title .paragraph-field-title, #paragraph-id-669 .field--name-field-body, #paragraph-id-669 .field--name-field-body h1, #paragraph-id-669 .field--name-field-body h2, #paragraph-id-669 .field--name-field-body h3, #paragraph-id-669 .field--name-field-body h4, #paragraph-id-669 .field--name-field-body h5, #paragraph-id-669 .field--name-field-body h6, #paragraph-id-669 .field--name-field-body a { color: rgb(255,255,255); }</style>
+<style>#paragraph-id-668 { background-color: rgb(12,16,100); }</style>
+<style>#paragraph-id-668 .field--name-field-title .paragraph-field-title, #paragraph-id-668 .field--name-field-body, #paragraph-id-668 .field--name-field-body h1, #paragraph-id-668 .field--name-field-body h2, #paragraph-id-668 .field--name-field-body h3, #paragraph-id-668 .field--name-field-body h4, #paragraph-id-668 .field--name-field-body h5, #paragraph-id-668 .field--name-field-body h6, #paragraph-id-668 .field--name-field-body a { color: rgb(255,255,255); }</style>
+<style>#paragraph-id-667.background-color .two-column-panel-text-column .field--name-field-link a { background-color: rgb(255,255,255); }#paragraph-id-667.background-color .two-column-panel-text-column .field--name-field-link a { border-color: rgb(255,255,255); }#paragraph-id-667.background-color .two-column-panel-text-column .field--name-field-link a:hover { color: rgb(255,255,255); }</style>
+<style>#paragraph-id-667.background-color .two-column-panel-text-column .field--name-field-link a { color: rgb(12,16,100); }#paragraph-id-667.background-color .two-column-panel-text-column .field--name-field-link a:hover { background-color: rgb(12,16,100); }</style>
+<style>#paragraph-id-667 .two-column-panel-text-column,
+#paragraph-id-667 .two-column-panel-image-column:after { background-color: rgb(83,182,231); }</style>
+<style>#paragraph-id-667 .two-column-panel-text-column .field--name-field-title, #paragraph-id-667 .two-column-panel-text-column .field--name-field-title .paragraph-field-title, #paragraph-id-667 .two-column-panel-text-column .field--name-field-body, #paragraph-id-667 .two-column-panel-text-column .field--name-field-body h1, #paragraph-id-667 .two-column-panel-text-column .field--name-field-body h2, #paragraph-id-667 .two-column-panel-text-column .field--name-field-body h3, #paragraph-id-667 .two-column-panel-text-column .field--name-field-body h4, #paragraph-id-667 .two-column-panel-text-column .field--name-field-body h5, #paragraph-id-667 .two-column-panel-text-column .field--name-field-body h6, #paragraph-id-667 .two-column-panel-text-column .field--name-field-body a { color: rgb(255,255,255); }</style>
+<style>#paragraph-id-666.background-color .two-column-panel-text-column .field--name-field-link a { background-color: rgb(255,255,255); }#paragraph-id-666.background-color .two-column-panel-text-column .field--name-field-link a { border-color: rgb(255,255,255); }#paragraph-id-666.background-color .two-column-panel-text-column .field--name-field-link a:hover { color: rgb(255,255,255); }</style>
+<style>#paragraph-id-666.background-color .two-column-panel-text-column .field--name-field-link a { color: rgb(12,16,100); }#paragraph-id-666.background-color .two-column-panel-text-column .field--name-field-link a:hover { background-color: rgb(12,16,100); }</style>
+<style>#paragraph-id-666 .two-column-panel-text-column,
+#paragraph-id-666 .two-column-panel-image-column:after { background-color: rgb(83,182,231); }</style>
+<style>#paragraph-id-666 .two-column-panel-text-column .field--name-field-title, #paragraph-id-666 .two-column-panel-text-column .field--name-field-title .paragraph-field-title, #paragraph-id-666 .two-column-panel-text-column .field--name-field-body, #paragraph-id-666 .two-column-panel-text-column .field--name-field-body h1, #paragraph-id-666 .two-column-panel-text-column .field--name-field-body h2, #paragraph-id-666 .two-column-panel-text-column .field--name-field-body h3, #paragraph-id-666 .two-column-panel-text-column .field--name-field-body h4, #paragraph-id-666 .two-column-panel-text-column .field--name-field-body h5, #paragraph-id-666 .two-column-panel-text-column .field--name-field-body h6, #paragraph-id-666 .two-column-panel-text-column .field--name-field-body a { color: rgb(255,255,255); }</style>
+<style>#paragraph-id-220 { background-color: rgb(12,16,100); }</style>
+<style>#paragraph-id-220 .field--name-field-title .paragraph-field-title, #paragraph-id-220 .field--name-field-body, #paragraph-id-220 .field--name-field-body h1, #paragraph-id-220 .field--name-field-body h2, #paragraph-id-220 .field--name-field-body h3, #paragraph-id-220 .field--name-field-body h4, #paragraph-id-220 .field--name-field-body h5, #paragraph-id-220 .field--name-field-body h6, #paragraph-id-220 .field--name-field-body a { color: rgb(255,255,255); }</style>
+<style>#paragraph-id-216 { background-color: rgb(12,16,100); }</style>
+<style>#paragraph-id-216 .field--name-field-title .paragraph-field-title, #paragraph-id-216 .field--name-field-body, #paragraph-id-216 .field--name-field-body h1, #paragraph-id-216 .field--name-field-body h2, #paragraph-id-216 .field--name-field-body h3, #paragraph-id-216 .field--name-field-body h4, #paragraph-id-216 .field--name-field-body h5, #paragraph-id-216 .field--name-field-body h6, #paragraph-id-216 .field--name-field-body a { color: rgb(255,255,255); }</style>
+<style>#header-outer-wrapper .book-now-block .button, #paragraph-id-664 .field--name-field-link a { color: rgb(255,255,255); }#header-outer-wrapper .book-now-block .button:hover, #paragraph-id-664 .field--name-field-link a:hover { background-color: rgb(255,255,255) !important; }</style>
+<style>#header-outer-wrapper .book-now-block .button, #paragraph-id-664 .field--name-field-link a { background-color: rgb(255,255,255); }#paragraph-id-664 .field--name-field-title .paragraph-field-title, #header-outer-wrapper .book-now-block .button:hover, #paragraph-id-664 .field--name-field-link a:hover { color: rgb(255,255,255); }#paragraph-id-664 .field--name-field-title .paragraph-field-title, #header-outer-wrapper .book-now-block .button, #paragraph-id-664 .field--name-field-link a { border-color: rgb(255,255,255); }</style>
+<style media="all">#banner-outer-wrapper {background-color: #222222 !important;background-image:  url('/sites/default/files/styles/focal_point_21_9/public/2020-05/Map.London.gutted.1666_WikiMedia.jpg?h=c2fcb637&itok=-EaGEm_i') !important;background-repeat: no-repeat !important;background-attachment: scroll !important;background-position: center center !important;z-index: auto;background-size: cover !important;-webkit-background-size: cover !important;-moz-background-size: cover !important;-o-background-size: cover !important;filter: progid:DXImageTransform.Microsoft.AlphaImageLoader(src='/sites/default/files/styles/focal_point_21_9/public/2020-05/Map.London.gutted.1666_WikiMedia.jpg?h=c2fcb637&itok=-EaGEm_i', sizingMethod='scale');-ms-filter: progid:DXImageTransform.Microsoft.AlphaImageLoader(src='/sites/default/files/styles/focal_point_21_9/public/2020-05/Map.London.gutted.1666_WikiMedia.jpg?h=c2fcb637&itok=-EaGEm_i', sizingMethod='scale');}</style>
+<style media="all">#banner-outer {background-color: rgba(0, 0, 0, 0.30);}</style>
+<link rel="icon" href="/themes/custom/omega_bigbluedoor/favicon.png" type="image/png" />
+<link rel="alternate" hreflang="en" href="https://www.themonument.org.uk/history" />
+
+    <title>History | The Monument</title>
+    <link rel="stylesheet" media="all" href="/sites/default/files/css/css_o_c4sf-YPK7G1KHjm9-RkTSQ-YV7PPl6YqbTLeLZV5k.css?delta=0&amp;language=en&amp;theme=omega_bigbluedoor&amp;include=eJxtkeFywyAIx1_IxE97Hg-Vpiwqmeja7OnH2qVrmt15CD9Q5C-EgCLkKVFbXWNOFg7IvYvxEGYNdC32yXcUuBiPrWF1eF1YMLoTJQ3FTliwQjKeJp86RmatyViVh9Vl7QIT2gMxIYHIqm3k4f-mZIsLR81xRRtrXyCN1DAPiaTdaeGaIdEXGry2RGXe6n5DwxknsDfrfIUSqUwvECGG2rOXHT_pzXtybjk5TDpHaftMBio6VekveBvmGS5K6h418K_gyoWz_go-HuGe1LUHYhaoMFVYzrIp8EfGXpbuVbQzRvPRKcwYqdmHN943rm-DqrtwhboOF67zAJV7iUY4ECSdJxK4H1nFnrg0uKDoS8bAeqioKv8VHtHYzqqhkVW02_33PwkvYm92zBx7wm_ebw8F" />
+<link rel="stylesheet" media="all" href="//cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+<link rel="stylesheet" media="all" href="/sites/default/files/css/css_ST4rpEC8SmGQ6zqLBsO6hMYZKBNRiCBRO8jOmQustWo.css?delta=2&amp;language=en&amp;theme=omega_bigbluedoor&amp;include=eJxtkeFywyAIx1_IxE97Hg-Vpiwqmeja7OnH2qVrmt15CD9Q5C-EgCLkKVFbXWNOFg7IvYvxEGYNdC32yXcUuBiPrWF1eF1YMLoTJQ3FTliwQjKeJp86RmatyViVh9Vl7QIT2gMxIYHIqm3k4f-mZIsLR81xRRtrXyCN1DAPiaTdaeGaIdEXGry2RGXe6n5DwxknsDfrfIUSqUwvECGG2rOXHT_pzXtybjk5TDpHaftMBio6VekveBvmGS5K6h418K_gyoWz_go-HuGe1LUHYhaoMFVYzrIp8EfGXpbuVbQzRvPRKcwYqdmHN943rm-DqrtwhboOF67zAJV7iUY4ECSdJxK4H1nFnrg0uKDoS8bAeqioKv8VHtHYzqqhkVW02_33PwkvYm92zBx7wm_ebw8F" />
+<link rel="stylesheet" media="all" href="/sites/default/files/css/css_vEtApfWI3UzTdHSCw1fkFMwRLWHhImz1XqJcG-5-rDQ.css?delta=3&amp;language=en&amp;theme=omega_bigbluedoor&amp;include=eJxtkeFywyAIx1_IxE97Hg-Vpiwqmeja7OnH2qVrmt15CD9Q5C-EgCLkKVFbXWNOFg7IvYvxEGYNdC32yXcUuBiPrWF1eF1YMLoTJQ3FTliwQjKeJp86RmatyViVh9Vl7QIT2gMxIYHIqm3k4f-mZIsLR81xRRtrXyCN1DAPiaTdaeGaIdEXGry2RGXe6n5DwxknsDfrfIUSqUwvECGG2rOXHT_pzXtybjk5TDpHaftMBio6VekveBvmGS5K6h418K_gyoWz_go-HuGe1LUHYhaoMFVYzrIp8EfGXpbuVbQzRvPRKcwYqdmHN943rm-DqrtwhboOF67zAJV7iUY4ECSdJxK4H1nFnrg0uKDoS8bAeqioKv8VHtHYzqqhkVW02_33PwkvYm92zBx7wm_ebw8F" />
+<link rel="stylesheet" media="all" href="/themes/custom/omega_bigbluedoor/style/css/fonts.css?tor7rs" />
+<link rel="stylesheet" media="all" href="/sites/default/files/css/css_Ej1Uu7Yz_K6nZRBkcJfu7G49LAkHqVu5Axmi2uE9gkY.css?delta=5&amp;language=en&amp;theme=omega_bigbluedoor&amp;include=eJxtkeFywyAIx1_IxE97Hg-Vpiwqmeja7OnH2qVrmt15CD9Q5C-EgCLkKVFbXWNOFg7IvYvxEGYNdC32yXcUuBiPrWF1eF1YMLoTJQ3FTliwQjKeJp86RmatyViVh9Vl7QIT2gMxIYHIqm3k4f-mZIsLR81xRRtrXyCN1DAPiaTdaeGaIdEXGry2RGXe6n5DwxknsDfrfIUSqUwvECGG2rOXHT_pzXtybjk5TDpHaftMBio6VekveBvmGS5K6h418K_gyoWz_go-HuGe1LUHYhaoMFVYzrIp8EfGXpbuVbQzRvPRKcwYqdmHN943rm-DqrtwhboOF67zAJV7iUY4ECSdJxK4H1nFnrg0uKDoS8bAeqioKv8VHtHYzqqhkVW02_33PwkvYm92zBx7wm_ebw8F" />
+<link rel="stylesheet" media="print" href="/sites/default/files/css/css_DgiwC-Ja3ZvfjzeSShXIaJVcppoQfgYMCjhFa3frPIQ.css?delta=6&amp;language=en&amp;theme=omega_bigbluedoor&amp;include=eJxtkeFywyAIx1_IxE97Hg-Vpiwqmeja7OnH2qVrmt15CD9Q5C-EgCLkKVFbXWNOFg7IvYvxEGYNdC32yXcUuBiPrWF1eF1YMLoTJQ3FTliwQjKeJp86RmatyViVh9Vl7QIT2gMxIYHIqm3k4f-mZIsLR81xRRtrXyCN1DAPiaTdaeGaIdEXGry2RGXe6n5DwxknsDfrfIUSqUwvECGG2rOXHT_pzXtybjk5TDpHaftMBio6VekveBvmGS5K6h418K_gyoWz_go-HuGe1LUHYhaoMFVYzrIp8EfGXpbuVbQzRvPRKcwYqdmHN943rm-DqrtwhboOF67zAJV7iUY4ECSdJxK4H1nFnrg0uKDoS8bAeqioKv8VHtHYzqqhkVW02_33PwkvYm92zBx7wm_ebw8F" />
+<link rel="stylesheet" media="all" href="/sites/default/files/css/css_jMi3pnQOl2u4TDjodxIQW852gcBkChn925dHqxCEHnk.css?delta=7&amp;language=en&amp;theme=omega_bigbluedoor&amp;include=eJxtkeFywyAIx1_IxE97Hg-Vpiwqmeja7OnH2qVrmt15CD9Q5C-EgCLkKVFbXWNOFg7IvYvxEGYNdC32yXcUuBiPrWF1eF1YMLoTJQ3FTliwQjKeJp86RmatyViVh9Vl7QIT2gMxIYHIqm3k4f-mZIsLR81xRRtrXyCN1DAPiaTdaeGaIdEXGry2RGXe6n5DwxknsDfrfIUSqUwvECGG2rOXHT_pzXtybjk5TDpHaftMBio6VekveBvmGS5K6h418K_gyoWz_go-HuGe1LUHYhaoMFVYzrIp8EfGXpbuVbQzRvPRKcwYqdmHN943rm-DqrtwhboOF67zAJV7iUY4ECSdJxK4H1nFnrg0uKDoS8bAeqioKv8VHtHYzqqhkVW02_33PwkvYm92zBx7wm_ebw8F" />
+
+    <script src="/sites/default/files/js/js_wHqejCbyO3SNz_83v-HZNkmXGe7-FeDPTINhnuDMt7c.js?scope=header&amp;delta=0&amp;language=en&amp;theme=omega_bigbluedoor&amp;include=eJyNjusKwzAIhV8ozEcS01rJamJJUmj39LO7QEf_DORwzqeiNAzcWopJU9-xmynQBeG9hUjD7MFrgZN_tbh3rsjbYo1HnJJ6bCBcuJKGmCTqyqOZz2Suzocds98gYbiQwJuvF1L4moNoKjOMdV1Ib58YxEyUsZOAuPzmHJQeOxwSLLMQvPTt8fQTXMg_MzhVK_0JASB-Mg"></script>
+
+  </head>
+  <body class="body-header-panel path-node node--type-page">
+    <a href="#main-content" class="visually-hidden focusable">
+      Skip to main content
+    </a>
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-ABCE123"
+                  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+      <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    
+
+<div id="page-wrapper" class="clearfix">
+  <!-- Adds wrapper to content to keep footer at the bottom -->
+  <div id="content-wrap">
+
+    <!-- Static header section -->
+    <div class="static-outer-wrapper" id="static-header">
+      <div class="static-inner-wrapper">
+        <header id="header-outer-wrapper" class="outer-wrapper clearfix" role="banner">
+          <div id="header-inner-wrapper" class="inner-wrapper clearfix">
+            <div class="header-layout with--header without--menus header-layout clearfix">
+                                                  <div class="region--branding region region-branding">
+    <div id="block-omega-bigbluedoor-branding">
+  
+    
+    
+  <div id="site-branding">
+          <div id="logo">
+        <a href="https://www.themonument.org.uk/" title="Home" rel="home" class="site-logo">
+          <img class="logo-img" src="/themes/custom/omega_bigbluedoor/logo.svg" alt="Home" />
+                      <img class="white-logo-img" src="/themes/custom/omega_bigbluedoor/white-logo.svg" alt="Home" />
+                  </a>
+      </div>
+        
+        
+  </div>
+</div>
+
+  </div>
+
+                              
+              <div class="header-layout-line clearfix">
+                                                      <div id="navigation-outer-wrapper" class=" clearfix">
+                      <div class="menu-toggle-target menu-toggle-target-show" id="show-main-navigation"></div>
+                      <div class="menu-toggle-target" id="hide-main-navigation"></div>
+                      <button class="menu-toggle" aria-expanded="false">Menu control</button>
+                        <div class="region--navigation region region-navigation">
+    <nav role="navigation" aria-label="block-omega-bigbluedoor-main-menu-menu" id="block-omega-bigbluedoor-main-menu">
+            
+  <h2 class="visually-hidden" id="block-omega-bigbluedoor-main-menu-menu"  class="visually-hidden block-title" id="block-omega-bigbluedoor-main-menu-menu">Main navigation</h2>
+  
+
+        
+              <ul class="menu main-megamenu">
+                            <li class="menu-item menu-item--expanded menu-item-top">
+                      
+        
+                          
+        <a href="/about" class="menu-item-link" data-drupal-link-system-path="node/3">About <span class="caret"></span></a>
+                  <div class="sub-menu">
+                        <a href="#" class="item-back">About <span class="caret"></span></a>
+
+                          <ul class="menu sub-menu-level level-1">
+                            <li class="menu-item">
+                      
+        
+        
+        <a href="/about-us/city-of-london" class="menu-item-link" data-drupal-link-system-path="node/43">City of London</a>
+              </li>
+                        <li class="menu-item">
+                      
+        
+        
+        <a href="/about-us/city-of-london/nearby" class="menu-item-link" data-drupal-link-system-path="node/28">Nearby</a>
+              </li>
+                        <li class="menu-item">
+                      
+        
+        
+        <a href="/about-us/contact" class="menu-item-link" data-drupal-link-system-path="node/49">Contact Us</a>
+              </li>
+        </ul>
+  
+          </div>
+              </li>
+                        <li class="menu-item menu-item--expanded menu-item-top">
+                      
+        
+                          
+        <a href="/your-visit" class="menu-item-link">Plan Your Visit <span class="caret"></span></a>
+                  <div class="sub-menu">
+                        <a href="#" class="item-back">Plan Your Visit <span class="caret"></span></a>
+
+                          <ul class="menu sub-menu-level level-1">
+                            <li class="menu-item">
+                      
+        
+        
+        <a href="/plan/buy-tickets" class="menu-item-link" data-drupal-link-system-path="node/33">How to Buy Tickets</a>
+              </li>
+                        <li class="menu-item">
+                      
+        
+        
+        <a href="/plan/getting-here" class="menu-item-link" data-drupal-link-system-path="node/20">Getting Here</a>
+              </li>
+                        <li class="menu-item">
+                      
+        
+        
+        <a href="/plan-your-visit/safety-and-security" class="menu-item-link" data-drupal-link-system-path="node/198">Visitor Safety</a>
+              </li>
+        </ul>
+  
+          </div>
+              </li>
+                        <li class="menu-item menu-item--expanded menu-item--active-trail menu-item-top">
+                      
+        
+                          
+        <a href="/history" class="menu-item-link active is-active" data-drupal-link-system-path="node/42" aria-current="page">History <span class="caret"></span></a>
+                  <div class="sub-menu">
+                        <a href="#" class="item-back">History <span class="caret"></span></a>
+
+                          <ul class="menu sub-menu-level level-1">
+                            <li class="menu-item">
+                      
+        
+        
+        <a href="/great-fire-london-faqs" class="menu-item-link" data-drupal-link-system-path="node/195">Great Fire of London</a>
+              </li>
+                        <li class="menu-item">
+                      
+        
+        
+        <a href="/discover/sir-christopher-wren" title="Learn about Sir Christopher Wren" class="menu-item-link" data-drupal-link-system-path="node/202">Christopher Wren</a>
+              </li>
+                        <li class="menu-item">
+                      
+        
+        
+        <a href="/discover/dr-robert-hooke" class="menu-item-link" data-drupal-link-system-path="node/203">Robert Hooke</a>
+              </li>
+                        <li class="menu-item">
+                      
+        
+        
+        <a href="/history/restoration" class="menu-item-link" data-drupal-link-system-path="node/61">Restoration</a>
+              </li>
+                        <li class="menu-item">
+                      
+        
+        
+        <a href="/history/frieze" class="menu-item-link" data-drupal-link-system-path="node/199">The Frieze</a>
+              </li>
+                        <li class="menu-item menu-item--collapsed">
+                      
+        
+        
+        <a href="/history/discover" class="menu-item-link" data-drupal-link-system-path="node/196">Discover more</a>
+              </li>
+        </ul>
+  
+          </div>
+              </li>
+                        <li class="menu-item menu-item-top">
+                      
+        
+        
+        <a href="/learning" class="menu-item-link" data-drupal-link-system-path="node/30">Learning</a>
+              </li>
+        </ul>
+  
+
+
+  </nav>
+<div class="button-block book-now-block block block-bigbluedoor-blocks block-bigbluedoor-button-block" id="block-book-now-block">
+  
+    
+
+  <div class="block-content">
+          <a href="/book-now" class="button-link button">Book Now</a>
+      </div>
+</div>
+
+  </div>
+
+                    </div>
+                                  
+                                    <div class="region--header region region-header">
+    <div id="block-popupsearchblock" class="block block-bigbluedoor-blocks block-bigbluedoor-blocks-popup-search-block">
+  
+    
+
+  <div class="block-content">
+          
+
+
+
+    
+  <div class="search-block-wrapper">
+    <a class="search-toggle search-toggle--show" role="button" tabindex="0" href="#show-views-exposed-form-search-embed-search-form"><span class="icon-search-open">Search - open</span></a>
+
+    <div class="search-block-holder">
+      <div class="controls-panel clearfix">
+        <div class="inner-wrapper clearfix">
+          <div class="controls-panel-holder">
+                          <div class="site-logo-panel">
+                <a href="https://www.themonument.org.uk/" title="Home" rel="home" class="site-logo"><img src="/themes/custom/omega_bigbluedoor/logo.svg" alt="Home" typeof="foaf:Image" />
+</a>
+              </div>
+            
+            <a class="search-toggle search-toggle--hide" role="button" href="#hide-views-exposed-form-search-embed-search-form"><span class="icon-search-close">Close - Search</span></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="inner-wrapper clearfix">
+        <div class="search-block-form"><form class="views-exposed-form bef-exposed-form" data-drupal-selector="views-exposed-form-search-embed-search-form" action="/search" method="get" id="views-exposed-form-search-embed-search-form" accept-charset="UTF-8">
+  <div class="form--inline clearfix">
+  <div class="js-form-item form-item js-form-type-search-api-autocomplete form-type-search-api-autocomplete js-form-item-keywords form-item-keywords">
+      <label for="edit-keywords">Search</label>
+        <input data-drupal-selector="edit-keywords" type="text" id="edit-keywords" name="keywords" value="" size="30" maxlength="128" class="form-text" />
+
+        </div>
+<div data-drupal-selector="edit-actions" class="form-actions js-form-wrapper form-wrapper" id="edit-actions"><input data-drupal-selector="edit-submit-search" type="submit" id="edit-submit-search" value="Search" class="button js-form-submit form-submit" />
+</div>
+
+</div>
+
+</form>
+</div>
+
+      </div>
+    </div>
+  </div>
+
+      </div>
+</div>
+<div class="right block block-accessibility-tool block-accessibility-tool-block" id="block-accessibility-tool-block">
+  
+    
+
+  <div class="block-content">
+          <div class="item-list"><ul class="accessibility-tool"><li><button type="button" class="accessibility-tool__control icomoon icon-plus zoom-in-btn js-accessibility-tool-zoom-in" title="Increase font size"><span class="accessibility-tool__label visually-hidden">Zoom in</span>
+</button>
+</li><li><button type="button" class="accessibility-tool__control icomoon icon-minus zoom-out-btn js-accessibility-tool-zoom-out" title="Decrease font size"><span class="accessibility-tool__label visually-hidden">Zoom out</span>
+</button>
+</li><li><button type="button" class="accessibility-tool__control icomoon icon-refresh refresh-btn js-accessibility-tool-reset" title="Reset"><span class="accessibility-tool__label visually-hidden">Reset</span>
+</button>
+</li><li><button type="button" class="accessibility-tool__control icomoon icon-contrast contrast-btn js-accessibility-tool-contrast" title="Colour contrast"><span class="accessibility-tool__label visually-hidden">Contrast</span>
+</button>
+</li><li class="accessibility-tool__item--help"><a href="/accessibility" class="accessibility-tool__control icomoon icon-question-mark help-btn" target="_blank" rel="noopener noreferrer" title="Help"><span class="accessibility-tool__label visually-hidden">Help</span>
+</a></li></ul></div>
+      </div>
+</div>
+<div class="button-block block block-bigbluedoor-blocks block-bigbluedoor-button-block" id="block-buttonblock">
+  
+    
+
+  <div class="block-content">
+          <a href="/plan/buy-tickets" class="button-link button">Tickets</a>
+      </div>
+</div>
+
+  </div>
+
+                              </div>
+            </div>
+          </div>
+        </header> <!-- /.section, /#header-->
+      </div>
+    </div>
+
+    
+                  <div id="banner-outer-wrapper" class="outer-wrapper clearfix">
+          <div id="banner-outer">
+            <div id="banner-inner-wrapper" class=" inner-wrapper clearfix">
+                <div class="region--banner region region-banner">
+    <div id="block-content-header-panel" class="banner-block block block-ctools block-entity-viewnode">
+  
+    
+
+  <div class="block-content">
+          
+<div data-history-node-id="42" about="/history" typeof="schema:WebPage" class="node node--type-page node--view-mode-header-panel">
+
+  
+    <span property="schema:name" content="History" class="rdf-meta hidden"></span>
+
+
+  
+  <div class="node__content">
+    
+            <div class="field field--name-field-header-section field--type-entity-reference-revisions field--label-hidden field__item">
+  <div class="text-color paragraph paragraph--type--paragraph-header-panel clearfix paragraph--view-mode--default" id="paragraph-id-664">
+    <div class="paragraph-inner-holder inner-wrapper"
+          >
+              
+            <div class="field field--name-field-title field--type-string field--label-hidden field__item">
+        <h2 class="paragraph-field-title">    History of The Monument
+</h2>
+      </div>
+      
+            <div class="field field--name-field-media-image field--type-entity-reference field--label-hidden field__item"><div class="media media--type-image media--view-mode-header-panel">
+  
+      
+            <div class="field field--name-field-media-image field--type-image field--label-hidden field__item"></div>
+      
+  </div>
+</div>
+      
+          </div>
+  </div>
+</div>
+      
+  </div>
+
+</div>
+
+      </div>
+</div>
+
+  </div>
+
+            </div>
+          </div>
+
+                  </div>
+          
+          <div id="page" class="with--header without--menus without--preface-first without--preface-second without--preface-third without--preface-fourth without--highlighted with--content without--sidebar-first without--sidebar-second without--postscript-first without--postscript-second without--postscript-third without--postscript-fourth without--footer page path-history clearfix">
+        <section id="content-outer-wrapper" class="outer-wrapper clearfix">
+                      <div id="help-outer-wrapper" class="outer-wrapper clearfix">
+              <div id="help-inner-wrapper" class=" clearfix">
+                
+              </div>
+            </div>
+          
+          <div id="main-layout" class="outer-wrapper clearfix main main-layout with--content without--sidebar-first without--sidebar-second">
+            <div class="content-wrap">
+                              <div class="content-main" role="main">
+                  
+                  <a id="main-content"></a>
+
+                                      <div id="content-main-wrapper" class="outer-wrapper clearfix">
+                        <div class="region--content region region-content">
+    <div id="block-bbd-page-title" class="block block-bigbluedoor-blocks block-bigbluedoor-blocks-page-title-block">
+  
+    
+
+  <div class="block-content">
+          
+  <h1 class="page-title"><span property="schema:name" class="field field--name-title field--type-string field--label-hidden">History</span>
+</h1>
+
+
+      </div>
+</div>
+<div id="block-omega-bigbluedoor-content" class="block block-system block-system-main-block">
+  
+    
+
+  <div class="block-content">
+          
+<div data-history-node-id="42" about="/history" typeof="schema:WebPage" class="node node--type-page node--view-mode-simple-view">
+
+  
+    <span property="schema:name" content="History" class="rdf-meta hidden"></span>
+
+
+  
+  <div class="node__content">
+    
+      <div class="field field--name-field-content-sections field--type-entity-reference-revisions field--label-hidden field__items">
+              
+  <div class="alignment-centre paragraph paragraph--type--paragraph-body-text-panel clearfix paragraph--view-mode--default" id="paragraph-id-665">
+    <div class="paragraph-inner-holder inner-wrapper"
+          >
+              
+            <div class="clearfix text-formatted field field--name-field-body field--type-text-with-summary field--label-hidden field__item"><p>Discover more about the history of the Great Fire of London and the building of The Monument that commemorates the event.</p></div>
+      
+          </div>
+  </div>
+
+              
+  <div class="alignment-left background-color text-color paragraph paragraph--type--paragraph-body-text-panel clearfix paragraph--view-mode--default" id="paragraph-id-216">
+    <div class="paragraph-inner-holder inner-wrapper"
+          >
+              
+            <div class="field field--name-field-title field--type-string field--label-hidden field__item">
+        <h2 class="paragraph-field-title">1666: The Great Fire of London</h2>
+      </div>
+      
+            <div class="clearfix text-formatted field field--name-field-body field--type-text-with-summary field--label-hidden field__item"><p>The Great Fire began in a bakery owned by the King’s baker, Thomas Farriner on Pudding Lane on September 2nd 1666,&nbsp;just 202 feet from the site of The Monument today. The bakery ovens were not properly extinguished, and the heat created sparks, which set alight Thomas’s wooden home.</p>
+
+<p>At that time most buildings in the City were made of wood, and that, coupled with a dry summer, meant the flames spread with pace throughout the City. The fire raged for four days and during that time one third of all buildings in London were destroyed, 86% of the City was burnt to the ground and 130,000 people were made homeless.</p>
+
+<p>Fortunately, there was limited loss of life during the Great Fire. However, the maid who discovered the fire is one of those that sadly perished.</p>
+
+<p>The Great Fire spread rapidly, and most Londoners thought only of escaping – they went to the river where they bundled their goods onto boats, or they ventured to fields outside London (Moorfields) where they set up shelter.</p>
+
+<p>With no fire service to call on, the extinguishing of the flames was left to Londoners, they did acquire the services of soldiers, but they had little resources with only buckets of water, water squirts and fire hooks to hand. The plan to halt the fire hinged on creating a gap between the houses so the fire couldn't spread, but the strong winds meant the fire jumped across the gap and raged on. Eventually the fire was stopped on the 4th day after creating widespread damage across the City of London.</p>
+
+<p><a class="button button-revert" data-entity-substitution="canonical" data-entity-type="node" data-entity-uuid="7bfad035-7a12-46ed-941a-96b64c9ba215" href="/great-fire-london-faqs" title="The Great Fire of London FAQs">Learn more about the Great Fire of London</a></p></div>
+      
+            <div class="field field--name-field-text-colour field--type-color-field-type field--label-hidden field__item"><div class='hidden'>rgb(255,255,255)</div></div>
+      
+            <div class="field field--name-field-background-colour field--type-color-field-type field--label-hidden field__item"><div class='hidden'>rgb(12,16,100)</div></div>
+      
+          </div>
+  </div>
+
+              
+  <div class="alignment-left background-color text-color paragraph paragraph--type--paragraph-body-text-panel clearfix paragraph--view-mode--default" id="paragraph-id-220">
+    <div class="paragraph-inner-holder inner-wrapper"
+          >
+              
+            <div class="field field--name-field-title field--type-string field--label-hidden field__item">
+        <h2 class="paragraph-field-title">1666-1716: Rebuilding London</h2>
+      </div>
+      
+            <div class="clearfix text-formatted field field--name-field-body field--type-text-with-summary field--label-hidden field__item"><p>It took nearly fifty years to rebuild the burnt area of the City after the Great Fire of London, with 85 churches including (St Paul’s Cathedral) destroyed.</p>
+
+<p>Parliament&nbsp;enforced new guidelines for the rebuilding of the City including the implementation of wider roads and the construction of houses from brick and stone rather than timber.</p>
+
+<p>The task of rebuilding London was given to a committee of six, including <a href="https://www.themonument.org.uk/discover/sir-christopher-wren">Sir Christopher Wren</a>, known as the 'Commissioners for Rebuilding'.&nbsp;Wren produced ambitious plans for the re-build which were mostly rejected. However, Wren did design 51 new city churches, as well as the new&nbsp;St Paul's Cathedral and of course, The Monument.</p></div>
+      
+            <div class="field field--name-field-text-colour field--type-color-field-type field--label-hidden field__item"><div class='hidden'>rgb(255,255,255)</div></div>
+      
+            <div class="field field--name-field-background-colour field--type-color-field-type field--label-hidden field__item"><div class='hidden'>rgb(12,16,100)</div></div>
+      
+          </div>
+  </div>
+
+              
+  <div class="background-color text-color alignment-text-column-left paragraph-height-normal paragraph paragraph--type--paragraph-two-column-panel clearfix paragraph--view-mode--default" id="paragraph-id-666">
+    <div class="paragraph-inner-holder inner-wrapper"
+          >
+              
+<div  class="two-column-panel-column two-column-panel-image-column">
+    
+            <div class="field field--name-field-media-image field--type-entity-reference field--label-hidden field__item"><div class="media media--type-image media--view-mode-listing-page">
+  
+      
+            <div class="field field--name-field-media-image field--type-image field--label-hidden field__item">    <picture>
+                  <source type="image/webp" width="400" height="300" data-srcset="/sites/default/files/styles/focal_point_4_3_small/public/2021-03/Sir-Christopher-Wren3.webp?h=18bbc887&amp;itok=-0o2P44W 400w, /sites/default/files/styles/focal_point_4_3/public/2021-03/Sir-Christopher-Wren3.webp?h=18bbc887&amp;itok=UrY0MygF 800w" data-sizes="(min-width:760px) 50vw, 100vw"/>
+              <source type="image/jpeg" width="400" height="300" data-srcset="/sites/default/files/styles/focal_point_4_3_small/public/2021-03/Sir-Christopher-Wren3.jpg?h=18bbc887&amp;itok=-0o2P44W 400w, /sites/default/files/styles/focal_point_4_3/public/2021-03/Sir-Christopher-Wren3.jpg?h=18bbc887&amp;itok=UrY0MygF 800w" data-sizes="(min-width:760px) 50vw, 100vw"/>
+                  <img loading="eager" width="400" height="300" alt=" Sir Christopher Wren" class="lazyload" data-src="/sites/default/files/styles/focal_point_4_3_small/public/2021-03/Sir-Christopher-Wren3.jpg?h=18bbc887&amp;itok=-0o2P44W" data-srcset="/sites/default/files/styles/focal_point_4_3_small/public/2021-03/Sir-Christopher-Wren3.jpg?h=18bbc887&amp;itok=-0o2P44W 400w, /sites/default/files/styles/focal_point_4_3/public/2021-03/Sir-Christopher-Wren3.jpg?h=18bbc887&amp;itok=UrY0MygF 800w" data-sizes="(min-width:760px) 50vw, 100vw" typeof="foaf:Image" />
+
+  </picture>
+
+</div>
+      
+  </div>
+</div>
+      
+  </div>
+<div  class="two-column-panel-column two-column-panel-text-column">
+    
+            <div class="field field--name-field-title field--type-string field--label-hidden field__item">Sir Christopher Wren</div>
+      
+            <div class="clearfix text-formatted field field--name-field-body field--type-text-with-summary field--label-hidden field__item"><p>Discover more about the man behind the Monument, architect Sir Christopher Wren.&nbsp;</p></div>
+      
+            <div class="field field--name-field-link field--type-link field--label-hidden field__item"><a href="/discover/sir-christopher-wren">Find out more</a></div>
+      
+  </div>
+            <div class="field field--name-field-text-colour field--type-color-field-type field--label-hidden field__item"><div class='hidden'>rgb(255,255,255)</div></div>
+      
+            <div class="field field--name-field-background-colour field--type-color-field-type field--label-hidden field__item"><div class='hidden'>rgb(83,182,231)</div></div>
+      
+          </div>
+  </div>
+
+              
+  <div class="background-color text-color alignment-text-column-right paragraph-height-normal paragraph paragraph--type--paragraph-two-column-panel clearfix paragraph--view-mode--default" id="paragraph-id-667">
+    <div class="paragraph-inner-holder inner-wrapper"
+          >
+              
+<div  class="two-column-panel-column two-column-panel-image-column">
+    
+            <div class="field field--name-field-media-image field--type-entity-reference field--label-hidden field__item"><div class="media media--type-image media--view-mode-listing-page">
+  
+      
+            <div class="field field--name-field-media-image field--type-image field--label-hidden field__item">    <picture>
+                  <source type="image/webp" width="400" height="300" data-srcset="/sites/default/files/styles/focal_point_4_3_small/public/2021-04/Hooke-microscope2-6x9.webp?h=6e754b88&amp;itok=lDiwP2W_ 400w, /sites/default/files/styles/focal_point_4_3/public/2021-04/Hooke-microscope2-6x9.webp?h=6e754b88&amp;itok=gmaWJvL3 800w" data-sizes="(min-width:760px) 50vw, 100vw"/>
+              <source type="image/jpeg" width="400" height="300" data-srcset="/sites/default/files/styles/focal_point_4_3_small/public/2021-04/Hooke-microscope2-6x9.jpg?h=6e754b88&amp;itok=lDiwP2W_ 400w, /sites/default/files/styles/focal_point_4_3/public/2021-04/Hooke-microscope2-6x9.jpg?h=6e754b88&amp;itok=gmaWJvL3 800w" data-sizes="(min-width:760px) 50vw, 100vw"/>
+                  <img loading="eager" width="400" height="300" alt="Hooke&#039;s microscope, from an engraving in Micrographia" class="lazyload" data-src="/sites/default/files/styles/focal_point_4_3_small/public/2021-04/Hooke-microscope2-6x9.jpg?h=6e754b88&amp;itok=lDiwP2W_" data-srcset="/sites/default/files/styles/focal_point_4_3_small/public/2021-04/Hooke-microscope2-6x9.jpg?h=6e754b88&amp;itok=lDiwP2W_ 400w, /sites/default/files/styles/focal_point_4_3/public/2021-04/Hooke-microscope2-6x9.jpg?h=6e754b88&amp;itok=gmaWJvL3 800w" data-sizes="(min-width:760px) 50vw, 100vw" typeof="foaf:Image" />
+
+  </picture>
+
+</div>
+      
+  </div>
+</div>
+      
+  </div>
+<div  class="two-column-panel-column two-column-panel-text-column">
+    
+            <div class="field field--name-field-title field--type-string field--label-hidden field__item">Dr Robert Hooke</div>
+      
+            <div class="clearfix text-formatted field field--name-field-body field--type-text-with-summary field--label-hidden field__item"><p>Dr Robert Hooke was one of the masterminds behind the&nbsp;design of&nbsp;The Monument. Find out more about his life, architectural achievements&nbsp;and scientific discoveries.</p></div>
+      
+            <div class="field field--name-field-link field--type-link field--label-hidden field__item"><a href="/discover/dr-robert-hooke">Find out more</a></div>
+      
+  </div>
+            <div class="field field--name-field-text-colour field--type-color-field-type field--label-hidden field__item"><div class='hidden'>rgb(255,255,255)</div></div>
+      
+            <div class="field field--name-field-background-colour field--type-color-field-type field--label-hidden field__item"><div class='hidden'>rgb(83,182,231)</div></div>
+      
+          </div>
+  </div>
+
+              
+  <div class="alignment-left background-color text-color paragraph paragraph--type--paragraph-body-text-panel clearfix paragraph--view-mode--default" id="paragraph-id-668">
+    <div class="paragraph-inner-holder inner-wrapper"
+          >
+              
+            <div class="field field--name-field-title field--type-string field--label-hidden field__item">
+        <h1 class="paragraph-field-title">1677: The Monument</h1>
+      </div>
+      
+            <div class="clearfix text-formatted field field--name-field-body field--type-text-with-summary field--label-hidden field__item"><p>Dr Robert Hooke and Christopher Wren together created the final design for The Monument, and construction work commenced in 1671.</p>
+
+<p>It took six years to finish, partly due to the difficulty of obtaining enough Portland stone of the required dimensions, and partly due to the safety of the transport as we were at war with the Dutch again between 1672-4.</p>
+
+<p>It was finally completed and opened in 1677.</p>
+<img alt="The Monument to the Great Fire of London" data-entity-type="file" data-entity-uuid="835a29cc-b371-4a5d-94ca-012ef74f7519" class="align-center lazyload" width="3566" height="2794" loading="lazy" data-src="/sites/default/files/inline-images/Mon_clouds_comp%2016-13-09.jpg">
+<p>&nbsp;</p></div>
+      
+            <div class="field field--name-field-text-colour field--type-color-field-type field--label-hidden field__item"><div class='hidden'>rgb(255,255,255)</div></div>
+      
+            <div class="field field--name-field-background-colour field--type-color-field-type field--label-hidden field__item"><div class='hidden'>rgb(12,16,100)</div></div>
+      
+          </div>
+  </div>
+
+              
+  <div class="alignment-left background-color text-color paragraph paragraph--type--paragraph-body-text-panel clearfix paragraph--view-mode--default" id="paragraph-id-669">
+    <div class="paragraph-inner-holder inner-wrapper"
+          >
+              
+            <div class="field field--name-field-title field--type-string field--label-hidden field__item">
+        <h1 class="paragraph-field-title">The legacy of old London</h1>
+      </div>
+      
+            <div class="clearfix text-formatted field field--name-field-body field--type-text-with-summary field--label-hidden field__item"><p>For some time to come there was a contrast in the City between the old timber and plaster buildings, and the new brick buildings.</p>
+
+<p>The contrast took generations to erase. The Great Fire created the opportunity to re-build and set in motion seeds of change which can be seen across&nbsp;the City of London today.</p>
+
+<p>A few&nbsp;of the old buildings remain, however, including <a href="https://en.wikipedia.org/wiki/Guildhall,_London">Guildhall</a>, <a href="https://en.wikipedia.org/wiki/Prince_Henry%27s_Room">Prince Henry's rooms</a>, and the entrance to <a href="https://en.wikipedia.org/wiki/St_Bartholomew-the-Great">St Bartholomew&nbsp;the Great church</a>.</p></div>
+      
+            <div class="field field--name-field-text-colour field--type-color-field-type field--label-hidden field__item"><div class='hidden'>rgb(255,255,255)</div></div>
+      
+            <div class="field field--name-field-background-colour field--type-color-field-type field--label-hidden field__item"><div class='hidden'>rgb(12,16,100)</div></div>
+      
+          </div>
+  </div>
+
+              
+  <div class="layout-66_33 paragraph paragraph--type--paragraph-flexible-2cols-panel clearfix paragraph--view-mode--default" id="paragraph-id-458">
+    <div class="paragraph-inner-holder inner-wrapper"
+          >
+              
+      <div class="field field--name-field-flexible-blocks field--type-entity-reference-revisions field--label-hidden field__items">
+              <div class="field__item">
+  <div class="alignment-left background-color text-color no-image-background paragraph paragraph--type--paragraph-flexible-block clearfix paragraph--view-mode--default" id="paragraph-id-456">
+    <div class="paragraph-inner-holder inner-wrapper"
+          >
+              
+            <div class="field field--name-field-title field--type-string field--label-hidden field__item">Listen: A history of England in 100 places</div>
+      
+            <div class="clearfix text-formatted field field--name-field-body field--type-text-with-summary field--label-hidden field__item"><p>The Monument to the Great Fire of London has been included in Historic England’s ‘Irreplaceable: A History of England in 100 places’ campaign.</p>
+
+<p>The list aims to highlight 100 places, buildings and historical sites that tell the remarkable story of England and its impact on the World. The Monument was nominated by the public for the category ‘Loss and Destruction’ and selected by classicist Mary Beard. It was highlighted that The Monument stands as both a commemoration of the devastating fire and a celebration of the City being rebuilt.</p>
+
+<p>Mary Beard said The Monument is “one of the most lasting memorials to a disaster ever, which is still written into the street scenes, geography and place names of modern London.”</p>
+
+<p>Click the play button on the right to listen to the podcast.</p></div>
+      
+            <div class="field field--name-field-text-colour field--type-color-field-type field--label-hidden field__item"><div class='hidden'>rgb(255,255,255)</div></div>
+      
+            <div class="field field--name-field-background-colour field--type-color-field-type field--label-hidden field__item"><div class='hidden'>rgb(95,95,95)</div></div>
+      
+          </div>
+  </div>
+</div>
+              <div class="field__item">
+  <div class="alignment-left no-image-background paragraph paragraph--type--paragraph-flexible-block clearfix paragraph--view-mode--default" id="paragraph-id-457">
+    <div class="paragraph-inner-holder inner-wrapper"
+          >
+              
+            <div class="clearfix text-formatted field field--name-field-body field--type-text-with-summary field--label-hidden field__item"><p></p>
+
+<a href="https://soundcloud.com/historicengland" target="_blank" title="Historic England">Historic England</a> · <a href="https://soundcloud.com/historicengland/tudor-treasures-and-a-mighty-monument" target="_blank" title="Tudor treasures and a mighty monument">Tudor treasures and a mighty monument</a></div>
+      
+          </div>
+  </div>
+</div>
+          </div>
+  
+          </div>
+  </div>
+
+              
+  <div class="layout-33_66 paragraph paragraph--type--paragraph-flexible-2cols-panel clearfix paragraph--view-mode--default" id="paragraph-id-461">
+    <div class="paragraph-inner-holder inner-wrapper"
+          >
+              
+      <div class="field field--name-field-flexible-blocks field--type-entity-reference-revisions field--label-hidden field__items">
+              <div class="field__item">
+  <div class="alignment-left has-background background-color paragraph paragraph--type--paragraph-flexible-block clearfix paragraph--view-mode--default" id="paragraph-id-460" style="background-image: url(/sites/default/files/styles/focal_point_4_3/public/2020-05/2016-06-29-Monument-R2-76.jpg?h=b69e0e0e&amp;itok=Bu6Y-oyK);">
+    <div class="paragraph-inner-holder inner-wrapper"
+          >
+              
+          </div>
+  </div>
+</div>
+              <div class="field__item">
+  <div class="alignment-left background-color text-color no-image-background paragraph paragraph--type--paragraph-flexible-block clearfix paragraph--view-mode--default" id="paragraph-id-459">
+    <div class="paragraph-inner-holder inner-wrapper"
+          >
+              
+            <div class="field field--name-field-title field--type-string field--label-hidden field__item">Listen: Great Fire Podcast with The Londonist</div>
+      
+            <div class="clearfix text-formatted field field--name-field-body field--type-text-with-summary field--label-hidden field__item"><p>In 2016, we commemorated the 350th anniversary of the&nbsp;Great Fire of London with this special edition podcast in partnership with&nbsp;<a href="https://londonist.com/podcasts"><strong>Londonist Out Loud</strong></a>.&nbsp;</p>
+
+<p>Education Officer&nbsp;at&nbsp;Tower Bridge and The Monument,&nbsp;David Laird, spent an afternoon with writer and&nbsp;cult podcast producer,&nbsp;N Quentin Woolf, to explore the history of&nbsp;The Monument in the aftermath of&nbsp;the Great Fire of London.&nbsp;</p></div>
+      
+            <div class="field field--name-field-link field--type-link field--label-hidden field__item"><a href="https://londonist.com/podcasts/londonist-out-loud-the-great-fire-and-the-monument">Listen now</a></div>
+      
+            <div class="field field--name-field-text-colour field--type-color-field-type field--label-hidden field__item"><div class='hidden'>rgb(255,255,255)</div></div>
+      
+            <div class="field field--name-field-background-colour field--type-color-field-type field--label-hidden field__item"><div class='hidden'>rgb(95,95,95)</div></div>
+      
+          </div>
+  </div>
+</div>
+          </div>
+  
+          </div>
+  </div>
+
+          </div>
+  
+  <div class="field field--name-field-related-content field--type-entity-reference field--label-above">
+    <div class="field__label">Related content</div>
+          <div class="field__items">
+              <div class="field__item"><div class="views-element-container"><div class="view-page-listing view view-related-content view-id-related_content view-display-id-block_listing js-view-dom-id-746bf6bd5cb75ebc078c8121d91f4344157aff9b28b07b1c3d37465b5d98d659">
+  
+    
+      
+      <div class="view-content">
+          <div class="views-row"><div class="views-field views-field-field-media-image"><div class="field-content">  <img loading="lazy" src="/sites/default/files/styles/320x240/public/2020-05/Underground-1500px.jpg?h=c44fcfa1&amp;itok=whLmrvPN" width="320" height="240" alt="Image of underground sign" typeof="foaf:Image" class="image-style-_20x240" />
+
+
+</div></div><div class="views-field views-field-title"><h3 class="field-content"><a href="/plan/getting-here" hreflang="en">Getting to The Monument</a></h3></div><div class="views-field views-field-field-description"><div class="field-content">Find out the best way to travel to The Monument to the Great Fire of London.</div></div><div class="views-field views-field-view-node"><span class="field-content"><a href="/plan/getting-here" hreflang="en">Read more &gt;</a></span></div></div>
+    <div class="views-row"><div class="views-field views-field-field-media-image"><div class="field-content">  <img loading="lazy" src="/sites/default/files/styles/320x240/public/2020-05/2016-06-29-Monument-R2-97-1500.jpg?h=6f54c4fb&amp;itok=hsMqt9Jl" width="320" height="240" alt="Looking up at The Monument&#039;s Frieze" typeof="foaf:Image" class="image-style-_20x240" />
+
+
+</div></div><div class="views-field views-field-title"><h3 class="field-content"><a href="/plan-your-visit" hreflang="en">Plan Your Visit</a></h3></div><div class="views-field views-field-field-description"><div class="field-content">Discover everything you need to know before you climb The Monument to the Great Fire of London including opening times and ticket prices.</div></div><div class="views-field views-field-view-node"><span class="field-content"><a href="/plan-your-visit" hreflang="en">Read more &gt;</a></span></div></div>
+    <div class="views-row"><div class="views-field views-field-field-media-image"><div class="field-content">  <img loading="lazy" src="/sites/default/files/styles/320x240/public/2020-04/4f84cd1526d681221387d7fc26dd02e1.jpg?h=6c8b1327&amp;itok=Z7jK2IDd" width="320" height="240" alt="The Monument of the Great Fire of London" typeof="foaf:Image" class="image-style-_20x240" />
+
+
+</div></div><div class="views-field views-field-title"><h3 class="field-content"><a href="/plan/buy-tickets" hreflang="en">How to buy tickets</a></h3></div><div class="views-field views-field-field-description"><div class="field-content">Find out the best value ticket for your visit to The Monument.</div></div><div class="views-field views-field-view-node"><span class="field-content"><a href="/plan/buy-tickets" hreflang="en">Read more &gt;</a></span></div></div>
+
+    </div>
+  
+          </div>
+</div>
+</div>
+              </div>
+      </div>
+
+  </div>
+
+</div>
+
+      </div>
+</div>
+
+  </div>
+
+                    </div>
+                  
+                                  </div>
+
+                                          </div>
+          </div><!-- /#main -->
+        </section><!-- /#main-outer-wrapper -->
+      </div>
+      </div>
+
+  <div id="print-footer" class="print-footer" style="display: none">
+    https://www.themonument.org.uk/history
+  </div><!-- /#print-footer -->
+
+      <footer id="footer-wrap" class="footer-layout">
+      <div id="footer-top-outer-wrapper" class="outer-wrapper clearfix">
+        <div id="footer-top-inner-wrapper" class="inner-wrapper clearfix">
+          <div class="footer-columns-layout region-footer-top">
+            <div class="footer-columns">
+                              <div id="footer-layout-col-1" class="footer-column footer-column-1 clearfix">
+                    <div class="region--footer-col-1 region region-footer-col-1">
+    <div id="block-footer-social-media-links" class="footer-block block block-bigbluedoor-social-media-links block-bigbluedoor-social-media-links-block">
+  
+      <h2 class="block-title">Connect with us</h2>
+    
+
+  <div class="block-content">
+          
+
+<ul class="social-media-links--platforms platforms inline horizontal">
+      <li>
+      <a class="social-media-link-icon--facebook" href="https://www.facebook.com/VisitTheMonument"  target="_blank" rel="nofollow" aria-label="Follow us on Facebook" title="Follow us on Facebook" >
+        <span class='fab fa-facebook fa-2x'></span>
+      </a>
+
+          </li>
+      <li>
+      <a class="social-media-link-icon--instagram" href="https://www.instagram.com/visitthemonument"  target="_blank" rel="nofollow" aria-label="Follow us on Instagram" title="Follow us on Instagram" >
+        <span class='fab fa-instagram fa-2x'></span>
+      </a>
+
+          </li>
+      <li>
+      <a class="social-media-link-icon--twitter" href="https://x.com/The_Monument"  target="_blank" rel="nofollow" aria-label="Follow us on Twitter" title="Follow us on Twitter" >
+        <span class='fab fa-x-twitter fa-2x'></span>
+      </a>
+
+          </li>
+  </ul>
+
+      </div>
+</div>
+<div id="block-footer-gtranslate-main" class="footer-block footer-gtranslate-main block block-gtranslate block-gtranslate-block">
+  
+    
+
+  <div class="block-content">
+          
+<div class="gtranslate">
+<script>eval(unescape("eval%28function%28p%2Ca%2Cc%2Ck%2Ce%2Cr%29%7Be%3Dfunction%28c%29%7Breturn%28c%3Ca%3F%27%27%3Ae%28parseInt%28c/a%29%29%29+%28%28c%3Dc%25a%29%3E35%3FString.fromCharCode%28c+29%29%3Ac.toString%2836%29%29%7D%3Bif%28%21%27%27.replace%28/%5E/%2CString%29%29%7Bwhile%28c--%29r%5Be%28c%29%5D%3Dk%5Bc%5D%7C%7Ce%28c%29%3Bk%3D%5Bfunction%28e%29%7Breturn%20r%5Be%5D%7D%5D%3Be%3Dfunction%28%29%7Breturn%27%5C%5Cw+%27%7D%3Bc%3D1%7D%3Bwhile%28c--%29if%28k%5Bc%5D%29p%3Dp.replace%28new%20RegExp%28%27%5C%5Cb%27+e%28c%29+%27%5C%5Cb%27%2C%27g%27%29%2Ck%5Bc%5D%29%3Breturn%20p%7D%28%276%207%28a%2Cb%29%7Bn%7B4%282.9%29%7B3%20c%3D2.9%28%22o%22%29%3Bc.p%28b%2Cf%2Cf%29%3Ba.q%28c%29%7Dg%7B3%20c%3D2.r%28%29%3Ba.s%28%5C%27t%5C%27+b%2Cc%29%7D%7Du%28e%29%7B%7D%7D6%20h%28a%29%7B4%28a.8%29a%3Da.8%3B4%28a%3D%3D%5C%27%5C%27%29v%3B3%20b%3Da.w%28%5C%27%7C%5C%27%29%5B1%5D%3B3%20c%3B3%20d%3D2.x%28%5C%27y%5C%27%29%3Bz%283%20i%3D0%3Bi%3Cd.5%3Bi++%294%28d%5Bi%5D.A%3D%3D%5C%27B-C-D%5C%27%29c%3Dd%5Bi%5D%3B4%282.j%28%5C%27k%5C%27%29%3D%3DE%7C%7C2.j%28%5C%27k%5C%27%29.l.5%3D%3D0%7C%7Cc.5%3D%3D0%7C%7Cc.l.5%3D%3D0%29%7BF%286%28%29%7Bh%28a%29%7D%2CG%29%7Dg%7Bc.8%3Db%3B7%28c%2C%5C%27m%5C%27%29%3B7%28c%2C%5C%27m%5C%27%29%7D%7D%27%2C43%2C43%2C%27%7C%7Cdocument%7Cvar%7Cif%7Clength%7Cfunction%7CGTranslateFireEvent%7Cvalue%7CcreateEvent%7C%7C%7C%7C%7C%7Ctrue%7Celse%7CdoGTranslate%7C%7CgetElementById%7Cgoogle_translate_element2%7CinnerHTML%7Cchange%7Ctry%7CHTMLEvents%7CinitEvent%7CdispatchEvent%7CcreateEventObject%7CfireEvent%7Con%7Ccatch%7Creturn%7Csplit%7CgetElementsByTagName%7Cselect%7Cfor%7CclassName%7Cgoog%7Cte%7Ccombo%7Cnull%7CsetTimeout%7C500%27.split%28%27%7C%27%29%2C0%2C%7B%7D%29%29"))</script><style>div.skiptranslate,#google_translate_element2,#goog-gt-{display:none!important}body{top:0!important}</style><div id="google_translate_element2"></div>
+<script>function googleTranslateElementInit2() {new google.translate.TranslateElement({pageLanguage: 'en', autoDisplay: false}, 'google_translate_element2');}</script>
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit2"></script><select onchange="doGTranslate(this);" id="gtranslate_selector" class="notranslate" aria-label="Website Language Selector"><option value="">Select Language</option><option value="en|en" style="font-weight:bold;background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -0px;padding-left:18px;">English</option><option value="en|af" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -688px;padding-left:18px;">Afrikaans</option><option value="en|sq" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -560px;padding-left:18px;">Albanian</option><option value="en|ar" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -16px;padding-left:18px;">Arabic</option><option value="en|hy" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -832px;padding-left:18px;">Armenian</option><option value="en|az" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -848px;padding-left:18px;">Azerbaijani</option><option value="en|eu" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -864px;padding-left:18px;">Basque</option><option value="en|be" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -768px;padding-left:18px;">Belarusian</option><option value="en|bn" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -928px;padding-left:18px;">Bengali</option><option value="en|bs" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -944px;padding-left:18px;">Bosnian</option><option value="en|bg" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -32px;padding-left:18px;">Bulgarian</option><option value="en|ca" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -384px;padding-left:18px;">Catalan</option><option value="en|ceb" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -960px;padding-left:18px;">Cebuano</option><option value="en|zh-CN" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -48px;padding-left:18px;">Chinese (Simplified)</option><option value="en|zh-TW" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -64px;padding-left:18px;">Chinese (Traditional)</option><option value="en|hr" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -80px;padding-left:18px;">Croatian</option><option value="en|cs" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -96px;padding-left:18px;">Czech</option><option value="en|da" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -112px;padding-left:18px;">Danish</option><option value="en|nl" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -128px;padding-left:18px;">Dutch</option><option value="en|eo" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -976px;padding-left:18px;">Esperanto</option><option value="en|et" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -576px;padding-left:18px;">Estonian</option><option value="en|tl" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -400px;padding-left:18px;">Filipino</option><option value="en|fi" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -144px;padding-left:18px;">Finnish</option><option value="en|fr" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -160px;padding-left:18px;">French</option><option value="en|gl" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -592px;padding-left:18px;">Galician</option><option value="en|ka" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -880px;padding-left:18px;">Georgian</option><option value="en|de" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -176px;padding-left:18px;">German</option><option value="en|el" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -192px;padding-left:18px;">Greek</option><option value="en|gu" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -992px;padding-left:18px;">Gujarati</option><option value="en|ht" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -896px;padding-left:18px;">Haitian Creole</option><option value="en|ha" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -1008px;padding-left:18px;">Hausa</option><option value="en|iw" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -416px;padding-left:18px;">Hebrew</option><option value="en|hi" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -208px;padding-left:18px;">Hindi</option><option value="en|hmn" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -1024px;padding-left:18px;">Hmong</option><option value="en|hu" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -608px;padding-left:18px;">Hungarian</option><option value="en|is" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -784px;padding-left:18px;">Icelandic</option><option value="en|ig" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -1040px;padding-left:18px;">Igbo</option><option value="en|id" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -432px;padding-left:18px;">Indonesian</option><option value="en|ga" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -736px;padding-left:18px;">Irish</option><option value="en|it" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -224px;padding-left:18px;">Italian</option><option value="en|ja" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -240px;padding-left:18px;">Japanese</option><option value="en|jw" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -1056px;padding-left:18px;">Javanese</option><option value="en|kn" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -1072px;padding-left:18px;">Kannada</option><option value="en|km" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -1088px;padding-left:18px;">Khmer</option><option value="en|ko" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -256px;padding-left:18px;">Korean</option><option value="en|lo" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -1104px;padding-left:18px;">Lao</option><option value="en|la" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -1120px;padding-left:18px;">Latin</option><option value="en|lv" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -448px;padding-left:18px;">Latvian</option><option value="en|lt" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -464px;padding-left:18px;">Lithuanian</option><option value="en|mk" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -800px;padding-left:18px;">Macedonian</option><option value="en|ms" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -704px;padding-left:18px;">Malay</option><option value="en|mt" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -624px;padding-left:18px;">Maltese</option><option value="en|mi" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -1136px;padding-left:18px;">Maori</option><option value="en|mr" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -1152px;padding-left:18px;">Marathi</option><option value="en|mn" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -1168px;padding-left:18px;">Mongolian</option><option value="en|ne" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -1184px;padding-left:18px;">Nepali</option><option value="en|no" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -272px;padding-left:18px;">Norwegian</option><option value="en|fa" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -672px;padding-left:18px;">Persian</option><option value="en|pl" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -288px;padding-left:18px;">Polish</option><option value="en|pt" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -304px;padding-left:18px;">Portuguese</option><option value="en|pa" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -1200px;padding-left:18px;">Punjabi</option><option value="en|ro" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -320px;padding-left:18px;">Romanian</option><option value="en|ru" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -336px;padding-left:18px;">Russian</option><option value="en|sr" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -480px;padding-left:18px;">Serbian</option><option value="en|sk" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -496px;padding-left:18px;">Slovak</option><option value="en|sl" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -512px;padding-left:18px;">Slovenian</option><option value="en|so" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -1216px;padding-left:18px;">Somali</option><option value="en|es" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -352px;padding-left:18px;">Spanish</option><option value="en|sw" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -720px;padding-left:18px;">Swahili</option><option value="en|sv" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -368px;padding-left:18px;">Swedish</option><option value="en|ta" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -1232px;padding-left:18px;">Tamil</option><option value="en|te" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -1248px;padding-left:18px;">Telugu</option><option value="en|th" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -640px;padding-left:18px;">Thai</option><option value="en|tr" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -656px;padding-left:18px;">Turkish</option><option value="en|uk" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -528px;padding-left:18px;">Ukrainian</option><option value="en|ur" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -912px;padding-left:18px;">Urdu</option><option value="en|vi" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -544px;padding-left:18px;">Vietnamese</option><option value="en|cy" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -752px;padding-left:18px;">Welsh</option><option value="en|yi" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -816px;padding-left:18px;">Yiddish</option><option value="en|yo" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -1264px;padding-left:18px;">Yoruba</option><option value="en|zu" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -1280px;padding-left:18px;">Zulu</option></select>
+</div>
+      </div>
+</div>
+
+  </div>
+
+                </div><!-- /#footer column 1 -->
+              
+                              <div id="footer-layout-col-2" class="footer-column footer-column-2 clearfix">
+                    <div class="region--footer-col-2 region region-footer-col-2">
+    <div id="block-get-in-touch" class="footer-block block-contact-info block block-block-content block-block-content8b18b3d0-0a58-4a2d-81ba-68d4a423a152">
+  
+      <h2 class="block-title">Get in touch</h2>
+    
+
+  <div class="block-content">
+          
+            <div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"><p><a href="/about-us/contact">Contact us</a></p></div>
+      
+      </div>
+</div>
+<nav role="navigation" aria-label="block-omega-bigbluedoor-footer-menu" id="block-omega-bigbluedoor-footer" class="footer-block">
+      
+  <h2 id="block-omega-bigbluedoor-footer-menu"  id="block-omega-bigbluedoor-footer-menu" class="block-title">Website policies</h2>
+  
+
+        
+              <ul class="menu">
+                    <li class="menu-item">
+        <a href="/legal" data-drupal-link-system-path="node/54">Legal notices</a>
+              </li>
+                <li class="menu-item">
+        <a href="/legal/privacy" data-drupal-link-system-path="node/59">Privacy policy</a>
+              </li>
+                <li class="menu-item">
+        <a href="/accessibility" data-drupal-link-system-path="node/27">Accessibility statement</a>
+              </li>
+                <li class="menu-item">
+        <a href="/legal/cookies" data-drupal-link-system-path="node/56">Cookies</a>
+              </li>
+                <li class="menu-item">
+        <a href="/sitemap" data-drupal-link-system-path="node/57">Site map</a>
+              </li>
+                <li class="menu-item">
+        <a href="/ticket-terms-and-conditions" data-drupal-link-system-path="node/206">Terms and conditions</a>
+              </li>
+        </ul>
+  
+
+
+  </nav>
+<div id="block-footer-gtranslate-mobile" class="footer-gtranslate-main footer-gtranslate-mobile footer-block block block-gtranslate block-gtranslate-block">
+  
+    
+
+  <div class="block-content">
+          
+<div class="gtranslate">
+<script>eval(unescape("eval%28function%28p%2Ca%2Cc%2Ck%2Ce%2Cr%29%7Be%3Dfunction%28c%29%7Breturn%28c%3Ca%3F%27%27%3Ae%28parseInt%28c/a%29%29%29+%28%28c%3Dc%25a%29%3E35%3FString.fromCharCode%28c+29%29%3Ac.toString%2836%29%29%7D%3Bif%28%21%27%27.replace%28/%5E/%2CString%29%29%7Bwhile%28c--%29r%5Be%28c%29%5D%3Dk%5Bc%5D%7C%7Ce%28c%29%3Bk%3D%5Bfunction%28e%29%7Breturn%20r%5Be%5D%7D%5D%3Be%3Dfunction%28%29%7Breturn%27%5C%5Cw+%27%7D%3Bc%3D1%7D%3Bwhile%28c--%29if%28k%5Bc%5D%29p%3Dp.replace%28new%20RegExp%28%27%5C%5Cb%27+e%28c%29+%27%5C%5Cb%27%2C%27g%27%29%2Ck%5Bc%5D%29%3Breturn%20p%7D%28%276%207%28a%2Cb%29%7Bn%7B4%282.9%29%7B3%20c%3D2.9%28%22o%22%29%3Bc.p%28b%2Cf%2Cf%29%3Ba.q%28c%29%7Dg%7B3%20c%3D2.r%28%29%3Ba.s%28%5C%27t%5C%27+b%2Cc%29%7D%7Du%28e%29%7B%7D%7D6%20h%28a%29%7B4%28a.8%29a%3Da.8%3B4%28a%3D%3D%5C%27%5C%27%29v%3B3%20b%3Da.w%28%5C%27%7C%5C%27%29%5B1%5D%3B3%20c%3B3%20d%3D2.x%28%5C%27y%5C%27%29%3Bz%283%20i%3D0%3Bi%3Cd.5%3Bi++%294%28d%5Bi%5D.A%3D%3D%5C%27B-C-D%5C%27%29c%3Dd%5Bi%5D%3B4%282.j%28%5C%27k%5C%27%29%3D%3DE%7C%7C2.j%28%5C%27k%5C%27%29.l.5%3D%3D0%7C%7Cc.5%3D%3D0%7C%7Cc.l.5%3D%3D0%29%7BF%286%28%29%7Bh%28a%29%7D%2CG%29%7Dg%7Bc.8%3Db%3B7%28c%2C%5C%27m%5C%27%29%3B7%28c%2C%5C%27m%5C%27%29%7D%7D%27%2C43%2C43%2C%27%7C%7Cdocument%7Cvar%7Cif%7Clength%7Cfunction%7CGTranslateFireEvent%7Cvalue%7CcreateEvent%7C%7C%7C%7C%7C%7Ctrue%7Celse%7CdoGTranslate%7C%7CgetElementById%7Cgoogle_translate_element2%7CinnerHTML%7Cchange%7Ctry%7CHTMLEvents%7CinitEvent%7CdispatchEvent%7CcreateEventObject%7CfireEvent%7Con%7Ccatch%7Creturn%7Csplit%7CgetElementsByTagName%7Cselect%7Cfor%7CclassName%7Cgoog%7Cte%7Ccombo%7Cnull%7CsetTimeout%7C500%27.split%28%27%7C%27%29%2C0%2C%7B%7D%29%29"))</script><style>div.skiptranslate,#google_translate_element2,#goog-gt-{display:none!important}body{top:0!important}</style><div id="google_translate_element2"></div>
+<script>function googleTranslateElementInit2() {new google.translate.TranslateElement({pageLanguage: 'en', autoDisplay: false}, 'google_translate_element2');}</script>
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit2"></script><select onchange="doGTranslate(this);" id="gtranslate_selector" class="notranslate" aria-label="Website Language Selector"><option value="">Select Language</option><option value="en|en" style="font-weight:bold;background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -0px;padding-left:18px;">English</option><option value="en|af" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -688px;padding-left:18px;">Afrikaans</option><option value="en|sq" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -560px;padding-left:18px;">Albanian</option><option value="en|ar" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -16px;padding-left:18px;">Arabic</option><option value="en|hy" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -832px;padding-left:18px;">Armenian</option><option value="en|az" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -848px;padding-left:18px;">Azerbaijani</option><option value="en|eu" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -864px;padding-left:18px;">Basque</option><option value="en|be" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -768px;padding-left:18px;">Belarusian</option><option value="en|bn" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -928px;padding-left:18px;">Bengali</option><option value="en|bs" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -944px;padding-left:18px;">Bosnian</option><option value="en|bg" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -32px;padding-left:18px;">Bulgarian</option><option value="en|ca" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -384px;padding-left:18px;">Catalan</option><option value="en|ceb" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -960px;padding-left:18px;">Cebuano</option><option value="en|zh-CN" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -48px;padding-left:18px;">Chinese (Simplified)</option><option value="en|zh-TW" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -64px;padding-left:18px;">Chinese (Traditional)</option><option value="en|hr" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -80px;padding-left:18px;">Croatian</option><option value="en|cs" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -96px;padding-left:18px;">Czech</option><option value="en|da" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -112px;padding-left:18px;">Danish</option><option value="en|nl" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -128px;padding-left:18px;">Dutch</option><option value="en|eo" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -976px;padding-left:18px;">Esperanto</option><option value="en|et" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -576px;padding-left:18px;">Estonian</option><option value="en|tl" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -400px;padding-left:18px;">Filipino</option><option value="en|fi" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -144px;padding-left:18px;">Finnish</option><option value="en|fr" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -160px;padding-left:18px;">French</option><option value="en|gl" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -592px;padding-left:18px;">Galician</option><option value="en|ka" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -880px;padding-left:18px;">Georgian</option><option value="en|de" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -176px;padding-left:18px;">German</option><option value="en|el" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -192px;padding-left:18px;">Greek</option><option value="en|gu" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -992px;padding-left:18px;">Gujarati</option><option value="en|ht" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -896px;padding-left:18px;">Haitian Creole</option><option value="en|ha" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -1008px;padding-left:18px;">Hausa</option><option value="en|iw" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -416px;padding-left:18px;">Hebrew</option><option value="en|hi" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -208px;padding-left:18px;">Hindi</option><option value="en|hmn" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -1024px;padding-left:18px;">Hmong</option><option value="en|hu" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -608px;padding-left:18px;">Hungarian</option><option value="en|is" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -784px;padding-left:18px;">Icelandic</option><option value="en|ig" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -1040px;padding-left:18px;">Igbo</option><option value="en|id" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -432px;padding-left:18px;">Indonesian</option><option value="en|ga" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -736px;padding-left:18px;">Irish</option><option value="en|it" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -224px;padding-left:18px;">Italian</option><option value="en|ja" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -240px;padding-left:18px;">Japanese</option><option value="en|jw" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -1056px;padding-left:18px;">Javanese</option><option value="en|kn" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -1072px;padding-left:18px;">Kannada</option><option value="en|km" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -1088px;padding-left:18px;">Khmer</option><option value="en|ko" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -256px;padding-left:18px;">Korean</option><option value="en|lo" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -1104px;padding-left:18px;">Lao</option><option value="en|la" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -1120px;padding-left:18px;">Latin</option><option value="en|lv" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -448px;padding-left:18px;">Latvian</option><option value="en|lt" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -464px;padding-left:18px;">Lithuanian</option><option value="en|mk" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -800px;padding-left:18px;">Macedonian</option><option value="en|ms" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -704px;padding-left:18px;">Malay</option><option value="en|mt" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -624px;padding-left:18px;">Maltese</option><option value="en|mi" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -1136px;padding-left:18px;">Maori</option><option value="en|mr" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -1152px;padding-left:18px;">Marathi</option><option value="en|mn" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -1168px;padding-left:18px;">Mongolian</option><option value="en|ne" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -1184px;padding-left:18px;">Nepali</option><option value="en|no" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -272px;padding-left:18px;">Norwegian</option><option value="en|fa" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -672px;padding-left:18px;">Persian</option><option value="en|pl" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -288px;padding-left:18px;">Polish</option><option value="en|pt" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -304px;padding-left:18px;">Portuguese</option><option value="en|pa" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -1200px;padding-left:18px;">Punjabi</option><option value="en|ro" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -320px;padding-left:18px;">Romanian</option><option value="en|ru" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -336px;padding-left:18px;">Russian</option><option value="en|sr" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -480px;padding-left:18px;">Serbian</option><option value="en|sk" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -496px;padding-left:18px;">Slovak</option><option value="en|sl" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -512px;padding-left:18px;">Slovenian</option><option value="en|so" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -1216px;padding-left:18px;">Somali</option><option value="en|es" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -352px;padding-left:18px;">Spanish</option><option value="en|sw" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -720px;padding-left:18px;">Swahili</option><option value="en|sv" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -368px;padding-left:18px;">Swedish</option><option value="en|ta" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -1232px;padding-left:18px;">Tamil</option><option value="en|te" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -1248px;padding-left:18px;">Telugu</option><option value="en|th" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -640px;padding-left:18px;">Thai</option><option value="en|tr" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -656px;padding-left:18px;">Turkish</option><option value="en|uk" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -528px;padding-left:18px;">Ukrainian</option><option value="en|ur" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -912px;padding-left:18px;">Urdu</option><option value="en|vi" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -544px;padding-left:18px;">Vietnamese</option><option value="en|cy" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -752px;padding-left:18px;">Welsh</option><option value="en|yi" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -816px;padding-left:18px;">Yiddish</option><option value="en|yo" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -1264px;padding-left:18px;">Yoruba</option><option value="en|zu" style="background:url('/modules/sandbox/gtranslate/gtranslate-files/16l.png') no-repeat scroll 0 -1280px;padding-left:18px;">Zulu</option></select>
+</div>
+      </div>
+</div>
+
+  </div>
+
+                </div><!-- /#footer column 2 -->
+                          </div>
+
+                          <div id="footer-layout-col-3" class="footer-column-3 clearfix">
+                  <div class="region--footer-col-3 region region-footer-col-3">
+    <div id="block-footer-landmark" class="footer-landmark-block block block-bigbluedoor-blocks block-bigbluedoor-landmark-block">
+  
+    
+
+  <div class="block-content">
+          
+
+<div class="landmark-logo-wrapper">
+      <a href="https://www.cityoflondon.gov.uk/"  target="_blank" aria-label="The City of London" title="The City of London">
+  
+      <img loading="lazy" src="/modules/custom/bigbluedoor_blocks/images/landmark.svg" alt="The City of London" typeof="foaf:Image" />
+
+
+      </a>
+  </div>
+
+      </div>
+</div>
+<div id="block-footer-text" class="block block-block-content block-block-content70b1c886-31ad-4b49-aa87-acf2cafe9787">
+  
+    
+
+  <div class="block-content">
+          
+            <div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"><p><a href="https://www.themonument.org.uk/">The Monument</a>&nbsp;is owned, funded and<br>
+managed by the City of London.</p></div>
+      
+      </div>
+</div>
+
+  </div>
+
+              </div><!-- /#footer column 3 -->
+                      </div>
+        </div>
+      </div>
+
+              <div id="footer-bottom-outer-wrapper" class="outer-wrapper clearfix">
+          <div id="footer-bottom-inner-wrapper" class="inner-wrapper clearfix">
+              <div class="region--footer-bottom region region-footer-bottom">
+    <div id="block-site-copyright" class="block block-bigbluedoor-blocks block-copyright">
+  
+    
+
+  <div class="block-content">
+          <p>Copyright © 2026 City of London.</p>
+      </div>
+</div>
+
+  </div>
+
+          </div>
+        </div>
+          </footer>
+  
+        <div class="region--popup region region-popup">
+    <div class="emergency-message-block has-image block block-bigbluedoor-emergency-message block-bigbluedoor-emergency-message-popup" id="block-emergency-message">
+  
+    
+
+  <div class="block-content">
+          
+<div id="emergency-popup-wrapper"  class="emergency-popup-block light">
+
+  <div class="emergency-popup">
+    <div class="emergency-popup-holder">
+      <div class="emergency-popup-content">
+        <div class="emergency-popup-content-holder">
+                      <h2>18 December 2026</h2>
+          
+                      <div class="popup-content"><p>Please note that The Monument will be closed Friday 18 December.</p></div>
+          
+                      <div class="emergency-popup-links">
+              <a href class="dismiss-btn button" tabindex="1">Dismiss</a>
+            </div>
+                  </div>
+      </div>
+
+              <div class="emergency-popup-image"  style="background-image: url(/sites/default/files/styles/focal_point_4_3/public/2021-10/2016-06-29-Monument-R2-148.jpg?h=fa1153b3&amp;itok=WPOCD6Sn);">2016-06-29-Monument-R2-148.jpg</div>
+          </div>
+  </div>
+
+  
+</div>
+
+<div id="overlay"></div>
+
+      </div>
+</div>
+
+  </div>
+
+  </div> <!-- /#page, /#page-wrapper -->
+
+  </div>
+
+    
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"node\/42","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"gtag":{"tagId":"","consentMode":false,"otherIds":[],"events":[],"additionalConfigInfo":[]},"gtm":{"tagId":null,"settings":{"data_layer":"dataLayer","include_classes":false,"allowlist_classes":"","blocklist_classes":"","include_environment":false,"environment_id":"","environment_token":""},"tagIds":["GTM-ABCE123"]},"back_to_top":{"back_to_top_button_trigger":100,"back_to_top_speed":1200,"back_to_top_prevent_on_mobile":true,"back_to_top_prevent_in_admin":true,"back_to_top_button_type":"image","back_to_top_button_text":"Back to top"},"external":{"externalpdf":false},"lazy":{"lazysizes":{"lazyClass":"lazyload","loadedClass":"lazyloaded","loadingClass":"lazyloading","preloadClass":"lazypreload","errorClass":"lazyerror","autosizesClass":"lazyautosizes","srcAttr":"data-src","srcsetAttr":"data-srcset","sizesAttr":"data-sizes","minSize":40,"customMedia":[],"init":true,"expFactor":1.5,"hFac":0.8,"loadMode":2,"loadHidden":true,"ricTimeout":0,"throttleDelay":125,"plugins":[]},"placeholderSrc":"","preferNative":false,"minified":true,"libraryPath":"\/libraries\/lazysizes"},"data":{"extlink":{"extTarget":false,"extTargetAppendNewWindowDisplay":true,"extTargetAppendNewWindowLabel":"(opens in a new window)","extTargetNoOverride":false,"extNofollow":true,"extTitleNoOverride":false,"extNoreferrer":true,"extFollowNoOverride":true,"extClass":"0","extLabel":"(link is external)","extImgClass":false,"extSubdomains":false,"extExclude":"","extInclude":"","extCssExclude":"","extCssInclude":"","extCssExplicit":"","extAlert":false,"extAlertText":"This link will take you to an external web site. We are not responsible for their content.","extHideIcons":false,"mailtoClass":"0","telClass":"","mailtoLabel":"(link sends email)","telLabel":"(link is a phone number)","extUseFontAwesome":false,"extIconPlacement":"append","extPreventOrphan":false,"extFaLinkClasses":"fa fa-external-link","extFaMailtoClasses":"fa fa-envelope-o","extAdditionalLinkClasses":"","extAdditionalMailtoClasses":"","extAdditionalTelClasses":"","extFaTelClasses":"fa fa-phone","allowedDomains":null,"extExcludeNoreferrer":""}},"omega_breakpoints":[],"omega":{"activeLayout":""},"bigbluedoor_emergency_message_settings":{"enable_notification":1,"form_submission":"ea20714c-ca5f-4880-b693-f22bf08378dc"},"field_group":{"html_element":{"mode":"default","context":"view","settings":{"classes":"two-column-panel-column two-column-panel-image-column","id":"","element":"div","show_label":false,"label_element":"h3","label_element_classes":"","attributes":"","effect":"none","speed":"fast"}}},"accessibility_tool":{"position":"right","show_control_labels":false,"override_theme_colors":false,"tool_color":"#10069f","tool_background_opacity":100,"control_background_color":"#ffffff","text_color":"#000000","icon_color":"#000000","contrast_color_count":3,"color_background_1":"#ffffff","color_foreground_1":"#0500ff","color_background_2":"#343434","color_foreground_2":"#ffffff","color_background_3":"#000000","color_foreground_3":"#ffffff","selectors":".node__content .field--name-field-content-sections .field--name-field-body,\r\n.node__content .field--name-field-content-sections .field--name-field-body h1,\r\n.node__content .field--name-field-content-sections .field--name-field-body h2,\r\n.node__content .field--name-field-content-sections .field--name-field-body h3,\r\n.node__content .field--name-field-content-sections .field--name-field-body h4,\r\n.node__content .field--name-field-content-sections .field--name-field-body h5,\r\n.node__content .field--name-field-content-sections .field--name-field-body h6,\r\n.node__content .field--name-field-content-sections .field--name-field-body a,\r\n.node__content .field--name-field-content-sections .field--name-field-body a:hover,\r\n.node__content .field--name-field-content-sections .field--name-field-title,\r\n.node__content .field--name-field-content-sections .field--name-field-title .paragraph-field-title,\r\n.aside-block-row,\r\n.aside-block-row a,\r\n.aside-block-row a:hover,\r\n.aside-block-row h1,\r\n.aside-block-row h2,\r\n.aside-block-row h3,\r\n.aside-block-row h4,\r\n.aside-block-row h5,\r\n.aside-block-row h6","alt_selectors":"","help_link":"internal:\/accessibility","help_links":[{"link_title":"Accessibility help","link_url":"internal:\/accessibility","link_class":"help-btn"},{"link_title":"","link_url":"","link_class":""}]},"ajaxTrustedUrl":{"\/search":true},"user":{"uid":0,"permissionsHash":"939b23af4b9415f76cb6e4911e71b1440267ae399c239b0ddb231374b47f68cf"}}</script>
+<script src="/core/assets/vendor/jquery/jquery.min.js?v=4.0.0"></script>
+<script src="/sites/default/files/js/js_bL8UnoYa1QHuC72W79kT19AIMnM7Yk2bKz96IAySE88.js?scope=footer&amp;delta=1&amp;language=en&amp;theme=omega_bigbluedoor&amp;include=eJyNjusKwzAIhV8ozEcS01rJamJJUmj39LO7QEf_DORwzqeiNAzcWopJU9-xmynQBeG9hUjD7MFrgZN_tbh3rsjbYo1HnJJ6bCBcuJKGmCTqyqOZz2Suzocds98gYbiQwJuvF1L4moNoKjOMdV1Ib58YxEyUsZOAuPzmHJQeOxwSLLMQvPTt8fQTXMg_MzhVK_0JASB-Mg"></script>
+<script src="https://cdn.jsdelivr.net/npm/js-cookie@3.0.5/dist/js.cookie.min.js"></script>
+<script src="/sites/default/files/js/js_gr0_UZkLjnqYF0QLvCnowTzvB9psTi5ptdEipuSljpc.js?scope=footer&amp;delta=3&amp;language=en&amp;theme=omega_bigbluedoor&amp;include=eJyNjusKwzAIhV8ozEcS01rJamJJUmj39LO7QEf_DORwzqeiNAzcWopJU9-xmynQBeG9hUjD7MFrgZN_tbh3rsjbYo1HnJJ6bCBcuJKGmCTqyqOZz2Suzocds98gYbiQwJuvF1L4moNoKjOMdV1Ib58YxEyUsZOAuPzmHJQeOxwSLLMQvPTt8fQTXMg_MzhVK_0JASB-Mg"></script>
+<script src="/modules/contrib/google_tag/js/gtag.js?tor7rs"></script>
+<script src="/modules/contrib/google_tag/js/gtm.js?tor7rs"></script>
+<script src="/sites/default/files/js/js_Lpdb1cqmdiedkTUY8jCjsAxlV-VOVK2u3yyygtypg6o.js?scope=footer&amp;delta=6&amp;language=en&amp;theme=omega_bigbluedoor&amp;include=eJyNjusKwzAIhV8ozEcS01rJamJJUmj39LO7QEf_DORwzqeiNAzcWopJU9-xmynQBeG9hUjD7MFrgZN_tbh3rsjbYo1HnJJ6bCBcuJKGmCTqyqOZz2Suzocds98gYbiQwJuvF1L4moNoKjOMdV1Ib58YxEyUsZOAuPzmHJQeOxwSLLMQvPTt8fQTXMg_MzhVK_0JASB-Mg"></script>
+
+  </body>
+</html>

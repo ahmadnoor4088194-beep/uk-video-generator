@@ -1,0 +1,460 @@
+{
+  "duration": 38.98,
+  "words": [
+    {
+      "text": "What",
+      "start": 0.08,
+      "end": 0.32
+    },
+    {
+      "text": "might",
+      "start": 0.32,
+      "end": 0.48
+    },
+    {
+      "text": "have",
+      "start": 0.48,
+      "end": 0.64
+    },
+    {
+      "text": "changed",
+      "start": 0.64,
+      "end": 1.2
+    },
+    {
+      "text": "in",
+      "start": 1.2,
+      "end": 1.28
+    },
+    {
+      "text": "those",
+      "start": 1.28,
+      "end": 1.52
+    },
+    {
+      "text": "centuries",
+      "start": 1.52,
+      "end": 2.24
+    },
+    {
+      "text": "The",
+      "start": 2.88,
+      "end": 2.96
+    },
+    {
+      "text": "surroundings",
+      "start": 2.96,
+      "end": 3.6
+    },
+    {
+      "text": "of",
+      "start": 3.6,
+      "end": 3.76
+    },
+    {
+      "text": "Skara",
+      "start": 3.76,
+      "end": 4.16
+    },
+    {
+      "text": "Brae",
+      "start": 4.16,
+      "end": 4.48
+    },
+    {
+      "text": "were",
+      "start": 4.48,
+      "end": 4.64
+    },
+    {
+      "text": "once",
+      "start": 4.64,
+      "end": 4.96
+    },
+    {
+      "text": "very",
+      "start": 4.96,
+      "end": 5.36
+    },
+    {
+      "text": "different",
+      "start": 5.36,
+      "end": 5.84
+    },
+    {
+      "text": "from",
+      "start": 5.84,
+      "end": 6.0
+    },
+    {
+      "text": "the",
+      "start": 6.0,
+      "end": 6.08
+    },
+    {
+      "text": "coastline",
+      "start": 6.08,
+      "end": 6.72
+    },
+    {
+      "text": "we",
+      "start": 6.72,
+      "end": 6.8
+    },
+    {
+      "text": "see",
+      "start": 6.8,
+      "end": 7.04
+    },
+    {
+      "text": "today",
+      "start": 7.04,
+      "end": 7.52
+    },
+    {
+      "text": "Sand",
+      "start": 8.24,
+      "end": 8.72
+    },
+    {
+      "text": "could",
+      "start": 8.72,
+      "end": 8.88
+    },
+    {
+      "text": "move",
+      "start": 8.88,
+      "end": 9.2
+    },
+    {
+      "text": "across",
+      "start": 9.2,
+      "end": 9.6
+    },
+    {
+      "text": "the",
+      "start": 9.6,
+      "end": 9.76
+    },
+    {
+      "text": "landscape",
+      "start": 9.76,
+      "end": 10.4
+    },
+    {
+      "text": "and",
+      "start": 10.8,
+      "end": 10.88
+    },
+    {
+      "text": "the",
+      "start": 10.88,
+      "end": 10.96
+    },
+    {
+      "text": "relationship",
+      "start": 10.96,
+      "end": 11.76
+    },
+    {
+      "text": "between",
+      "start": 11.76,
+      "end": 12.08
+    },
+    {
+      "text": "fresh",
+      "start": 12.08,
+      "end": 12.56
+    },
+    {
+      "text": "water",
+      "start": 12.56,
+      "end": 13.04
+    },
+    {
+      "text": "usable",
+      "start": 13.28,
+      "end": 13.84
+    },
+    {
+      "text": "agricultural",
+      "start": 13.84,
+      "end": 14.72
+    },
+    {
+      "text": "land",
+      "start": 14.72,
+      "end": 15.04
+    },
+    {
+      "text": "and",
+      "start": 15.04,
+      "end": 15.28
+    },
+    {
+      "text": "the",
+      "start": 15.28,
+      "end": 15.36
+    },
+    {
+      "text": "sea",
+      "start": 15.36,
+      "end": 15.92
+    },
+    {
+      "text": "could",
+      "start": 15.92,
+      "end": 16.08
+    },
+    {
+      "text": "alter",
+      "start": 16.08,
+      "end": 16.64
+    },
+    {
+      "text": "Environmental",
+      "start": 17.36,
+      "end": 18.08
+    },
+    {
+      "text": "deterioration",
+      "start": 18.08,
+      "end": 19.04
+    },
+    {
+      "text": "is",
+      "start": 19.04,
+      "end": 19.2
+    },
+    {
+      "text": "one",
+      "start": 19.2,
+      "end": 19.52
+    },
+    {
+      "text": "explanation",
+      "start": 19.52,
+      "end": 20.24
+    },
+    {
+      "text": "discussed",
+      "start": 20.24,
+      "end": 20.72
+    },
+    {
+      "text": "by",
+      "start": 20.72,
+      "end": 20.8
+    },
+    {
+      "text": "researchers",
+      "start": 20.8,
+      "end": 21.68
+    },
+    {
+      "text": "But",
+      "start": 22.16,
+      "end": 22.32
+    },
+    {
+      "text": "there",
+      "start": 22.32,
+      "end": 22.48
+    },
+    {
+      "text": "are",
+      "start": 22.48,
+      "end": 22.48
+    },
+    {
+      "text": "several",
+      "start": 22.48,
+      "end": 23.04
+    },
+    {
+      "text": "possible",
+      "start": 23.04,
+      "end": 23.6
+    },
+    {
+      "text": "contributing",
+      "start": 23.6,
+      "end": 24.16
+    },
+    {
+      "text": "factors",
+      "start": 24.16,
+      "end": 24.88
+    },
+    {
+      "text": "Changes",
+      "start": 25.52,
+      "end": 26.0
+    },
+    {
+      "text": "in",
+      "start": 26.0,
+      "end": 26.08
+    },
+    {
+      "text": "the",
+      "start": 26.08,
+      "end": 26.16
+    },
+    {
+      "text": "wider",
+      "start": 26.16,
+      "end": 26.56
+    },
+    {
+      "text": "society",
+      "start": 26.56,
+      "end": 27.28
+    },
+    {
+      "text": "of",
+      "start": 27.28,
+      "end": 27.36
+    },
+    {
+      "text": "Neolithic",
+      "start": 27.36,
+      "end": 28.0
+    },
+    {
+      "text": "Orkney",
+      "start": 28.0,
+      "end": 28.48
+    },
+    {
+      "text": "may",
+      "start": 28.48,
+      "end": 28.64
+    },
+    {
+      "text": "also",
+      "start": 28.64,
+      "end": 29.04
+    },
+    {
+      "text": "have",
+      "start": 29.04,
+      "end": 29.28
+    },
+    {
+      "text": "affected",
+      "start": 29.28,
+      "end": 29.76
+    },
+    {
+      "text": "the",
+      "start": 29.76,
+      "end": 29.76
+    },
+    {
+      "text": "settlement",
+      "start": 29.76,
+      "end": 30.4
+    },
+    {
+      "text": "Neither",
+      "start": 31.12,
+      "end": 31.44
+    },
+    {
+      "text": "an",
+      "start": 31.44,
+      "end": 31.52
+    },
+    {
+      "text": "environmental",
+      "start": 31.52,
+      "end": 32.24
+    },
+    {
+      "text": "crisis",
+      "start": 32.24,
+      "end": 32.96
+    },
+    {
+      "text": "nor",
+      "start": 32.96,
+      "end": 33.28
+    },
+    {
+      "text": "a",
+      "start": 33.28,
+      "end": 33.36
+    },
+    {
+      "text": "social",
+      "start": 33.36,
+      "end": 33.84
+    },
+    {
+      "text": "transformation",
+      "start": 33.84,
+      "end": 34.72
+    },
+    {
+      "text": "can",
+      "start": 34.72,
+      "end": 34.96
+    },
+    {
+      "text": "be",
+      "start": 34.96,
+      "end": 35.04
+    },
+    {
+      "text": "reconstructed",
+      "start": 35.04,
+      "end": 36.0
+    },
+    {
+      "text": "in",
+      "start": 36.0,
+      "end": 36.16
+    },
+    {
+      "text": "its",
+      "start": 36.16,
+      "end": 36.32
+    },
+    {
+      "text": "full",
+      "start": 36.32,
+      "end": 36.64
+    },
+    {
+      "text": "detail",
+      "start": 36.64,
+      "end": 37.28
+    },
+    {
+      "text": "from",
+      "start": 37.28,
+      "end": 37.52
+    },
+    {
+      "text": "the",
+      "start": 37.52,
+      "end": 37.6
+    },
+    {
+      "text": "abandoned",
+      "start": 37.6,
+      "end": 38.16
+    },
+    {
+      "text": "rooms",
+      "start": 38.16,
+      "end": 38.72
+    }
+  ],
+  "text": "What might have changed in those centuries? The surroundings of Skara Brae were once very different from the coastline we see today. Sand could move across the landscape, and the relationship between fresh water, usable agricultural land and the sea could alter. Environmental deterioration is one explanation discussed by researchers. But there are several possible contributing factors. Changes in the wider society of Neolithic Orkney may also have affected the settlement. Neither an environmental crisis nor a social transformation can be reconstructed in its full detail from the abandoned rooms.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "fbee70c5cfca8f6216fc40d1f2fcbe37db40f45d03a4c2bc9c8f4ba2a5fe195e"
+}

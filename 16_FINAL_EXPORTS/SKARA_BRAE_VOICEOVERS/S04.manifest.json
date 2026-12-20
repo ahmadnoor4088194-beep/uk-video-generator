@@ -1,0 +1,16 @@
+{
+  "id": "S04",
+  "filename": "S04.wav",
+  "title": "Why Skara Brae Was Built with Midden",
+  "duration": 44.76,
+  "word_count": 97,
+  "native_prosody_speed": 0.82,
+  "script": "Prehistoric builders in Orkney had an ingenious way to make their stone houses more substantial. At Skara Brae, many walls were constructed with two stone faces. The space between them was packed with materials including clay, sand and traces of domestic rubbish. Archaeologists call accumulated household waste midden. Deposits around the buildings also helped shelter the structures. The village grew and changed through different phases, rather than appearing from one single plan. We may not know exactly how every roof was built, but the surviving walls show a community adapting its architecture to local materials and conditions.",
+  "sha256": "632d199c1dd24ff6b4c899227bd8b67be32f1a164e330a1097fabd81c89bbeb1",
+  "peak_dbfs": -1.2096149000212513,
+  "peak_attenuation_db": -1.6244655275707953,
+  "warnings": [
+    "Raw Fish word timings invalid in paragraph 1"
+  ],
+  "timings_available": false
+}

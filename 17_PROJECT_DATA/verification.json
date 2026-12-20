@@ -1,0 +1,33 @@
+{
+  "unit_tests": {
+    "passed": 7,
+    "failed": 0
+  },
+  "internal_video": {
+    "duration": 3,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264",
+    "frame_inspected": true,
+    "is_requested_sample": false
+  },
+  "synthetic_audio_mix": {
+    "duration": 6,
+    "integrated_lufs": -15.06,
+    "true_peak_dbtp": -9.11,
+    "is_fish_narration": false
+  },
+  "fish_test": {
+    "authenticated_request_made": false,
+    "reason": "FISH_API_KEY absent",
+    "free_model_entitlement": "unverified"
+  },
+  "archive": {
+    "name": "video-generator.zip",
+    "inspected": false,
+    "error": "file exceeds the executor transfer limit of 32 MiB"
+  },
+  "sample_films_completed": 0,
+  "batch_started": false
+}

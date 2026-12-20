@@ -1,0 +1,566 @@
+{
+  "duration": 20.76,
+  "words": [
+    {
+      "text": "What",
+      "start": 0.0,
+      "end": 0.16
+    },
+    {
+      "text": "would",
+      "start": 0.16,
+      "end": 0.32
+    },
+    {
+      "text": "you",
+      "start": 0.32,
+      "end": 0.4
+    },
+    {
+      "text": "save",
+      "start": 0.4,
+      "end": 0.8
+    },
+    {
+      "text": "if",
+      "start": 0.8,
+      "end": 0.96
+    },
+    {
+      "text": "your",
+      "start": 0.96,
+      "end": 1.04
+    },
+    {
+      "text": "city",
+      "start": 1.04,
+      "end": 1.36
+    },
+    {
+      "text": "began",
+      "start": 1.36,
+      "end": 1.71
+    },
+    {
+      "text": "to",
+      "start": 1.71,
+      "end": 1.8
+    },
+    {
+      "text": "burn",
+      "start": 1.8,
+      "end": 2.24
+    },
+    {
+      "text": "In",
+      "start": 2.8,
+      "end": 2.96
+    },
+    {
+      "text": "September",
+      "start": 2.96,
+      "end": 3.44
+    },
+    {
+      "text": "sixteen",
+      "start": 3.44,
+      "end": 3.92
+    },
+    {
+      "text": "sixty",
+      "start": 3.92,
+      "end": 4.24
+    },
+    {
+      "text": "six",
+      "start": 4.24,
+      "end": 4.72
+    },
+    {
+      "text": "Londoners",
+      "start": 5.04,
+      "end": 5.52
+    },
+    {
+      "text": "faced",
+      "start": 5.52,
+      "end": 5.92
+    },
+    {
+      "text": "that",
+      "start": 5.92,
+      "end": 6.08
+    },
+    {
+      "text": "question",
+      "start": 6.08,
+      "end": 6.48
+    },
+    {
+      "text": "in",
+      "start": 6.48,
+      "end": 6.56
+    },
+    {
+      "text": "streets",
+      "start": 6.56,
+      "end": 7.04
+    },
+    {
+      "text": "filling",
+      "start": 7.04,
+      "end": 7.36
+    },
+    {
+      "text": "with",
+      "start": 7.36,
+      "end": 7.52
+    },
+    {
+      "text": "smoke",
+      "start": 7.52,
+      "end": 8.0
+    },
+    {
+      "text": "Some",
+      "start": 8.48,
+      "end": 8.8
+    },
+    {
+      "text": "carried",
+      "start": 8.8,
+      "end": 9.12
+    },
+    {
+      "text": "bedding",
+      "start": 9.12,
+      "end": 9.52
+    },
+    {
+      "text": "Others",
+      "start": 9.84,
+      "end": 10.16
+    },
+    {
+      "text": "dragged",
+      "start": 10.16,
+      "end": 10.48
+    },
+    {
+      "text": "furniture",
+      "start": 10.48,
+      "end": 10.96
+    },
+    {
+      "text": "towards",
+      "start": 10.96,
+      "end": 11.28
+    },
+    {
+      "text": "the",
+      "start": 11.28,
+      "end": 11.36
+    },
+    {
+      "text": "river",
+      "start": 11.36,
+      "end": 11.76
+    },
+    {
+      "text": "Samuel",
+      "start": 12.24,
+      "end": 12.64
+    },
+    {
+      "text": "Pepys",
+      "start": 12.64,
+      "end": 13.04
+    },
+    {
+      "text": "would",
+      "start": 13.04,
+      "end": 13.12
+    },
+    {
+      "text": "eventually",
+      "start": 13.12,
+      "end": 13.52
+    },
+    {
+      "text": "bury",
+      "start": 13.52,
+      "end": 13.84
+    },
+    {
+      "text": "wine",
+      "start": 13.84,
+      "end": 14.32
+    },
+    {
+      "text": "and",
+      "start": 14.32,
+      "end": 14.48
+    },
+    {
+      "text": "Parmesan",
+      "start": 14.48,
+      "end": 15.04
+    },
+    {
+      "text": "cheese",
+      "start": 15.04,
+      "end": 15.52
+    },
+    {
+      "text": "The",
+      "start": 16.0,
+      "end": 16.08
+    },
+    {
+      "text": "small",
+      "start": 16.08,
+      "end": 16.56
+    },
+    {
+      "text": "almost",
+      "start": 16.56,
+      "end": 16.88
+    },
+    {
+      "text": "absurd",
+      "start": 16.88,
+      "end": 17.44
+    },
+    {
+      "text": "detail",
+      "start": 17.44,
+      "end": 17.84
+    },
+    {
+      "text": "survives",
+      "start": 17.84,
+      "end": 18.4
+    },
+    {
+      "text": "inside",
+      "start": 18.4,
+      "end": 18.72
+    },
+    {
+      "text": "the",
+      "start": 18.72,
+      "end": 18.8
+    },
+    {
+      "text": "record",
+      "start": 18.8,
+      "end": 19.2
+    },
+    {
+      "text": "of",
+      "start": 19.2,
+      "end": 19.28
+    },
+    {
+      "text": "an",
+      "start": 19.28,
+      "end": 19.36
+    },
+    {
+      "text": "immense",
+      "start": 19.36,
+      "end": 19.84
+    },
+    {
+      "text": "catastrophe",
+      "start": 19.84,
+      "end": 20.56
+    }
+  ],
+  "text": "What would you save if your city began to burn? In September sixteen sixty-six, Londoners faced that question in streets filling with smoke. Some carried bedding. Others dragged furniture towards the river. Samuel Pepys would eventually bury wine and Parmesan cheese. The small, almost absurd detail survives inside the record of an immense catastrophe.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "e29189ef378efd3ddc4a5e305229cef42f1d6e1ddd3d87f4ce38e42d5abb156c",
+  "original_fish_words": [
+    {
+      "text": "What",
+      "start": 0.0,
+      "end": 0.16
+    },
+    {
+      "text": "would",
+      "start": 0.16,
+      "end": 0.32
+    },
+    {
+      "text": "you",
+      "start": 0.32,
+      "end": 0.4
+    },
+    {
+      "text": "save",
+      "start": 0.4,
+      "end": 0.8
+    },
+    {
+      "text": "if",
+      "start": 0.8,
+      "end": 0.96
+    },
+    {
+      "text": "your",
+      "start": 0.96,
+      "end": 1.04
+    },
+    {
+      "text": "city",
+      "start": 1.04,
+      "end": 1.36
+    },
+    {
+      "text": "began",
+      "start": 1.36,
+      "end": 1.76
+    },
+    {
+      "text": "to",
+      "start": 1.76,
+      "end": 1.76
+    },
+    {
+      "text": "burn",
+      "start": 1.76,
+      "end": 2.24
+    },
+    {
+      "text": "In",
+      "start": 2.8,
+      "end": 2.96
+    },
+    {
+      "text": "September",
+      "start": 2.96,
+      "end": 3.44
+    },
+    {
+      "text": "sixteen",
+      "start": 3.44,
+      "end": 3.92
+    },
+    {
+      "text": "sixty",
+      "start": 3.92,
+      "end": 4.24
+    },
+    {
+      "text": "six",
+      "start": 4.24,
+      "end": 4.72
+    },
+    {
+      "text": "Londoners",
+      "start": 5.04,
+      "end": 5.52
+    },
+    {
+      "text": "faced",
+      "start": 5.52,
+      "end": 5.92
+    },
+    {
+      "text": "that",
+      "start": 5.92,
+      "end": 6.08
+    },
+    {
+      "text": "question",
+      "start": 6.08,
+      "end": 6.48
+    },
+    {
+      "text": "in",
+      "start": 6.48,
+      "end": 6.56
+    },
+    {
+      "text": "streets",
+      "start": 6.56,
+      "end": 7.04
+    },
+    {
+      "text": "filling",
+      "start": 7.04,
+      "end": 7.36
+    },
+    {
+      "text": "with",
+      "start": 7.36,
+      "end": 7.52
+    },
+    {
+      "text": "smoke",
+      "start": 7.52,
+      "end": 8.0
+    },
+    {
+      "text": "Some",
+      "start": 8.48,
+      "end": 8.8
+    },
+    {
+      "text": "carried",
+      "start": 8.8,
+      "end": 9.12
+    },
+    {
+      "text": "bedding",
+      "start": 9.12,
+      "end": 9.52
+    },
+    {
+      "text": "Others",
+      "start": 9.84,
+      "end": 10.16
+    },
+    {
+      "text": "dragged",
+      "start": 10.16,
+      "end": 10.48
+    },
+    {
+      "text": "furniture",
+      "start": 10.48,
+      "end": 10.96
+    },
+    {
+      "text": "towards",
+      "start": 10.96,
+      "end": 11.28
+    },
+    {
+      "text": "the",
+      "start": 11.28,
+      "end": 11.36
+    },
+    {
+      "text": "river",
+      "start": 11.36,
+      "end": 11.76
+    },
+    {
+      "text": "Samuel",
+      "start": 12.24,
+      "end": 12.64
+    },
+    {
+      "text": "Pepys",
+      "start": 12.64,
+      "end": 13.04
+    },
+    {
+      "text": "would",
+      "start": 13.04,
+      "end": 13.12
+    },
+    {
+      "text": "eventually",
+      "start": 13.12,
+      "end": 13.52
+    },
+    {
+      "text": "bury",
+      "start": 13.52,
+      "end": 13.84
+    },
+    {
+      "text": "wine",
+      "start": 13.84,
+      "end": 14.32
+    },
+    {
+      "text": "and",
+      "start": 14.32,
+      "end": 14.48
+    },
+    {
+      "text": "Parmesan",
+      "start": 14.48,
+      "end": 15.04
+    },
+    {
+      "text": "cheese",
+      "start": 15.04,
+      "end": 15.52
+    },
+    {
+      "text": "The",
+      "start": 16.0,
+      "end": 16.08
+    },
+    {
+      "text": "small",
+      "start": 16.08,
+      "end": 16.56
+    },
+    {
+      "text": "almost",
+      "start": 16.56,
+      "end": 16.88
+    },
+    {
+      "text": "absurd",
+      "start": 16.88,
+      "end": 17.44
+    },
+    {
+      "text": "detail",
+      "start": 17.44,
+      "end": 17.84
+    },
+    {
+      "text": "survives",
+      "start": 17.84,
+      "end": 18.4
+    },
+    {
+      "text": "inside",
+      "start": 18.4,
+      "end": 18.72
+    },
+    {
+      "text": "the",
+      "start": 18.72,
+      "end": 18.8
+    },
+    {
+      "text": "record",
+      "start": 18.8,
+      "end": 19.2
+    },
+    {
+      "text": "of",
+      "start": 19.2,
+      "end": 19.28
+    },
+    {
+      "text": "an",
+      "start": 19.28,
+      "end": 19.36
+    },
+    {
+      "text": "immense",
+      "start": 19.36,
+      "end": 19.84
+    },
+    {
+      "text": "catastrophe",
+      "start": 19.84,
+      "end": 20.56
+    }
+  ],
+  "alignment_method": "Fish timing with acoustically matched repairs",
+  "repaired_word_indices": [
+    8
+  ]
+}

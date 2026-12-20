@@ -1,0 +1,375 @@
+{
+  "duration": 27.26,
+  "words": [
+    {
+      "text": "Some",
+      "start": 0.0,
+      "end": 0.32
+    },
+    {
+      "text": "Londoners",
+      "start": 0.32,
+      "end": 0.72
+    },
+    {
+      "text": "moved",
+      "start": 0.72,
+      "end": 0.96
+    },
+    {
+      "text": "out",
+      "start": 0.96,
+      "end": 1.2
+    },
+    {
+      "text": "towards",
+      "start": 1.2,
+      "end": 1.44
+    },
+    {
+      "text": "open",
+      "start": 1.44,
+      "end": 1.84
+    },
+    {
+      "text": "ground",
+      "start": 1.84,
+      "end": 2.16
+    },
+    {
+      "text": "beyond",
+      "start": 2.16,
+      "end": 2.48
+    },
+    {
+      "text": "the",
+      "start": 2.48,
+      "end": 2.56
+    },
+    {
+      "text": "City",
+      "start": 2.56,
+      "end": 2.96
+    },
+    {
+      "text": "including",
+      "start": 3.12,
+      "end": 3.52
+    },
+    {
+      "text": "Moorfields",
+      "start": 3.52,
+      "end": 4.24
+    },
+    {
+      "text": "Reaching",
+      "start": 4.88,
+      "end": 5.28
+    },
+    {
+      "text": "a",
+      "start": 5.28,
+      "end": 5.28
+    },
+    {
+      "text": "place",
+      "start": 5.28,
+      "end": 5.6
+    },
+    {
+      "text": "away",
+      "start": 5.6,
+      "end": 5.92
+    },
+    {
+      "text": "from",
+      "start": 5.92,
+      "end": 6.16
+    },
+    {
+      "text": "burning",
+      "start": 6.16,
+      "end": 6.48
+    },
+    {
+      "text": "streets",
+      "start": 6.48,
+      "end": 6.96
+    },
+    {
+      "text": "mattered",
+      "start": 6.96,
+      "end": 7.44
+    },
+    {
+      "text": "enormously",
+      "start": 7.44,
+      "end": 8.32
+    },
+    {
+      "text": "It",
+      "start": 8.88,
+      "end": 8.96
+    },
+    {
+      "text": "did",
+      "start": 8.96,
+      "end": 9.12
+    },
+    {
+      "text": "not",
+      "start": 9.12,
+      "end": 9.28
+    },
+    {
+      "text": "restore",
+      "start": 9.28,
+      "end": 9.68
+    },
+    {
+      "text": "a",
+      "start": 9.68,
+      "end": 9.76
+    },
+    {
+      "text": "house",
+      "start": 9.76,
+      "end": 10.32
+    },
+    {
+      "text": "a",
+      "start": 10.4,
+      "end": 10.48
+    },
+    {
+      "text": "workplace",
+      "start": 10.48,
+      "end": 11.2
+    },
+    {
+      "text": "or",
+      "start": 11.2,
+      "end": 11.36
+    },
+    {
+      "text": "a",
+      "start": 11.36,
+      "end": 11.36
+    },
+    {
+      "text": "normal",
+      "start": 11.36,
+      "end": 11.76
+    },
+    {
+      "text": "routine",
+      "start": 11.76,
+      "end": 12.32
+    },
+    {
+      "text": "We",
+      "start": 12.96,
+      "end": 13.12
+    },
+    {
+      "text": "do",
+      "start": 13.12,
+      "end": 13.2
+    },
+    {
+      "text": "not",
+      "start": 13.2,
+      "end": 13.44
+    },
+    {
+      "text": "need",
+      "start": 13.44,
+      "end": 13.68
+    },
+    {
+      "text": "to",
+      "start": 13.68,
+      "end": 13.76
+    },
+    {
+      "text": "invent",
+      "start": 13.76,
+      "end": 14.08
+    },
+    {
+      "text": "a",
+      "start": 14.08,
+      "end": 14.16
+    },
+    {
+      "text": "conversation",
+      "start": 14.16,
+      "end": 14.88
+    },
+    {
+      "text": "beside",
+      "start": 14.88,
+      "end": 15.2
+    },
+    {
+      "text": "a",
+      "start": 15.2,
+      "end": 15.2
+    },
+    {
+      "text": "cart",
+      "start": 15.2,
+      "end": 15.6
+    },
+    {
+      "text": "to",
+      "start": 15.76,
+      "end": 15.76
+    },
+    {
+      "text": "understand",
+      "start": 15.76,
+      "end": 16.32
+    },
+    {
+      "text": "the",
+      "start": 16.32,
+      "end": 16.32
+    },
+    {
+      "text": "practical",
+      "start": 16.32,
+      "end": 16.88
+    },
+    {
+      "text": "questions",
+      "start": 16.88,
+      "end": 17.44
+    },
+    {
+      "text": "that",
+      "start": 17.44,
+      "end": 17.52
+    },
+    {
+      "text": "followed",
+      "start": 17.52,
+      "end": 17.92
+    },
+    {
+      "text": "displacement",
+      "start": 17.92,
+      "end": 18.56
+    },
+    {
+      "text": "Shelter",
+      "start": 19.28,
+      "end": 19.92
+    },
+    {
+      "text": "belongings",
+      "start": 20.0,
+      "end": 20.72
+    },
+    {
+      "text": "and",
+      "start": 20.96,
+      "end": 21.04
+    },
+    {
+      "text": "the",
+      "start": 21.04,
+      "end": 21.12
+    },
+    {
+      "text": "possibility",
+      "start": 21.12,
+      "end": 21.76
+    },
+    {
+      "text": "of",
+      "start": 21.76,
+      "end": 21.92
+    },
+    {
+      "text": "returning",
+      "start": 21.92,
+      "end": 22.48
+    },
+    {
+      "text": "all",
+      "start": 22.64,
+      "end": 22.88
+    },
+    {
+      "text": "remained",
+      "start": 22.88,
+      "end": 23.28
+    },
+    {
+      "text": "part",
+      "start": 23.28,
+      "end": 23.52
+    },
+    {
+      "text": "of",
+      "start": 23.52,
+      "end": 23.52
+    },
+    {
+      "text": "the",
+      "start": 23.52,
+      "end": 23.6
+    },
+    {
+      "text": "consequences",
+      "start": 23.6,
+      "end": 24.4
+    },
+    {
+      "text": "of",
+      "start": 24.4,
+      "end": 24.48
+    },
+    {
+      "text": "the",
+      "start": 24.48,
+      "end": 24.56
+    },
+    {
+      "text": "fire",
+      "start": 24.56,
+      "end": 25.04
+    },
+    {
+      "text": "even",
+      "start": 25.36,
+      "end": 25.6
+    },
+    {
+      "text": "after",
+      "start": 25.6,
+      "end": 26.0
+    },
+    {
+      "text": "the",
+      "start": 26.0,
+      "end": 26.16
+    },
+    {
+      "text": "immediate",
+      "start": 26.16,
+      "end": 26.56
+    },
+    {
+      "text": "escape",
+      "start": 26.56,
+      "end": 26.96
+    }
+  ],
+  "text": "Some Londoners moved out towards open ground beyond the City, including Moorfields. Reaching a place away from burning streets mattered enormously. It did not restore a house, a workplace or a normal routine. We do not need to invent a conversation beside a cart to understand the practical questions that followed displacement. Shelter, belongings and the possibility of returning all remained part of the consequences of the fire, even after the immediate escape.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "6cb872841dd4a862601a51961a308098cc6190e94e43a0f86a134c80950941ab"
+}

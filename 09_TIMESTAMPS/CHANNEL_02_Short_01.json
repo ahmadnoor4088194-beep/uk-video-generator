@@ -1,0 +1,574 @@
+{
+  "duration": 40.0,
+  "words": [
+    {
+      "text": "He",
+      "start": 0.03,
+      "end": 0.12
+    },
+    {
+      "text": "saw",
+      "start": 0.12,
+      "end": 0.33
+    },
+    {
+      "text": "the",
+      "start": 0.33,
+      "end": 0.42
+    },
+    {
+      "text": "Great",
+      "start": 0.42,
+      "end": 0.72
+    },
+    {
+      "text": "Fire",
+      "start": 0.72,
+      "end": 1.05
+    },
+    {
+      "text": "of",
+      "start": 1.05,
+      "end": 1.17
+    },
+    {
+      "text": "London,",
+      "start": 1.17,
+      "end": 1.59
+    },
+    {
+      "text": "then",
+      "start": 1.71,
+      "end": 1.92
+    },
+    {
+      "text": "went",
+      "start": 1.92,
+      "end": 2.1
+    },
+    {
+      "text": "back",
+      "start": 2.1,
+      "end": 2.34
+    },
+    {
+      "text": "to",
+      "start": 2.34,
+      "end": 2.43
+    },
+    {
+      "text": "bed.",
+      "start": 2.43,
+      "end": 2.76
+    },
+    {
+      "text": "At",
+      "start": 3.36,
+      "end": 3.51
+    },
+    {
+      "text": "about",
+      "start": 3.51,
+      "end": 3.72
+    },
+    {
+      "text": "three",
+      "start": 3.72,
+      "end": 4.02
+    },
+    {
+      "text": "in",
+      "start": 4.02,
+      "end": 4.08
+    },
+    {
+      "text": "the",
+      "start": 4.08,
+      "end": 4.17
+    },
+    {
+      "text": "morning",
+      "start": 4.17,
+      "end": 4.53
+    },
+    {
+      "text": "on",
+      "start": 4.53,
+      "end": 4.62
+    },
+    {
+      "text": "the",
+      "start": 4.62,
+      "end": 4.71
+    },
+    {
+      "text": "second",
+      "start": 4.71,
+      "end": 5.04
+    },
+    {
+      "text": "of",
+      "start": 5.04,
+      "end": 5.13
+    },
+    {
+      "text": "September,",
+      "start": 5.13,
+      "end": 5.67
+    },
+    {
+      "text": "sixteen",
+      "start": 5.67,
+      "end": 6.18
+    },
+    {
+      "text": "sixty-six,",
+      "start": 6.18,
+      "end": 6.96
+    },
+    {
+      "text": "Samuel",
+      "start": 7.26,
+      "end": 7.74
+    },
+    {
+      "text": "Pepys",
+      "start": 7.74,
+      "end": 8.1
+    },
+    {
+      "text": "was",
+      "start": 8.1,
+      "end": 8.25
+    },
+    {
+      "text": "woken",
+      "start": 8.25,
+      "end": 8.64
+    },
+    {
+      "text": "by",
+      "start": 8.64,
+      "end": 8.76
+    },
+    {
+      "text": "his",
+      "start": 8.76,
+      "end": 8.91
+    },
+    {
+      "text": "servant",
+      "start": 8.91,
+      "end": 9.3
+    },
+    {
+      "text": "Jane.",
+      "start": 9.33,
+      "end": 9.75
+    },
+    {
+      "text": "She",
+      "start": 10.14,
+      "end": 10.35
+    },
+    {
+      "text": "had",
+      "start": 10.35,
+      "end": 10.47
+    },
+    {
+      "text": "seen",
+      "start": 10.47,
+      "end": 10.65
+    },
+    {
+      "text": "a",
+      "start": 10.65,
+      "end": 10.71
+    },
+    {
+      "text": "fire",
+      "start": 10.71,
+      "end": 11.13
+    },
+    {
+      "text": "in",
+      "start": 11.13,
+      "end": 11.25
+    },
+    {
+      "text": "the",
+      "start": 11.25,
+      "end": 11.31
+    },
+    {
+      "text": "City.",
+      "start": 11.31,
+      "end": 11.7
+    },
+    {
+      "text": "He",
+      "start": 12.18,
+      "end": 12.33
+    },
+    {
+      "text": "looked",
+      "start": 12.33,
+      "end": 12.54
+    },
+    {
+      "text": "from",
+      "start": 12.54,
+      "end": 12.72
+    },
+    {
+      "text": "a",
+      "start": 12.72,
+      "end": 12.78
+    },
+    {
+      "text": "window,",
+      "start": 12.78,
+      "end": 13.23
+    },
+    {
+      "text": "thought",
+      "start": 13.32,
+      "end": 13.59
+    },
+    {
+      "text": "it",
+      "start": 13.59,
+      "end": 13.68
+    },
+    {
+      "text": "far",
+      "start": 13.68,
+      "end": 13.92
+    },
+    {
+      "text": "enough",
+      "start": 13.92,
+      "end": 14.13
+    },
+    {
+      "text": "away,",
+      "start": 14.13,
+      "end": 14.55
+    },
+    {
+      "text": "and",
+      "start": 14.61,
+      "end": 14.76
+    },
+    {
+      "text": "returned",
+      "start": 14.76,
+      "end": 15.12
+    },
+    {
+      "text": "to",
+      "start": 15.12,
+      "end": 15.21
+    },
+    {
+      "text": "sleep.",
+      "start": 15.21,
+      "end": 15.63
+    },
+    {
+      "text": "By",
+      "start": 16.02,
+      "end": 16.23
+    },
+    {
+      "text": "morning,",
+      "start": 16.23,
+      "end": 16.71
+    },
+    {
+      "text": "the",
+      "start": 16.74,
+      "end": 16.89
+    },
+    {
+      "text": "news",
+      "start": 16.89,
+      "end": 17.16
+    },
+    {
+      "text": "was",
+      "start": 17.16,
+      "end": 17.34
+    },
+    {
+      "text": "much",
+      "start": 17.34,
+      "end": 17.67
+    },
+    {
+      "text": "worse.",
+      "start": 17.67,
+      "end": 18.12
+    },
+    {
+      "text": "He",
+      "start": 18.48,
+      "end": 18.6
+    },
+    {
+      "text": "went",
+      "start": 18.6,
+      "end": 18.81
+    },
+    {
+      "text": "to",
+      "start": 18.81,
+      "end": 18.87
+    },
+    {
+      "text": "the",
+      "start": 18.87,
+      "end": 18.99
+    },
+    {
+      "text": "Tower",
+      "start": 18.99,
+      "end": 19.47
+    },
+    {
+      "text": "and",
+      "start": 19.5,
+      "end": 19.68
+    },
+    {
+      "text": "then",
+      "start": 19.68,
+      "end": 19.8
+    },
+    {
+      "text": "onto",
+      "start": 19.8,
+      "end": 20.01
+    },
+    {
+      "text": "the",
+      "start": 20.01,
+      "end": 20.16
+    },
+    {
+      "text": "Thames,",
+      "start": 20.19,
+      "end": 20.61
+    },
+    {
+      "text": "where",
+      "start": 20.79,
+      "end": 20.94
+    },
+    {
+      "text": "he",
+      "start": 20.94,
+      "end": 21.06
+    },
+    {
+      "text": "saw",
+      "start": 21.06,
+      "end": 21.27
+    },
+    {
+      "text": "the",
+      "start": 21.27,
+      "end": 21.39
+    },
+    {
+      "text": "scale",
+      "start": 21.39,
+      "end": 21.84
+    },
+    {
+      "text": "of",
+      "start": 21.84,
+      "end": 21.93
+    },
+    {
+      "text": "the",
+      "start": 21.93,
+      "end": 22.02
+    },
+    {
+      "text": "disaster.",
+      "start": 22.02,
+      "end": 22.68
+    },
+    {
+      "text": "His",
+      "start": 23.13,
+      "end": 23.34
+    },
+    {
+      "text": "diary",
+      "start": 23.34,
+      "end": 23.76
+    },
+    {
+      "text": "preserves",
+      "start": 23.76,
+      "end": 24.21
+    },
+    {
+      "text": "something",
+      "start": 24.21,
+      "end": 24.54
+    },
+    {
+      "text": "a",
+      "start": 24.54,
+      "end": 24.6
+    },
+    {
+      "text": "neat",
+      "start": 24.6,
+      "end": 24.9
+    },
+    {
+      "text": "historical",
+      "start": 24.9,
+      "end": 25.44
+    },
+    {
+      "text": "summary",
+      "start": 25.44,
+      "end": 25.86
+    },
+    {
+      "text": "can",
+      "start": 25.86,
+      "end": 26.04
+    },
+    {
+      "text": "hide.",
+      "start": 26.04,
+      "end": 26.43
+    },
+    {
+      "text": "People",
+      "start": 26.82,
+      "end": 27.21
+    },
+    {
+      "text": "inside",
+      "start": 27.21,
+      "end": 27.63
+    },
+    {
+      "text": "an",
+      "start": 27.63,
+      "end": 27.72
+    },
+    {
+      "text": "unfolding",
+      "start": 27.72,
+      "end": 28.29
+    },
+    {
+      "text": "catastrophe",
+      "start": 28.29,
+      "end": 29.07
+    },
+    {
+      "text": "do",
+      "start": 29.1,
+      "end": 29.28
+    },
+    {
+      "text": "not",
+      "start": 29.28,
+      "end": 29.55
+    },
+    {
+      "text": "know",
+      "start": 29.55,
+      "end": 29.76
+    },
+    {
+      "text": "its",
+      "start": 29.76,
+      "end": 29.91
+    },
+    {
+      "text": "ending.",
+      "start": 29.91,
+      "end": 30.3
+    },
+    {
+      "text": "At",
+      "start": 30.69,
+      "end": 30.84
+    },
+    {
+      "text": "first,",
+      "start": 30.84,
+      "end": 31.29
+    },
+    {
+      "text": "the",
+      "start": 31.35,
+      "end": 31.47
+    },
+    {
+      "text": "danger",
+      "start": 31.47,
+      "end": 31.83
+    },
+    {
+      "text": "can",
+      "start": 31.83,
+      "end": 31.98
+    },
+    {
+      "text": "still",
+      "start": 31.98,
+      "end": 32.31
+    },
+    {
+      "text": "seem",
+      "start": 32.31,
+      "end": 32.58
+    },
+    {
+      "text": "to",
+      "start": 32.58,
+      "end": 32.67
+    },
+    {
+      "text": "belong",
+      "start": 32.67,
+      "end": 33.0
+    },
+    {
+      "text": "to",
+      "start": 33.0,
+      "end": 33.09
+    },
+    {
+      "text": "somebody",
+      "start": 33.09,
+      "end": 33.48
+    },
+    {
+      "text": "else.",
+      "start": 33.48,
+      "end": 33.9
+    }
+  ],
+  "sections": [
+    {
+      "start": 0,
+      "end": 34.1,
+      "paragraph": 1,
+      "text": "He saw the Great Fire of London, then went back to bed. At about three in the morning on the second of September, sixteen sixty-six, Samuel Pepys was woken by his servant Jane. She had seen a fire in the City. He looked from a window, thought it far enough away, and returned to sleep. By morning, the news was much worse. He went to the Tower and then onto the Thames, where he saw the scale of the disaster. His diary preserves something a neat historical summary can hide. People inside an unfolding catastrophe do not know its ending. At first, the danger can still seem to belong to somebody else."
+    }
+  ],
+  "montages": []
+}

@@ -1,0 +1,6 @@
+numpy==2.3.5
+Pillow
+requests==2.34.2
+opencv-python-headless==5.1.0.95
+soundfile==0.14.0
+pysubs2==1.9.1

@@ -1,0 +1,14 @@
+{
+  "logical_cpus": 5,
+  "affinity_cpus": 5,
+  "gpu_devices": [],
+  "disk": {
+    "total": 33770192896,
+    "used": 275124224,
+    "free": 31760306176
+  },
+  "ffmpeg": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "memory.max": "17179869184",
+  "cpu.max": "400000 100000",
+  "memory.current": "468525056"
+}

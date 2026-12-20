@@ -1,0 +1,310 @@
+{
+  "duration": 20.2,
+  "words": [
+    {
+      "text": "By",
+      "start": 0.0,
+      "end": 0.16
+    },
+    {
+      "text": "Tuesday",
+      "start": 0.16,
+      "end": 0.64
+    },
+    {
+      "text": "the",
+      "start": 0.64,
+      "end": 0.72
+    },
+    {
+      "text": "fourth",
+      "start": 0.72,
+      "end": 1.04
+    },
+    {
+      "text": "of",
+      "start": 1.04,
+      "end": 1.12
+    },
+    {
+      "text": "September",
+      "start": 1.12,
+      "end": 1.76
+    },
+    {
+      "text": "the",
+      "start": 2.0,
+      "end": 2.08
+    },
+    {
+      "text": "emergency",
+      "start": 2.08,
+      "end": 2.64
+    },
+    {
+      "text": "was",
+      "start": 2.64,
+      "end": 2.8
+    },
+    {
+      "text": "close",
+      "start": 2.8,
+      "end": 3.2
+    },
+    {
+      "text": "to",
+      "start": 3.2,
+      "end": 3.28
+    },
+    {
+      "text": "Pepys's",
+      "start": 3.28,
+      "end": 3.68
+    },
+    {
+      "text": "own",
+      "start": 3.76,
+      "end": 4.0
+    },
+    {
+      "text": "workplace",
+      "start": 4.0,
+      "end": 4.56
+    },
+    {
+      "text": "and",
+      "start": 4.56,
+      "end": 4.64
+    },
+    {
+      "text": "home",
+      "start": 4.64,
+      "end": 4.96
+    },
+    {
+      "text": "He",
+      "start": 5.52,
+      "end": 5.6
+    },
+    {
+      "text": "spent",
+      "start": 5.6,
+      "end": 5.92
+    },
+    {
+      "text": "hours",
+      "start": 6.0,
+      "end": 6.4
+    },
+    {
+      "text": "getting",
+      "start": 6.4,
+      "end": 6.64
+    },
+    {
+      "text": "possessions",
+      "start": 6.64,
+      "end": 7.2
+    },
+    {
+      "text": "away",
+      "start": 7.2,
+      "end": 7.36
+    },
+    {
+      "text": "by",
+      "start": 7.36,
+      "end": 7.52
+    },
+    {
+      "text": "boat",
+      "start": 7.52,
+      "end": 7.92
+    },
+    {
+      "text": "Then",
+      "start": 8.4,
+      "end": 8.56
+    },
+    {
+      "text": "he",
+      "start": 8.56,
+      "end": 8.64
+    },
+    {
+      "text": "turned",
+      "start": 8.64,
+      "end": 8.96
+    },
+    {
+      "text": "to",
+      "start": 8.96,
+      "end": 9.04
+    },
+    {
+      "text": "the",
+      "start": 9.04,
+      "end": 9.12
+    },
+    {
+      "text": "garden",
+      "start": 9.12,
+      "end": 9.52
+    },
+    {
+      "text": "His",
+      "start": 9.92,
+      "end": 10.16
+    },
+    {
+      "text": "diary",
+      "start": 10.16,
+      "end": 10.56
+    },
+    {
+      "text": "records",
+      "start": 10.56,
+      "end": 10.96
+    },
+    {
+      "text": "papers",
+      "start": 10.96,
+      "end": 11.36
+    },
+    {
+      "text": "being",
+      "start": 11.36,
+      "end": 11.6
+    },
+    {
+      "text": "placed",
+      "start": 11.6,
+      "end": 12.0
+    },
+    {
+      "text": "in",
+      "start": 12.0,
+      "end": 12.08
+    },
+    {
+      "text": "one",
+      "start": 12.08,
+      "end": 12.32
+    },
+    {
+      "text": "pit",
+      "start": 12.32,
+      "end": 12.64
+    },
+    {
+      "text": "Later",
+      "start": 13.12,
+      "end": 13.52
+    },
+    {
+      "text": "he",
+      "start": 13.68,
+      "end": 13.92
+    },
+    {
+      "text": "and",
+      "start": 13.92,
+      "end": 14.0
+    },
+    {
+      "text": "Sir",
+      "start": 14.0,
+      "end": 14.16
+    },
+    {
+      "text": "William",
+      "start": 14.16,
+      "end": 14.56
+    },
+    {
+      "text": "Penn",
+      "start": 14.56,
+      "end": 14.88
+    },
+    {
+      "text": "dug",
+      "start": 14.88,
+      "end": 15.04
+    },
+    {
+      "text": "another",
+      "start": 15.04,
+      "end": 15.44
+    },
+    {
+      "text": "putting",
+      "start": 15.68,
+      "end": 16.0
+    },
+    {
+      "text": "wine",
+      "start": 16.0,
+      "end": 16.32
+    },
+    {
+      "text": "into",
+      "start": 16.32,
+      "end": 16.48
+    },
+    {
+      "text": "the",
+      "start": 16.48,
+      "end": 16.64
+    },
+    {
+      "text": "ground",
+      "start": 16.64,
+      "end": 17.04
+    },
+    {
+      "text": "Pepys",
+      "start": 17.44,
+      "end": 17.76
+    },
+    {
+      "text": "added",
+      "start": 17.76,
+      "end": 18.0
+    },
+    {
+      "text": "his",
+      "start": 18.0,
+      "end": 18.16
+    },
+    {
+      "text": "Parmesan",
+      "start": 18.16,
+      "end": 18.72
+    },
+    {
+      "text": "cheese",
+      "start": 18.72,
+      "end": 19.2
+    },
+    {
+      "text": "and",
+      "start": 19.2,
+      "end": 19.28
+    },
+    {
+      "text": "other",
+      "start": 19.28,
+      "end": 19.52
+    },
+    {
+      "text": "things",
+      "start": 19.52,
+      "end": 19.92
+    }
+  ],
+  "text": "By Tuesday, the fourth of September, the emergency was close to Pepys's own workplace and home. He spent hours getting possessions away by boat. Then he turned to the garden. His diary records papers being placed in one pit. Later, he and Sir William Penn dug another, putting wine into the ground. Pepys added his Parmesan cheese and other things.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "a7e490e4d0e5a9d2243a9452a45afdde24a5186ea248285a77c51d0116b572c9"
+}

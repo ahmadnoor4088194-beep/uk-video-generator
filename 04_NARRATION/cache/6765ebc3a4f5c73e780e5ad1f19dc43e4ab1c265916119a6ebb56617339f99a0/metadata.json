@@ -1,0 +1,95 @@
+{
+  "duration": 5.9,
+  "words": [
+    {
+      "text": "We",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "remember",
+      "start": 0.08,
+      "end": 0.48
+    },
+    {
+      "text": "the",
+      "start": 0.48,
+      "end": 0.56
+    },
+    {
+      "text": "fire",
+      "start": 0.56,
+      "end": 0.96
+    },
+    {
+      "text": "through",
+      "start": 0.96,
+      "end": 1.28
+    },
+    {
+      "text": "ruined",
+      "start": 1.28,
+      "end": 1.68
+    },
+    {
+      "text": "buildings",
+      "start": 1.68,
+      "end": 2.24
+    },
+    {
+      "text": "His",
+      "start": 2.72,
+      "end": 2.88
+    },
+    {
+      "text": "buried",
+      "start": 2.88,
+      "end": 3.28
+    },
+    {
+      "text": "cheese",
+      "start": 3.28,
+      "end": 3.68
+    },
+    {
+      "text": "reminds",
+      "start": 3.68,
+      "end": 4.08
+    },
+    {
+      "text": "us",
+      "start": 4.08,
+      "end": 4.24
+    },
+    {
+      "text": "that",
+      "start": 4.24,
+      "end": 4.4
+    },
+    {
+      "text": "people",
+      "start": 4.4,
+      "end": 4.72
+    },
+    {
+      "text": "lived",
+      "start": 4.72,
+      "end": 5.04
+    },
+    {
+      "text": "inside",
+      "start": 5.04,
+      "end": 5.44
+    },
+    {
+      "text": "them",
+      "start": 5.44,
+      "end": 5.68
+    }
+  ],
+  "text": "We remember the fire through ruined buildings. His buried cheese reminds us that people lived inside them.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "7693f538bf9cae76e6fd40a69ca6a84e8e9d593be36e3a2637617044a60b6d80"
+}

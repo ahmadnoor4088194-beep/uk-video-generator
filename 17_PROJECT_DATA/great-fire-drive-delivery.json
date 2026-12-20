@@ -1,0 +1,242 @@
+{
+  "root": {
+    "success": true,
+    "id": "1oSu_salornLD05B3eWAVgbFRcI0usack",
+    "url": "https://drive.google.com/drive/folders/1oSu_salornLD05B3eWAVgbFRcI0usack",
+    "title": "Great Fire of London \u2014 12 Videos",
+    "parent_id": "root"
+  },
+  "channels": [
+    {
+      "success": true,
+      "id": "1Wpa02ooyftCxbYyktSKU5LFRs0wdDX4N",
+      "url": "https://drive.google.com/drive/folders/1Wpa02ooyftCxbYyktSKU5LFRs0wdDX4N",
+      "title": "CHANNEL_01",
+      "parent_id": "1oSu_salornLD05B3eWAVgbFRcI0usack"
+    },
+    {
+      "success": true,
+      "id": "1ftWKxSCIM4M2pPLPXrrqc3C0BozhLVsd",
+      "url": "https://drive.google.com/drive/folders/1ftWKxSCIM4M2pPLPXrrqc3C0BozhLVsd",
+      "title": "CHANNEL_02",
+      "parent_id": "1oSu_salornLD05B3eWAVgbFRcI0usack"
+    },
+    {
+      "success": true,
+      "id": "1yU9XyVxab-KLnbagOFfimXCq5S0G026X",
+      "url": "https://drive.google.com/drive/folders/1yU9XyVxab-KLnbagOFfimXCq5S0G026X",
+      "title": "CHANNEL_03",
+      "parent_id": "1oSu_salornLD05B3eWAVgbFRcI0usack"
+    }
+  ],
+  "shorts": [
+    {
+      "channel": "CHANNEL_01",
+      "name": "Short_01.mp4",
+      "id": "11UwMTELpPXWXIs_KNKcrQEy-1i-1mh-G",
+      "title": "Short_01.mp4",
+      "mime_type": "video/mp4",
+      "size": "19960813",
+      "url": "https://drive.google.com/file/d/11UwMTELpPXWXIs_KNKcrQEy-1i-1mh-G/view?usp=drivesdk",
+      "display_url": "https://drive.google.com/file/d/11UwMTELpPXWXIs_KNKcrQEy-1i-1mh-G/view?usp=drivesdk",
+      "file_or_folder": "file",
+      "created_time": null,
+      "modified_time": null,
+      "parent_ids": [
+        "1Wpa02ooyftCxbYyktSKU5LFRs0wdDX4N"
+      ],
+      "drive_id": null,
+      "current_user_can_share": null,
+      "has_augmented_permissions": null,
+      "shared": null,
+      "permissions": null,
+      "source_visibility_status": "access_not_verified",
+      "md5_checksum": "8a14b3f640b2cdf4f806d45b807abdc7"
+    },
+    {
+      "channel": "CHANNEL_01",
+      "name": "Short_02.mp4",
+      "id": "1RwxsDU-GlKEMk6Lcc-6DlTrsgQV3vj3g",
+      "title": "Short_02.mp4",
+      "mime_type": "video/mp4",
+      "size": "22008715",
+      "url": "https://drive.google.com/file/d/1RwxsDU-GlKEMk6Lcc-6DlTrsgQV3vj3g/view?usp=drivesdk",
+      "display_url": "https://drive.google.com/file/d/1RwxsDU-GlKEMk6Lcc-6DlTrsgQV3vj3g/view?usp=drivesdk",
+      "file_or_folder": "file",
+      "created_time": null,
+      "modified_time": null,
+      "parent_ids": [
+        "1Wpa02ooyftCxbYyktSKU5LFRs0wdDX4N"
+      ],
+      "drive_id": null,
+      "current_user_can_share": null,
+      "has_augmented_permissions": null,
+      "shared": null,
+      "permissions": null,
+      "source_visibility_status": "access_not_verified",
+      "md5_checksum": "b37026a5d0b2b21703e6596f8b6635e8"
+    },
+    {
+      "channel": "CHANNEL_01",
+      "name": "Short_03.mp4",
+      "id": "1LJ1i4IkVwo1pywZlpIWx8oh05iy2xWAI",
+      "title": "Short_03.mp4",
+      "mime_type": "video/mp4",
+      "size": "16428518",
+      "url": "https://drive.google.com/file/d/1LJ1i4IkVwo1pywZlpIWx8oh05iy2xWAI/view?usp=drivesdk",
+      "display_url": "https://drive.google.com/file/d/1LJ1i4IkVwo1pywZlpIWx8oh05iy2xWAI/view?usp=drivesdk",
+      "file_or_folder": "file",
+      "created_time": null,
+      "modified_time": null,
+      "parent_ids": [
+        "1Wpa02ooyftCxbYyktSKU5LFRs0wdDX4N"
+      ],
+      "drive_id": null,
+      "current_user_can_share": null,
+      "has_augmented_permissions": null,
+      "shared": null,
+      "permissions": null,
+      "source_visibility_status": "access_not_verified",
+      "md5_checksum": "3d4fb4d2e8c65d5c4c30c296cdb484f7"
+    },
+    {
+      "channel": "CHANNEL_02",
+      "name": "Short_01.mp4",
+      "id": "1rIca_9tZTiQgekp9QStN9BTv3sxAjPiI",
+      "title": "Short_01.mp4",
+      "mime_type": "video/mp4",
+      "size": "14322931",
+      "url": "https://drive.google.com/file/d/1rIca_9tZTiQgekp9QStN9BTv3sxAjPiI/view?usp=drivesdk",
+      "display_url": "https://drive.google.com/file/d/1rIca_9tZTiQgekp9QStN9BTv3sxAjPiI/view?usp=drivesdk",
+      "file_or_folder": "file",
+      "created_time": null,
+      "modified_time": null,
+      "parent_ids": [
+        "1ftWKxSCIM4M2pPLPXrrqc3C0BozhLVsd"
+      ],
+      "drive_id": null,
+      "current_user_can_share": null,
+      "has_augmented_permissions": null,
+      "shared": null,
+      "permissions": null,
+      "source_visibility_status": "access_not_verified",
+      "md5_checksum": "1ae0e63dfdf32a8fb6da9fb024955ed5"
+    },
+    {
+      "channel": "CHANNEL_02",
+      "name": "Short_02.mp4",
+      "id": "1_3CZrDUvyUB48B7jSZ8CdjhL_2dEu3YN",
+      "title": "Short_02.mp4",
+      "mime_type": "video/mp4",
+      "size": "16191525",
+      "url": "https://drive.google.com/file/d/1_3CZrDUvyUB48B7jSZ8CdjhL_2dEu3YN/view?usp=drivesdk",
+      "display_url": "https://drive.google.com/file/d/1_3CZrDUvyUB48B7jSZ8CdjhL_2dEu3YN/view?usp=drivesdk",
+      "file_or_folder": "file",
+      "created_time": null,
+      "modified_time": null,
+      "parent_ids": [
+        "1ftWKxSCIM4M2pPLPXrrqc3C0BozhLVsd"
+      ],
+      "drive_id": null,
+      "current_user_can_share": null,
+      "has_augmented_permissions": null,
+      "shared": null,
+      "permissions": null,
+      "source_visibility_status": "access_not_verified",
+      "md5_checksum": "d0019ed6b2999817a736d73f7d33abf8"
+    },
+    {
+      "channel": "CHANNEL_02",
+      "name": "Short_03.mp4",
+      "id": "1RPgSzrKtpg46t3jin4401-axQdNe7hC1",
+      "title": "Short_03.mp4",
+      "mime_type": "video/mp4",
+      "size": "21995971",
+      "url": "https://drive.google.com/file/d/1RPgSzrKtpg46t3jin4401-axQdNe7hC1/view?usp=drivesdk",
+      "display_url": "https://drive.google.com/file/d/1RPgSzrKtpg46t3jin4401-axQdNe7hC1/view?usp=drivesdk",
+      "file_or_folder": "file",
+      "created_time": null,
+      "modified_time": null,
+      "parent_ids": [
+        "1ftWKxSCIM4M2pPLPXrrqc3C0BozhLVsd"
+      ],
+      "drive_id": null,
+      "current_user_can_share": null,
+      "has_augmented_permissions": null,
+      "shared": null,
+      "permissions": null,
+      "source_visibility_status": "access_not_verified",
+      "md5_checksum": "dfe8065805f2109567143bcbd6636d87"
+    },
+    {
+      "channel": "CHANNEL_03",
+      "name": "Short_01.mp4",
+      "id": "1jY_i9_fvbdAs6roe11ePpHWaVHhdOWhr",
+      "title": "Short_01.mp4",
+      "mime_type": "video/mp4",
+      "size": "24805156",
+      "url": "https://drive.google.com/file/d/1jY_i9_fvbdAs6roe11ePpHWaVHhdOWhr/view?usp=drivesdk",
+      "display_url": "https://drive.google.com/file/d/1jY_i9_fvbdAs6roe11ePpHWaVHhdOWhr/view?usp=drivesdk",
+      "file_or_folder": "file",
+      "created_time": null,
+      "modified_time": null,
+      "parent_ids": [
+        "1yU9XyVxab-KLnbagOFfimXCq5S0G026X"
+      ],
+      "drive_id": null,
+      "current_user_can_share": null,
+      "has_augmented_permissions": null,
+      "shared": null,
+      "permissions": null,
+      "source_visibility_status": "access_not_verified",
+      "md5_checksum": "e0fb560030933d22c425ec02ab7523e8"
+    },
+    {
+      "channel": "CHANNEL_03",
+      "name": "Short_02.mp4",
+      "id": "1_v_fewA0P1na4GxgEPKEu1pAgHnsT59Z",
+      "title": "Short_02.mp4",
+      "mime_type": "video/mp4",
+      "size": "21365814",
+      "url": "https://drive.google.com/file/d/1_v_fewA0P1na4GxgEPKEu1pAgHnsT59Z/view?usp=drivesdk",
+      "display_url": "https://drive.google.com/file/d/1_v_fewA0P1na4GxgEPKEu1pAgHnsT59Z/view?usp=drivesdk",
+      "file_or_folder": "file",
+      "created_time": null,
+      "modified_time": null,
+      "parent_ids": [
+        "1yU9XyVxab-KLnbagOFfimXCq5S0G026X"
+      ],
+      "drive_id": null,
+      "current_user_can_share": null,
+      "has_augmented_permissions": null,
+      "shared": null,
+      "permissions": null,
+      "source_visibility_status": "access_not_verified",
+      "md5_checksum": "d3d4a8bb89cd452a67b77098d6c668c3"
+    },
+    {
+      "channel": "CHANNEL_03",
+      "name": "Short_03.mp4",
+      "id": "1B9N83KxIFTkN-PQe-5mrcmCrIPxSxIBF",
+      "title": "Short_03.mp4",
+      "mime_type": "video/mp4",
+      "size": "21645344",
+      "url": "https://drive.google.com/file/d/1B9N83KxIFTkN-PQe-5mrcmCrIPxSxIBF/view?usp=drivesdk",
+      "display_url": "https://drive.google.com/file/d/1B9N83KxIFTkN-PQe-5mrcmCrIPxSxIBF/view?usp=drivesdk",
+      "file_or_folder": "file",
+      "created_time": null,
+      "modified_time": null,
+      "parent_ids": [
+        "1yU9XyVxab-KLnbagOFfimXCq5S0G026X"
+      ],
+      "drive_id": null,
+      "current_user_can_share": null,
+      "has_augmented_permissions": null,
+      "shared": null,
+      "permissions": null,
+      "source_visibility_status": "access_not_verified",
+      "md5_checksum": "ca9968a47dae292617fa7d8f9c786bc7"
+    }
+  ],
+  "documentaries": "User requested browser upload of original MP4s; no compression or archive conversion authorised. Browser initialisation still fails after reset and retry: the gaas-browser node_repl sandbox cannot be disabled. Three original documentary uploads remain pending."
+}

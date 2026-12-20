@@ -1,0 +1,588 @@
+{
+  "duration": 18.68,
+  "words": [
+    {
+      "text": "He",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "travelled",
+      "start": 0.08,
+      "end": 0.51
+    },
+    {
+      "text": "to",
+      "start": 0.51,
+      "end": 0.6
+    },
+    {
+      "text": "Whitehall",
+      "start": 0.6,
+      "end": 1.12
+    },
+    {
+      "text": "and",
+      "start": 1.2,
+      "end": 1.28
+    },
+    {
+      "text": "described",
+      "start": 1.28,
+      "end": 1.76
+    },
+    {
+      "text": "the",
+      "start": 1.76,
+      "end": 1.84
+    },
+    {
+      "text": "danger",
+      "start": 1.84,
+      "end": 2.24
+    },
+    {
+      "text": "to",
+      "start": 2.25,
+      "end": 2.37
+    },
+    {
+      "text": "the",
+      "start": 2.37,
+      "end": 2.4
+    },
+    {
+      "text": "king",
+      "start": 2.4,
+      "end": 2.8
+    },
+    {
+      "text": "In",
+      "start": 3.44,
+      "end": 3.52
+    },
+    {
+      "text": "Pepys's",
+      "start": 3.52,
+      "end": 4.0
+    },
+    {
+      "text": "account",
+      "start": 4.0,
+      "end": 4.32
+    },
+    {
+      "text": "he",
+      "start": 4.56,
+      "end": 4.8
+    },
+    {
+      "text": "urged",
+      "start": 4.8,
+      "end": 5.12
+    },
+    {
+      "text": "that",
+      "start": 5.12,
+      "end": 5.2
+    },
+    {
+      "text": "houses",
+      "start": 5.2,
+      "end": 5.68
+    },
+    {
+      "text": "should",
+      "start": 5.68,
+      "end": 5.84
+    },
+    {
+      "text": "be",
+      "start": 5.84,
+      "end": 5.92
+    },
+    {
+      "text": "pulled",
+      "start": 5.92,
+      "end": 6.4
+    },
+    {
+      "text": "down",
+      "start": 6.4,
+      "end": 6.72
+    },
+    {
+      "text": "to",
+      "start": 6.72,
+      "end": 6.8
+    },
+    {
+      "text": "stop",
+      "start": 6.8,
+      "end": 7.12
+    },
+    {
+      "text": "the",
+      "start": 7.12,
+      "end": 7.2
+    },
+    {
+      "text": "fire",
+      "start": 7.2,
+      "end": 7.6
+    },
+    {
+      "text": "The",
+      "start": 8.16,
+      "end": 8.24
+    },
+    {
+      "text": "logic",
+      "start": 8.24,
+      "end": 8.72
+    },
+    {
+      "text": "was",
+      "start": 8.72,
+      "end": 8.8
+    },
+    {
+      "text": "brutal",
+      "start": 8.8,
+      "end": 9.36
+    },
+    {
+      "text": "destroy",
+      "start": 9.68,
+      "end": 10.16
+    },
+    {
+      "text": "some",
+      "start": 10.16,
+      "end": 10.4
+    },
+    {
+      "text": "buildings",
+      "start": 10.4,
+      "end": 10.72
+    },
+    {
+      "text": "before",
+      "start": 10.72,
+      "end": 11.04
+    },
+    {
+      "text": "the",
+      "start": 11.04,
+      "end": 11.12
+    },
+    {
+      "text": "flames",
+      "start": 11.12,
+      "end": 11.52
+    },
+    {
+      "text": "could",
+      "start": 11.52,
+      "end": 11.68
+    },
+    {
+      "text": "reach",
+      "start": 11.68,
+      "end": 12.0
+    },
+    {
+      "text": "them",
+      "start": 12.0,
+      "end": 12.16
+    },
+    {
+      "text": "and",
+      "start": 12.4,
+      "end": 12.56
+    },
+    {
+      "text": "create",
+      "start": 12.56,
+      "end": 12.87
+    },
+    {
+      "text": "a",
+      "start": 12.87,
+      "end": 12.93
+    },
+    {
+      "text": "gap",
+      "start": 12.93,
+      "end": 13.36
+    },
+    {
+      "text": "that",
+      "start": 13.36,
+      "end": 13.44
+    },
+    {
+      "text": "might",
+      "start": 13.44,
+      "end": 13.6
+    },
+    {
+      "text": "protect",
+      "start": 13.6,
+      "end": 14.0
+    },
+    {
+      "text": "the",
+      "start": 14.0,
+      "end": 14.08
+    },
+    {
+      "text": "rest",
+      "start": 14.08,
+      "end": 14.56
+    },
+    {
+      "text": "But",
+      "start": 15.04,
+      "end": 15.2
+    },
+    {
+      "text": "such",
+      "start": 15.2,
+      "end": 15.44
+    },
+    {
+      "text": "a",
+      "start": 15.44,
+      "end": 15.52
+    },
+    {
+      "text": "decision",
+      "start": 15.52,
+      "end": 16.0
+    },
+    {
+      "text": "meant",
+      "start": 16.0,
+      "end": 16.24
+    },
+    {
+      "text": "deliberately",
+      "start": 16.24,
+      "end": 16.8
+    },
+    {
+      "text": "sacrificing",
+      "start": 16.8,
+      "end": 17.6
+    },
+    {
+      "text": "somebody's",
+      "start": 17.6,
+      "end": 18.0
+    },
+    {
+      "text": "home",
+      "start": 18.0,
+      "end": 18.4
+    }
+  ],
+  "text": "He travelled to Whitehall and described the danger to the king. In Pepys's account, he urged that houses should be pulled down to stop the fire. The logic was brutal: destroy some buildings before the flames could reach them, and create a gap that might protect the rest. But such a decision meant deliberately sacrificing somebody's home.",
+  "model": "s3-pro-free",
+  "voice": "542fc7aab61e4561bae5ebd536d717c0",
+  "approved": false,
+  "sha256": "1302ae3fd6c7a7b6b41e78b31aafae29c749a30bf04b3ecbafd8ff5435a18d68",
+  "original_fish_words": [
+    {
+      "text": "He",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "travelled",
+      "start": 0.08,
+      "end": 0.56
+    },
+    {
+      "text": "to",
+      "start": 0.56,
+      "end": 0.56
+    },
+    {
+      "text": "Whitehall",
+      "start": 0.56,
+      "end": 1.12
+    },
+    {
+      "text": "and",
+      "start": 1.2,
+      "end": 1.28
+    },
+    {
+      "text": "described",
+      "start": 1.28,
+      "end": 1.76
+    },
+    {
+      "text": "the",
+      "start": 1.76,
+      "end": 1.84
+    },
+    {
+      "text": "danger",
+      "start": 1.84,
+      "end": 2.24
+    },
+    {
+      "text": "to",
+      "start": 2.32,
+      "end": 2.32
+    },
+    {
+      "text": "the",
+      "start": 2.32,
+      "end": 2.4
+    },
+    {
+      "text": "king",
+      "start": 2.4,
+      "end": 2.8
+    },
+    {
+      "text": "In",
+      "start": 3.44,
+      "end": 3.52
+    },
+    {
+      "text": "Pepys's",
+      "start": 3.52,
+      "end": 4.0
+    },
+    {
+      "text": "account",
+      "start": 4.0,
+      "end": 4.32
+    },
+    {
+      "text": "he",
+      "start": 4.56,
+      "end": 4.8
+    },
+    {
+      "text": "urged",
+      "start": 4.8,
+      "end": 5.12
+    },
+    {
+      "text": "that",
+      "start": 5.12,
+      "end": 5.2
+    },
+    {
+      "text": "houses",
+      "start": 5.2,
+      "end": 5.68
+    },
+    {
+      "text": "should",
+      "start": 5.68,
+      "end": 5.84
+    },
+    {
+      "text": "be",
+      "start": 5.84,
+      "end": 5.92
+    },
+    {
+      "text": "pulled",
+      "start": 5.92,
+      "end": 6.4
+    },
+    {
+      "text": "down",
+      "start": 6.4,
+      "end": 6.72
+    },
+    {
+      "text": "to",
+      "start": 6.72,
+      "end": 6.8
+    },
+    {
+      "text": "stop",
+      "start": 6.8,
+      "end": 7.12
+    },
+    {
+      "text": "the",
+      "start": 7.12,
+      "end": 7.2
+    },
+    {
+      "text": "fire",
+      "start": 7.2,
+      "end": 7.6
+    },
+    {
+      "text": "The",
+      "start": 8.16,
+      "end": 8.24
+    },
+    {
+      "text": "logic",
+      "start": 8.24,
+      "end": 8.72
+    },
+    {
+      "text": "was",
+      "start": 8.72,
+      "end": 8.8
+    },
+    {
+      "text": "brutal",
+      "start": 8.8,
+      "end": 9.36
+    },
+    {
+      "text": "destroy",
+      "start": 9.68,
+      "end": 10.16
+    },
+    {
+      "text": "some",
+      "start": 10.16,
+      "end": 10.4
+    },
+    {
+      "text": "buildings",
+      "start": 10.4,
+      "end": 10.72
+    },
+    {
+      "text": "before",
+      "start": 10.72,
+      "end": 11.04
+    },
+    {
+      "text": "the",
+      "start": 11.04,
+      "end": 11.12
+    },
+    {
+      "text": "flames",
+      "start": 11.12,
+      "end": 11.52
+    },
+    {
+      "text": "could",
+      "start": 11.52,
+      "end": 11.68
+    },
+    {
+      "text": "reach",
+      "start": 11.68,
+      "end": 12.0
+    },
+    {
+      "text": "them",
+      "start": 12.0,
+      "end": 12.16
+    },
+    {
+      "text": "and",
+      "start": 12.4,
+      "end": 12.56
+    },
+    {
+      "text": "create",
+      "start": 12.56,
+      "end": 12.88
+    },
+    {
+      "text": "a",
+      "start": 12.88,
+      "end": 12.88
+    },
+    {
+      "text": "gap",
+      "start": 12.88,
+      "end": 13.36
+    },
+    {
+      "text": "that",
+      "start": 13.36,
+      "end": 13.44
+    },
+    {
+      "text": "might",
+      "start": 13.44,
+      "end": 13.6
+    },
+    {
+      "text": "protect",
+      "start": 13.6,
+      "end": 14.0
+    },
+    {
+      "text": "the",
+      "start": 14.0,
+      "end": 14.08
+    },
+    {
+      "text": "rest",
+      "start": 14.08,
+      "end": 14.56
+    },
+    {
+      "text": "But",
+      "start": 15.04,
+      "end": 15.2
+    },
+    {
+      "text": "such",
+      "start": 15.2,
+      "end": 15.44
+    },
+    {
+      "text": "a",
+      "start": 15.44,
+      "end": 15.52
+    },
+    {
+      "text": "decision",
+      "start": 15.52,
+      "end": 16.0
+    },
+    {
+      "text": "meant",
+      "start": 16.0,
+      "end": 16.24
+    },
+    {
+      "text": "deliberately",
+      "start": 16.24,
+      "end": 16.8
+    },
+    {
+      "text": "sacrificing",
+      "start": 16.8,
+      "end": 17.6
+    },
+    {
+      "text": "somebody's",
+      "start": 17.6,
+      "end": 18.0
+    },
+    {
+      "text": "home",
+      "start": 18.0,
+      "end": 18.4
+    }
+  ],
+  "alignment_method": "Fish timing with acoustically matched repairs",
+  "repaired_word_indices": [
+    2,
+    8,
+    41
+  ]
+}
