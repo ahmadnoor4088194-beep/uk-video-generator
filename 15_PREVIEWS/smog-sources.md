@@ -2,7 +2,7 @@
 
 ## Sources consulted
 
-1. Met Office, [The Great Smog of 1952](https://www.metoffice.gov.uk/weather/learn-about/weather/case-studies/great-smog). Saved readable extract: `metoffice.txt`.
+1. Met Office, [The Great Smog of 1952](https://www.metoffice.gov.uk/weather/learn-about/weather/case-studies/great-smog). Saved research summary: `metoffice.txt`.
 2. [Clean Air Act 1956, as enacted](https://www.legislation.gov.uk/ukpga/Eliz2/4-5/52/enacted), especially sections 11 (smoke control areas) and 12 (adaptation of fireplaces in private dwellings). Saved readable extract: `clean-air-act-1956.txt`.
 
 ## Claim checks used for all twelve films

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "SMOG-C01-L01",
+    "channel": "CHANNEL_01",
+    "format": "long",
+    "title": "The City That Could Not Breathe",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_01/Long_Video.mp4",
+    "duration": 303.701,
+    "timeline": "17_PROJECT_DATA/SMOG-C01-L01.timeline.json",
+    "script": "03_SCRIPTS/GREAT_SMOG_1952/SMOG-C01-L01.txt",
+    "sha256": "14602f949bfa8dc478e77c23deedbccd78e6a23896c10d83b655ba8d866211a6"
+  },
+  {
+    "id": "SMOG-C01-S01",
+    "channel": "CHANNEL_01",
+    "format": "short",
+    "title": "The Invisible Lid",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_01/Short_01.mp4",
+    "duration": 40.0,
+    "timeline": "17_PROJECT_DATA/SMOG-C01-S01.timeline.json",
+    "script": "03_SCRIPTS/GREAT_SMOG_1952/SMOG-C01-S01.txt",
+    "sha256": "07015b3742e136e13f1c951e37d5c22beff55d713dfd7e46e333e9c67c8faf55"
+  },
+  {
+    "id": "SMOG-C01-S02",
+    "channel": "CHANNEL_01",
+    "format": "short",
+    "title": "When London Lost Its Streets",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_01/Short_02.mp4",
+    "duration": 40.0,
+    "timeline": "17_PROJECT_DATA/SMOG-C01-S02.timeline.json",
+    "script": "03_SCRIPTS/GREAT_SMOG_1952/SMOG-C01-S02.txt",
+    "sha256": "24165b873f04b69a1f0926e611fe6d6a513bf5e646247dccb659f9a9d19a0262"
+  },
+  {
+    "id": "SMOG-C01-S03",
+    "channel": "CHANNEL_01",
+    "format": "short",
+    "title": "Why Clear Skies Were Not Enough",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_01/Short_03.mp4",
+    "duration": 40.0,
+    "timeline": "17_PROJECT_DATA/SMOG-C01-S03.timeline.json",
+    "script": "03_SCRIPTS/GREAT_SMOG_1952/SMOG-C01-S03.txt",
+    "sha256": "a379307aa16f9cb9f773f2c45b846e0cd19f90dcdce02d4c38f3607d6cbf7e8b"
+  }
+]

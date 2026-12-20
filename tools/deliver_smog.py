@@ -31,9 +31,14 @@ def main():
             if not poster.exists():subprocess.run(['ffmpeg','-v','error','-y','-ss','2','-i',str(source),'-frames:v','1','-q:v','2',str(poster)],check=True)
             if j['format']=='long':shutil.copy2(poster,dest/'Thumbnail.jpg')
             script=ROOT/j['script'];scriptname=source.stem+'-Narration.txt';shutil.copy2(script,dest/scriptname);linkcopy(dest/scriptname,public/scriptname)
-            timeline=json.loads((ROOT/j['timeline']).read_text());words=timeline['words'];subs=[]
-            for start in range(0,len(words),5):
-                group=words[start:start+5];subs.append(f"{len(subs)+1}\n{stamp(group[0]['start'])} --> {stamp(group[-1]['end'])}\n"+' '.join(w['text'] for w in group)+'\n')
+            timeline=json.loads((ROOT/j['timeline']).read_text());words=timeline['words'];subs=[];groups=[];group=[]
+            for word in words:
+                if group and (len(group)==5 or word['start']-group[-1]['end']>.8):
+                    groups.append(group);group=[]
+                group.append(word)
+            if group:groups.append(group)
+            for group in groups:
+                subs.append(f"{len(subs)+1}\n{stamp(group[0]['start'])} --> {stamp(group[-1]['end'])}\n"+' '.join(w['text'] for w in group)+'\n')
             srt=dest/(source.stem+'.srt');srt.write_text('\n'.join(subs));linkcopy(srt,public/srt.name)
             mins,secs=divmod(round(qc['duration']),60);url=f'media/GREAT_SMOG_1952/{channel}/{source.name}'
             cards.append(f'<article><span class="tag">{j["format"].upper()} · {mins}:{secs:02}</span><h3>{title}</h3><video controls playsinline preload="none" poster="assets/{poster.name}" src="{url}"></video><a href="{url}" download>Download original MP4</a><a href="media/GREAT_SMOG_1952/{channel}/{srt.name}" download>Captions</a></article>')

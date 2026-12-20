@@ -1,0 +1,647 @@
+1
+00:00:00,000 --> 00:00:01,560
+The most unsettling thing about
+
+2
+00:00:01,560 --> 00:00:03,450
+London's Great Smog was that
+
+3
+00:00:03,450 --> 00:00:04,950
+fog was not a stranger.
+
+4
+00:00:05,520 --> 00:00:07,530
+Londoners had seen streets disappear
+
+5
+00:00:07,530 --> 00:00:09,540
+into dirty air before. In
+
+6
+00:00:09,540 --> 00:00:11,970
+December nineteen fifty-two, that familiar
+
+7
+00:00:11,970 --> 00:00:14,250
+sight became an extraordinary disaster.
+
+8
+00:00:14,820 --> 00:00:15,960
+The mystery is not whether
+
+9
+00:00:15,960 --> 00:00:17,820
+something supernatural hid the city.
+
+10
+00:00:18,210 --> 00:00:19,260
+It is how an everyday
+
+11
+00:00:19,260 --> 00:00:20,700
+feature of urban life could
+
+12
+00:00:20,700 --> 00:00:22,140
+conceal a danger on such
+
+13
+00:00:22,140 --> 00:00:24,250
+a devastating scale. Start with
+
+14
+00:00:24,250 --> 00:00:26,500
+the word fog. Clean fog
+
+15
+00:00:26,500 --> 00:00:28,270
+consists of tiny water droplets
+
+16
+00:00:28,270 --> 00:00:30,100
+suspended near the ground. It
+
+17
+00:00:30,100 --> 00:00:32,020
+can reduce visibility without containing
+
+18
+00:00:32,020 --> 00:00:33,400
+the same burden of pollution
+
+19
+00:00:33,400 --> 00:00:35,440
+as London's smoky air. The
+
+20
+00:00:35,440 --> 00:00:37,870
+capital's notorious fogs mixed moisture
+
+21
+00:00:37,870 --> 00:00:38,980
+with the products of burning
+
+22
+00:00:38,980 --> 00:00:40,930
+fuel. Their yellow or brown
+
+23
+00:00:40,930 --> 00:00:42,640
+colour and unpleasant smell were
+
+24
+00:00:42,640 --> 00:00:44,290
+clues that the atmosphere contained
+
+25
+00:00:44,320 --> 00:00:46,090
+much more than water. The
+
+26
+00:00:46,090 --> 00:00:47,920
+distinction is central to understanding
+
+27
+00:00:47,920 --> 00:00:49,620
+what happened. Coal smoke had
+
+28
+00:00:49,620 --> 00:00:51,700
+shaped London's air for generations
+
+29
+00:00:52,180 --> 00:00:54,100
+Factories burned fuel and domestic
+
+30
+00:00:54,100 --> 00:00:56,580
+fires warmed houses Long before
+
+31
+00:00:56,580 --> 00:00:58,820
+nineteen fifty two severe fogs
+
+32
+00:00:58,820 --> 00:00:59,940
+had been linked with deaths
+
+33
+00:00:59,940 --> 00:01:01,380
+in the city The Great
+
+34
+00:01:01,380 --> 00:01:02,740
+Smog was therefore not the
+
+35
+00:01:02,740 --> 00:01:04,340
+beginning of the problem It
+
+36
+00:01:04,340 --> 00:01:06,340
+was a particularly destructive meeting
+
+37
+00:01:06,340 --> 00:01:07,540
+of an established source of
+
+38
+00:01:07,540 --> 00:01:09,380
+pollution with weather that allowed
+
+39
+00:01:09,380 --> 00:01:11,220
+those emissions to accumulate instead
+
+40
+00:01:11,220 --> 00:01:13,140
+of dispersing The cold weather
+
+41
+00:01:13,140 --> 00:01:14,640
+before the event increased the
+
+42
+00:01:14,640 --> 00:01:16,260
+need for heating. From a
+
+43
+00:01:16,260 --> 00:01:18,570
+household's perspective, feeding a fire
+
+44
+00:01:18,570 --> 00:01:19,890
+was a sensible response to
+
+45
+00:01:19,890 --> 00:01:22,320
+winter. Across an entire city,
+
+46
+00:01:22,620 --> 00:01:24,630
+those individual fires contributed to
+
+47
+00:01:24,630 --> 00:01:25,980
+a much larger burden of
+
+48
+00:01:25,980 --> 00:01:27,840
+smoke. This is an important
+
+49
+00:01:27,840 --> 00:01:30,330
+distinction. Understanding the disaster does
+
+50
+00:01:30,330 --> 00:01:32,190
+not require blaming families for
+
+51
+00:01:32,190 --> 00:01:34,500
+wanting warmth. It requires asking
+
+52
+00:01:34,500 --> 00:01:36,240
+what happens when essential needs
+
+53
+00:01:36,240 --> 00:01:37,890
+depend on a polluting system.
+
+54
+00:01:38,300 --> 00:01:39,420
+On the fifth of December
+
+55
+00:01:39,500 --> 00:01:40,780
+an area of high pressure
+
+56
+00:01:40,780 --> 00:01:42,060
+helped create the conditions for
+
+57
+00:01:42,060 --> 00:01:44,220
+persistent fog The air near
+
+58
+00:01:44,220 --> 00:01:46,060
+the surface cooled while warmer
+
+59
+00:01:46,060 --> 00:01:47,900
+air remained above it This
+
+60
+00:01:47,900 --> 00:01:50,380
+temperature inversion restricted vertical mixing
+
+61
+00:01:50,860 --> 00:01:52,460
+Light winds offered little help
+
+62
+00:01:53,020 --> 00:01:54,620
+Picture an invisible boundary above
+
+63
+00:01:54,620 --> 00:01:56,220
+the streets making it harder
+
+64
+00:01:56,220 --> 00:01:57,580
+for polluted surface air to
+
+65
+00:01:57,580 --> 00:01:59,180
+escape It was a weather
+
+66
+00:01:59,180 --> 00:02:00,700
+pattern not a physical lid
+
+67
+00:02:01,020 --> 00:02:02,620
+but its consequences were very
+
+68
+00:02:02,620 --> 00:02:04,440
+real Darkness made the fog
+
+69
+00:02:04,440 --> 00:02:06,440
+thicker The next day's weak
+
+70
+00:02:06,440 --> 00:02:08,040
+winter sun did not disperse
+
+71
+00:02:08,040 --> 00:02:09,800
+it and successive nights allowed
+
+72
+00:02:09,800 --> 00:02:12,520
+conditions to worsen Accounts describe
+
+73
+00:02:12,520 --> 00:02:13,960
+visibility reduced to a few
+
+74
+00:02:13,960 --> 00:02:16,440
+metres Even familiar streets became
+
+75
+00:02:16,440 --> 00:02:18,600
+difficult to navigate The evidence
+
+76
+00:02:18,600 --> 00:02:20,760
+is striking without embellishment We
+
+77
+00:02:20,760 --> 00:02:21,800
+do not need to invent
+
+78
+00:02:21,820 --> 00:02:23,480
+a lost commuter's diary or
+
+79
+00:02:23,480 --> 00:02:25,640
+an imagined conversation to understand
+
+80
+00:02:25,640 --> 00:02:27,000
+what that loss of visibility
+
+81
+00:02:27,000 --> 00:02:29,060
+could mean The visible fog
+
+82
+00:02:29,060 --> 00:02:30,500
+and the invisible health damage
+
+83
+00:02:30,500 --> 00:02:31,880
+were connected, but they were
+
+84
+00:02:31,880 --> 00:02:33,740
+not the same thing. A
+
+85
+00:02:33,740 --> 00:02:35,120
+photograph can show a street
+
+86
+00:02:35,120 --> 00:02:37,340
+disappearing into haze. It cannot
+
+87
+00:02:37,340 --> 00:02:38,960
+by itself measure the mixture
+
+88
+00:02:38,960 --> 00:02:41,210
+entering someone's lungs, or establish
+
+89
+00:02:41,210 --> 00:02:42,530
+the number of deaths caused
+
+90
+00:02:42,530 --> 00:02:45,230
+by exposure. Reconstructing the event
+
+91
+00:02:45,230 --> 00:02:47,240
+requires weather records, evidence of
+
+92
+00:02:47,240 --> 00:02:50,330
+pollution, and mortality information. Each
+
+93
+00:02:50,330 --> 00:02:51,830
+source answers a different part
+
+94
+00:02:51,830 --> 00:02:53,260
+of the question. This is
+
+95
+00:02:53,260 --> 00:02:54,300
+why the death toll needs
+
+96
+00:02:54,300 --> 00:02:56,460
+careful language The Met Office
+
+97
+00:02:56,460 --> 00:02:58,060
+gives about four thousand known
+
+98
+00:02:58,060 --> 00:02:59,340
+deaths and notes that there
+
+99
+00:02:59,340 --> 00:03:00,460
+could have been many more
+
+100
+00:03:01,180 --> 00:03:02,860
+Higher totals discussed in accounts
+
+101
+00:03:02,860 --> 00:03:04,700
+of the disaster reflect wider
+
+102
+00:03:04,700 --> 00:03:07,500
+investigations of its consequences Choosing
+
+103
+00:03:07,580 --> 00:03:09,100
+a larger number simply because
+
+104
+00:03:09,100 --> 00:03:10,620
+it sounds more dramatic would
+
+105
+00:03:10,620 --> 00:03:12,940
+obscure that work The reliable
+
+106
+00:03:12,940 --> 00:03:15,180
+conclusion is already grave the
+
+107
+00:03:15,180 --> 00:03:17,340
+polluted atmosphere caused an enormous
+
+108
+00:03:17,340 --> 00:03:19,080
+loss of life The fog
+
+109
+00:03:19,080 --> 00:03:20,040
+cleared on the ninth of
+
+110
+00:03:20,040 --> 00:03:22,040
+December Yet clearing weather is
+
+111
+00:03:22,040 --> 00:03:23,320
+not the same as removing
+
+112
+00:03:23,320 --> 00:03:24,520
+the sources of a hazard
+
+113
+00:03:25,160 --> 00:03:27,160
+Domestic fires and industrial chimneys
+
+114
+00:03:27,160 --> 00:03:29,160
+remained The event exposed a
+
+115
+00:03:29,160 --> 00:03:30,420
+gap between being able to
+
+116
+00:03:30,420 --> 00:03:31,800
+see the street again and
+
+117
+00:03:31,800 --> 00:03:33,720
+being protected against another episode
+
+118
+00:03:34,360 --> 00:03:35,310
+That gap would have to
+
+119
+00:03:35,310 --> 00:03:36,600
+be addressed through changes in
+
+120
+00:03:36,600 --> 00:03:39,080
+policy technology and the fuels
+
+121
+00:03:39,080 --> 00:03:40,520
+on which everyday life depended
+
+122
+00:03:41,060 --> 00:03:42,080
+The Clean Air Act of
+
+123
+00:03:42,080 --> 00:03:44,090
+nineteen fifty-six is often treated
+
+124
+00:03:44,090 --> 00:03:45,530
+as the neat final scene.
+
+125
+00:03:46,100 --> 00:03:47,990
+In practice, legislation opened a
+
+126
+00:03:47,990 --> 00:03:50,570
+longer process. Local smoke control
+
+127
+00:03:50,570 --> 00:03:52,100
+areas were one tool, and
+
+128
+00:03:52,100 --> 00:03:53,720
+the transition required changes in
+
+129
+00:03:53,720 --> 00:03:55,820
+heating and fuel use. Britain
+
+130
+00:03:55,820 --> 00:03:56,810
+did not wake the next
+
+131
+00:03:56,810 --> 00:03:58,430
+morning with every chimney clean.
+
+132
+00:03:58,790 --> 00:04:00,560
+Serious smog could still occur,
+
+133
+00:04:00,770 --> 00:04:02,360
+and further clean air legislation
+
+134
+00:04:02,360 --> 00:04:03,890
+followed in nineteen sixty-eight.
+
+135
+00:04:16,100 --> 00:04:17,450
+There is another distinction worth
+
+136
+00:04:17,450 --> 00:04:18,950
+carrying into any retelling of
+
+137
+00:04:18,950 --> 00:04:20,750
+this story. The images in
+
+138
+00:04:20,750 --> 00:04:22,910
+this film are historical reconstructions,
+
+139
+00:04:23,120 --> 00:04:24,710
+created to illustrate the setting.
+
+140
+00:04:25,130 --> 00:04:26,510
+They are not photographs taken
+
+141
+00:04:26,510 --> 00:04:28,280
+during the disaster. They can
+
+142
+00:04:28,280 --> 00:04:29,330
+help us picture a coal
+
+143
+00:04:29,330 --> 00:04:31,070
+fire, a dim street or
+
+144
+00:04:31,070 --> 00:04:32,630
+a line of chimneys. The
+
+145
+00:04:32,630 --> 00:04:34,370
+factual claims must still rest
+
+146
+00:04:34,370 --> 00:04:36,320
+on documented evidence, not on
+
+147
+00:04:36,320 --> 00:04:38,300
+how convincing an illustration appears.
+
+148
+00:04:38,700 --> 00:04:40,140
+The Great Smog challenges a
+
+149
+00:04:40,140 --> 00:04:42,300
+comforting assumption: that a familiar
+
+150
+00:04:42,300 --> 00:04:43,890
+danger must be a manageable
+
+151
+00:04:43,890 --> 00:04:45,750
+one. London had lived with
+
+152
+00:04:45,750 --> 00:04:47,310
+smoke for so long that
+
+153
+00:04:47,310 --> 00:04:48,180
+it formed part of the
+
+154
+00:04:48,180 --> 00:04:50,850
+city's identity. In nineteen fifty-two,
+
+155
+00:04:51,060 --> 00:04:52,650
+the consequences could no longer
+
+156
+00:04:52,650 --> 00:04:53,940
+be separated from the lives
+
+157
+00:04:53,940 --> 00:04:55,500
+beneath it. When we look
+
+158
+00:04:55,500 --> 00:04:56,970
+back through that fog, the
+
+159
+00:04:56,970 --> 00:04:58,350
+important question is not what
+
+160
+00:04:58,350 --> 00:04:59,940
+mystery it hides, but what
+
+161
+00:04:59,940 --> 00:05:01,620
+familiarity had allowed people to
+
+162
+00:05:01,620 --> 00:05:02,220
+overlook.

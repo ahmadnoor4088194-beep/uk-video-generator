@@ -1,0 +1,98 @@
+[
+  {
+    "src": "media/GREAT_SMOG_1952/CHANNEL_01/Long_Video.mp4",
+    "duration": 303.701,
+    "width": 1920,
+    "height": 1080,
+    "advanced": 1.1606299999999976,
+    "error": null
+  },
+  {
+    "src": "media/GREAT_SMOG_1952/CHANNEL_01/Short_01.mp4",
+    "duration": 40,
+    "width": 1080,
+    "height": 1920,
+    "advanced": 1.1601719999999993,
+    "error": null
+  },
+  {
+    "src": "media/GREAT_SMOG_1952/CHANNEL_01/Short_02.mp4",
+    "duration": 40,
+    "width": 1080,
+    "height": 1920,
+    "advanced": 1.1598129999999998,
+    "error": null
+  },
+  {
+    "src": "media/GREAT_SMOG_1952/CHANNEL_01/Short_03.mp4",
+    "duration": 40,
+    "width": 1080,
+    "height": 1920,
+    "advanced": 1.160069,
+    "error": null
+  },
+  {
+    "src": "media/GREAT_SMOG_1952/CHANNEL_02/Long_Video.mp4",
+    "duration": 309.418,
+    "width": 1920,
+    "height": 1080,
+    "advanced": 1.1601329999999734,
+    "error": null
+  },
+  {
+    "src": "media/GREAT_SMOG_1952/CHANNEL_02/Short_01.mp4",
+    "duration": 40,
+    "width": 1080,
+    "height": 1920,
+    "advanced": 1.1600940000000008,
+    "error": null
+  },
+  {
+    "src": "media/GREAT_SMOG_1952/CHANNEL_02/Short_02.mp4",
+    "duration": 40,
+    "width": 1080,
+    "height": 1920,
+    "advanced": 1.1605360000000005,
+    "error": null
+  },
+  {
+    "src": "media/GREAT_SMOG_1952/CHANNEL_02/Short_03.mp4",
+    "duration": 40,
+    "width": 1080,
+    "height": 1920,
+    "advanced": 1.1643909999999984,
+    "error": null
+  },
+  {
+    "src": "media/GREAT_SMOG_1952/CHANNEL_03/Long_Video.mp4",
+    "duration": 306.112,
+    "width": 1920,
+    "height": 1080,
+    "advanced": 1.1601399999999842,
+    "error": null
+  },
+  {
+    "src": "media/GREAT_SMOG_1952/CHANNEL_03/Short_01.mp4",
+    "duration": 40,
+    "width": 1080,
+    "height": 1920,
+    "advanced": 1.160108000000001,
+    "error": null
+  },
+  {
+    "src": "media/GREAT_SMOG_1952/CHANNEL_03/Short_02.mp4",
+    "duration": 40,
+    "width": 1080,
+    "height": 1920,
+    "advanced": 1.1600830000000002,
+    "error": null
+  },
+  {
+    "src": "media/GREAT_SMOG_1952/CHANNEL_03/Short_03.mp4",
+    "duration": 40,
+    "width": 1080,
+    "height": 1920,
+    "advanced": 1.1600820000000027,
+    "error": null
+  }
+]

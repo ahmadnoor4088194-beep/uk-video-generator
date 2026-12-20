@@ -13,12 +13,15 @@ with sync_playwright() as p:
     for index in range(args.expected_videos):
         result=page.evaluate('''async i => {
           const v=document.querySelectorAll('video')[i];v.muted=true;v.preload='auto';v.load();
-          const wait=(name)=>new Promise((resolve,reject)=>{let timer=setTimeout(()=>reject(new Error(name+' timeout')),30000);v.addEventListener(name,()=>{clearTimeout(timer);resolve()}, {once:true});v.addEventListener('error',()=>reject(new Error('media error')),{once:true})});
+          const wait=(name)=>new Promise((resolve,reject)=>{let timer=setTimeout(()=>reject(new Error(name+' timeout')),60000);v.addEventListener(name,()=>{clearTimeout(timer);resolve()}, {once:true});v.addEventListener('error',()=>reject(new Error('media error')),{once:true})});
           if(v.readyState<1)await wait('loadedmetadata');
           const duration=v.duration;v.currentTime=duration*.6;await wait('seeked');
           await v.play();const start=v.currentTime;await new Promise(r=>setTimeout(r,1200));
           const advanced=v.currentTime-start;v.pause();
-          return {src:v.getAttribute('src'),duration,width:v.videoWidth,height:v.videoHeight,advanced,error:v.error?.message||null};
+          const result={src:v.getAttribute('src'),duration,width:v.videoWidth,height:v.videoHeight,advanced,error:v.error?.message||null};
+          // Release each tested decoder before loading the next full-HD film.
+          v.preload='none';v.removeAttribute('src');v.load();v.setAttribute('src',result.src);
+          return result;
         }''',index)
         assert result['advanced']>.2 and not result['error'],result
         results.append(result);print(json.dumps(result),flush=True)

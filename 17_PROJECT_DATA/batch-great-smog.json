@@ -7,24 +7,36 @@
       "channel": "CHANNEL_01",
       "format": "long",
       "title": "The City That Could Not Breathe",
-      "status": "rendering",
-      "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_01/Long_Video.mp4"
+      "status": "complete",
+      "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_01/Long_Video.mp4",
+      "duration": 303.701,
+      "timeline": "17_PROJECT_DATA/SMOG-C01-L01.timeline.json",
+      "script": "03_SCRIPTS/GREAT_SMOG_1952/SMOG-C01-L01.txt",
+      "sha256": "14602f949bfa8dc478e77c23deedbccd78e6a23896c10d83b655ba8d866211a6"
     },
     {
       "id": "SMOG-C02-L01",
       "channel": "CHANNEL_02",
       "format": "long",
       "title": "The Fog London Thought It Knew",
-      "status": "rendering",
-      "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_02/Long_Video.mp4"
+      "status": "complete",
+      "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_02/Long_Video.mp4",
+      "duration": 309.418,
+      "timeline": "17_PROJECT_DATA/SMOG-C02-L01.timeline.json",
+      "script": "03_SCRIPTS/GREAT_SMOG_1952/SMOG-C02-L01.txt",
+      "sha256": "b275e85468828d978c865e9ca00e9852012751e60a975763981e70d901583fb7"
     },
     {
       "id": "SMOG-C03-L01",
       "channel": "CHANNEL_03",
       "format": "long",
       "title": "Warmth, Winter and the Air Between Us",
-      "status": "pending",
-      "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_03/Long_Video.mp4"
+      "status": "complete",
+      "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_03/Long_Video.mp4",
+      "duration": 306.112,
+      "timeline": "17_PROJECT_DATA/SMOG-C03-L01.timeline.json",
+      "script": "03_SCRIPTS/GREAT_SMOG_1952/SMOG-C03-L01.txt",
+      "sha256": "66331829ea20d219ccfb391dcd2ecd4ee708639939449baeee495066c03aabf6"
     },
     {
       "id": "SMOG-C01-S01",
@@ -33,10 +45,10 @@
       "title": "The Invisible Lid",
       "status": "complete",
       "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_01/Short_01.mp4",
-      "error": "05_GENERATED_IMAGES/GREAT_SMOG_1952/inversion.png",
       "duration": 40.0,
       "timeline": "17_PROJECT_DATA/SMOG-C01-S01.timeline.json",
-      "script": "03_SCRIPTS/GREAT_SMOG_1952/SMOG-C01-S01.txt"
+      "script": "03_SCRIPTS/GREAT_SMOG_1952/SMOG-C01-S01.txt",
+      "sha256": "07015b3742e136e13f1c951e37d5c22beff55d713dfd7e46e333e9c67c8faf55"
     },
     {
       "id": "SMOG-C01-S02",
@@ -47,7 +59,8 @@
       "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_01/Short_02.mp4",
       "duration": 40.0,
       "timeline": "17_PROJECT_DATA/SMOG-C01-S02.timeline.json",
-      "script": "03_SCRIPTS/GREAT_SMOG_1952/SMOG-C01-S02.txt"
+      "script": "03_SCRIPTS/GREAT_SMOG_1952/SMOG-C01-S02.txt",
+      "sha256": "24165b873f04b69a1f0926e611fe6d6a513bf5e646247dccb659f9a9d19a0262"
     },
     {
       "id": "SMOG-C01-S03",
@@ -58,7 +71,8 @@
       "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_01/Short_03.mp4",
       "duration": 40.0,
       "timeline": "17_PROJECT_DATA/SMOG-C01-S03.timeline.json",
-      "script": "03_SCRIPTS/GREAT_SMOG_1952/SMOG-C01-S03.txt"
+      "script": "03_SCRIPTS/GREAT_SMOG_1952/SMOG-C01-S03.txt",
+      "sha256": "a379307aa16f9cb9f773f2c45b846e0cd19f90dcdce02d4c38f3607d6cbf7e8b"
     },
     {
       "id": "SMOG-C02-S01",
@@ -69,7 +83,8 @@
       "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_02/Short_01.mp4",
       "duration": 40.0,
       "timeline": "17_PROJECT_DATA/SMOG-C02-S01.timeline.json",
-      "script": "03_SCRIPTS/GREAT_SMOG_1952/SMOG-C02-S01.txt"
+      "script": "03_SCRIPTS/GREAT_SMOG_1952/SMOG-C02-S01.txt",
+      "sha256": "fef90cd596ac7a62a237e4d53e358b21cdf22a2891d7a97febd6d959bc640267"
     },
     {
       "id": "SMOG-C02-S02",
@@ -80,7 +95,8 @@
       "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_02/Short_02.mp4",
       "duration": 40.0,
       "timeline": "17_PROJECT_DATA/SMOG-C02-S02.timeline.json",
-      "script": "03_SCRIPTS/GREAT_SMOG_1952/SMOG-C02-S02.txt"
+      "script": "03_SCRIPTS/GREAT_SMOG_1952/SMOG-C02-S02.txt",
+      "sha256": "b91f734e1755a38fedc62f4bae14c257d1ff5dd9642ad2a680643f6d651d65a6"
     },
     {
       "id": "SMOG-C02-S03",
@@ -91,7 +107,8 @@
       "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_02/Short_03.mp4",
       "duration": 40.0,
       "timeline": "17_PROJECT_DATA/SMOG-C02-S03.timeline.json",
-      "script": "03_SCRIPTS/GREAT_SMOG_1952/SMOG-C02-S03.txt"
+      "script": "03_SCRIPTS/GREAT_SMOG_1952/SMOG-C02-S03.txt",
+      "sha256": "365db3eb9844467c4747d820ca4e4b28363f92762c546e6f3f5938ef3ad23aa5"
     },
     {
       "id": "SMOG-C03-S01",
@@ -102,7 +119,8 @@
       "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_03/Short_01.mp4",
       "duration": 40.0,
       "timeline": "17_PROJECT_DATA/SMOG-C03-S01.timeline.json",
-      "script": "03_SCRIPTS/GREAT_SMOG_1952/SMOG-C03-S01.txt"
+      "script": "03_SCRIPTS/GREAT_SMOG_1952/SMOG-C03-S01.txt",
+      "sha256": "3ae531272369d0f4ba9e924772b11634bcd75f455fa0c8316d56fac7f540fed7"
     },
     {
       "id": "SMOG-C03-S02",
@@ -113,7 +131,8 @@
       "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_03/Short_02.mp4",
       "duration": 40.0,
       "timeline": "17_PROJECT_DATA/SMOG-C03-S02.timeline.json",
-      "script": "03_SCRIPTS/GREAT_SMOG_1952/SMOG-C03-S02.txt"
+      "script": "03_SCRIPTS/GREAT_SMOG_1952/SMOG-C03-S02.txt",
+      "sha256": "5cf1cb07101eac940022ed24dc58485cb905b7b6e869b24e88b6b51b75f6de1d"
     },
     {
       "id": "SMOG-C03-S03",
@@ -124,8 +143,9 @@
       "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_03/Short_03.mp4",
       "duration": 40.0,
       "timeline": "17_PROJECT_DATA/SMOG-C03-S03.timeline.json",
-      "script": "03_SCRIPTS/GREAT_SMOG_1952/SMOG-C03-S03.txt"
+      "script": "03_SCRIPTS/GREAT_SMOG_1952/SMOG-C03-S03.txt",
+      "sha256": "8c11f1084c6627c7ab618b97c77f32a559befec8d6bd66b5cea5d17572a8fbb6"
     }
   ],
-  "completed": 9
+  "completed": 12
 }

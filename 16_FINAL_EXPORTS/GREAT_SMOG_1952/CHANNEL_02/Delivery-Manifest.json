@@ -1,0 +1,50 @@
+[
+  {
+    "id": "SMOG-C02-L01",
+    "channel": "CHANNEL_02",
+    "format": "long",
+    "title": "The Fog London Thought It Knew",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_02/Long_Video.mp4",
+    "duration": 309.418,
+    "timeline": "17_PROJECT_DATA/SMOG-C02-L01.timeline.json",
+    "script": "03_SCRIPTS/GREAT_SMOG_1952/SMOG-C02-L01.txt",
+    "sha256": "b275e85468828d978c865e9ca00e9852012751e60a975763981e70d901583fb7"
+  },
+  {
+    "id": "SMOG-C02-S01",
+    "channel": "CHANNEL_02",
+    "format": "short",
+    "title": "Fog Was Only Half the Story",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_02/Short_01.mp4",
+    "duration": 40.0,
+    "timeline": "17_PROJECT_DATA/SMOG-C02-S01.timeline.json",
+    "script": "03_SCRIPTS/GREAT_SMOG_1952/SMOG-C02-S01.txt",
+    "sha256": "fef90cd596ac7a62a237e4d53e358b21cdf22a2891d7a97febd6d959bc640267"
+  },
+  {
+    "id": "SMOG-C02-S02",
+    "channel": "CHANNEL_02",
+    "format": "short",
+    "title": "The Number Needs Care",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_02/Short_02.mp4",
+    "duration": 40.0,
+    "timeline": "17_PROJECT_DATA/SMOG-C02-S02.timeline.json",
+    "script": "03_SCRIPTS/GREAT_SMOG_1952/SMOG-C02-S02.txt",
+    "sha256": "b91f734e1755a38fedc62f4bae14c257d1ff5dd9642ad2a680643f6d651d65a6"
+  },
+  {
+    "id": "SMOG-C02-S03",
+    "channel": "CHANNEL_02",
+    "format": "short",
+    "title": "Familiar Did Not Mean Safe",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/GREAT_SMOG_1952/CHANNEL_02/Short_03.mp4",
+    "duration": 40.0,
+    "timeline": "17_PROJECT_DATA/SMOG-C02-S03.timeline.json",
+    "script": "03_SCRIPTS/GREAT_SMOG_1952/SMOG-C02-S03.txt",
+    "sha256": "365db3eb9844467c4747d820ca4e4b28363f92762c546e6f3f5938ef3ad23aa5"
+  }
+]

@@ -1,9 +1,9 @@
 """Resume the approved Great Smog batch from prepared narration and reviewed assets."""
-import json,shutil,subprocess,sys,threading
+import json,shutil,subprocess,sys,threading,hashlib
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
-from fish_audio import ROOT
-from render import render,validate_timeline
+from fish_audio import ROOT,probe
+from render import render,validate_timeline,mix_audio,run
 from qc import inspect
 BATCH=ROOT/'17_PROJECT_DATA/batch-great-smog.json'
 ASSETS='05_GENERATED_IMAGES/GREAT_SMOG_1952/'
@@ -21,6 +21,25 @@ SHORT_TOPICS={
 'SMOG-C03-S01':['coal','home','roofs','factory','inversion','roofs','home','coal','factory','home','roofs'],
 'SMOG-C03-S02':['pedestrian','street','bus','pedestrian','bus','street','home','pedestrian','street','bus','roofs'],
 'SMOG-C03-S03':['street','roofs','ward','home','ward','parliament','roofs','home','pedestrian','coal','parliament']}
+def visual_signature(path):
+    p=json.loads(path.read_text());h=hashlib.sha256(path.read_bytes())
+    files=[ROOT/'tools/render.py',ROOT/'17_PROJECT_DATA/settings.json',*sorted((ROOT/'11_TEMPLATES/fonts').glob('*.ttf'))]
+    files.extend(ROOT/name for name in sorted({s['image'] for s in p['scenes']}))
+    for f in files:h.update(f.read_bytes())
+    return h.hexdigest()
+def render_prepared(path):
+    p=json.loads(path.read_text());video=ROOT/'work'/f"visual-{p['id']}.mp4";stamp=video.with_suffix('.reuse.json')
+    if not stamp.exists():return render(path)
+    record=json.loads(stamp.read_text())
+    if record['signature']!=visual_signature(path) or not video.exists():return render(path)
+    if record['video_sha256']!=hashlib.file_digest(video.open('rb'),'sha256').hexdigest():return render(path)
+    v=next(s for s in probe(video)['streams'] if s['codec_type']=='video')
+    assert int(v['nb_frames'])==round(p['duration']*30) and v['avg_frame_rate']=='30/1'
+    validate_timeline(p);print('REUSING VERIFIED VISUAL',p['id'],flush=True)
+    mix=ROOT/'work'/f"mix-final-{p['id']}.wav";mix_audio(p,mix)
+    output=ROOT/p['output'];output.parent.mkdir(parents=True,exist_ok=True)
+    run(['ffmpeg','-v','error','-y','-i',str(video),'-i',str(mix),'-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','192k','-ar','48000','-t',str(p['duration']),'-movflags','+faststart',str(output)])
+    return output
 def assign(j):
     path=ROOT/'17_PROJECT_DATA'/f"{j['id']}.timeline.json";p=json.loads(path.read_text())
     timing=json.loads((ROOT/'09_TIMESTAMPS'/f"{j['id']}.json").read_text())
@@ -59,7 +78,7 @@ def main():
     def produce(j):
         try:
             path=assign(j);j['status']='rendering';save();print('RENDERING',j['id'],flush=True)
-            output=render(path);report=inspect(output,j['format'],batch=True)
+            output=render_prepared(path);report=inspect(output,j['format'],batch=True)
             for attempt in range(3):
                 if report['checks']['loudness'] and report['checks']['true_peak']:break
                 delta=max(-4,min(4,-15.3-float(report['loudness']['input_i'])))
@@ -72,6 +91,7 @@ def main():
             save();print('COMPLETE',j['id'],report['duration'],flush=True)
             # Reproducible temporary media can be removed once the final passes QC.
             for tmp in [ROOT/'work'/f"visual-{j['id']}.mp4",ROOT/'work'/f"mix-final-{j['id']}.wav"]:tmp.unlink(missing_ok=True)
+            (ROOT/'work'/f"visual-{j['id']}.reuse.json").unlink(missing_ok=True)
             shutil.rmtree(ROOT/'work'/j['id'],ignore_errors=True)
         except Exception as e:
             j.update(status='needs_attention',error=str(e));save();print('BLOCKED',j['id'],str(e),flush=True);raise
