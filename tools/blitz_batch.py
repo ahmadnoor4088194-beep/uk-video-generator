@@ -23,13 +23,15 @@ def assign(j):
         mid=(s['start']+s['end'])/2
         sec=min(timing['sections'],key=lambda x:0 if x['start']<=mid<=x['end'] else min(abs(mid-x['start']),abs(mid-x['end'])))
         pool=TOPICS[c][sec['paragraph']-1].split() if long else [SHORT_TOPICS[j['id']][n%11]]
-        if s['montage']:pool=['roofs','coal','factory','street','home','parliament']
+        if s['montage']:pool=['roofs','coal','factory','street','home','blackout']
         name=pool[n%len(pool)]
         if name==previous:name=next((x for x in pool if x!=previous),'roofs' if name!='roofs' else 'street')
+        if not (ROOT/(ASSETS+name+'.png')).is_file(): name='blackout'
+        if name==previous: name=['blackout','tube','anderson','docklands','firewatch'][n%5]
         previous=name;s['image']=ASSETS+name+'.png'
         s['narration_reference']=s['narration_reference'] or sec['text']
         s['atmosphere']='none';s['transition']='dissolve'
-        s['focus']={'parliament':[.68,.5],'home':[.52,.5],'ward':[.52,.5],'coal':[.46,.5],'pedestrian':[.43,.5]}.get(name,[.5,.5])
+        s['focus']={'blackout':[.68,.5],'home':[.52,.5],'ward':[.52,.5],'coal':[.46,.5],'pedestrian':[.43,.5]}.get(name,[.5,.5])
         if name=='inversion':s.update(motion='pull',focus=[.5,.5])
     music=sorted((ROOT/'07_BACKGROUND_MUSIC/imported').glob('*.mp3'))
     p['music']=str(music[c-1].relative_to(ROOT))
@@ -50,9 +52,9 @@ def main():
         try:
             path=assign(j);j['status']='rendering';save();print('RENDERING',j['id'],flush=True)
             output=render(path);report=inspect(output,j['format'],batch=True)
-            for attempt in range(3):
+            for attempt in range(5):
                 if report['checks']['loudness'] and report['checks']['true_peak']:break
-                delta=max(-4,min(4,-15.3-float(report['loudness']['input_i'])))
+                delta=max(-4,min(4,-15.0-float(report['loudness']['input_i'])))
                 tmp=ROOT/'work'/f"{j['id']}-master.mp4"
                 subprocess.run(['ffmpeg','-v','error','-y','-i',str(output),'-map','0:v','-map','0:a','-c:v','copy','-af',f'volume={delta}dB,alimiter=limit=0.79:attack=5:release=50:level=false:latency=true','-c:a','aac','-b:a','192k','-ar','48000','-movflags','+faststart',str(tmp)],check=True)
                 shutil.move(tmp,output);report=inspect(output,j['format'],batch=True)
