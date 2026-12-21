@@ -1,0 +1,605 @@
+{
+  "format": "short",
+  "heading": "Did the Smell Cause Cholera?",
+  "opening_label": "LONDON \u00b7 THE GREAT STINK, 1858",
+  "duration": 40.0,
+  "narration": "04_NARRATION/STINK-C02-S01.wav",
+  "words": [
+    {
+      "text": "Did",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "the",
+      "start": 0.08,
+      "end": 0.16
+    },
+    {
+      "text": "Great",
+      "start": 0.16,
+      "end": 0.48
+    },
+    {
+      "text": "Stink",
+      "start": 0.48,
+      "end": 0.88
+    },
+    {
+      "text": "cause",
+      "start": 0.88,
+      "end": 1.2
+    },
+    {
+      "text": "cholera",
+      "start": 1.2,
+      "end": 1.76
+    },
+    {
+      "text": "because",
+      "start": 1.76,
+      "end": 2.0
+    },
+    {
+      "text": "the",
+      "start": 2.0,
+      "end": 2.16
+    },
+    {
+      "text": "air",
+      "start": 2.16,
+      "end": 2.4
+    },
+    {
+      "text": "smelled",
+      "start": 2.4,
+      "end": 2.72
+    },
+    {
+      "text": "terrible",
+      "start": 2.8,
+      "end": 3.36
+    },
+    {
+      "text": "That",
+      "start": 3.92,
+      "end": 4.08
+    },
+    {
+      "text": "was",
+      "start": 4.08,
+      "end": 4.24
+    },
+    {
+      "text": "close",
+      "start": 4.24,
+      "end": 4.56
+    },
+    {
+      "text": "to",
+      "start": 4.56,
+      "end": 4.64
+    },
+    {
+      "text": "what",
+      "start": 4.64,
+      "end": 4.72
+    },
+    {
+      "text": "many",
+      "start": 4.72,
+      "end": 4.96
+    },
+    {
+      "text": "Victorians",
+      "start": 5.04,
+      "end": 5.6
+    },
+    {
+      "text": "feared",
+      "start": 5.6,
+      "end": 6.0
+    },
+    {
+      "text": "but",
+      "start": 6.4,
+      "end": 6.48
+    },
+    {
+      "text": "it",
+      "start": 6.48,
+      "end": 6.56
+    },
+    {
+      "text": "misses",
+      "start": 6.56,
+      "end": 6.88
+    },
+    {
+      "text": "the",
+      "start": 6.88,
+      "end": 7.04
+    },
+    {
+      "text": "route",
+      "start": 7.04,
+      "end": 7.28
+    },
+    {
+      "text": "of",
+      "start": 7.28,
+      "end": 7.36
+    },
+    {
+      "text": "infection",
+      "start": 7.36,
+      "end": 7.92
+    },
+    {
+      "text": "Cholera",
+      "start": 8.56,
+      "end": 8.96
+    },
+    {
+      "text": "spreads",
+      "start": 8.96,
+      "end": 9.36
+    },
+    {
+      "text": "through",
+      "start": 9.36,
+      "end": 9.52
+    },
+    {
+      "text": "contaminated",
+      "start": 9.52,
+      "end": 10.24
+    },
+    {
+      "text": "food",
+      "start": 10.24,
+      "end": 10.56
+    },
+    {
+      "text": "or",
+      "start": 10.56,
+      "end": 10.72
+    },
+    {
+      "text": "water",
+      "start": 10.72,
+      "end": 11.2
+    },
+    {
+      "text": "Foul",
+      "start": 11.84,
+      "end": 12.16
+    },
+    {
+      "text": "air",
+      "start": 12.16,
+      "end": 12.32
+    },
+    {
+      "text": "theory",
+      "start": 12.32,
+      "end": 12.72
+    },
+    {
+      "text": "helped",
+      "start": 12.72,
+      "end": 13.04
+    },
+    {
+      "text": "drive",
+      "start": 13.04,
+      "end": 13.28
+    },
+    {
+      "text": "demands",
+      "start": 13.28,
+      "end": 13.68
+    },
+    {
+      "text": "for",
+      "start": 13.68,
+      "end": 13.84
+    },
+    {
+      "text": "sanitation",
+      "start": 13.84,
+      "end": 14.56
+    },
+    {
+      "text": "while",
+      "start": 14.88,
+      "end": 15.04
+    },
+    {
+      "text": "sewer",
+      "start": 15.04,
+      "end": 15.44
+    },
+    {
+      "text": "improvements",
+      "start": 15.44,
+      "end": 16.0
+    },
+    {
+      "text": "could",
+      "start": 16.0,
+      "end": 16.16
+    },
+    {
+      "text": "reduce",
+      "start": 16.16,
+      "end": 16.56
+    },
+    {
+      "text": "water",
+      "start": 16.56,
+      "end": 16.8
+    },
+    {
+      "text": "contamination",
+      "start": 16.8,
+      "end": 17.6
+    },
+    {
+      "text": "The",
+      "start": 18.18,
+      "end": 18.3
+    },
+    {
+      "text": "distinction",
+      "start": 18.3,
+      "end": 18.8
+    },
+    {
+      "text": "matters",
+      "start": 18.8,
+      "end": 19.28
+    },
+    {
+      "text": "a",
+      "start": 19.6,
+      "end": 19.68
+    },
+    {
+      "text": "polluted",
+      "start": 19.68,
+      "end": 20.16
+    },
+    {
+      "text": "river",
+      "start": 20.16,
+      "end": 20.64
+    },
+    {
+      "text": "its",
+      "start": 20.64,
+      "end": 20.8
+    },
+    {
+      "text": "smell",
+      "start": 20.8,
+      "end": 21.36
+    },
+    {
+      "text": "and",
+      "start": 21.36,
+      "end": 21.44
+    },
+    {
+      "text": "an",
+      "start": 21.44,
+      "end": 21.6
+    },
+    {
+      "text": "epidemic",
+      "start": 21.6,
+      "end": 22.24
+    },
+    {
+      "text": "are",
+      "start": 22.24,
+      "end": 22.4
+    },
+    {
+      "text": "connected",
+      "start": 22.4,
+      "end": 22.88
+    },
+    {
+      "text": "but",
+      "start": 23.2,
+      "end": 23.36
+    },
+    {
+      "text": "they",
+      "start": 23.36,
+      "end": 23.44
+    },
+    {
+      "text": "are",
+      "start": 23.44,
+      "end": 23.52
+    },
+    {
+      "text": "not",
+      "start": 23.52,
+      "end": 23.84
+    },
+    {
+      "text": "the",
+      "start": 23.84,
+      "end": 23.92
+    },
+    {
+      "text": "same",
+      "start": 23.92,
+      "end": 24.24
+    },
+    {
+      "text": "thing",
+      "start": 24.24,
+      "end": 24.56
+    },
+    {
+      "text": "The",
+      "start": 25.28,
+      "end": 25.36
+    },
+    {
+      "text": "most",
+      "start": 25.36,
+      "end": 25.6
+    },
+    {
+      "text": "noticeable",
+      "start": 25.6,
+      "end": 26.08
+    },
+    {
+      "text": "sign",
+      "start": 26.08,
+      "end": 26.4
+    },
+    {
+      "text": "of",
+      "start": 26.4,
+      "end": 26.48
+    },
+    {
+      "text": "danger",
+      "start": 26.48,
+      "end": 26.88
+    },
+    {
+      "text": "was",
+      "start": 26.88,
+      "end": 27.12
+    },
+    {
+      "text": "not",
+      "start": 27.12,
+      "end": 27.28
+    },
+    {
+      "text": "a",
+      "start": 27.28,
+      "end": 27.36
+    },
+    {
+      "text": "complete",
+      "start": 27.36,
+      "end": 27.84
+    },
+    {
+      "text": "explanation",
+      "start": 27.84,
+      "end": 28.48
+    },
+    {
+      "text": "of",
+      "start": 28.48,
+      "end": 28.56
+    },
+    {
+      "text": "how",
+      "start": 28.56,
+      "end": 28.8
+    },
+    {
+      "text": "people",
+      "start": 28.8,
+      "end": 29.12
+    },
+    {
+      "text": "became",
+      "start": 29.12,
+      "end": 29.44
+    },
+    {
+      "text": "ill",
+      "start": 29.52,
+      "end": 29.84
+    }
+  ],
+  "montages": [],
+  "music": "07_BACKGROUND_MUSIC/imported/ElevenLabs_audio_elevenlabs-music-v2-5_Original Middle_2026-12-08T17_25_30.mp3",
+  "sfx": [
+    {
+      "path": "08_SOUND_EFFECTS/imported/soundreality-wind-blowing-457954.mp3",
+      "start": 0,
+      "gain_db": -30
+    }
+  ],
+  "historical_reviewed": true,
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 3.6363636363636362,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "Did the Great Stink cause cholera because the air smelled terrible",
+      "montage": false,
+      "motion": "push",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 3.6363636363636362,
+      "end": 7.2727272727272725,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "That was close to what many Victorians feared but it misses the route",
+      "montage": false,
+      "motion": "track",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 7.2727272727272725,
+      "end": 10.909090909090908,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "of infection Cholera spreads through contaminated food or water",
+      "montage": false,
+      "motion": "pull",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 10.909090909090908,
+      "end": 14.545454545454545,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "Foul air theory helped drive demands for sanitation",
+      "montage": false,
+      "motion": "vertical",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 14.545454545454545,
+      "end": 18.181818181818183,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/pump.png",
+      "narration_reference": "while sewer improvements could reduce water contamination The",
+      "montage": false,
+      "motion": "drift",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 18.181818181818183,
+      "end": 21.818181818181817,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "distinction matters a polluted river its smell and an epidemic",
+      "montage": false,
+      "motion": "push",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 21.818181818181817,
+      "end": 25.454545454545453,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/pump.png",
+      "narration_reference": "are connected but they are not the same thing The most",
+      "montage": false,
+      "motion": "track",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 25.454545454545453,
+      "end": 29.09090909090909,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "noticeable sign of danger was not a complete explanation of how people",
+      "montage": false,
+      "motion": "pull",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 29.09090909090909,
+      "end": 32.72727272727273,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "became ill",
+      "montage": false,
+      "motion": "vertical",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 32.72727272727273,
+      "end": 36.36363636363637,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/pump.png",
+      "narration_reference": "Did the Great Stink cause cholera because the air smelled terrible? That was close to what many Victorians feared, but it misses the route of infection. Cholera spreads through contaminated food or water. Foul air theory helped drive demands for sanitation, while sewer improvements could reduce water contamination. The distinction matters: a polluted river, its smell and an epidemic are connected, but they are not the same thing. The most noticeable sign of danger was not a complete explanation of how people became ill.",
+      "montage": false,
+      "motion": "drift",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 36.36363636363637,
+      "end": 40.0,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "Did the Great Stink cause cholera because the air smelled terrible? That was close to what many Victorians feared, but it misses the route of infection. Cholera spreads through contaminated food or water. Foul air theory helped drive demands for sanitation, while sewer improvements could reduce water contamination. The distinction matters: a polluted river, its smell and an epidemic are connected, but they are not the same thing. The most noticeable sign of danger was not a complete explanation of how people became ill.",
+      "montage": false,
+      "motion": "push",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "id": "STINK-C02-S01",
+  "output": "16_FINAL_EXPORTS/GREAT_STINK_1858/CHANNEL_02/Short_01.mp4",
+  "production_type": "batch",
+  "visual_disclosure": "AI HISTORICAL ILLUSTRATIONS",
+  "encoder_preset": "superfast",
+  "title_lines": [
+    "THE SMELL AND THE",
+    "WRONG EXPLANATION"
+  ],
+  "montage_label": "BENEATH THE CITY"
+}

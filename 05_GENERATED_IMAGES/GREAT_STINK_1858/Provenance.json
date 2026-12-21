@@ -1,0 +1,14 @@
+{
+  "generator": "OpenAI image_gen",
+  "type": "Modern historical illustrations, not archival photographs",
+  "active_assets": ["river1858.png", "parliament.png", "sewer.png", "pump.png", "home.png", "embankment.png"],
+  "retired_draft": "river.png includes a completed Westminster clock and must not appear in the 1858 crisis scenes",
+  "periods": {
+    "river1858.png": "1858 generic Thames wharf; no exact geographical claim",
+    "parliament.png": "1858 illustrative committee-room setting, not a recorded meeting",
+    "sewer.png": "1860s construction, not a claim of completed sewers in 1858",
+    "pump.png": "1854-era illustrative public pump, not exact Broad Street survey evidence",
+    "home.png": "1850s illustrative household, no identified real people",
+    "embankment.png": "around 1870; used with narration about subsequent works"
+  }
+}

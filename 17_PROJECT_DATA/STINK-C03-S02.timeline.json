@@ -1,0 +1,615 @@
+{
+  "format": "short",
+  "heading": "The Workers Beneath the Story",
+  "opening_label": "LONDON \u00b7 THE GREAT STINK, 1858",
+  "duration": 40.0,
+  "narration": "04_NARRATION/STINK-C03-S02.wav",
+  "words": [
+    {
+      "text": "Joseph",
+      "start": 0.0,
+      "end": 0.4
+    },
+    {
+      "text": "Bazalgette",
+      "start": 0.4,
+      "end": 1.04
+    },
+    {
+      "text": "is",
+      "start": 1.04,
+      "end": 1.2
+    },
+    {
+      "text": "the",
+      "start": 1.2,
+      "end": 1.28
+    },
+    {
+      "text": "name",
+      "start": 1.28,
+      "end": 1.52
+    },
+    {
+      "text": "most",
+      "start": 1.52,
+      "end": 1.84
+    },
+    {
+      "text": "closely",
+      "start": 1.84,
+      "end": 2.32
+    },
+    {
+      "text": "linked",
+      "start": 2.32,
+      "end": 2.64
+    },
+    {
+      "text": "with",
+      "start": 2.64,
+      "end": 2.8
+    },
+    {
+      "text": "London's",
+      "start": 2.8,
+      "end": 3.2
+    },
+    {
+      "text": "Victorian",
+      "start": 3.2,
+      "end": 3.84
+    },
+    {
+      "text": "sewer",
+      "start": 3.84,
+      "end": 4.16
+    },
+    {
+      "text": "network",
+      "start": 4.16,
+      "end": 4.64
+    },
+    {
+      "text": "But",
+      "start": 5.2,
+      "end": 5.28
+    },
+    {
+      "text": "a",
+      "start": 5.28,
+      "end": 5.36
+    },
+    {
+      "text": "drawing",
+      "start": 5.36,
+      "end": 5.84
+    },
+    {
+      "text": "could",
+      "start": 5.84,
+      "end": 6.0
+    },
+    {
+      "text": "not",
+      "start": 6.0,
+      "end": 6.24
+    },
+    {
+      "text": "excavate",
+      "start": 6.24,
+      "end": 6.72
+    },
+    {
+      "text": "a",
+      "start": 6.72,
+      "end": 6.8
+    },
+    {
+      "text": "route",
+      "start": 6.8,
+      "end": 7.12
+    },
+    {
+      "text": "or",
+      "start": 7.2,
+      "end": 7.28
+    },
+    {
+      "text": "lay",
+      "start": 7.28,
+      "end": 7.52
+    },
+    {
+      "text": "a",
+      "start": 7.53,
+      "end": 7.59
+    },
+    {
+      "text": "brick",
+      "start": 7.59,
+      "end": 8.0
+    },
+    {
+      "text": "Surveyors",
+      "start": 8.56,
+      "end": 9.36
+    },
+    {
+      "text": "labourers",
+      "start": 9.44,
+      "end": 10.16
+    },
+    {
+      "text": "bricklayers",
+      "start": 10.24,
+      "end": 10.88
+    },
+    {
+      "text": "and",
+      "start": 10.88,
+      "end": 11.12
+    },
+    {
+      "text": "many",
+      "start": 11.12,
+      "end": 11.36
+    },
+    {
+      "text": "others",
+      "start": 11.36,
+      "end": 11.68
+    },
+    {
+      "text": "turned",
+      "start": 11.68,
+      "end": 12.0
+    },
+    {
+      "text": "the",
+      "start": 12.0,
+      "end": 12.08
+    },
+    {
+      "text": "design",
+      "start": 12.08,
+      "end": 12.48
+    },
+    {
+      "text": "into",
+      "start": 12.48,
+      "end": 12.72
+    },
+    {
+      "text": "infrastructure",
+      "start": 12.72,
+      "end": 13.52
+    },
+    {
+      "text": "We",
+      "start": 14.08,
+      "end": 14.24
+    },
+    {
+      "text": "do",
+      "start": 14.24,
+      "end": 14.32
+    },
+    {
+      "text": "not",
+      "start": 14.32,
+      "end": 14.56
+    },
+    {
+      "text": "need",
+      "start": 14.56,
+      "end": 14.8
+    },
+    {
+      "text": "invented",
+      "start": 14.8,
+      "end": 15.36
+    },
+    {
+      "text": "conversations",
+      "start": 15.36,
+      "end": 16.16
+    },
+    {
+      "text": "to",
+      "start": 16.16,
+      "end": 16.24
+    },
+    {
+      "text": "recognise",
+      "start": 16.24,
+      "end": 16.8
+    },
+    {
+      "text": "their",
+      "start": 16.8,
+      "end": 16.96
+    },
+    {
+      "text": "work",
+      "start": 16.96,
+      "end": 17.36
+    },
+    {
+      "text": "The",
+      "start": 17.92,
+      "end": 18.0
+    },
+    {
+      "text": "Great",
+      "start": 18.0,
+      "end": 18.24
+    },
+    {
+      "text": "Stink",
+      "start": 18.24,
+      "end": 18.64
+    },
+    {
+      "text": "is",
+      "start": 18.64,
+      "end": 18.72
+    },
+    {
+      "text": "often",
+      "start": 18.72,
+      "end": 19.04
+    },
+    {
+      "text": "remembered",
+      "start": 19.04,
+      "end": 19.52
+    },
+    {
+      "text": "through",
+      "start": 19.52,
+      "end": 19.74
+    },
+    {
+      "text": "a",
+      "start": 19.74,
+      "end": 19.8
+    },
+    {
+      "text": "river",
+      "start": 19.8,
+      "end": 20.24
+    },
+    {
+      "text": "and",
+      "start": 20.32,
+      "end": 20.4
+    },
+    {
+      "text": "a",
+      "start": 20.4,
+      "end": 20.48
+    },
+    {
+      "text": "famous",
+      "start": 20.48,
+      "end": 20.88
+    },
+    {
+      "text": "engineer",
+      "start": 20.88,
+      "end": 21.44
+    },
+    {
+      "text": "Its",
+      "start": 22.0,
+      "end": 22.16
+    },
+    {
+      "text": "solution",
+      "start": 22.16,
+      "end": 22.64
+    },
+    {
+      "text": "also",
+      "start": 22.64,
+      "end": 23.04
+    },
+    {
+      "text": "depended",
+      "start": 23.04,
+      "end": 23.44
+    },
+    {
+      "text": "on",
+      "start": 23.44,
+      "end": 23.6
+    },
+    {
+      "text": "repeated",
+      "start": 23.6,
+      "end": 24.08
+    },
+    {
+      "text": "physical",
+      "start": 24.08,
+      "end": 24.48
+    },
+    {
+      "text": "tasks",
+      "start": 24.48,
+      "end": 25.04
+    },
+    {
+      "text": "carried",
+      "start": 25.12,
+      "end": 25.44
+    },
+    {
+      "text": "out",
+      "start": 25.44,
+      "end": 25.6
+    },
+    {
+      "text": "underground",
+      "start": 25.6,
+      "end": 26.24
+    },
+    {
+      "text": "Much",
+      "start": 26.8,
+      "end": 27.04
+    },
+    {
+      "text": "of",
+      "start": 27.04,
+      "end": 27.12
+    },
+    {
+      "text": "the",
+      "start": 27.12,
+      "end": 27.2
+    },
+    {
+      "text": "city's",
+      "start": 27.2,
+      "end": 27.52
+    },
+    {
+      "text": "protection",
+      "start": 27.52,
+      "end": 28.08
+    },
+    {
+      "text": "was",
+      "start": 28.08,
+      "end": 28.24
+    },
+    {
+      "text": "built",
+      "start": 28.24,
+      "end": 28.48
+    },
+    {
+      "text": "by",
+      "start": 28.48,
+      "end": 28.64
+    },
+    {
+      "text": "people",
+      "start": 28.64,
+      "end": 29.04
+    },
+    {
+      "text": "a",
+      "start": 29.04,
+      "end": 29.1
+    },
+    {
+      "text": "short",
+      "start": 29.1,
+      "end": 29.44
+    },
+    {
+      "text": "historical",
+      "start": 29.44,
+      "end": 30.0
+    },
+    {
+      "text": "summary",
+      "start": 30.0,
+      "end": 30.48
+    },
+    {
+      "text": "cannot",
+      "start": 30.48,
+      "end": 30.88
+    },
+    {
+      "text": "individually",
+      "start": 30.96,
+      "end": 31.6
+    },
+    {
+      "text": "name",
+      "start": 31.6,
+      "end": 32.0
+    }
+  ],
+  "montages": [],
+  "music": "07_BACKGROUND_MUSIC/imported/ElevenLabs_audio_elevenlabs-music-v2-5_Original Middle_2026-12-08T17_27_06.mp3",
+  "sfx": [
+    {
+      "path": "08_SOUND_EFFECTS/imported/soundreality-wind-blowing-457954.mp3",
+      "start": 0,
+      "gain_db": -30
+    }
+  ],
+  "historical_reviewed": true,
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 3.6363636363636362,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/sewer.png",
+      "narration_reference": "Joseph Bazalgette is the name most closely linked with London's Victorian",
+      "montage": false,
+      "motion": "push",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 3.6363636363636362,
+      "end": 7.2727272727272725,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "sewer network But a drawing could not excavate a route or",
+      "montage": false,
+      "motion": "track",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 7.2727272727272725,
+      "end": 10.909090909090908,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/sewer.png",
+      "narration_reference": "lay a brick Surveyors labourers bricklayers and",
+      "montage": false,
+      "motion": "pull",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 10.909090909090908,
+      "end": 14.545454545454545,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "many others turned the design into infrastructure We do not",
+      "montage": false,
+      "motion": "vertical",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 14.545454545454545,
+      "end": 18.181818181818183,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/sewer.png",
+      "narration_reference": "need invented conversations to recognise their work The Great",
+      "montage": false,
+      "motion": "drift",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 18.181818181818183,
+      "end": 21.818181818181817,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "Stink is often remembered through a river and a famous engineer",
+      "montage": false,
+      "motion": "push",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 21.818181818181817,
+      "end": 25.454545454545453,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/sewer.png",
+      "narration_reference": "Its solution also depended on repeated physical tasks carried out",
+      "montage": false,
+      "motion": "track",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 25.454545454545453,
+      "end": 29.09090909090909,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "underground Much of the city's protection was built by people a",
+      "montage": false,
+      "motion": "pull",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 29.09090909090909,
+      "end": 32.72727272727273,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/sewer.png",
+      "narration_reference": "short historical summary cannot individually name",
+      "montage": false,
+      "motion": "vertical",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 32.72727272727273,
+      "end": 36.36363636363637,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "Joseph Bazalgette is the name most closely linked with London's Victorian sewer network. But a drawing could not excavate a route or lay a brick. Surveyors, labourers, bricklayers and many others turned the design into infrastructure. We do not need invented conversations to recognise their work. The Great Stink is often remembered through a river and a famous engineer. Its solution also depended on repeated physical tasks carried out underground. Much of the city's protection was built by people a short historical summary cannot individually name.",
+      "montage": false,
+      "motion": "drift",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 36.36363636363637,
+      "end": 40.0,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/sewer.png",
+      "narration_reference": "Joseph Bazalgette is the name most closely linked with London's Victorian sewer network. But a drawing could not excavate a route or lay a brick. Surveyors, labourers, bricklayers and many others turned the design into infrastructure. We do not need invented conversations to recognise their work. The Great Stink is often remembered through a river and a famous engineer. Its solution also depended on repeated physical tasks carried out underground. Much of the city's protection was built by people a short historical summary cannot individually name.",
+      "montage": false,
+      "motion": "push",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "id": "STINK-C03-S02",
+  "output": "16_FINAL_EXPORTS/GREAT_STINK_1858/CHANNEL_03/Short_02.mp4",
+  "production_type": "batch",
+  "visual_disclosure": "AI HISTORICAL ILLUSTRATIONS",
+  "encoder_preset": "superfast",
+  "title_lines": [
+    "A HOUSEHOLD AT",
+    "THE END OF A DRAIN"
+  ],
+  "montage_label": "BENEATH THE CITY"
+}

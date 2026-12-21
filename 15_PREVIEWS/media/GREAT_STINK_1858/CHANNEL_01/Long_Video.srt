@@ -1,0 +1,755 @@
+1
+00:00:00,000 --> 00:00:01,040
+In the summer of eighteen
+
+2
+00:00:01,040 --> 00:00:03,040
+fifty eight London's river became
+
+3
+00:00:03,040 --> 00:00:05,440
+impossible to ignore The Thames
+
+4
+00:00:05,440 --> 00:00:06,320
+carried the waste of a
+
+5
+00:00:06,320 --> 00:00:08,160
+growing city and hot weather
+
+6
+00:00:08,160 --> 00:00:10,080
+made its condition painfully apparent
+
+7
+00:00:10,720 --> 00:00:11,840
+The smell reached the people
+
+8
+00:00:11,840 --> 00:00:13,360
+working beside it in Parliament
+
+9
+00:00:13,920 --> 00:00:14,800
+What had long been an
+
+10
+00:00:14,800 --> 00:00:16,640
+everyday burden for others became
+
+11
+00:00:16,640 --> 00:00:18,800
+an urgent political problem But
+
+12
+00:00:18,800 --> 00:00:19,920
+the most important part of
+
+13
+00:00:19,920 --> 00:00:20,960
+this story was not the
+
+14
+00:00:20,960 --> 00:00:22,720
+smell It was what London
+
+15
+00:00:22,720 --> 00:00:24,400
+would build beneath its streets
+
+16
+00:00:24,780 --> 00:00:25,710
+The river was part of
+
+17
+00:00:25,710 --> 00:00:27,480
+the city's life. It carried
+
+18
+00:00:27,480 --> 00:00:29,730
+vessels, supported trade and lay
+
+19
+00:00:29,730 --> 00:00:32,430
+beside crowded neighbourhoods. Yet waste
+
+20
+00:00:32,430 --> 00:00:33,510
+entered its waters from a
+
+21
+00:00:33,510 --> 00:00:35,310
+city whose population and habits
+
+22
+00:00:35,490 --> 00:00:36,990
+had outgrown its arrangements for
+
+23
+00:00:36,990 --> 00:00:39,390
+sanitation. Moving filth out of
+
+24
+00:00:39,390 --> 00:00:41,160
+one street did not necessarily
+
+25
+00:00:41,160 --> 00:00:42,360
+remove it from the system.
+
+26
+00:00:42,810 --> 00:00:43,920
+It could simply send that
+
+27
+00:00:43,920 --> 00:00:45,270
+waste towards a river used
+
+28
+00:00:45,270 --> 00:00:47,130
+by other people. The apparent
+
+29
+00:00:47,130 --> 00:00:48,930
+solution at one doorstep might
+
+30
+00:00:48,930 --> 00:00:50,850
+become a danger somewhere downstream.
+
+31
+00:00:51,280 --> 00:00:52,840
+Earlier reforms had already tried
+
+32
+00:00:52,840 --> 00:00:54,960
+to improve conditions The Science
+
+33
+00:00:54,960 --> 00:00:56,530
+Museum describes how efforts to
+
+34
+00:00:56,530 --> 00:00:58,240
+remove waste from crowded areas
+
+35
+00:00:58,560 --> 00:00:59,680
+could increase the flow of
+
+36
+00:00:59,680 --> 00:01:01,200
+raw sewage into the Thames
+
+37
+00:01:01,760 --> 00:01:02,640
+This was a problem of
+
+38
+00:01:02,640 --> 00:01:04,720
+connections A drain that cleared
+
+39
+00:01:04,750 --> 00:01:06,560
+a courtyard might discharge into
+
+40
+00:01:06,560 --> 00:01:08,080
+water serving the wider city
+
+41
+00:01:08,640 --> 00:01:10,160
+Sanitation needed more than an
+
+42
+00:01:10,160 --> 00:01:12,320
+instruction to clean individual properties
+
+43
+00:01:12,800 --> 00:01:13,520
+It needed a way to
+
+44
+00:01:13,520 --> 00:01:14,880
+follow waste through the whole
+
+45
+00:01:14,880 --> 00:01:16,400
+network and decide where it
+
+46
+00:01:16,400 --> 00:01:18,200
+should go Cholera made that
+
+47
+00:01:18,200 --> 00:01:21,400
+failure terrifying London experienced repeated
+
+48
+00:01:21,400 --> 00:01:23,000
+outbreaks in the nineteenth century
+
+49
+00:01:23,560 --> 00:01:25,080
+The BBC's account of Joseph
+
+50
+00:01:25,080 --> 00:01:27,000
+Bazalgette records more than ten
+
+51
+00:01:27,000 --> 00:01:28,520
+thousand deaths in the outbreak
+
+52
+00:01:28,520 --> 00:01:29,880
+of eighteen fifty three and
+
+53
+00:01:29,880 --> 00:01:32,200
+eighteen fifty four Those deaths
+
+54
+00:01:32,200 --> 00:01:34,200
+preceded the Great Stink They
+
+55
+00:01:34,200 --> 00:01:35,320
+should not be presented as
+
+56
+00:01:35,340 --> 00:01:36,520
+a count of people killed
+
+57
+00:01:36,520 --> 00:01:37,640
+by the smell in eighteen
+
+58
+00:01:37,640 --> 00:01:39,880
+fifty eight The chronology matters
+
+59
+00:01:39,880 --> 00:01:42,040
+because the sanitary emergency existed
+
+60
+00:01:42,040 --> 00:01:44,440
+long before one exceptionally unpleasant
+
+61
+00:01:44,440 --> 00:01:46,200
+summer forced it into political
+
+62
+00:01:46,200 --> 00:01:48,520
+attention Many people believed foul
+
+63
+00:01:48,520 --> 00:01:50,440
+air could cause disease That
+
+64
+00:01:50,440 --> 00:01:51,560
+belief is often called the
+
+65
+00:01:51,560 --> 00:01:54,040
+miasma theory It encouraged efforts
+
+66
+00:01:54,120 --> 00:01:55,960
+to remove offensive smells but
+
+67
+00:01:55,960 --> 00:01:57,320
+it did not correctly explain
+
+68
+00:01:57,320 --> 00:01:59,640
+how cholera spread Cholera is
+
+69
+00:01:59,640 --> 00:02:01,720
+transmitted through contaminated food or
+
+70
+00:02:01,720 --> 00:02:03,720
+water The distinction gives the
+
+71
+00:02:03,720 --> 00:02:05,720
+Great Stink its historical tension
+
+72
+00:02:06,200 --> 00:02:07,720
+A campaign driven partly by
+
+73
+00:02:07,720 --> 00:02:09,480
+fear of an unhealthy atmosphere
+
+74
+00:02:09,800 --> 00:02:11,560
+could still produce infrastructure that
+
+75
+00:02:11,560 --> 00:02:14,120
+reduced exposure through water Useful
+
+76
+00:02:14,120 --> 00:02:16,280
+action and accurate explanation did
+
+77
+00:02:16,280 --> 00:02:18,580
+not always arrive together Joseph
+
+78
+00:02:18,580 --> 00:02:20,230
+Bazalgette was chief engineer to
+
+79
+00:02:20,230 --> 00:02:21,860
+the Metropolitan Board of Works
+
+80
+00:02:22,180 --> 00:02:23,700
+His career had included railway
+
+81
+00:02:23,700 --> 00:02:26,100
+engineering drainage and land reclamation
+
+82
+00:02:26,500 --> 00:02:27,940
+The task before him required
+
+83
+00:02:27,940 --> 00:02:29,140
+more than drawing a large
+
+84
+00:02:29,140 --> 00:02:31,300
+tunnel It meant coordinating levels
+
+85
+00:02:31,460 --> 00:02:33,860
+routes existing drains pumping and
+
+86
+00:02:33,860 --> 00:02:36,100
+construction across an inhabited capital
+
+87
+00:02:36,420 --> 00:02:37,540
+He became the best known
+
+88
+00:02:37,540 --> 00:02:38,980
+figure in the project but
+
+89
+00:02:38,980 --> 00:02:40,660
+the network depended on labourers
+
+90
+00:02:40,820 --> 00:02:43,060
+bricklayers surveyors and many others
+
+91
+00:02:43,060 --> 00:02:44,980
+whose individual contributions are less
+
+92
+00:02:44,980 --> 00:02:46,260
+visible in a short account
+
+93
+00:02:46,260 --> 00:02:47,770
+of the work The essential
+
+94
+00:02:47,770 --> 00:02:50,050
+idea was interception. Instead of
+
+95
+00:02:50,050 --> 00:02:52,090
+allowing existing drains to discharge
+
+96
+00:02:52,090 --> 00:02:53,590
+waste through central London into
+
+97
+00:02:53,590 --> 00:02:55,840
+the river, larger connecting sewers
+
+98
+00:02:55,840 --> 00:02:57,220
+would collect those flows and
+
+99
+00:02:57,220 --> 00:02:59,710
+carry them farther downstream. Local
+
+100
+00:02:59,710 --> 00:03:00,850
+drainage became part of a
+
+101
+00:03:00,850 --> 00:03:03,640
+coordinated network. Gravity helped move
+
+102
+00:03:03,640 --> 00:03:05,740
+sewage along carefully planned gradients,
+
+103
+00:03:05,950 --> 00:03:07,300
+and pumping was required where
+
+104
+00:03:07,300 --> 00:03:09,070
+the levels demanded it. The
+
+105
+00:03:09,070 --> 00:03:10,450
+engineering challenge was to make
+
+106
+00:03:10,450 --> 00:03:12,100
+many separate routes behave as
+
+107
+00:03:12,100 --> 00:03:13,810
+parts of one larger system
+
+108
+00:03:14,050 --> 00:03:15,790
+rather than as disconnected local
+
+109
+00:03:15,790 --> 00:03:17,940
+solutions. The Great Stink helped
+
+110
+00:03:17,940 --> 00:03:20,350
+accelerate the political response The
+
+111
+00:03:20,350 --> 00:03:21,780
+heat and the river's condition
+
+112
+00:03:21,780 --> 00:03:23,540
+placed the problem directly beside
+
+113
+00:03:23,540 --> 00:03:25,450
+Parliament adding urgency to a
+
+114
+00:03:25,450 --> 00:03:27,620
+crisis already discussed by reformers
+
+115
+00:03:27,620 --> 00:03:29,380
+and engineers It would be
+
+116
+00:03:29,380 --> 00:03:31,380
+misleading to say Bazalgette invented
+
+117
+00:03:31,380 --> 00:03:32,470
+the entire scheme in a
+
+118
+00:03:32,470 --> 00:03:34,100
+sudden moment after someone opened
+
+119
+00:03:34,120 --> 00:03:36,740
+a window Plans institutions and
+
+120
+00:03:36,740 --> 00:03:39,220
+arguments already existed The summer
+
+121
+00:03:39,220 --> 00:03:40,900
+helped turn an established problem
+
+122
+00:03:40,980 --> 00:03:42,340
+into a demand for action
+
+123
+00:03:42,340 --> 00:03:43,700
+on a much larger scale
+
+124
+00:03:43,700 --> 00:03:45,380
+than household cleaning could achieve
+
+125
+00:03:45,800 --> 00:03:47,400
+The solution changed the visible
+
+126
+00:03:47,400 --> 00:03:48,440
+river as well as the
+
+127
+00:03:48,440 --> 00:03:50,920
+hidden city New embankments enclosed
+
+128
+00:03:50,920 --> 00:03:52,280
+land along the Thames and
+
+129
+00:03:52,280 --> 00:03:54,680
+provided space for infrastructure The
+
+130
+00:03:54,680 --> 00:03:56,840
+BBC describes the Victoria Embankment
+
+131
+00:03:56,840 --> 00:03:58,200
+as protecting a low level
+
+132
+00:03:58,200 --> 00:03:59,880
+sewer together with a service
+
+133
+00:03:59,880 --> 00:04:01,720
+subway and the underground railway
+
+134
+00:04:02,280 --> 00:04:03,800
+Roads and gardens appeared above
+
+135
+00:04:03,800 --> 00:04:05,880
+systems carrying waste and transport
+
+136
+00:04:06,440 --> 00:04:07,960
+A pleasant riverside walk could
+
+137
+00:04:07,960 --> 00:04:09,720
+therefore rest on engineering whose
+
+138
+00:04:09,720 --> 00:04:11,480
+most important work happened below
+
+139
+00:04:11,480 --> 00:04:12,440
+the level of the people
+
+140
+00:04:12,440 --> 00:04:13,320
+enjoying the view
+
+141
+00:04:25,540 --> 00:04:26,950
+This was not modern sewage
+
+142
+00:04:26,950 --> 00:04:28,630
+treatment appearing fully formed in
+
+143
+00:04:28,630 --> 00:04:30,730
+one summer. The Science Museum
+
+144
+00:04:30,730 --> 00:04:32,500
+describes waste being carried far
+
+145
+00:04:32,500 --> 00:04:34,060
+enough downstream to be pumped
+
+146
+00:04:34,060 --> 00:04:36,100
+into the tidal Thames. That
+
+147
+00:04:36,100 --> 00:04:37,300
+approach moved the point of
+
+148
+00:04:37,300 --> 00:04:39,700
+discharge; later treatment and further
+
+149
+00:04:39,700 --> 00:04:41,350
+improvements belonged to a longer
+
+150
+00:04:41,350 --> 00:04:43,630
+history. Describing the network as
+
+151
+00:04:43,630 --> 00:04:45,100
+a machine that instantly made
+
+152
+00:04:45,130 --> 00:04:46,720
+all river water clean would
+
+153
+00:04:46,720 --> 00:04:48,820
+erase its limits. The achievement
+
+154
+00:04:48,820 --> 00:04:50,410
+was substantial, but it should
+
+155
+00:04:50,410 --> 00:04:51,430
+be understood through what the
+
+156
+00:04:51,430 --> 00:04:52,930
+system actually did at the
+
+157
+00:04:52,930 --> 00:04:54,880
+time. The new sewerage system
+
+158
+00:04:54,880 --> 00:04:56,560
+opened in eighteen sixty five
+
+159
+00:04:56,640 --> 00:04:58,000
+according to the Science Museum
+
+160
+00:04:58,640 --> 00:05:00,480
+In eighteen sixty six cholera
+
+161
+00:05:00,480 --> 00:05:02,720
+returned with victims concentrated in
+
+162
+00:05:02,720 --> 00:05:04,000
+East London areas that had
+
+163
+00:05:04,000 --> 00:05:06,400
+not yet been connected Contaminated
+
+164
+00:05:06,400 --> 00:05:07,920
+water remained a danger there
+
+165
+00:05:08,480 --> 00:05:09,760
+This final outbreak is an
+
+166
+00:05:09,760 --> 00:05:11,120
+essential part of the story
+
+167
+00:05:11,360 --> 00:05:12,210
+because it shows that a
+
+168
+00:05:12,210 --> 00:05:14,080
+major engineering opening did not
+
+169
+00:05:14,080 --> 00:05:16,480
+automatically mean equal protection everywhere
+
+170
+00:05:16,960 --> 00:05:18,080
+The boundary of a network
+
+171
+00:05:18,080 --> 00:05:19,360
+could also mark a boundary
+
+172
+00:05:19,360 --> 00:05:20,960
+between different levels of public
+
+173
+00:05:20,960 --> 00:05:22,860
+health risk London did not
+
+174
+00:05:22,860 --> 00:05:24,380
+solve sanitation by learning to
+
+175
+00:05:24,380 --> 00:05:26,380
+tolerate the river's smell It
+
+176
+00:05:26,380 --> 00:05:28,220
+changed where waste travelled and
+
+177
+00:05:28,220 --> 00:05:30,220
+built institutions capable of acting
+
+178
+00:05:30,220 --> 00:05:32,620
+across neighbourhood boundaries The Great
+
+179
+00:05:32,620 --> 00:05:33,790
+Stink is remembered as an
+
+180
+00:05:33,790 --> 00:05:35,900
+extraordinary summer but its deeper
+
+181
+00:05:35,900 --> 00:05:38,380
+subject is ordinary dependence one
+
+182
+00:05:38,380 --> 00:05:40,860
+household's water another household's drain
+
+183
+00:05:41,100 --> 00:05:42,620
+and the infrastructure between them
+
+184
+00:05:43,260 --> 00:05:44,700
+When a city grows who
+
+185
+00:05:44,700 --> 00:05:46,540
+takes responsibility for the connections
+
+186
+00:05:46,540 --> 00:05:48,140
+that no individual resident can
+
+187
+00:05:48,140 --> 00:05:50,700
+manage alone That question outlasted
+
+188
+00:05:50,700 --> 00:05:51,980
+the heat of eighteen fifty
+
+189
+00:05:51,980 --> 00:05:52,220
+eight

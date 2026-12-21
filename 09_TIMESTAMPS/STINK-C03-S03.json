@@ -1,0 +1,464 @@
+{
+  "duration": 40.0,
+  "words": [
+    {
+      "text": "A",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "public",
+      "start": 0.08,
+      "end": 0.48
+    },
+    {
+      "text": "work",
+      "start": 0.48,
+      "end": 0.72
+    },
+    {
+      "text": "can",
+      "start": 0.72,
+      "end": 0.88
+    },
+    {
+      "text": "be",
+      "start": 0.88,
+      "end": 0.96
+    },
+    {
+      "text": "open",
+      "start": 1.04,
+      "end": 1.44
+    },
+    {
+      "text": "while",
+      "start": 1.52,
+      "end": 1.68
+    },
+    {
+      "text": "its",
+      "start": 1.68,
+      "end": 1.76
+    },
+    {
+      "text": "protection",
+      "start": 1.76,
+      "end": 2.32
+    },
+    {
+      "text": "remains",
+      "start": 2.32,
+      "end": 2.72
+    },
+    {
+      "text": "uneven",
+      "start": 2.72,
+      "end": 3.2
+    },
+    {
+      "text": "After",
+      "start": 3.92,
+      "end": 4.16
+    },
+    {
+      "text": "London's",
+      "start": 4.16,
+      "end": 4.56
+    },
+    {
+      "text": "new",
+      "start": 4.56,
+      "end": 4.72
+    },
+    {
+      "text": "sewerage",
+      "start": 4.72,
+      "end": 5.2
+    },
+    {
+      "text": "system",
+      "start": 5.2,
+      "end": 5.6
+    },
+    {
+      "text": "opened",
+      "start": 5.6,
+      "end": 5.92
+    },
+    {
+      "text": "in",
+      "start": 5.92,
+      "end": 6.0
+    },
+    {
+      "text": "eighteen",
+      "start": 6.08,
+      "end": 6.4
+    },
+    {
+      "text": "sixty",
+      "start": 6.4,
+      "end": 6.72
+    },
+    {
+      "text": "five",
+      "start": 6.72,
+      "end": 7.2
+    },
+    {
+      "text": "unconnected",
+      "start": 7.52,
+      "end": 8.08
+    },
+    {
+      "text": "areas",
+      "start": 8.08,
+      "end": 8.48
+    },
+    {
+      "text": "of",
+      "start": 8.48,
+      "end": 8.56
+    },
+    {
+      "text": "East",
+      "start": 8.64,
+      "end": 8.88
+    },
+    {
+      "text": "London",
+      "start": 8.88,
+      "end": 9.2
+    },
+    {
+      "text": "still",
+      "start": 9.2,
+      "end": 9.6
+    },
+    {
+      "text": "faced",
+      "start": 9.6,
+      "end": 9.92
+    },
+    {
+      "text": "contaminated",
+      "start": 9.92,
+      "end": 10.56
+    },
+    {
+      "text": "water",
+      "start": 10.56,
+      "end": 11.04
+    },
+    {
+      "text": "Cholera",
+      "start": 11.52,
+      "end": 12.0
+    },
+    {
+      "text": "returned",
+      "start": 12.0,
+      "end": 12.4
+    },
+    {
+      "text": "there",
+      "start": 12.4,
+      "end": 12.56
+    },
+    {
+      "text": "in",
+      "start": 12.56,
+      "end": 12.72
+    },
+    {
+      "text": "eighteen",
+      "start": 12.72,
+      "end": 13.12
+    },
+    {
+      "text": "sixty",
+      "start": 13.12,
+      "end": 13.44
+    },
+    {
+      "text": "six",
+      "start": 13.44,
+      "end": 13.92
+    },
+    {
+      "text": "For",
+      "start": 14.4,
+      "end": 14.56
+    },
+    {
+      "text": "those",
+      "start": 14.56,
+      "end": 14.8
+    },
+    {
+      "text": "households",
+      "start": 14.8,
+      "end": 15.36
+    },
+    {
+      "text": "engineering",
+      "start": 15.44,
+      "end": 16.0
+    },
+    {
+      "text": "success",
+      "start": 16.0,
+      "end": 16.4
+    },
+    {
+      "text": "elsewhere",
+      "start": 16.48,
+      "end": 16.96
+    },
+    {
+      "text": "did",
+      "start": 16.96,
+      "end": 17.12
+    },
+    {
+      "text": "not",
+      "start": 17.12,
+      "end": 17.36
+    },
+    {
+      "text": "mean",
+      "start": 17.36,
+      "end": 17.6
+    },
+    {
+      "text": "immediate",
+      "start": 17.6,
+      "end": 18.08
+    },
+    {
+      "text": "safety",
+      "start": 18.08,
+      "end": 18.56
+    },
+    {
+      "text": "at",
+      "start": 18.56,
+      "end": 18.64
+    },
+    {
+      "text": "home",
+      "start": 18.64,
+      "end": 18.96
+    },
+    {
+      "text": "The",
+      "start": 19.6,
+      "end": 19.68
+    },
+    {
+      "text": "Great",
+      "start": 19.68,
+      "end": 19.92
+    },
+    {
+      "text": "Stink",
+      "start": 19.92,
+      "end": 20.24
+    },
+    {
+      "text": "story",
+      "start": 20.24,
+      "end": 20.72
+    },
+    {
+      "text": "asks",
+      "start": 20.72,
+      "end": 20.96
+    },
+    {
+      "text": "us",
+      "start": 21.12,
+      "end": 21.28
+    },
+    {
+      "text": "to",
+      "start": 21.28,
+      "end": 21.36
+    },
+    {
+      "text": "look",
+      "start": 21.36,
+      "end": 21.6
+    },
+    {
+      "text": "beyond",
+      "start": 21.6,
+      "end": 22.0
+    },
+    {
+      "text": "a",
+      "start": 22.02,
+      "end": 22.05
+    },
+    {
+      "text": "famous",
+      "start": 22.05,
+      "end": 22.4
+    },
+    {
+      "text": "project",
+      "start": 22.4,
+      "end": 22.96
+    },
+    {
+      "text": "and",
+      "start": 23.04,
+      "end": 23.12
+    },
+    {
+      "text": "towards",
+      "start": 23.12,
+      "end": 23.44
+    },
+    {
+      "text": "its",
+      "start": 23.44,
+      "end": 23.6
+    },
+    {
+      "text": "coverage",
+      "start": 23.6,
+      "end": 24.16
+    },
+    {
+      "text": "Who",
+      "start": 24.72,
+      "end": 24.8
+    },
+    {
+      "text": "has",
+      "start": 24.8,
+      "end": 24.96
+    },
+    {
+      "text": "actually",
+      "start": 24.96,
+      "end": 25.36
+    },
+    {
+      "text": "been",
+      "start": 25.36,
+      "end": 25.6
+    },
+    {
+      "text": "connected",
+      "start": 25.6,
+      "end": 26.16
+    },
+    {
+      "text": "Whose",
+      "start": 26.48,
+      "end": 26.72
+    },
+    {
+      "text": "exposure",
+      "start": 26.72,
+      "end": 27.2
+    },
+    {
+      "text": "remains",
+      "start": 27.2,
+      "end": 27.92
+    },
+    {
+      "text": "A",
+      "start": 28.32,
+      "end": 28.4
+    },
+    {
+      "text": "network",
+      "start": 28.4,
+      "end": 28.8
+    },
+    {
+      "text": "should",
+      "start": 28.8,
+      "end": 28.96
+    },
+    {
+      "text": "also",
+      "start": 28.96,
+      "end": 29.28
+    },
+    {
+      "text": "be",
+      "start": 29.28,
+      "end": 29.44
+    },
+    {
+      "text": "judged",
+      "start": 29.44,
+      "end": 29.76
+    },
+    {
+      "text": "from",
+      "start": 29.76,
+      "end": 29.92
+    },
+    {
+      "text": "the",
+      "start": 29.92,
+      "end": 30.0
+    },
+    {
+      "text": "places",
+      "start": 30.0,
+      "end": 30.48
+    },
+    {
+      "text": "where",
+      "start": 30.48,
+      "end": 30.56
+    },
+    {
+      "text": "its",
+      "start": 30.56,
+      "end": 30.72
+    },
+    {
+      "text": "protection",
+      "start": 30.72,
+      "end": 31.28
+    },
+    {
+      "text": "has",
+      "start": 31.28,
+      "end": 31.52
+    },
+    {
+      "text": "not",
+      "start": 31.52,
+      "end": 31.76
+    },
+    {
+      "text": "yet",
+      "start": 31.76,
+      "end": 31.92
+    },
+    {
+      "text": "arrived",
+      "start": 31.92,
+      "end": 32.48
+    }
+  ],
+  "sections": [
+    {
+      "start": 0,
+      "end": 32.74,
+      "paragraph": 1,
+      "text": "A public work can be open while its protection remains uneven. After London's new sewerage system opened in eighteen sixty-five, unconnected areas of East London still faced contaminated water. Cholera returned there in eighteen sixty-six. For those households, engineering success elsewhere did not mean immediate safety at home. The Great Stink story asks us to look beyond a famous project and towards its coverage. Who has actually been connected? Whose exposure remains? A network should also be judged from the places where its protection has not yet arrived."
+    }
+  ],
+  "montages": []
+}

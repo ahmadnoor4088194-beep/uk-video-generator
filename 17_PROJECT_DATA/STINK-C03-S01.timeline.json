@@ -1,0 +1,605 @@
+{
+  "format": "short",
+  "heading": "A Clean Street, a Dirty River",
+  "opening_label": "LONDON \u00b7 THE GREAT STINK, 1858",
+  "duration": 40.0,
+  "narration": "04_NARRATION/STINK-C03-S01.wav",
+  "words": [
+    {
+      "text": "A",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "cleaner",
+      "start": 0.08,
+      "end": 0.4
+    },
+    {
+      "text": "courtyard",
+      "start": 0.4,
+      "end": 0.96
+    },
+    {
+      "text": "could",
+      "start": 0.96,
+      "end": 1.12
+    },
+    {
+      "text": "still",
+      "start": 1.12,
+      "end": 1.44
+    },
+    {
+      "text": "leave",
+      "start": 1.44,
+      "end": 1.6
+    },
+    {
+      "text": "a",
+      "start": 1.6,
+      "end": 1.68
+    },
+    {
+      "text": "city",
+      "start": 1.68,
+      "end": 2.0
+    },
+    {
+      "text": "at",
+      "start": 2.0,
+      "end": 2.08
+    },
+    {
+      "text": "risk",
+      "start": 2.08,
+      "end": 2.48
+    },
+    {
+      "text": "Some",
+      "start": 3.04,
+      "end": 3.28
+    },
+    {
+      "text": "early",
+      "start": 3.36,
+      "end": 3.6
+    },
+    {
+      "text": "sanitary",
+      "start": 3.6,
+      "end": 4.16
+    },
+    {
+      "text": "improvements",
+      "start": 4.16,
+      "end": 4.64
+    },
+    {
+      "text": "moved",
+      "start": 4.64,
+      "end": 4.96
+    },
+    {
+      "text": "waste",
+      "start": 4.96,
+      "end": 5.36
+    },
+    {
+      "text": "out",
+      "start": 5.36,
+      "end": 5.44
+    },
+    {
+      "text": "of",
+      "start": 5.44,
+      "end": 5.6
+    },
+    {
+      "text": "crowded",
+      "start": 5.6,
+      "end": 5.92
+    },
+    {
+      "text": "areas",
+      "start": 5.92,
+      "end": 6.4
+    },
+    {
+      "text": "and",
+      "start": 6.64,
+      "end": 6.72
+    },
+    {
+      "text": "sent",
+      "start": 6.72,
+      "end": 6.96
+    },
+    {
+      "text": "more",
+      "start": 6.96,
+      "end": 7.2
+    },
+    {
+      "text": "raw",
+      "start": 7.2,
+      "end": 7.52
+    },
+    {
+      "text": "sewage",
+      "start": 7.52,
+      "end": 7.92
+    },
+    {
+      "text": "into",
+      "start": 7.92,
+      "end": 8.08
+    },
+    {
+      "text": "the",
+      "start": 8.08,
+      "end": 8.24
+    },
+    {
+      "text": "Thames",
+      "start": 8.24,
+      "end": 8.72
+    },
+    {
+      "text": "The",
+      "start": 9.28,
+      "end": 9.36
+    },
+    {
+      "text": "nuisance",
+      "start": 9.36,
+      "end": 9.84
+    },
+    {
+      "text": "disappeared",
+      "start": 9.84,
+      "end": 10.32
+    },
+    {
+      "text": "from",
+      "start": 10.32,
+      "end": 10.56
+    },
+    {
+      "text": "one",
+      "start": 10.56,
+      "end": 10.72
+    },
+    {
+      "text": "place",
+      "start": 10.72,
+      "end": 11.2
+    },
+    {
+      "text": "and",
+      "start": 11.2,
+      "end": 11.36
+    },
+    {
+      "text": "entered",
+      "start": 11.36,
+      "end": 11.68
+    },
+    {
+      "text": "a",
+      "start": 11.7,
+      "end": 11.76
+    },
+    {
+      "text": "shared",
+      "start": 11.76,
+      "end": 12.08
+    },
+    {
+      "text": "waterway",
+      "start": 12.08,
+      "end": 12.72
+    },
+    {
+      "text": "The",
+      "start": 13.28,
+      "end": 13.36
+    },
+    {
+      "text": "Great",
+      "start": 13.36,
+      "end": 13.68
+    },
+    {
+      "text": "Stink",
+      "start": 13.68,
+      "end": 14.08
+    },
+    {
+      "text": "exposed",
+      "start": 14.08,
+      "end": 14.64
+    },
+    {
+      "text": "the",
+      "start": 14.64,
+      "end": 14.72
+    },
+    {
+      "text": "limits",
+      "start": 14.72,
+      "end": 15.12
+    },
+    {
+      "text": "of",
+      "start": 15.12,
+      "end": 15.2
+    },
+    {
+      "text": "treating",
+      "start": 15.2,
+      "end": 15.52
+    },
+    {
+      "text": "sanitation",
+      "start": 15.52,
+      "end": 16.32
+    },
+    {
+      "text": "as",
+      "start": 16.32,
+      "end": 16.4
+    },
+    {
+      "text": "a",
+      "start": 16.4,
+      "end": 16.48
+    },
+    {
+      "text": "collection",
+      "start": 16.48,
+      "end": 16.96
+    },
+    {
+      "text": "of",
+      "start": 16.96,
+      "end": 17.04
+    },
+    {
+      "text": "separate",
+      "start": 17.04,
+      "end": 17.44
+    },
+    {
+      "text": "household",
+      "start": 17.44,
+      "end": 18.0
+    },
+    {
+      "text": "jobs",
+      "start": 18.0,
+      "end": 18.48
+    },
+    {
+      "text": "The",
+      "start": 18.96,
+      "end": 19.04
+    },
+    {
+      "text": "question",
+      "start": 19.04,
+      "end": 19.44
+    },
+    {
+      "text": "was",
+      "start": 19.44,
+      "end": 19.6
+    },
+    {
+      "text": "not",
+      "start": 19.6,
+      "end": 19.84
+    },
+    {
+      "text": "only",
+      "start": 19.84,
+      "end": 20.08
+    },
+    {
+      "text": "whether",
+      "start": 20.08,
+      "end": 20.32
+    },
+    {
+      "text": "a",
+      "start": 20.32,
+      "end": 20.4
+    },
+    {
+      "text": "drain",
+      "start": 20.4,
+      "end": 20.8
+    },
+    {
+      "text": "worked",
+      "start": 20.8,
+      "end": 21.12
+    },
+    {
+      "text": "at",
+      "start": 21.12,
+      "end": 21.2
+    },
+    {
+      "text": "its",
+      "start": 21.2,
+      "end": 21.28
+    },
+    {
+      "text": "entrance",
+      "start": 21.28,
+      "end": 21.84
+    },
+    {
+      "text": "It",
+      "start": 22.16,
+      "end": 22.24
+    },
+    {
+      "text": "was",
+      "start": 22.24,
+      "end": 22.4
+    },
+    {
+      "text": "where",
+      "start": 22.4,
+      "end": 22.64
+    },
+    {
+      "text": "the",
+      "start": 22.64,
+      "end": 22.72
+    },
+    {
+      "text": "waste",
+      "start": 22.72,
+      "end": 23.12
+    },
+    {
+      "text": "went",
+      "start": 23.12,
+      "end": 23.36
+    },
+    {
+      "text": "next",
+      "start": 23.36,
+      "end": 23.84
+    },
+    {
+      "text": "and",
+      "start": 24.08,
+      "end": 24.24
+    },
+    {
+      "text": "which",
+      "start": 24.24,
+      "end": 24.4
+    },
+    {
+      "text": "other",
+      "start": 24.4,
+      "end": 24.64
+    },
+    {
+      "text": "people",
+      "start": 24.64,
+      "end": 24.96
+    },
+    {
+      "text": "depended",
+      "start": 24.96,
+      "end": 25.44
+    },
+    {
+      "text": "on",
+      "start": 25.44,
+      "end": 25.52
+    },
+    {
+      "text": "the",
+      "start": 25.52,
+      "end": 25.6
+    },
+    {
+      "text": "water",
+      "start": 25.6,
+      "end": 25.92
+    },
+    {
+      "text": "receiving",
+      "start": 25.92,
+      "end": 26.4
+    },
+    {
+      "text": "it",
+      "start": 26.4,
+      "end": 26.64
+    }
+  ],
+  "montages": [],
+  "music": "07_BACKGROUND_MUSIC/imported/ElevenLabs_audio_elevenlabs-music-v2-5_Original Middle_2026-12-08T17_27_06.mp3",
+  "sfx": [
+    {
+      "path": "08_SOUND_EFFECTS/imported/soundreality-wind-blowing-457954.mp3",
+      "start": 0,
+      "gain_db": -30
+    }
+  ],
+  "historical_reviewed": true,
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 3.6363636363636362,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "A cleaner courtyard could still leave a city at risk Some early sanitary",
+      "montage": false,
+      "motion": "push",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 3.6363636363636362,
+      "end": 7.2727272727272725,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "improvements moved waste out of crowded areas and sent more raw",
+      "montage": false,
+      "motion": "track",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 7.2727272727272725,
+      "end": 10.909090909090908,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "sewage into the Thames The nuisance disappeared from one place",
+      "montage": false,
+      "motion": "pull",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 10.909090909090908,
+      "end": 14.545454545454545,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "and entered a shared waterway The Great Stink exposed",
+      "montage": false,
+      "motion": "vertical",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 14.545454545454545,
+      "end": 18.181818181818183,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/sewer.png",
+      "narration_reference": "the limits of treating sanitation as a collection of separate household jobs",
+      "montage": false,
+      "motion": "drift",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 18.181818181818183,
+      "end": 21.818181818181817,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "The question was not only whether a drain worked at its entrance",
+      "montage": false,
+      "motion": "push",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 21.818181818181817,
+      "end": 25.454545454545453,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "It was where the waste went next and which other people depended on",
+      "montage": false,
+      "motion": "track",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 25.454545454545453,
+      "end": 29.09090909090909,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "the water receiving it",
+      "montage": false,
+      "motion": "pull",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 29.09090909090909,
+      "end": 32.72727272727273,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/sewer.png",
+      "narration_reference": "A cleaner courtyard could still leave a city at risk. Some early sanitary improvements moved waste out of crowded areas and sent more raw sewage into the Thames. The nuisance disappeared from one place and entered a shared waterway. The Great Stink exposed the limits of treating sanitation as a collection of separate household jobs. The question was not only whether a drain worked at its entrance. It was where the waste went next, and which other people depended on the water receiving it.",
+      "montage": false,
+      "motion": "vertical",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 32.72727272727273,
+      "end": 36.36363636363637,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "A cleaner courtyard could still leave a city at risk. Some early sanitary improvements moved waste out of crowded areas and sent more raw sewage into the Thames. The nuisance disappeared from one place and entered a shared waterway. The Great Stink exposed the limits of treating sanitation as a collection of separate household jobs. The question was not only whether a drain worked at its entrance. It was where the waste went next, and which other people depended on the water receiving it.",
+      "montage": false,
+      "motion": "drift",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 36.36363636363637,
+      "end": 40.0,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "A cleaner courtyard could still leave a city at risk. Some early sanitary improvements moved waste out of crowded areas and sent more raw sewage into the Thames. The nuisance disappeared from one place and entered a shared waterway. The Great Stink exposed the limits of treating sanitation as a collection of separate household jobs. The question was not only whether a drain worked at its entrance. It was where the waste went next, and which other people depended on the water receiving it.",
+      "montage": false,
+      "motion": "push",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "id": "STINK-C03-S01",
+  "output": "16_FINAL_EXPORTS/GREAT_STINK_1858/CHANNEL_03/Short_01.mp4",
+  "production_type": "batch",
+  "visual_disclosure": "AI HISTORICAL ILLUSTRATIONS",
+  "encoder_preset": "superfast",
+  "title_lines": [
+    "A HOUSEHOLD AT",
+    "THE END OF A DRAIN"
+  ],
+  "montage_label": "BENEATH THE CITY"
+}

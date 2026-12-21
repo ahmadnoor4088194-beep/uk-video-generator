@@ -1,0 +1,50 @@
+[
+  {
+    "id": "STINK-C03-L01",
+    "channel": "CHANNEL_03",
+    "format": "long",
+    "title": "A Household at the End of a Drain",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/GREAT_STINK_1858/CHANNEL_03/Long_Video.mp4",
+    "duration": 371.37,
+    "timeline": "17_PROJECT_DATA/STINK-C03-L01.timeline.json",
+    "script": "03_SCRIPTS/GREAT_STINK_1858/STINK-C03-L01.txt",
+    "sha256": "13b6221c2b39de7baecf1f02e2181516e7a9ecddfa4778dbdb9800e4d1458b01"
+  },
+  {
+    "id": "STINK-C03-S01",
+    "channel": "CHANNEL_03",
+    "format": "short",
+    "title": "A Clean Street, a Dirty River",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/GREAT_STINK_1858/CHANNEL_03/Short_01.mp4",
+    "duration": 40.0,
+    "timeline": "17_PROJECT_DATA/STINK-C03-S01.timeline.json",
+    "script": "03_SCRIPTS/GREAT_STINK_1858/STINK-C03-S01.txt",
+    "sha256": "896d1810d8b856f002c05f9dc7e3a17c847242b210233827b122e211e6f4c6d3"
+  },
+  {
+    "id": "STINK-C03-S02",
+    "channel": "CHANNEL_03",
+    "format": "short",
+    "title": "The Workers Beneath the Story",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/GREAT_STINK_1858/CHANNEL_03/Short_02.mp4",
+    "duration": 40.0,
+    "timeline": "17_PROJECT_DATA/STINK-C03-S02.timeline.json",
+    "script": "03_SCRIPTS/GREAT_STINK_1858/STINK-C03-S02.txt",
+    "sha256": "6696a13714728a7cfe2668da162ce1e8b4005400ccccdf6fa124a21b536e724f"
+  },
+  {
+    "id": "STINK-C03-S03",
+    "channel": "CHANNEL_03",
+    "format": "short",
+    "title": "Who Was Still Outside the Network?",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/GREAT_STINK_1858/CHANNEL_03/Short_03.mp4",
+    "duration": 40.0,
+    "timeline": "17_PROJECT_DATA/STINK-C03-S03.timeline.json",
+    "script": "03_SCRIPTS/GREAT_STINK_1858/STINK-C03-S03.txt",
+    "sha256": "217eaec932a71fc7ae442c2d3a6957d5273b9067c49e0a4a0f8d2975a8d2d4d2"
+  }
+]

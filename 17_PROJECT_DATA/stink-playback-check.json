@@ -1,0 +1,98 @@
+[
+  {
+    "src": "media/GREAT_STINK_1858/CHANNEL_01/Long_Video.mp4",
+    "duration": 359.466667,
+    "width": 1920,
+    "height": 1080,
+    "advanced": 1.0999720000000082,
+    "error": null
+  },
+  {
+    "src": "media/GREAT_STINK_1858/CHANNEL_01/Short_01.mp4",
+    "duration": 40,
+    "width": 1080,
+    "height": 1920,
+    "advanced": 1.157515,
+    "error": null
+  },
+  {
+    "src": "media/GREAT_STINK_1858/CHANNEL_01/Short_02.mp4",
+    "duration": 40,
+    "width": 1080,
+    "height": 1920,
+    "advanced": 1.1600979999999979,
+    "error": null
+  },
+  {
+    "src": "media/GREAT_STINK_1858/CHANNEL_01/Short_03.mp4",
+    "duration": 40,
+    "width": 1080,
+    "height": 1920,
+    "advanced": 1.1564510000000006,
+    "error": null
+  },
+  {
+    "src": "media/GREAT_STINK_1858/CHANNEL_02/Long_Video.mp4",
+    "duration": 373.12,
+    "width": 1920,
+    "height": 1080,
+    "advanced": 1.140092999999979,
+    "error": null
+  },
+  {
+    "src": "media/GREAT_STINK_1858/CHANNEL_02/Short_01.mp4",
+    "duration": 40,
+    "width": 1080,
+    "height": 1920,
+    "advanced": 1.080570999999999,
+    "error": null
+  },
+  {
+    "src": "media/GREAT_STINK_1858/CHANNEL_02/Short_02.mp4",
+    "duration": 40,
+    "width": 1080,
+    "height": 1920,
+    "advanced": 1.1422339999999984,
+    "error": null
+  },
+  {
+    "src": "media/GREAT_STINK_1858/CHANNEL_02/Short_03.mp4",
+    "duration": 40,
+    "width": 1080,
+    "height": 1920,
+    "advanced": 1.1402389999999976,
+    "error": null
+  },
+  {
+    "src": "media/GREAT_STINK_1858/CHANNEL_03/Long_Video.mp4",
+    "duration": 371.37,
+    "width": 1920,
+    "height": 1080,
+    "advanced": 1.1203330000000165,
+    "error": null
+  },
+  {
+    "src": "media/GREAT_STINK_1858/CHANNEL_03/Short_01.mp4",
+    "duration": 40,
+    "width": 1080,
+    "height": 1920,
+    "advanced": 1.1205679999999987,
+    "error": null
+  },
+  {
+    "src": "media/GREAT_STINK_1858/CHANNEL_03/Short_02.mp4",
+    "duration": 40,
+    "width": 1080,
+    "height": 1920,
+    "advanced": 1.1399560000000015,
+    "error": null
+  },
+  {
+    "src": "media/GREAT_STINK_1858/CHANNEL_03/Short_03.mp4",
+    "duration": 40,
+    "width": 1080,
+    "height": 1920,
+    "advanced": 1.1602460000000008,
+    "error": null
+  }
+]

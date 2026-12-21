@@ -1,0 +1,429 @@
+{
+  "duration": 40.0,
+  "words": [
+    {
+      "text": "London's",
+      "start": 0.03,
+      "end": 0.45
+    },
+    {
+      "text": "new",
+      "start": 0.45,
+      "end": 0.66
+    },
+    {
+      "text": "sewerage",
+      "start": 0.66,
+      "end": 1.17
+    },
+    {
+      "text": "system",
+      "start": 1.17,
+      "end": 1.56
+    },
+    {
+      "text": "opened",
+      "start": 1.59,
+      "end": 1.89
+    },
+    {
+      "text": "in",
+      "start": 1.89,
+      "end": 2.01
+    },
+    {
+      "text": "eighteen",
+      "start": 2.04,
+      "end": 2.46
+    },
+    {
+      "text": "sixty-five.",
+      "start": 2.46,
+      "end": 3.24
+    },
+    {
+      "text": "So",
+      "start": 3.66,
+      "end": 3.87
+    },
+    {
+      "text": "why",
+      "start": 3.87,
+      "end": 4.08
+    },
+    {
+      "text": "did",
+      "start": 4.08,
+      "end": 4.23
+    },
+    {
+      "text": "cholera",
+      "start": 4.23,
+      "end": 4.74
+    },
+    {
+      "text": "return",
+      "start": 4.74,
+      "end": 5.13
+    },
+    {
+      "text": "the",
+      "start": 5.13,
+      "end": 5.22
+    },
+    {
+      "text": "following",
+      "start": 5.22,
+      "end": 5.64
+    },
+    {
+      "text": "year?",
+      "start": 5.64,
+      "end": 6.0
+    },
+    {
+      "text": "The",
+      "start": 6.57,
+      "end": 6.69
+    },
+    {
+      "text": "Science",
+      "start": 6.69,
+      "end": 7.08
+    },
+    {
+      "text": "Museum",
+      "start": 7.08,
+      "end": 7.5
+    },
+    {
+      "text": "describes",
+      "start": 7.5,
+      "end": 7.95
+    },
+    {
+      "text": "the",
+      "start": 7.95,
+      "end": 8.04
+    },
+    {
+      "text": "victims",
+      "start": 8.04,
+      "end": 8.49
+    },
+    {
+      "text": "as",
+      "start": 8.49,
+      "end": 8.64
+    },
+    {
+      "text": "concentrated",
+      "start": 8.64,
+      "end": 9.45
+    },
+    {
+      "text": "in",
+      "start": 9.45,
+      "end": 9.57
+    },
+    {
+      "text": "East",
+      "start": 9.6,
+      "end": 9.9
+    },
+    {
+      "text": "London",
+      "start": 9.9,
+      "end": 10.23
+    },
+    {
+      "text": "areas",
+      "start": 10.23,
+      "end": 10.65
+    },
+    {
+      "text": "not",
+      "start": 10.68,
+      "end": 10.95
+    },
+    {
+      "text": "yet",
+      "start": 10.95,
+      "end": 11.16
+    },
+    {
+      "text": "connected,",
+      "start": 11.16,
+      "end": 11.73
+    },
+    {
+      "text": "where",
+      "start": 11.97,
+      "end": 12.15
+    },
+    {
+      "text": "contaminated",
+      "start": 12.15,
+      "end": 12.87
+    },
+    {
+      "text": "water",
+      "start": 12.87,
+      "end": 13.2
+    },
+    {
+      "text": "remained",
+      "start": 13.2,
+      "end": 13.59
+    },
+    {
+      "text": "a",
+      "start": 13.59,
+      "end": 13.62
+    },
+    {
+      "text": "danger.",
+      "start": 13.62,
+      "end": 14.16
+    },
+    {
+      "text": "Opening",
+      "start": 14.64,
+      "end": 15.03
+    },
+    {
+      "text": "a",
+      "start": 15.03,
+      "end": 15.06
+    },
+    {
+      "text": "network",
+      "start": 15.06,
+      "end": 15.54
+    },
+    {
+      "text": "did",
+      "start": 15.54,
+      "end": 15.69
+    },
+    {
+      "text": "not",
+      "start": 15.69,
+      "end": 15.93
+    },
+    {
+      "text": "mean",
+      "start": 15.93,
+      "end": 16.14
+    },
+    {
+      "text": "that",
+      "start": 16.14,
+      "end": 16.29
+    },
+    {
+      "text": "every",
+      "start": 16.32,
+      "end": 16.65
+    },
+    {
+      "text": "neighbourhood",
+      "start": 16.65,
+      "end": 17.16
+    },
+    {
+      "text": "immediately",
+      "start": 17.16,
+      "end": 17.7
+    },
+    {
+      "text": "shared",
+      "start": 17.7,
+      "end": 18.03
+    },
+    {
+      "text": "its",
+      "start": 18.03,
+      "end": 18.15
+    },
+    {
+      "text": "protection.",
+      "start": 18.15,
+      "end": 18.78
+    },
+    {
+      "text": "The",
+      "start": 19.17,
+      "end": 19.35
+    },
+    {
+      "text": "outbreak",
+      "start": 19.35,
+      "end": 19.74
+    },
+    {
+      "text": "also",
+      "start": 19.74,
+      "end": 20.13
+    },
+    {
+      "text": "strengthened",
+      "start": 20.19,
+      "end": 20.64
+    },
+    {
+      "text": "the",
+      "start": 20.64,
+      "end": 20.73
+    },
+    {
+      "text": "case",
+      "start": 20.73,
+      "end": 21.03
+    },
+    {
+      "text": "for",
+      "start": 21.03,
+      "end": 21.18
+    },
+    {
+      "text": "waterborne",
+      "start": 21.18,
+      "end": 21.78
+    },
+    {
+      "text": "transmission.",
+      "start": 21.78,
+      "end": 22.47
+    },
+    {
+      "text": "A",
+      "start": 22.89,
+      "end": 23.01
+    },
+    {
+      "text": "final",
+      "start": 23.01,
+      "end": 23.37
+    },
+    {
+      "text": "scene",
+      "start": 23.37,
+      "end": 23.67
+    },
+    {
+      "text": "at",
+      "start": 23.67,
+      "end": 23.79
+    },
+    {
+      "text": "an",
+      "start": 23.79,
+      "end": 23.88
+    },
+    {
+      "text": "engineering",
+      "start": 23.88,
+      "end": 24.42
+    },
+    {
+      "text": "ceremony",
+      "start": 24.42,
+      "end": 24.93
+    },
+    {
+      "text": "would",
+      "start": 24.93,
+      "end": 25.11
+    },
+    {
+      "text": "miss",
+      "start": 25.11,
+      "end": 25.41
+    },
+    {
+      "text": "this",
+      "start": 25.41,
+      "end": 25.62
+    },
+    {
+      "text": "part",
+      "start": 25.62,
+      "end": 25.86
+    },
+    {
+      "text": "of",
+      "start": 25.86,
+      "end": 25.92
+    },
+    {
+      "text": "the",
+      "start": 25.92,
+      "end": 26.01
+    },
+    {
+      "text": "story.",
+      "start": 26.01,
+      "end": 26.46
+    },
+    {
+      "text": "The",
+      "start": 26.85,
+      "end": 27.0
+    },
+    {
+      "text": "reach",
+      "start": 27.0,
+      "end": 27.33
+    },
+    {
+      "text": "of",
+      "start": 27.33,
+      "end": 27.45
+    },
+    {
+      "text": "infrastructure",
+      "start": 27.45,
+      "end": 28.17
+    },
+    {
+      "text": "matters",
+      "start": 28.17,
+      "end": 28.68
+    },
+    {
+      "text": "as",
+      "start": 28.68,
+      "end": 28.86
+    },
+    {
+      "text": "much",
+      "start": 28.86,
+      "end": 29.19
+    },
+    {
+      "text": "as",
+      "start": 29.19,
+      "end": 29.31
+    },
+    {
+      "text": "its",
+      "start": 29.31,
+      "end": 29.46
+    },
+    {
+      "text": "existence.",
+      "start": 29.46,
+      "end": 30.18
+    }
+  ],
+  "sections": [
+    {
+      "start": 0,
+      "end": 30.38,
+      "paragraph": 1,
+      "text": "London's new sewerage system opened in eighteen sixty-five. So why did cholera return the following year? The Science Museum describes the victims as concentrated in East London areas not yet connected, where contaminated water remained a danger. Opening a network did not mean that every neighbourhood immediately shared its protection. The outbreak also strengthened the case for waterborne transmission. A final scene at an engineering ceremony would miss this part of the story. The reach of infrastructure matters as much as its existence."
+    }
+  ],
+  "montages": []
+}

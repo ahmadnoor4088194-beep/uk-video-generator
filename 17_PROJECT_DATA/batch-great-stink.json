@@ -1,0 +1,151 @@
+{
+  "story": "The Great Stink of London, 1858",
+  "standard": "approved-v1",
+  "jobs": [
+    {
+      "id": "STINK-C01-L01",
+      "channel": "CHANNEL_01",
+      "format": "long",
+      "title": "The Summer London Could Not Ignore",
+      "status": "complete",
+      "output": "16_FINAL_EXPORTS/GREAT_STINK_1858/CHANNEL_01/Long_Video.mp4",
+      "duration": 359.466667,
+      "timeline": "17_PROJECT_DATA/STINK-C01-L01.timeline.json",
+      "script": "03_SCRIPTS/GREAT_STINK_1858/STINK-C01-L01.txt",
+      "sha256": "9dfccef015262567135971ffd315d0bc30c53b2447bd19df49fc7b967ea5fdb4"
+    },
+    {
+      "id": "STINK-C02-L01",
+      "channel": "CHANNEL_02",
+      "format": "long",
+      "title": "The Smell and the Wrong Explanation",
+      "status": "complete",
+      "output": "16_FINAL_EXPORTS/GREAT_STINK_1858/CHANNEL_02/Long_Video.mp4",
+      "duration": 373.12,
+      "timeline": "17_PROJECT_DATA/STINK-C02-L01.timeline.json",
+      "script": "03_SCRIPTS/GREAT_STINK_1858/STINK-C02-L01.txt",
+      "sha256": "3268e0f7f218476d937a129620a701f2ef8be7070248520a873015238b3802f5"
+    },
+    {
+      "id": "STINK-C03-L01",
+      "channel": "CHANNEL_03",
+      "format": "long",
+      "title": "A Household at the End of a Drain",
+      "status": "complete",
+      "output": "16_FINAL_EXPORTS/GREAT_STINK_1858/CHANNEL_03/Long_Video.mp4",
+      "duration": 371.37,
+      "timeline": "17_PROJECT_DATA/STINK-C03-L01.timeline.json",
+      "script": "03_SCRIPTS/GREAT_STINK_1858/STINK-C03-L01.txt",
+      "sha256": "13b6221c2b39de7baecf1f02e2181516e7a9ecddfa4778dbdb9800e4d1458b01"
+    },
+    {
+      "id": "STINK-C01-S01",
+      "channel": "CHANNEL_01",
+      "format": "short",
+      "title": "The Summer Parliament Could Smell",
+      "status": "complete",
+      "output": "16_FINAL_EXPORTS/GREAT_STINK_1858/CHANNEL_01/Short_01.mp4",
+      "duration": 40.0,
+      "timeline": "17_PROJECT_DATA/STINK-C01-S01.timeline.json",
+      "script": "03_SCRIPTS/GREAT_STINK_1858/STINK-C01-S01.txt",
+      "sha256": "1b2d575f4eb3fe44e00482269fac479c791edf0a160364068dcf04914eecca6b"
+    },
+    {
+      "id": "STINK-C01-S02",
+      "channel": "CHANNEL_01",
+      "format": "short",
+      "title": "What an Intercepting Sewer Does",
+      "status": "complete",
+      "output": "16_FINAL_EXPORTS/GREAT_STINK_1858/CHANNEL_01/Short_02.mp4",
+      "duration": 40.0,
+      "timeline": "17_PROJECT_DATA/STINK-C01-S02.timeline.json",
+      "script": "03_SCRIPTS/GREAT_STINK_1858/STINK-C01-S02.txt",
+      "sha256": "46f00acdc8a7c55a190aeb547ee82047a873d4e2becdbadb5812145fe0001f10"
+    },
+    {
+      "id": "STINK-C01-S03",
+      "channel": "CHANNEL_01",
+      "format": "short",
+      "title": "The River Walk Above a Sewer",
+      "status": "complete",
+      "output": "16_FINAL_EXPORTS/GREAT_STINK_1858/CHANNEL_01/Short_03.mp4",
+      "duration": 40.0,
+      "timeline": "17_PROJECT_DATA/STINK-C01-S03.timeline.json",
+      "script": "03_SCRIPTS/GREAT_STINK_1858/STINK-C01-S03.txt",
+      "sha256": "88926c60b687a86f02cde6abf8c3cab34f4c5680221510bb83a633e5856e71bf"
+    },
+    {
+      "id": "STINK-C02-S01",
+      "channel": "CHANNEL_02",
+      "format": "short",
+      "title": "Did the Smell Cause Cholera?",
+      "status": "complete",
+      "output": "16_FINAL_EXPORTS/GREAT_STINK_1858/CHANNEL_02/Short_01.mp4",
+      "duration": 40.0,
+      "timeline": "17_PROJECT_DATA/STINK-C02-S01.timeline.json",
+      "script": "03_SCRIPTS/GREAT_STINK_1858/STINK-C02-S01.txt",
+      "sha256": "8c5493e36eaead0ad90d5b920563c65e0e760edb0fa29d15db44786f9ffcca0e"
+    },
+    {
+      "id": "STINK-C02-S02",
+      "channel": "CHANNEL_02",
+      "format": "short",
+      "title": "The Pump Handle Needs Context",
+      "status": "complete",
+      "output": "16_FINAL_EXPORTS/GREAT_STINK_1858/CHANNEL_02/Short_02.mp4",
+      "duration": 40.0,
+      "timeline": "17_PROJECT_DATA/STINK-C02-S02.timeline.json",
+      "script": "03_SCRIPTS/GREAT_STINK_1858/STINK-C02-S02.txt",
+      "sha256": "83ddf4449f8ea7bba4aec806b3407580847461f3455bcfeb48c0a638b6c54bf4"
+    },
+    {
+      "id": "STINK-C02-S03",
+      "channel": "CHANNEL_02",
+      "format": "short",
+      "title": "Why Cholera Returned in 1866",
+      "status": "complete",
+      "output": "16_FINAL_EXPORTS/GREAT_STINK_1858/CHANNEL_02/Short_03.mp4",
+      "duration": 40.0,
+      "timeline": "17_PROJECT_DATA/STINK-C02-S03.timeline.json",
+      "script": "03_SCRIPTS/GREAT_STINK_1858/STINK-C02-S03.txt",
+      "sha256": "33facdd599434b03c8f39743827ac836f6580c369595e25302b58a2df3f30ab4"
+    },
+    {
+      "id": "STINK-C03-S01",
+      "channel": "CHANNEL_03",
+      "format": "short",
+      "title": "A Clean Street, a Dirty River",
+      "status": "complete",
+      "output": "16_FINAL_EXPORTS/GREAT_STINK_1858/CHANNEL_03/Short_01.mp4",
+      "duration": 40.0,
+      "timeline": "17_PROJECT_DATA/STINK-C03-S01.timeline.json",
+      "script": "03_SCRIPTS/GREAT_STINK_1858/STINK-C03-S01.txt",
+      "sha256": "896d1810d8b856f002c05f9dc7e3a17c847242b210233827b122e211e6f4c6d3"
+    },
+    {
+      "id": "STINK-C03-S02",
+      "channel": "CHANNEL_03",
+      "format": "short",
+      "title": "The Workers Beneath the Story",
+      "status": "complete",
+      "output": "16_FINAL_EXPORTS/GREAT_STINK_1858/CHANNEL_03/Short_02.mp4",
+      "duration": 40.0,
+      "timeline": "17_PROJECT_DATA/STINK-C03-S02.timeline.json",
+      "script": "03_SCRIPTS/GREAT_STINK_1858/STINK-C03-S02.txt",
+      "sha256": "6696a13714728a7cfe2668da162ce1e8b4005400ccccdf6fa124a21b536e724f"
+    },
+    {
+      "id": "STINK-C03-S03",
+      "channel": "CHANNEL_03",
+      "format": "short",
+      "title": "Who Was Still Outside the Network?",
+      "status": "complete",
+      "output": "16_FINAL_EXPORTS/GREAT_STINK_1858/CHANNEL_03/Short_03.mp4",
+      "duration": 40.0,
+      "timeline": "17_PROJECT_DATA/STINK-C03-S03.timeline.json",
+      "script": "03_SCRIPTS/GREAT_STINK_1858/STINK-C03-S03.txt",
+      "sha256": "217eaec932a71fc7ae442c2d3a6957d5273b9067c49e0a4a0f8d2975a8d2d4d2"
+    }
+  ],
+  "completed": 12
+}

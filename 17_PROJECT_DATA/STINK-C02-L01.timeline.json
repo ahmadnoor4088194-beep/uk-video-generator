@@ -1,0 +1,6347 @@
+{
+  "format": "long",
+  "heading": "The Smell and the Wrong Explanation",
+  "opening_label": "LONDON \u00b7 THE GREAT STINK, 1858",
+  "duration": 373.1,
+  "narration": "04_NARRATION/STINK-C02-L01.wav",
+  "words": [
+    {
+      "text": "Could",
+      "start": 0.0,
+      "end": 0.16
+    },
+    {
+      "text": "a",
+      "start": 0.18,
+      "end": 0.21
+    },
+    {
+      "text": "city",
+      "start": 0.21,
+      "end": 0.56
+    },
+    {
+      "text": "improve",
+      "start": 0.56,
+      "end": 0.96
+    },
+    {
+      "text": "its",
+      "start": 0.96,
+      "end": 1.12
+    },
+    {
+      "text": "health",
+      "start": 1.12,
+      "end": 1.52
+    },
+    {
+      "text": "while",
+      "start": 1.52,
+      "end": 1.68
+    },
+    {
+      "text": "misunderstanding",
+      "start": 1.68,
+      "end": 2.64
+    },
+    {
+      "text": "part",
+      "start": 2.64,
+      "end": 2.88
+    },
+    {
+      "text": "of",
+      "start": 2.88,
+      "end": 2.96
+    },
+    {
+      "text": "the",
+      "start": 2.96,
+      "end": 3.04
+    },
+    {
+      "text": "danger",
+      "start": 3.04,
+      "end": 3.6
+    },
+    {
+      "text": "The",
+      "start": 4.26,
+      "end": 4.38
+    },
+    {
+      "text": "Great",
+      "start": 4.38,
+      "end": 4.64
+    },
+    {
+      "text": "Stink",
+      "start": 4.64,
+      "end": 5.12
+    },
+    {
+      "text": "of",
+      "start": 5.12,
+      "end": 5.28
+    },
+    {
+      "text": "eighteen",
+      "start": 5.28,
+      "end": 5.68
+    },
+    {
+      "text": "fifty",
+      "start": 5.68,
+      "end": 6.08
+    },
+    {
+      "text": "eight",
+      "start": 6.08,
+      "end": 6.24
+    },
+    {
+      "text": "raises",
+      "start": 6.24,
+      "end": 6.72
+    },
+    {
+      "text": "that",
+      "start": 6.72,
+      "end": 6.88
+    },
+    {
+      "text": "uncomfortable",
+      "start": 6.88,
+      "end": 7.52
+    },
+    {
+      "text": "question",
+      "start": 7.52,
+      "end": 8.0
+    },
+    {
+      "text": "London's",
+      "start": 8.72,
+      "end": 9.2
+    },
+    {
+      "text": "Thames",
+      "start": 9.2,
+      "end": 9.6
+    },
+    {
+      "text": "was",
+      "start": 9.6,
+      "end": 9.76
+    },
+    {
+      "text": "heavily",
+      "start": 9.76,
+      "end": 10.24
+    },
+    {
+      "text": "polluted",
+      "start": 10.24,
+      "end": 10.72
+    },
+    {
+      "text": "and",
+      "start": 11.04,
+      "end": 11.12
+    },
+    {
+      "text": "summer",
+      "start": 11.12,
+      "end": 11.52
+    },
+    {
+      "text": "heat",
+      "start": 11.52,
+      "end": 11.84
+    },
+    {
+      "text": "made",
+      "start": 11.84,
+      "end": 12.0
+    },
+    {
+      "text": "the",
+      "start": 12.0,
+      "end": 12.08
+    },
+    {
+      "text": "smell",
+      "start": 12.08,
+      "end": 12.48
+    },
+    {
+      "text": "unbearable",
+      "start": 12.56,
+      "end": 13.36
+    },
+    {
+      "text": "Many",
+      "start": 13.92,
+      "end": 14.16
+    },
+    {
+      "text": "feared",
+      "start": 14.16,
+      "end": 14.56
+    },
+    {
+      "text": "that",
+      "start": 14.56,
+      "end": 14.64
+    },
+    {
+      "text": "foul",
+      "start": 14.64,
+      "end": 15.04
+    },
+    {
+      "text": "air",
+      "start": 15.12,
+      "end": 15.36
+    },
+    {
+      "text": "spread",
+      "start": 15.36,
+      "end": 15.68
+    },
+    {
+      "text": "disease",
+      "start": 15.68,
+      "end": 16.32
+    },
+    {
+      "text": "Yet",
+      "start": 16.64,
+      "end": 16.88
+    },
+    {
+      "text": "cholera's",
+      "start": 16.88,
+      "end": 17.36
+    },
+    {
+      "text": "connection",
+      "start": 17.36,
+      "end": 17.84
+    },
+    {
+      "text": "with",
+      "start": 17.84,
+      "end": 18.0
+    },
+    {
+      "text": "contaminated",
+      "start": 18.0,
+      "end": 18.64
+    },
+    {
+      "text": "water",
+      "start": 18.64,
+      "end": 19.12
+    },
+    {
+      "text": "was",
+      "start": 19.2,
+      "end": 19.36
+    },
+    {
+      "text": "the",
+      "start": 19.36,
+      "end": 19.44
+    },
+    {
+      "text": "crucial",
+      "start": 19.44,
+      "end": 19.92
+    },
+    {
+      "text": "medical",
+      "start": 19.92,
+      "end": 20.4
+    },
+    {
+      "text": "issue",
+      "start": 20.4,
+      "end": 20.64
+    },
+    {
+      "text": "The",
+      "start": 21.36,
+      "end": 21.44
+    },
+    {
+      "text": "story",
+      "start": 21.44,
+      "end": 21.76
+    },
+    {
+      "text": "brings",
+      "start": 21.76,
+      "end": 22.08
+    },
+    {
+      "text": "together",
+      "start": 22.08,
+      "end": 22.4
+    },
+    {
+      "text": "a",
+      "start": 22.4,
+      "end": 22.48
+    },
+    {
+      "text": "visible",
+      "start": 22.48,
+      "end": 22.96
+    },
+    {
+      "text": "crisis",
+      "start": 22.96,
+      "end": 23.52
+    },
+    {
+      "text": "an",
+      "start": 23.76,
+      "end": 23.84
+    },
+    {
+      "text": "invisible",
+      "start": 23.84,
+      "end": 24.48
+    },
+    {
+      "text": "route",
+      "start": 24.48,
+      "end": 24.64
+    },
+    {
+      "text": "of",
+      "start": 24.64,
+      "end": 24.72
+    },
+    {
+      "text": "infection",
+      "start": 24.72,
+      "end": 25.36
+    },
+    {
+      "text": "and",
+      "start": 25.6,
+      "end": 25.76
+    },
+    {
+      "text": "decisions",
+      "start": 25.76,
+      "end": 26.32
+    },
+    {
+      "text": "that",
+      "start": 26.32,
+      "end": 26.4
+    },
+    {
+      "text": "helped",
+      "start": 26.4,
+      "end": 26.72
+    },
+    {
+      "text": "protect",
+      "start": 26.72,
+      "end": 27.12
+    },
+    {
+      "text": "people",
+      "start": 27.12,
+      "end": 27.44
+    },
+    {
+      "text": "before",
+      "start": 27.44,
+      "end": 27.84
+    },
+    {
+      "text": "every",
+      "start": 27.84,
+      "end": 28.16
+    },
+    {
+      "text": "argument",
+      "start": 28.16,
+      "end": 28.64
+    },
+    {
+      "text": "about",
+      "start": 28.64,
+      "end": 28.8
+    },
+    {
+      "text": "disease",
+      "start": 28.8,
+      "end": 29.36
+    },
+    {
+      "text": "had",
+      "start": 29.36,
+      "end": 29.44
+    },
+    {
+      "text": "been",
+      "start": 29.44,
+      "end": 29.6
+    },
+    {
+      "text": "settled",
+      "start": 29.6,
+      "end": 30.08
+    },
+    {
+      "text": "Start",
+      "start": 30.48,
+      "end": 30.8
+    },
+    {
+      "text": "by",
+      "start": 30.8,
+      "end": 30.96
+    },
+    {
+      "text": "separating",
+      "start": 30.96,
+      "end": 31.44
+    },
+    {
+      "text": "three",
+      "start": 31.44,
+      "end": 31.84
+    },
+    {
+      "text": "things",
+      "start": 31.84,
+      "end": 32.24
+    },
+    {
+      "text": "that",
+      "start": 32.24,
+      "end": 32.32
+    },
+    {
+      "text": "can",
+      "start": 32.32,
+      "end": 32.4
+    },
+    {
+      "text": "become",
+      "start": 32.4,
+      "end": 32.8
+    },
+    {
+      "text": "blurred",
+      "start": 32.8,
+      "end": 33.2
+    },
+    {
+      "text": "in",
+      "start": 33.2,
+      "end": 33.36
+    },
+    {
+      "text": "a",
+      "start": 33.36,
+      "end": 33.42
+    },
+    {
+      "text": "dramatic",
+      "start": 33.42,
+      "end": 33.92
+    },
+    {
+      "text": "retelling",
+      "start": 33.92,
+      "end": 34.4
+    },
+    {
+      "text": "There",
+      "start": 35.04,
+      "end": 35.12
+    },
+    {
+      "text": "was",
+      "start": 35.12,
+      "end": 35.28
+    },
+    {
+      "text": "a",
+      "start": 35.28,
+      "end": 35.34
+    },
+    {
+      "text": "polluted",
+      "start": 35.34,
+      "end": 35.76
+    },
+    {
+      "text": "river",
+      "start": 35.76,
+      "end": 36.16
+    },
+    {
+      "text": "There",
+      "start": 36.56,
+      "end": 36.72
+    },
+    {
+      "text": "was",
+      "start": 36.72,
+      "end": 36.8
+    },
+    {
+      "text": "an",
+      "start": 36.8,
+      "end": 36.88
+    },
+    {
+      "text": "offensive",
+      "start": 36.88,
+      "end": 37.44
+    },
+    {
+      "text": "smell",
+      "start": 37.44,
+      "end": 37.84
+    },
+    {
+      "text": "intensified",
+      "start": 37.84,
+      "end": 38.64
+    },
+    {
+      "text": "by",
+      "start": 38.64,
+      "end": 38.72
+    },
+    {
+      "text": "hot",
+      "start": 38.72,
+      "end": 39.04
+    },
+    {
+      "text": "weather",
+      "start": 39.04,
+      "end": 39.44
+    },
+    {
+      "text": "And",
+      "start": 39.84,
+      "end": 39.92
+    },
+    {
+      "text": "there",
+      "start": 39.92,
+      "end": 40.0
+    },
+    {
+      "text": "were",
+      "start": 40.0,
+      "end": 40.16
+    },
+    {
+      "text": "recurring",
+      "start": 40.16,
+      "end": 40.72
+    },
+    {
+      "text": "outbreaks",
+      "start": 40.72,
+      "end": 41.2
+    },
+    {
+      "text": "of",
+      "start": 41.2,
+      "end": 41.28
+    },
+    {
+      "text": "cholera",
+      "start": 41.28,
+      "end": 41.84
+    },
+    {
+      "text": "in",
+      "start": 41.84,
+      "end": 42.0
+    },
+    {
+      "text": "nineteenth",
+      "start": 42.0,
+      "end": 42.4
+    },
+    {
+      "text": "century",
+      "start": 42.4,
+      "end": 42.8
+    },
+    {
+      "text": "London",
+      "start": 42.8,
+      "end": 43.2
+    },
+    {
+      "text": "These",
+      "start": 43.92,
+      "end": 44.16
+    },
+    {
+      "text": "were",
+      "start": 44.16,
+      "end": 44.24
+    },
+    {
+      "text": "connected",
+      "start": 44.24,
+      "end": 44.8
+    },
+    {
+      "text": "parts",
+      "start": 44.8,
+      "end": 45.120000000000005
+    },
+    {
+      "text": "of",
+      "start": 45.120000000000005,
+      "end": 45.2
+    },
+    {
+      "text": "the",
+      "start": 45.2,
+      "end": 45.28
+    },
+    {
+      "text": "city's",
+      "start": 45.28,
+      "end": 45.6
+    },
+    {
+      "text": "sanitary",
+      "start": 45.6,
+      "end": 46.16
+    },
+    {
+      "text": "failure",
+      "start": 46.16,
+      "end": 46.64
+    },
+    {
+      "text": "but",
+      "start": 46.96,
+      "end": 47.04
+    },
+    {
+      "text": "they",
+      "start": 47.04,
+      "end": 47.120000000000005
+    },
+    {
+      "text": "were",
+      "start": 47.120000000000005,
+      "end": 47.28
+    },
+    {
+      "text": "not",
+      "start": 47.28,
+      "end": 47.6
+    },
+    {
+      "text": "identical",
+      "start": 47.6,
+      "end": 48.24
+    },
+    {
+      "text": "events",
+      "start": 48.24,
+      "end": 48.72
+    },
+    {
+      "text": "The",
+      "start": 49.2,
+      "end": 49.28
+    },
+    {
+      "text": "Great",
+      "start": 49.28,
+      "end": 49.519999999999996
+    },
+    {
+      "text": "Stink",
+      "start": 49.519999999999996,
+      "end": 49.84
+    },
+    {
+      "text": "should",
+      "start": 49.84,
+      "end": 50.08
+    },
+    {
+      "text": "not",
+      "start": 50.08,
+      "end": 50.32
+    },
+    {
+      "text": "be",
+      "start": 50.32,
+      "end": 50.480000000000004
+    },
+    {
+      "text": "narrated",
+      "start": 50.480000000000004,
+      "end": 50.96
+    },
+    {
+      "text": "as",
+      "start": 50.96,
+      "end": 51.120000000000005
+    },
+    {
+      "text": "though",
+      "start": 51.120000000000005,
+      "end": 51.28
+    },
+    {
+      "text": "every",
+      "start": 51.36,
+      "end": 51.68
+    },
+    {
+      "text": "death",
+      "start": 51.68,
+      "end": 52.08
+    },
+    {
+      "text": "in",
+      "start": 52.08,
+      "end": 52.16
+    },
+    {
+      "text": "an",
+      "start": 52.16,
+      "end": 52.24
+    },
+    {
+      "text": "earlier",
+      "start": 52.32,
+      "end": 52.64
+    },
+    {
+      "text": "cholera",
+      "start": 52.64,
+      "end": 53.120000000000005
+    },
+    {
+      "text": "epidemic",
+      "start": 53.120000000000005,
+      "end": 53.68
+    },
+    {
+      "text": "happened",
+      "start": 53.68,
+      "end": 54.16
+    },
+    {
+      "text": "during",
+      "start": 54.16,
+      "end": 54.32
+    },
+    {
+      "text": "the",
+      "start": 54.32,
+      "end": 54.400000000000006
+    },
+    {
+      "text": "hot",
+      "start": 54.400000000000006,
+      "end": 54.72
+    },
+    {
+      "text": "summer",
+      "start": 54.72,
+      "end": 55.04
+    },
+    {
+      "text": "of",
+      "start": 55.04,
+      "end": 55.120000000000005
+    },
+    {
+      "text": "eighteen",
+      "start": 55.2,
+      "end": 55.519999999999996
+    },
+    {
+      "text": "fifty",
+      "start": 55.519999999999996,
+      "end": 55.92
+    },
+    {
+      "text": "eight",
+      "start": 55.92,
+      "end": 56.16
+    },
+    {
+      "text": "The",
+      "start": 56.56,
+      "end": 56.650000000000006
+    },
+    {
+      "text": "Science",
+      "start": 56.650000000000006,
+      "end": 57.04
+    },
+    {
+      "text": "Museum",
+      "start": 57.04,
+      "end": 57.43
+    },
+    {
+      "text": "describes",
+      "start": 57.43,
+      "end": 57.85
+    },
+    {
+      "text": "a",
+      "start": 57.85,
+      "end": 57.910000000000004
+    },
+    {
+      "text": "capital",
+      "start": 57.910000000000004,
+      "end": 58.45
+    },
+    {
+      "text": "overwhelmed",
+      "start": 58.480000000000004,
+      "end": 59.2
+    },
+    {
+      "text": "by",
+      "start": 59.2,
+      "end": 59.35
+    },
+    {
+      "text": "the",
+      "start": 59.35,
+      "end": 59.47
+    },
+    {
+      "text": "waste",
+      "start": 59.47,
+      "end": 59.86
+    },
+    {
+      "text": "produced",
+      "start": 59.86,
+      "end": 60.28
+    },
+    {
+      "text": "by",
+      "start": 60.28,
+      "end": 60.43
+    },
+    {
+      "text": "its",
+      "start": 60.43,
+      "end": 60.550000000000004
+    },
+    {
+      "text": "growing",
+      "start": 60.550000000000004,
+      "end": 60.910000000000004
+    },
+    {
+      "text": "population.",
+      "start": 60.910000000000004,
+      "end": 61.6
+    },
+    {
+      "text": "Human",
+      "start": 62.14,
+      "end": 62.5
+    },
+    {
+      "text": "waste",
+      "start": 62.5,
+      "end": 62.800000000000004
+    },
+    {
+      "text": "could",
+      "start": 62.800000000000004,
+      "end": 62.95
+    },
+    {
+      "text": "accumulate",
+      "start": 62.95,
+      "end": 63.52
+    },
+    {
+      "text": "around",
+      "start": 63.52,
+      "end": 63.760000000000005
+    },
+    {
+      "text": "homes,",
+      "start": 63.760000000000005,
+      "end": 64.3
+    },
+    {
+      "text": "overflow",
+      "start": 64.6,
+      "end": 65.11
+    },
+    {
+      "text": "from",
+      "start": 65.11,
+      "end": 65.29
+    },
+    {
+      "text": "cesspits",
+      "start": 65.29,
+      "end": 66.01
+    },
+    {
+      "text": "and",
+      "start": 66.01,
+      "end": 66.19
+    },
+    {
+      "text": "enter",
+      "start": 66.19,
+      "end": 66.49000000000001
+    },
+    {
+      "text": "waterways.",
+      "start": 66.49000000000001,
+      "end": 67.18
+    },
+    {
+      "text": "Attempts",
+      "start": 67.72,
+      "end": 68.08
+    },
+    {
+      "text": "to",
+      "start": 68.08,
+      "end": 68.2
+    },
+    {
+      "text": "remove",
+      "start": 68.2,
+      "end": 68.53
+    },
+    {
+      "text": "it",
+      "start": 68.53,
+      "end": 68.59
+    },
+    {
+      "text": "more",
+      "start": 68.59,
+      "end": 68.77000000000001
+    },
+    {
+      "text": "efficiently",
+      "start": 68.77000000000001,
+      "end": 69.31
+    },
+    {
+      "text": "from",
+      "start": 69.31,
+      "end": 69.49000000000001
+    },
+    {
+      "text": "streets",
+      "start": 69.49000000000001,
+      "end": 69.94
+    },
+    {
+      "text": "and",
+      "start": 69.94,
+      "end": 70.03
+    },
+    {
+      "text": "courtyards",
+      "start": 70.03,
+      "end": 70.66
+    },
+    {
+      "text": "could",
+      "start": 70.84,
+      "end": 71.05
+    },
+    {
+      "text": "send",
+      "start": 71.05,
+      "end": 71.32000000000001
+    },
+    {
+      "text": "more",
+      "start": 71.32000000000001,
+      "end": 71.65
+    },
+    {
+      "text": "raw",
+      "start": 71.65,
+      "end": 71.92
+    },
+    {
+      "text": "sewage",
+      "start": 71.92,
+      "end": 72.4
+    },
+    {
+      "text": "into",
+      "start": 72.4,
+      "end": 72.61
+    },
+    {
+      "text": "the",
+      "start": 72.61,
+      "end": 72.73
+    },
+    {
+      "text": "Thames.",
+      "start": 72.73,
+      "end": 73.24000000000001
+    },
+    {
+      "text": "This",
+      "start": 73.72,
+      "end": 73.93
+    },
+    {
+      "text": "exposes",
+      "start": 73.93,
+      "end": 74.47
+    },
+    {
+      "text": "a",
+      "start": 74.47,
+      "end": 74.53
+    },
+    {
+      "text": "practical",
+      "start": 74.53,
+      "end": 75.1
+    },
+    {
+      "text": "trap.",
+      "start": 75.1,
+      "end": 75.58
+    },
+    {
+      "text": "Making",
+      "start": 76.0,
+      "end": 76.36
+    },
+    {
+      "text": "one",
+      "start": 76.36,
+      "end": 76.694986
+    },
+    {
+      "text": "place",
+      "start": 76.72,
+      "end": 76.93
+    },
+    {
+      "text": "look",
+      "start": 76.93,
+      "end": 77.11
+    },
+    {
+      "text": "cleaner",
+      "start": 77.11,
+      "end": 77.62
+    },
+    {
+      "text": "does",
+      "start": 77.77000000000001,
+      "end": 77.98
+    },
+    {
+      "text": "not",
+      "start": 77.98,
+      "end": 78.22
+    },
+    {
+      "text": "guarantee",
+      "start": 78.22,
+      "end": 78.76
+    },
+    {
+      "text": "that",
+      "start": 78.76,
+      "end": 78.91
+    },
+    {
+      "text": "a",
+      "start": 78.91,
+      "end": 78.94
+    },
+    {
+      "text": "community",
+      "start": 78.94,
+      "end": 79.45
+    },
+    {
+      "text": "is",
+      "start": 79.45,
+      "end": 79.57000000000001
+    },
+    {
+      "text": "safer",
+      "start": 79.57000000000001,
+      "end": 80.11
+    },
+    {
+      "text": "if",
+      "start": 80.32000000000001,
+      "end": 80.5
+    },
+    {
+      "text": "the",
+      "start": 80.5,
+      "end": 80.59
+    },
+    {
+      "text": "waste",
+      "start": 80.59,
+      "end": 80.95
+    },
+    {
+      "text": "is",
+      "start": 80.95,
+      "end": 81.04
+    },
+    {
+      "text": "simply",
+      "start": 81.04,
+      "end": 81.37
+    },
+    {
+      "text": "transferred",
+      "start": 81.37,
+      "end": 82.0
+    },
+    {
+      "text": "into",
+      "start": 82.0,
+      "end": 82.24000000000001
+    },
+    {
+      "text": "a",
+      "start": 82.24000000000001,
+      "end": 82.3
+    },
+    {
+      "text": "resource",
+      "start": 82.3,
+      "end": 82.9
+    },
+    {
+      "text": "on",
+      "start": 82.93,
+      "end": 83.08
+    },
+    {
+      "text": "which",
+      "start": 83.08,
+      "end": 83.29
+    },
+    {
+      "text": "other",
+      "start": 83.32000000000001,
+      "end": 83.56
+    },
+    {
+      "text": "people",
+      "start": 83.56,
+      "end": 83.86
+    },
+    {
+      "text": "depend.",
+      "start": 83.86,
+      "end": 84.43
+    },
+    {
+      "text": "Supporters",
+      "start": 84.86,
+      "end": 85.42
+    },
+    {
+      "text": "of",
+      "start": 85.42,
+      "end": 85.5
+    },
+    {
+      "text": "miasma",
+      "start": 85.5,
+      "end": 86.06
+    },
+    {
+      "text": "theory",
+      "start": 86.06,
+      "end": 86.46
+    },
+    {
+      "text": "associated",
+      "start": 86.46,
+      "end": 87.1
+    },
+    {
+      "text": "disease",
+      "start": 87.1,
+      "end": 87.58
+    },
+    {
+      "text": "with",
+      "start": 87.58,
+      "end": 87.74
+    },
+    {
+      "text": "unhealthy",
+      "start": 87.74,
+      "end": 88.3
+    },
+    {
+      "text": "air",
+      "start": 88.3,
+      "end": 88.62
+    },
+    {
+      "text": "Removing",
+      "start": 89.18,
+      "end": 89.66
+    },
+    {
+      "text": "bad",
+      "start": 89.66,
+      "end": 89.9
+    },
+    {
+      "text": "smells",
+      "start": 89.9,
+      "end": 90.38
+    },
+    {
+      "text": "therefore",
+      "start": 90.38,
+      "end": 90.78
+    },
+    {
+      "text": "seemed",
+      "start": 90.78,
+      "end": 91.02
+    },
+    {
+      "text": "like",
+      "start": 91.02,
+      "end": 91.18
+    },
+    {
+      "text": "a",
+      "start": 91.18,
+      "end": 91.26
+    },
+    {
+      "text": "direct",
+      "start": 91.26,
+      "end": 91.66
+    },
+    {
+      "text": "attack",
+      "start": 91.66,
+      "end": 92.14
+    },
+    {
+      "text": "on",
+      "start": 92.14,
+      "end": 92.22
+    },
+    {
+      "text": "the",
+      "start": 92.22,
+      "end": 92.3
+    },
+    {
+      "text": "cause",
+      "start": 92.3,
+      "end": 92.7
+    },
+    {
+      "text": "of",
+      "start": 92.7,
+      "end": 92.78
+    },
+    {
+      "text": "illness",
+      "start": 92.78,
+      "end": 93.34
+    },
+    {
+      "text": "It",
+      "start": 93.98,
+      "end": 94.06
+    },
+    {
+      "text": "is",
+      "start": 94.06,
+      "end": 94.22
+    },
+    {
+      "text": "easy",
+      "start": 94.22,
+      "end": 94.62
+    },
+    {
+      "text": "with",
+      "start": 94.62,
+      "end": 94.86
+    },
+    {
+      "text": "hindsight",
+      "start": 94.86,
+      "end": 95.42
+    },
+    {
+      "text": "to",
+      "start": 95.63,
+      "end": 95.81
+    },
+    {
+      "text": "treat",
+      "start": 95.81,
+      "end": 96.06
+    },
+    {
+      "text": "that",
+      "start": 96.06,
+      "end": 96.22
+    },
+    {
+      "text": "belief",
+      "start": 96.22,
+      "end": 96.53999999999999
+    },
+    {
+      "text": "as",
+      "start": 96.53999999999999,
+      "end": 96.7
+    },
+    {
+      "text": "nothing",
+      "start": 96.7,
+      "end": 97.1
+    },
+    {
+      "text": "more",
+      "start": 97.1,
+      "end": 97.26
+    },
+    {
+      "text": "than",
+      "start": 97.26,
+      "end": 97.42
+    },
+    {
+      "text": "foolishness",
+      "start": 97.42,
+      "end": 98.22
+    },
+    {
+      "text": "A",
+      "start": 98.78,
+      "end": 98.86
+    },
+    {
+      "text": "more",
+      "start": 98.86,
+      "end": 99.1
+    },
+    {
+      "text": "careful",
+      "start": 99.1,
+      "end": 99.5
+    },
+    {
+      "text": "account",
+      "start": 99.5,
+      "end": 99.9
+    },
+    {
+      "text": "asks",
+      "start": 99.9,
+      "end": 100.3
+    },
+    {
+      "text": "what",
+      "start": 100.3,
+      "end": 100.53999999999999
+    },
+    {
+      "text": "observers",
+      "start": 100.53999999999999,
+      "end": 101.02
+    },
+    {
+      "text": "could",
+      "start": 101.02,
+      "end": 101.18
+    },
+    {
+      "text": "see",
+      "start": 101.18,
+      "end": 101.58
+    },
+    {
+      "text": "and",
+      "start": 101.58,
+      "end": 101.66
+    },
+    {
+      "text": "smell",
+      "start": 101.66,
+      "end": 102.22
+    },
+    {
+      "text": "what",
+      "start": 102.53999999999999,
+      "end": 102.7
+    },
+    {
+      "text": "evidence",
+      "start": 102.78,
+      "end": 103.18
+    },
+    {
+      "text": "they",
+      "start": 103.18,
+      "end": 103.34
+    },
+    {
+      "text": "accepted",
+      "start": 103.34,
+      "end": 103.9
+    },
+    {
+      "text": "and",
+      "start": 104.14,
+      "end": 104.3
+    },
+    {
+      "text": "why",
+      "start": 104.3,
+      "end": 104.53999999999999
+    },
+    {
+      "text": "a",
+      "start": 104.53999999999999,
+      "end": 104.62
+    },
+    {
+      "text": "convincing",
+      "start": 104.62,
+      "end": 105.18
+    },
+    {
+      "text": "explanation",
+      "start": 105.18,
+      "end": 105.9
+    },
+    {
+      "text": "mattered",
+      "start": 105.9,
+      "end": 106.3
+    },
+    {
+      "text": "Dirty",
+      "start": 106.94,
+      "end": 107.25999999999999
+    },
+    {
+      "text": "surroundings",
+      "start": 107.25999999999999,
+      "end": 107.9
+    },
+    {
+      "text": "and",
+      "start": 107.9,
+      "end": 108.06
+    },
+    {
+      "text": "disease",
+      "start": 108.06,
+      "end": 108.53999999999999
+    },
+    {
+      "text": "often",
+      "start": 108.62,
+      "end": 108.86
+    },
+    {
+      "text": "appeared",
+      "start": 108.86,
+      "end": 109.25999999999999
+    },
+    {
+      "text": "together",
+      "start": 109.25999999999999,
+      "end": 109.74
+    },
+    {
+      "text": "The",
+      "start": 110.24,
+      "end": 110.36
+    },
+    {
+      "text": "difficult",
+      "start": 110.36,
+      "end": 110.78
+    },
+    {
+      "text": "question",
+      "start": 110.78,
+      "end": 111.25999999999999
+    },
+    {
+      "text": "was",
+      "start": 111.25999999999999,
+      "end": 111.34
+    },
+    {
+      "text": "identifying",
+      "start": 111.34,
+      "end": 111.98
+    },
+    {
+      "text": "how",
+      "start": 111.98,
+      "end": 112.22
+    },
+    {
+      "text": "an",
+      "start": 112.22,
+      "end": 112.3
+    },
+    {
+      "text": "infection",
+      "start": 112.3,
+      "end": 112.86
+    },
+    {
+      "text": "passed",
+      "start": 112.86,
+      "end": 113.25999999999999
+    },
+    {
+      "text": "from",
+      "start": 113.25999999999999,
+      "end": 113.5
+    },
+    {
+      "text": "one",
+      "start": 113.5,
+      "end": 113.66
+    },
+    {
+      "text": "person",
+      "start": 113.66,
+      "end": 114.14
+    },
+    {
+      "text": "or",
+      "start": 114.14,
+      "end": 114.22
+    },
+    {
+      "text": "environment",
+      "start": 114.22,
+      "end": 114.78
+    },
+    {
+      "text": "to",
+      "start": 114.94,
+      "end": 115.1
+    },
+    {
+      "text": "another",
+      "start": 115.1,
+      "end": 115.42
+    },
+    {
+      "text": "John",
+      "start": 115.86,
+      "end": 116.17999999999999
+    },
+    {
+      "text": "Snow",
+      "start": 116.17999999999999,
+      "end": 116.5
+    },
+    {
+      "text": "argued",
+      "start": 116.5,
+      "end": 116.82
+    },
+    {
+      "text": "that",
+      "start": 116.82,
+      "end": 116.98
+    },
+    {
+      "text": "cholera",
+      "start": 116.98,
+      "end": 117.46
+    },
+    {
+      "text": "was",
+      "start": 117.46,
+      "end": 117.62
+    },
+    {
+      "text": "transmitted",
+      "start": 117.62,
+      "end": 118.17999999999999
+    },
+    {
+      "text": "through",
+      "start": 118.17999999999999,
+      "end": 118.42
+    },
+    {
+      "text": "water",
+      "start": 118.42,
+      "end": 118.82
+    },
+    {
+      "text": "His",
+      "start": 119.22,
+      "end": 119.38
+    },
+    {
+      "text": "work",
+      "start": 119.38,
+      "end": 119.7
+    },
+    {
+      "text": "preceded",
+      "start": 119.7,
+      "end": 120.26
+    },
+    {
+      "text": "the",
+      "start": 120.26,
+      "end": 120.34
+    },
+    {
+      "text": "Great",
+      "start": 120.34,
+      "end": 120.58
+    },
+    {
+      "text": "Stink",
+      "start": 120.58,
+      "end": 121.06
+    },
+    {
+      "text": "In",
+      "start": 121.46,
+      "end": 121.62
+    },
+    {
+      "text": "eighteen",
+      "start": 121.62,
+      "end": 122.02
+    },
+    {
+      "text": "forty",
+      "start": 122.02,
+      "end": 122.26
+    },
+    {
+      "text": "nine",
+      "start": 122.26,
+      "end": 122.58
+    },
+    {
+      "text": "he",
+      "start": 122.58,
+      "end": 122.82
+    },
+    {
+      "text": "published",
+      "start": 122.82,
+      "end": 123.22
+    },
+    {
+      "text": "an",
+      "start": 123.22,
+      "end": 123.3
+    },
+    {
+      "text": "account",
+      "start": 123.3,
+      "end": 123.69
+    },
+    {
+      "text": "of",
+      "start": 123.69,
+      "end": 123.78
+    },
+    {
+      "text": "his",
+      "start": 123.78,
+      "end": 123.94
+    },
+    {
+      "text": "theory",
+      "start": 123.94,
+      "end": 124.26
+    },
+    {
+      "text": "and",
+      "start": 124.5,
+      "end": 124.66
+    },
+    {
+      "text": "he",
+      "start": 124.66,
+      "end": 124.74
+    },
+    {
+      "text": "developed",
+      "start": 124.74,
+      "end": 125.14
+    },
+    {
+      "text": "his",
+      "start": 125.14,
+      "end": 125.3
+    },
+    {
+      "text": "evidence",
+      "start": 125.3,
+      "end": 125.78
+    },
+    {
+      "text": "during",
+      "start": 125.78,
+      "end": 125.94
+    },
+    {
+      "text": "the",
+      "start": 125.94,
+      "end": 126.1
+    },
+    {
+      "text": "outbreak",
+      "start": 126.1,
+      "end": 126.58
+    },
+    {
+      "text": "of",
+      "start": 126.58,
+      "end": 126.66
+    },
+    {
+      "text": "eighteen",
+      "start": 126.66,
+      "end": 127.06
+    },
+    {
+      "text": "fifty",
+      "start": 127.06,
+      "end": 127.3
+    },
+    {
+      "text": "four",
+      "start": 127.3,
+      "end": 127.7
+    },
+    {
+      "text": "The",
+      "start": 128.26,
+      "end": 128.34
+    },
+    {
+      "text": "Science",
+      "start": 128.34,
+      "end": 128.74
+    },
+    {
+      "text": "Museum",
+      "start": 128.74,
+      "end": 129.14
+    },
+    {
+      "text": "describes",
+      "start": 129.14,
+      "end": 129.62
+    },
+    {
+      "text": "his",
+      "start": 129.62,
+      "end": 129.78
+    },
+    {
+      "text": "investigation",
+      "start": 129.78,
+      "end": 130.5
+    },
+    {
+      "text": "around",
+      "start": 130.5,
+      "end": 130.74
+    },
+    {
+      "text": "Broad",
+      "start": 130.74,
+      "end": 131.06
+    },
+    {
+      "text": "Street",
+      "start": 131.06,
+      "end": 131.38
+    },
+    {
+      "text": "in",
+      "start": 131.38,
+      "end": 131.46
+    },
+    {
+      "text": "Soho",
+      "start": 131.46,
+      "end": 132.02
+    },
+    {
+      "text": "where",
+      "start": 132.26,
+      "end": 132.34
+    },
+    {
+      "text": "deaths",
+      "start": 132.34,
+      "end": 132.82
+    },
+    {
+      "text": "clustered",
+      "start": 132.82,
+      "end": 133.3
+    },
+    {
+      "text": "around",
+      "start": 133.3,
+      "end": 133.54
+    },
+    {
+      "text": "a",
+      "start": 133.54,
+      "end": 133.62
+    },
+    {
+      "text": "public",
+      "start": 133.62,
+      "end": 134.02
+    },
+    {
+      "text": "water",
+      "start": 134.02,
+      "end": 134.26
+    },
+    {
+      "text": "pump",
+      "start": 134.26,
+      "end": 134.57999999999998
+    },
+    {
+      "text": "Snow",
+      "start": 135.06,
+      "end": 135.38
+    },
+    {
+      "text": "connected",
+      "start": 135.38,
+      "end": 135.78
+    },
+    {
+      "text": "patterns",
+      "start": 135.78,
+      "end": 136.18
+    },
+    {
+      "text": "of",
+      "start": 136.18,
+      "end": 136.34
+    },
+    {
+      "text": "illness",
+      "start": 136.34,
+      "end": 136.74
+    },
+    {
+      "text": "with",
+      "start": 136.74,
+      "end": 136.9
+    },
+    {
+      "text": "a",
+      "start": 136.92,
+      "end": 136.95
+    },
+    {
+      "text": "shared",
+      "start": 136.95,
+      "end": 137.3
+    },
+    {
+      "text": "supply",
+      "start": 137.3,
+      "end": 137.86
+    },
+    {
+      "text": "The",
+      "start": 138.18,
+      "end": 138.3
+    },
+    {
+      "text": "significance",
+      "start": 138.3,
+      "end": 138.9
+    },
+    {
+      "text": "lay",
+      "start": 138.98,
+      "end": 139.14
+    },
+    {
+      "text": "in",
+      "start": 139.14,
+      "end": 139.22
+    },
+    {
+      "text": "examining",
+      "start": 139.22,
+      "end": 139.78
+    },
+    {
+      "text": "exposure",
+      "start": 139.78,
+      "end": 140.57999999999998
+    },
+    {
+      "text": "rather",
+      "start": 140.66,
+      "end": 140.9
+    },
+    {
+      "text": "than",
+      "start": 140.9,
+      "end": 141.06
+    },
+    {
+      "text": "assuming",
+      "start": 141.06,
+      "end": 141.54
+    },
+    {
+      "text": "that",
+      "start": 141.54,
+      "end": 141.62
+    },
+    {
+      "text": "an",
+      "start": 141.62,
+      "end": 141.78
+    },
+    {
+      "text": "offensive",
+      "start": 141.78,
+      "end": 142.26
+    },
+    {
+      "text": "atmosphere",
+      "start": 142.26,
+      "end": 142.82
+    },
+    {
+      "text": "explained",
+      "start": 142.82,
+      "end": 143.38
+    },
+    {
+      "text": "everything",
+      "start": 143.38,
+      "end": 143.94
+    },
+    {
+      "text": "The",
+      "start": 144.39999999999998,
+      "end": 144.48
+    },
+    {
+      "text": "removal",
+      "start": 144.48,
+      "end": 144.95999999999998
+    },
+    {
+      "text": "of",
+      "start": 144.95999999999998,
+      "end": 145.11999999999998
+    },
+    {
+      "text": "the",
+      "start": 145.11999999999998,
+      "end": 145.2
+    },
+    {
+      "text": "Broad",
+      "start": 145.2,
+      "end": 145.51999999999998
+    },
+    {
+      "text": "Street",
+      "start": 145.51999999999998,
+      "end": 145.83999999999997
+    },
+    {
+      "text": "pump",
+      "start": 145.83999999999997,
+      "end": 146.07999999999998
+    },
+    {
+      "text": "handle",
+      "start": 146.07999999999998,
+      "end": 146.48
+    },
+    {
+      "text": "became",
+      "start": 146.48,
+      "end": 146.79999999999998
+    },
+    {
+      "text": "a",
+      "start": 146.79999999999998,
+      "end": 146.85999999999999
+    },
+    {
+      "text": "famous",
+      "start": 146.85999999999999,
+      "end": 147.35999999999999
+    },
+    {
+      "text": "image",
+      "start": 147.35999999999999,
+      "end": 147.67999999999998
+    },
+    {
+      "text": "of",
+      "start": 147.67999999999998,
+      "end": 147.76
+    },
+    {
+      "text": "public",
+      "start": 147.76,
+      "end": 148.07999999999998
+    },
+    {
+      "text": "health",
+      "start": 148.07999999999998,
+      "end": 148.39999999999998
+    },
+    {
+      "text": "But",
+      "start": 149.03999999999996,
+      "end": 149.11999999999998
+    },
+    {
+      "text": "the",
+      "start": 149.11999999999998,
+      "end": 149.2
+    },
+    {
+      "text": "Science",
+      "start": 149.2,
+      "end": 149.67999999999998
+    },
+    {
+      "text": "Museum",
+      "start": 149.67999999999998,
+      "end": 150.07999999999998
+    },
+    {
+      "text": "notes",
+      "start": 150.07999999999998,
+      "end": 150.39999999999998
+    },
+    {
+      "text": "that",
+      "start": 150.39999999999998,
+      "end": 150.48
+    },
+    {
+      "text": "the",
+      "start": 150.48,
+      "end": 150.55999999999997
+    },
+    {
+      "text": "worst",
+      "start": 150.55999999999997,
+      "end": 151.03999999999996
+    },
+    {
+      "text": "of",
+      "start": 151.03999999999996,
+      "end": 151.11999999999998
+    },
+    {
+      "text": "the",
+      "start": 151.11999999999998,
+      "end": 151.2
+    },
+    {
+      "text": "outbreak",
+      "start": 151.2,
+      "end": 151.67999999999998
+    },
+    {
+      "text": "had",
+      "start": 151.67999999999998,
+      "end": 151.76
+    },
+    {
+      "text": "already",
+      "start": 151.83999999999997,
+      "end": 152.23999999999998
+    },
+    {
+      "text": "passed",
+      "start": 152.23999999999998,
+      "end": 152.71999999999997
+    },
+    {
+      "text": "by",
+      "start": 152.71999999999997,
+      "end": 152.79999999999998
+    },
+    {
+      "text": "the",
+      "start": 152.79999999999998,
+      "end": 152.87999999999997
+    },
+    {
+      "text": "time",
+      "start": 152.87999999999997,
+      "end": 153.2
+    },
+    {
+      "text": "the",
+      "start": 153.2,
+      "end": 153.27999999999997
+    },
+    {
+      "text": "handle",
+      "start": 153.27999999999997,
+      "end": 153.59999999999997
+    },
+    {
+      "text": "was",
+      "start": 153.59999999999997,
+      "end": 153.76
+    },
+    {
+      "text": "removed",
+      "start": 153.76,
+      "end": 154.31999999999996
+    },
+    {
+      "text": "That",
+      "start": 154.95999999999998,
+      "end": 155.11999999999998
+    },
+    {
+      "text": "qualification",
+      "start": 155.11999999999998,
+      "end": 155.92
+    },
+    {
+      "text": "does",
+      "start": 155.92,
+      "end": 156.07999999999998
+    },
+    {
+      "text": "not",
+      "start": 156.07999999999998,
+      "end": 156.39999999999998
+    },
+    {
+      "text": "make",
+      "start": 156.39999999999998,
+      "end": 156.55999999999997
+    },
+    {
+      "text": "Snow's",
+      "start": 156.55999999999997,
+      "end": 156.95999999999998
+    },
+    {
+      "text": "investigation",
+      "start": 156.95999999999998,
+      "end": 157.67999999999998
+    },
+    {
+      "text": "worthless",
+      "start": 157.67999999999998,
+      "end": 158.31999999999996
+    },
+    {
+      "text": "It",
+      "start": 158.64,
+      "end": 158.79999999999998
+    },
+    {
+      "text": "makes",
+      "start": 158.79999999999998,
+      "end": 159.03999999999996
+    },
+    {
+      "text": "the",
+      "start": 159.03999999999996,
+      "end": 159.2
+    },
+    {
+      "text": "evidence",
+      "start": 159.2,
+      "end": 159.59999999999997
+    },
+    {
+      "text": "more",
+      "start": 159.67999999999998,
+      "end": 159.83999999999997
+    },
+    {
+      "text": "interesting",
+      "start": 159.83999999999997,
+      "end": 160.39999999999998
+    },
+    {
+      "text": "A",
+      "start": 161.03999999999996,
+      "end": 161.11999999999998
+    },
+    {
+      "text": "single",
+      "start": 161.11999999999998,
+      "end": 161.51999999999998
+    },
+    {
+      "text": "dramatic",
+      "start": 161.51999999999998,
+      "end": 162.07999999999998
+    },
+    {
+      "text": "intervention",
+      "start": 162.07999999999998,
+      "end": 162.71999999999997
+    },
+    {
+      "text": "cannot",
+      "start": 162.71999999999997,
+      "end": 163.2
+    },
+    {
+      "text": "stand",
+      "start": 163.2,
+      "end": 163.59999999999997
+    },
+    {
+      "text": "for",
+      "start": 163.59999999999997,
+      "end": 163.76
+    },
+    {
+      "text": "all",
+      "start": 163.83999999999997,
+      "end": 164.07999999999998
+    },
+    {
+      "text": "the",
+      "start": 164.07999999999998,
+      "end": 164.15999999999997
+    },
+    {
+      "text": "work",
+      "start": 164.15999999999997,
+      "end": 164.47999999999996
+    },
+    {
+      "text": "of",
+      "start": 164.47999999999996,
+      "end": 164.64
+    },
+    {
+      "text": "building",
+      "start": 164.64,
+      "end": 165.11999999999998
+    },
+    {
+      "text": "and",
+      "start": 165.11999999999998,
+      "end": 165.2
+    },
+    {
+      "text": "testing",
+      "start": 165.2,
+      "end": 165.67999999999998
+    },
+    {
+      "text": "an",
+      "start": 165.67999999999998,
+      "end": 165.76
+    },
+    {
+      "text": "explanation",
+      "start": 165.76,
+      "end": 166.47999999999996
+    },
+    {
+      "text": "A",
+      "start": 167.03999999999996,
+      "end": 167.11999999999998
+    },
+    {
+      "text": "responsible",
+      "start": 167.11999999999998,
+      "end": 167.83999999999997
+    },
+    {
+      "text": "account",
+      "start": 167.83999999999997,
+      "end": 168.23999999999998
+    },
+    {
+      "text": "must",
+      "start": 168.23999999999998,
+      "end": 168.47999999999996
+    },
+    {
+      "text": "distinguish",
+      "start": 168.47999999999996,
+      "end": 169.03999999999996
+    },
+    {
+      "text": "the",
+      "start": 169.03999999999996,
+      "end": 169.2
+    },
+    {
+      "text": "argument",
+      "start": 169.2,
+      "end": 169.59999999999997
+    },
+    {
+      "text": "about",
+      "start": 169.59999999999997,
+      "end": 169.83999999999997
+    },
+    {
+      "text": "water",
+      "start": 169.83999999999997,
+      "end": 170.23999999999998
+    },
+    {
+      "text": "from",
+      "start": 170.47999999999996,
+      "end": 170.64
+    },
+    {
+      "text": "a",
+      "start": 170.64,
+      "end": 170.71999999999997
+    },
+    {
+      "text": "simplified",
+      "start": 170.71999999999997,
+      "end": 171.35999999999999
+    },
+    {
+      "text": "story",
+      "start": 171.35999999999999,
+      "end": 171.83999999999997
+    },
+    {
+      "text": "in",
+      "start": 171.83999999999997,
+      "end": 172.07999999999998
+    },
+    {
+      "text": "which",
+      "start": 172.07999999999998,
+      "end": 172.23999999999998
+    },
+    {
+      "text": "one",
+      "start": 172.23999999999998,
+      "end": 172.55999999999997
+    },
+    {
+      "text": "action",
+      "start": 172.55999999999997,
+      "end": 173.03999999999996
+    },
+    {
+      "text": "instantly",
+      "start": 173.11999999999998,
+      "end": 173.67999999999998
+    },
+    {
+      "text": "ended",
+      "start": 173.67999999999998,
+      "end": 173.99999999999997
+    },
+    {
+      "text": "an",
+      "start": 173.99999999999997,
+      "end": 174.15999999999997
+    },
+    {
+      "text": "epidemic",
+      "start": 174.15999999999997,
+      "end": 174.79999999999998
+    },
+    {
+      "text": "Snow",
+      "start": 175.21999999999997,
+      "end": 175.53999999999996
+    },
+    {
+      "text": "did",
+      "start": 175.53999999999996,
+      "end": 175.69999999999996
+    },
+    {
+      "text": "not",
+      "start": 175.69999999999996,
+      "end": 175.93999999999997
+    },
+    {
+      "text": "persuade",
+      "start": 175.93999999999997,
+      "end": 176.33999999999997
+    },
+    {
+      "text": "everyone",
+      "start": 176.33999999999997,
+      "end": 176.73999999999998
+    },
+    {
+      "text": "immediately",
+      "start": 176.73999999999998,
+      "end": 177.37999999999997
+    },
+    {
+      "text": "The",
+      "start": 177.85999999999996,
+      "end": 177.93999999999997
+    },
+    {
+      "text": "Science",
+      "start": 177.93999999999997,
+      "end": 178.33999999999997
+    },
+    {
+      "text": "Museum",
+      "start": 178.33999999999997,
+      "end": 178.73999999999998
+    },
+    {
+      "text": "records",
+      "start": 178.73999999999998,
+      "end": 179.13999999999996
+    },
+    {
+      "text": "that",
+      "start": 179.13999999999996,
+      "end": 179.21999999999997
+    },
+    {
+      "text": "important",
+      "start": 179.21999999999997,
+      "end": 179.69999999999996
+    },
+    {
+      "text": "figures",
+      "start": 179.69999999999996,
+      "end": 180.17999999999998
+    },
+    {
+      "text": "accepted",
+      "start": 180.17999999999998,
+      "end": 180.65999999999997
+    },
+    {
+      "text": "aspects",
+      "start": 180.65999999999997,
+      "end": 181.21999999999997
+    },
+    {
+      "text": "of",
+      "start": 181.21999999999997,
+      "end": 181.29999999999998
+    },
+    {
+      "text": "his",
+      "start": 181.29999999999998,
+      "end": 181.45999999999998
+    },
+    {
+      "text": "data",
+      "start": 181.45999999999998,
+      "end": 181.77999999999997
+    },
+    {
+      "text": "while",
+      "start": 182.01999999999998,
+      "end": 182.17999999999998
+    },
+    {
+      "text": "rejecting",
+      "start": 182.17999999999998,
+      "end": 182.73999999999998
+    },
+    {
+      "text": "his",
+      "start": 182.73999999999998,
+      "end": 182.89999999999998
+    },
+    {
+      "text": "explanation",
+      "start": 182.89999999999998,
+      "end": 183.61999999999998
+    },
+    {
+      "text": "Scientific",
+      "start": 184.25999999999996,
+      "end": 184.89999999999998
+    },
+    {
+      "text": "arguments",
+      "start": 184.89999999999998,
+      "end": 185.37999999999997
+    },
+    {
+      "text": "are",
+      "start": 185.37999999999997,
+      "end": 185.45999999999998
+    },
+    {
+      "text": "not",
+      "start": 185.45999999999998,
+      "end": 185.77999999999997
+    },
+    {
+      "text": "settled",
+      "start": 185.77999999999997,
+      "end": 186.17999999999998
+    },
+    {
+      "text": "simply",
+      "start": 186.17999999999998,
+      "end": 186.49999999999997
+    },
+    {
+      "text": "because",
+      "start": 186.49999999999997,
+      "end": 186.81999999999996
+    },
+    {
+      "text": "later",
+      "start": 186.81999999999996,
+      "end": 187.21999999999997
+    },
+    {
+      "text": "audiences",
+      "start": 187.21999999999997,
+      "end": 187.77999999999997
+    },
+    {
+      "text": "know",
+      "start": 187.77999999999997,
+      "end": 188.01999999999998
+    },
+    {
+      "text": "which",
+      "start": 188.01999999999998,
+      "end": 188.33999999999997
+    },
+    {
+      "text": "conclusion",
+      "start": 188.33999999999997,
+      "end": 188.89999999999998
+    },
+    {
+      "text": "became",
+      "start": 188.89999999999998,
+      "end": 189.13999999999996
+    },
+    {
+      "text": "accepted",
+      "start": 189.13999999999996,
+      "end": 189.69999999999996
+    },
+    {
+      "text": "Evidence",
+      "start": 190.33999999999997,
+      "end": 190.73999999999998
+    },
+    {
+      "text": "has",
+      "start": 190.73999999999998,
+      "end": 190.97999999999996
+    },
+    {
+      "text": "to",
+      "start": 190.97999999999996,
+      "end": 191.05999999999997
+    },
+    {
+      "text": "be",
+      "start": 191.05999999999997,
+      "end": 191.13999999999996
+    },
+    {
+      "text": "interpreted",
+      "start": 191.13999999999996,
+      "end": 191.77999999999997
+    },
+    {
+      "text": "within",
+      "start": 191.77999999999997,
+      "end": 192.09999999999997
+    },
+    {
+      "text": "institutions",
+      "start": 192.09999999999997,
+      "end": 192.97999999999996
+    },
+    {
+      "text": "and",
+      "start": 192.97999999999996,
+      "end": 193.05999999999997
+    },
+    {
+      "text": "habits",
+      "start": 193.05999999999997,
+      "end": 193.53999999999996
+    },
+    {
+      "text": "of",
+      "start": 193.53999999999996,
+      "end": 193.61999999999998
+    },
+    {
+      "text": "thought",
+      "start": 193.61999999999998,
+      "end": 194.01999999999998
+    },
+    {
+      "text": "In",
+      "start": 194.57999999999998,
+      "end": 194.73999999999998
+    },
+    {
+      "text": "this",
+      "start": 194.73999999999998,
+      "end": 194.89999999999998
+    },
+    {
+      "text": "case",
+      "start": 194.89999999999998,
+      "end": 195.29999999999995
+    },
+    {
+      "text": "the",
+      "start": 195.45999999999998,
+      "end": 195.53999999999996
+    },
+    {
+      "text": "consequences",
+      "start": 195.53999999999996,
+      "end": 196.25999999999996
+    },
+    {
+      "text": "were",
+      "start": 196.25999999999996,
+      "end": 196.41999999999996
+    },
+    {
+      "text": "practical",
+      "start": 196.41999999999996,
+      "end": 197.05999999999997
+    },
+    {
+      "text": "Decisions",
+      "start": 197.45999999999998,
+      "end": 197.93999999999997
+    },
+    {
+      "text": "about",
+      "start": 197.93999999999997,
+      "end": 198.17999999999998
+    },
+    {
+      "text": "drainage",
+      "start": 198.17999999999998,
+      "end": 198.81999999999996
+    },
+    {
+      "text": "water",
+      "start": 198.89999999999998,
+      "end": 199.21999999999997
+    },
+    {
+      "text": "supply",
+      "start": 199.21999999999997,
+      "end": 199.69999999999996
+    },
+    {
+      "text": "and",
+      "start": 199.69999999999996,
+      "end": 199.85999999999996
+    },
+    {
+      "text": "disease",
+      "start": 199.85999999999996,
+      "end": 200.17999999999998
+    },
+    {
+      "text": "prevention",
+      "start": 200.17999999999998,
+      "end": 200.81999999999996
+    },
+    {
+      "text": "depended",
+      "start": 200.97999999999996,
+      "end": 201.45999999999998
+    },
+    {
+      "text": "partly",
+      "start": 201.45999999999998,
+      "end": 201.85999999999996
+    },
+    {
+      "text": "on",
+      "start": 201.85999999999996,
+      "end": 202.01999999999998
+    },
+    {
+      "text": "what",
+      "start": 202.01999999999998,
+      "end": 202.17999999999998
+    },
+    {
+      "text": "authorities",
+      "start": 202.17999999999998,
+      "end": 202.65999999999997
+    },
+    {
+      "text": "believed",
+      "start": 202.65999999999997,
+      "end": 203.21999999999997
+    },
+    {
+      "text": "they",
+      "start": 203.21999999999997,
+      "end": 203.29999999999995
+    },
+    {
+      "text": "were",
+      "start": 203.29999999999995,
+      "end": 203.37999999999997
+    },
+    {
+      "text": "trying",
+      "start": 203.37999999999997,
+      "end": 203.69999999999996
+    },
+    {
+      "text": "to",
+      "start": 203.77999999999997,
+      "end": 203.85999999999996
+    },
+    {
+      "text": "remove",
+      "start": 203.85999999999996,
+      "end": 204.41999999999996
+    },
+    {
+      "text": "interrupt",
+      "start": 204.57999999999998,
+      "end": 205.14
+    },
+    {
+      "text": "or",
+      "start": 205.14,
+      "end": 205.29999999999995
+    },
+    {
+      "text": "avoid",
+      "start": 205.29999999999995,
+      "end": 205.77999999999997
+    },
+    {
+      "text": "Then",
+      "start": 206.25999999999996,
+      "end": 206.49999999999997
+    },
+    {
+      "text": "came",
+      "start": 206.49999999999997,
+      "end": 206.73999999999995
+    },
+    {
+      "text": "the",
+      "start": 206.73999999999995,
+      "end": 206.81999999999996
+    },
+    {
+      "text": "hot",
+      "start": 206.81999999999996,
+      "end": 207.13999999999996
+    },
+    {
+      "text": "summer",
+      "start": 207.13999999999996,
+      "end": 207.45999999999995
+    },
+    {
+      "text": "of",
+      "start": 207.45999999999995,
+      "end": 207.53999999999996
+    },
+    {
+      "text": "eighteen",
+      "start": 207.61999999999998,
+      "end": 208.01999999999995
+    },
+    {
+      "text": "fifty",
+      "start": 208.01999999999995,
+      "end": 208.41999999999996
+    },
+    {
+      "text": "eight",
+      "start": 208.41999999999996,
+      "end": 208.65999999999997
+    },
+    {
+      "text": "The",
+      "start": 209.13999999999996,
+      "end": 209.21999999999997
+    },
+    {
+      "text": "Thames's",
+      "start": 209.21999999999997,
+      "end": 209.69999999999996
+    },
+    {
+      "text": "condition",
+      "start": 209.69999999999996,
+      "end": 210.17999999999995
+    },
+    {
+      "text": "intruded",
+      "start": 210.17999999999995,
+      "end": 210.73999999999995
+    },
+    {
+      "text": "on",
+      "start": 210.73999999999995,
+      "end": 210.89999999999995
+    },
+    {
+      "text": "Parliament",
+      "start": 210.89999999999995,
+      "end": 211.45999999999995
+    },
+    {
+      "text": "helping",
+      "start": 211.69999999999996,
+      "end": 212.01999999999995
+    },
+    {
+      "text": "create",
+      "start": 212.01999999999995,
+      "end": 212.33999999999997
+    },
+    {
+      "text": "political",
+      "start": 212.33999999999997,
+      "end": 212.81999999999996
+    },
+    {
+      "text": "urgency",
+      "start": 212.89999999999995,
+      "end": 213.37999999999997
+    },
+    {
+      "text": "for",
+      "start": 213.37999999999997,
+      "end": 213.60999999999996
+    },
+    {
+      "text": "a",
+      "start": 213.60999999999996,
+      "end": 213.66999999999996
+    },
+    {
+      "text": "new",
+      "start": 213.66999999999996,
+      "end": 213.85999999999996
+    },
+    {
+      "text": "sewer",
+      "start": 213.85999999999996,
+      "end": 214.25999999999996
+    },
+    {
+      "text": "network",
+      "start": 214.25999999999996,
+      "end": 214.65999999999997
+    },
+    {
+      "text": "Fear",
+      "start": 215.29999999999995,
+      "end": 215.53999999999996
+    },
+    {
+      "text": "of",
+      "start": 215.53999999999996,
+      "end": 215.69999999999996
+    },
+    {
+      "text": "foul",
+      "start": 215.69999999999996,
+      "end": 216.01999999999995
+    },
+    {
+      "text": "air",
+      "start": 216.01999999999995,
+      "end": 216.25999999999996
+    },
+    {
+      "text": "played",
+      "start": 216.25999999999996,
+      "end": 216.57999999999996
+    },
+    {
+      "text": "a",
+      "start": 216.57999999999996,
+      "end": 216.63999999999996
+    },
+    {
+      "text": "role",
+      "start": 216.63999999999996,
+      "end": 216.89999999999998
+    },
+    {
+      "text": "in",
+      "start": 216.89999999999998,
+      "end": 216.97999999999996
+    },
+    {
+      "text": "the",
+      "start": 216.97999999999996,
+      "end": 217.05999999999997
+    },
+    {
+      "text": "response",
+      "start": 217.05999999999997,
+      "end": 217.69999999999996
+    },
+    {
+      "text": "Yet",
+      "start": 218.09999999999997,
+      "end": 218.25999999999996
+    },
+    {
+      "text": "the",
+      "start": 218.25999999999996,
+      "end": 218.33999999999997
+    },
+    {
+      "text": "engineering",
+      "start": 218.33999999999997,
+      "end": 218.89999999999998
+    },
+    {
+      "text": "that",
+      "start": 218.89999999999998,
+      "end": 218.97999999999996
+    },
+    {
+      "text": "followed",
+      "start": 218.97999999999996,
+      "end": 219.45999999999995
+    },
+    {
+      "text": "could",
+      "start": 219.45999999999995,
+      "end": 219.61999999999995
+    },
+    {
+      "text": "reduce",
+      "start": 219.61999999999995,
+      "end": 220.01999999999995
+    },
+    {
+      "text": "contamination",
+      "start": 220.01999999999995,
+      "end": 220.81999999999996
+    },
+    {
+      "text": "even",
+      "start": 220.89999999999998,
+      "end": 221.21999999999997
+    },
+    {
+      "text": "when",
+      "start": 221.21999999999997,
+      "end": 221.29999999999995
+    },
+    {
+      "text": "the",
+      "start": 221.29999999999995,
+      "end": 221.37999999999997
+    },
+    {
+      "text": "reasoning",
+      "start": 221.37999999999997,
+      "end": 221.85999999999996
+    },
+    {
+      "text": "behind",
+      "start": 221.85999999999996,
+      "end": 222.17999999999995
+    },
+    {
+      "text": "public",
+      "start": 222.17999999999995,
+      "end": 222.49999999999997
+    },
+    {
+      "text": "demand",
+      "start": 222.49999999999997,
+      "end": 222.89999999999998
+    },
+    {
+      "text": "was",
+      "start": 222.89999999999998,
+      "end": 223.05999999999997
+    },
+    {
+      "text": "incomplete",
+      "start": 223.05999999999997,
+      "end": 223.77999999999997
+    },
+    {
+      "text": "This",
+      "start": 224.33999999999997,
+      "end": 224.49999999999997
+    },
+    {
+      "text": "is",
+      "start": 224.49999999999997,
+      "end": 224.57999999999996
+    },
+    {
+      "text": "not",
+      "start": 224.57999999999996,
+      "end": 224.81999999999996
+    },
+    {
+      "text": "a",
+      "start": 224.81999999999996,
+      "end": 224.89999999999998
+    },
+    {
+      "text": "reason",
+      "start": 224.89999999999998,
+      "end": 225.21999999999997
+    },
+    {
+      "text": "to",
+      "start": 225.24999999999997,
+      "end": 225.36999999999995
+    },
+    {
+      "text": "dismiss",
+      "start": 225.36999999999995,
+      "end": 225.85999999999996
+    },
+    {
+      "text": "medical",
+      "start": 225.85999999999996,
+      "end": 226.25999999999996
+    },
+    {
+      "text": "explanation",
+      "start": 226.25999999999996,
+      "end": 226.89999999999998
+    },
+    {
+      "text": "It",
+      "start": 227.21999999999997,
+      "end": 227.37999999999997
+    },
+    {
+      "text": "is",
+      "start": 227.37999999999997,
+      "end": 227.45999999999995
+    },
+    {
+      "text": "a",
+      "start": 227.45999999999995,
+      "end": 227.53999999999996
+    },
+    {
+      "text": "reason",
+      "start": 227.53999999999996,
+      "end": 227.88999999999996
+    },
+    {
+      "text": "to",
+      "start": 227.88999999999996,
+      "end": 227.97999999999996
+    },
+    {
+      "text": "see",
+      "start": 227.97999999999996,
+      "end": 228.17999999999995
+    },
+    {
+      "text": "how",
+      "start": 228.17999999999995,
+      "end": 228.33999999999997
+    },
+    {
+      "text": "politics",
+      "start": 228.33999999999997,
+      "end": 229.13999999999996
+    },
+    {
+      "text": "engineering",
+      "start": 229.21999999999997,
+      "end": 229.85999999999996
+    },
+    {
+      "text": "and",
+      "start": 229.85999999999996,
+      "end": 230.01999999999995
+    },
+    {
+      "text": "medicine",
+      "start": 230.01999999999995,
+      "end": 230.49999999999997
+    },
+    {
+      "text": "can",
+      "start": 230.49999999999997,
+      "end": 230.65999999999997
+    },
+    {
+      "text": "move",
+      "start": 230.65999999999997,
+      "end": 230.89999999999998
+    },
+    {
+      "text": "at",
+      "start": 230.89999999999998,
+      "end": 231.05999999999997
+    },
+    {
+      "text": "different",
+      "start": 231.05999999999997,
+      "end": 231.37999999999997
+    },
+    {
+      "text": "speeds",
+      "start": 231.37999999999997,
+      "end": 231.85999999999996
+    },
+    {
+      "text": "while",
+      "start": 231.93999999999997,
+      "end": 232.09999999999997
+    },
+    {
+      "text": "responding",
+      "start": 232.09999999999997,
+      "end": 232.65999999999997
+    },
+    {
+      "text": "to",
+      "start": 232.68999999999997,
+      "end": 232.77999999999997
+    },
+    {
+      "text": "the",
+      "start": 232.77999999999997,
+      "end": 232.81999999999996
+    },
+    {
+      "text": "same",
+      "start": 232.81999999999996,
+      "end": 233.13999999999996
+    },
+    {
+      "text": "crisis",
+      "start": 233.13999999999996,
+      "end": 233.77999999999997
+    },
+    {
+      "text": "Joseph",
+      "start": 234.23999999999995,
+      "end": 234.63999999999996
+    },
+    {
+      "text": "Bazalgette's",
+      "start": 234.63999999999996,
+      "end": 235.27999999999994
+    },
+    {
+      "text": "network",
+      "start": 235.27999999999994,
+      "end": 235.75999999999996
+    },
+    {
+      "text": "intercepted",
+      "start": 235.75999999999996,
+      "end": 236.31999999999996
+    },
+    {
+      "text": "flows",
+      "start": 236.31999999999996,
+      "end": 236.71999999999994
+    },
+    {
+      "text": "from",
+      "start": 236.71999999999994,
+      "end": 236.95999999999995
+    },
+    {
+      "text": "existing",
+      "start": 236.95999999999995,
+      "end": 237.43999999999994
+    },
+    {
+      "text": "drains",
+      "start": 237.43999999999994,
+      "end": 237.91999999999996
+    },
+    {
+      "text": "and",
+      "start": 238.15999999999994,
+      "end": 238.31999999999996
+    },
+    {
+      "text": "carried",
+      "start": 238.31999999999996,
+      "end": 238.63999999999996
+    },
+    {
+      "text": "waste",
+      "start": 238.63999999999996,
+      "end": 239.03999999999996
+    },
+    {
+      "text": "away",
+      "start": 239.03999999999996,
+      "end": 239.27999999999994
+    },
+    {
+      "text": "from",
+      "start": 239.27999999999994,
+      "end": 239.51999999999995
+    },
+    {
+      "text": "central",
+      "start": 239.51999999999995,
+      "end": 239.83999999999995
+    },
+    {
+      "text": "London",
+      "start": 239.83999999999995,
+      "end": 240.23999999999995
+    },
+    {
+      "text": "Larger",
+      "start": 240.95999999999995,
+      "end": 241.43999999999994
+    },
+    {
+      "text": "connecting",
+      "start": 241.43999999999994,
+      "end": 241.83999999999995
+    },
+    {
+      "text": "sewers",
+      "start": 241.83999999999995,
+      "end": 242.39999999999995
+    },
+    {
+      "text": "gradients",
+      "start": 242.55999999999995,
+      "end": 243.19999999999996
+    },
+    {
+      "text": "pumping",
+      "start": 243.35999999999996,
+      "end": 243.67999999999995
+    },
+    {
+      "text": "stations",
+      "start": 243.67999999999995,
+      "end": 244.23999999999995
+    },
+    {
+      "text": "and",
+      "start": 244.23999999999995,
+      "end": 244.47999999999996
+    },
+    {
+      "text": "riverfront",
+      "start": 244.47999999999996,
+      "end": 244.95999999999995
+    },
+    {
+      "text": "works",
+      "start": 244.95999999999995,
+      "end": 245.35999999999996
+    },
+    {
+      "text": "made",
+      "start": 245.59999999999997,
+      "end": 245.91999999999996
+    },
+    {
+      "text": "that",
+      "start": 245.91999999999996,
+      "end": 245.99999999999994
+    },
+    {
+      "text": "redirection",
+      "start": 245.99999999999994,
+      "end": 246.63999999999996
+    },
+    {
+      "text": "possible",
+      "start": 246.63999999999996,
+      "end": 247.19999999999996
+    },
+    {
+      "text": "The",
+      "start": 247.91999999999996,
+      "end": 247.99999999999994
+    },
+    {
+      "text": "important",
+      "start": 247.99999999999994,
+      "end": 248.39999999999995
+    },
+    {
+      "text": "relationship",
+      "start": 248.39999999999995,
+      "end": 249.11999999999995
+    },
+    {
+      "text": "was",
+      "start": 249.11999999999995,
+      "end": 249.19999999999996
+    },
+    {
+      "text": "between",
+      "start": 249.19999999999996,
+      "end": 249.67999999999995
+    },
+    {
+      "text": "one",
+      "start": 249.67999999999995,
+      "end": 249.91999999999996
+    },
+    {
+      "text": "local",
+      "start": 249.91999999999996,
+      "end": 250.23999999999995
+    },
+    {
+      "text": "drain",
+      "start": 250.23999999999995,
+      "end": 250.71999999999994
+    },
+    {
+      "text": "and",
+      "start": 250.79999999999995,
+      "end": 250.87999999999994
+    },
+    {
+      "text": "a",
+      "start": 250.87999999999994,
+      "end": 250.95999999999995
+    },
+    {
+      "text": "coordinated",
+      "start": 250.95999999999995,
+      "end": 251.67999999999995
+    },
+    {
+      "text": "system",
+      "start": 251.67999999999995,
+      "end": 252.07999999999996
+    },
+    {
+      "text": "A",
+      "start": 252.71999999999994,
+      "end": 252.79999999999995
+    },
+    {
+      "text": "street",
+      "start": 252.79999999999995,
+      "end": 253.19999999999996
+    },
+    {
+      "text": "could",
+      "start": 253.19999999999996,
+      "end": 253.35999999999996
+    },
+    {
+      "text": "not",
+      "start": 253.35999999999996,
+      "end": 253.59999999999997
+    },
+    {
+      "text": "solve",
+      "start": 253.59999999999997,
+      "end": 253.88999999999996
+    },
+    {
+      "text": "the",
+      "start": 253.88999999999996,
+      "end": 253.97999999999996
+    },
+    {
+      "text": "whole",
+      "start": 253.97999999999996,
+      "end": 254.23999999999995
+    },
+    {
+      "text": "problem",
+      "start": 254.23999999999995,
+      "end": 254.63999999999996
+    },
+    {
+      "text": "on",
+      "start": 254.63999999999996,
+      "end": 254.71999999999994
+    },
+    {
+      "text": "its",
+      "start": 254.71999999999994,
+      "end": 254.87999999999994
+    },
+    {
+      "text": "own",
+      "start": 254.87999999999994,
+      "end": 255.19999999999996
+    },
+    {
+      "text": "Sewage",
+      "start": 255.83999999999995,
+      "end": 256.31999999999994
+    },
+    {
+      "text": "crossed",
+      "start": 256.31999999999994,
+      "end": 256.63999999999993
+    },
+    {
+      "text": "administrative",
+      "start": 256.63999999999993,
+      "end": 257.35999999999996
+    },
+    {
+      "text": "and",
+      "start": 257.35999999999996,
+      "end": 257.43999999999994
+    },
+    {
+      "text": "household",
+      "start": 257.43999999999994,
+      "end": 257.99999999999994
+    },
+    {
+      "text": "boundaries",
+      "start": 257.99999999999994,
+      "end": 258.55999999999995
+    },
+    {
+      "text": "and",
+      "start": 258.87999999999994,
+      "end": 259.03999999999996
+    },
+    {
+      "text": "the",
+      "start": 259.04999999999995,
+      "end": 259.10999999999996
+    },
+    {
+      "text": "response",
+      "start": 259.10999999999996,
+      "end": 259.67999999999995
+    },
+    {
+      "text": "needed",
+      "start": 259.67999999999995,
+      "end": 259.91999999999996
+    },
+    {
+      "text": "a",
+      "start": 259.94999999999993,
+      "end": 259.97999999999996
+    },
+    {
+      "text": "scale",
+      "start": 259.97999999999996,
+      "end": 260.4
+    },
+    {
+      "text": "large",
+      "start": 260.4,
+      "end": 260.79999999999995
+    },
+    {
+      "text": "enough",
+      "start": 260.79999999999995,
+      "end": 261.03
+    },
+    {
+      "text": "to",
+      "start": 261.03,
+      "end": 261.15
+    },
+    {
+      "text": "deal",
+      "start": 261.15,
+      "end": 261.43999999999994
+    },
+    {
+      "text": "with",
+      "start": 261.43999999999994,
+      "end": 261.59999999999997
+    },
+    {
+      "text": "those",
+      "start": 261.59999999999997,
+      "end": 261.75999999999993
+    },
+    {
+      "text": "connections",
+      "start": 261.75999999999993,
+      "end": 262.4
+    },
+    {
+      "text": "rather",
+      "start": 262.63999999999993,
+      "end": 262.9599999999999
+    },
+    {
+      "text": "than",
+      "start": 262.9599999999999,
+      "end": 263.11999999999995
+    },
+    {
+      "text": "merely",
+      "start": 263.11999999999995,
+      "end": 263.43999999999994
+    },
+    {
+      "text": "shift",
+      "start": 263.43999999999994,
+      "end": 263.81999999999994
+    },
+    {
+      "text": "a",
+      "start": 263.81999999999994,
+      "end": 263.87999999999994
+    },
+    {
+      "text": "nuisance",
+      "start": 263.87999999999994,
+      "end": 264.4
+    },
+    {
+      "text": "to",
+      "start": 264.47999999999996,
+      "end": 264.55999999999995
+    },
+    {
+      "text": "another",
+      "start": 264.55999999999995,
+      "end": 264.79999999999995
+    },
+    {
+      "text": "district",
+      "start": 264.79999999999995,
+      "end": 265.35999999999996
+    },
+    {
+      "text": "The",
+      "start": 277.59999999999997,
+      "end": 277.67999999999995
+    },
+    {
+      "text": "system",
+      "start": 277.67999999999995,
+      "end": 278.08
+    },
+    {
+      "text": "opened",
+      "start": 278.08,
+      "end": 278.4
+    },
+    {
+      "text": "in",
+      "start": 278.4,
+      "end": 278.47999999999996
+    },
+    {
+      "text": "eighteen",
+      "start": 278.55999999999995,
+      "end": 278.96
+    },
+    {
+      "text": "sixty",
+      "start": 278.96,
+      "end": 279.28
+    },
+    {
+      "text": "five",
+      "start": 279.28,
+      "end": 279.67999999999995
+    },
+    {
+      "text": "but",
+      "start": 279.99999999999994,
+      "end": 280.15999999999997
+    },
+    {
+      "text": "cholera",
+      "start": 280.15999999999997,
+      "end": 280.64
+    },
+    {
+      "text": "returned",
+      "start": 280.64,
+      "end": 281.03999999999996
+    },
+    {
+      "text": "in",
+      "start": 281.03999999999996,
+      "end": 281.2
+    },
+    {
+      "text": "eighteen",
+      "start": 281.2,
+      "end": 281.59999999999997
+    },
+    {
+      "text": "sixty",
+      "start": 281.59999999999997,
+      "end": 281.91999999999996
+    },
+    {
+      "text": "six",
+      "start": 281.91999999999996,
+      "end": 282.4
+    },
+    {
+      "text": "The",
+      "start": 282.99999999999994,
+      "end": 283.11999999999995
+    },
+    {
+      "text": "Science",
+      "start": 283.11999999999995,
+      "end": 283.52
+    },
+    {
+      "text": "Museum",
+      "start": 283.52,
+      "end": 283.84
+    },
+    {
+      "text": "explains",
+      "start": 283.84,
+      "end": 284.4
+    },
+    {
+      "text": "that",
+      "start": 284.4,
+      "end": 284.47999999999996
+    },
+    {
+      "text": "the",
+      "start": 284.47999999999996,
+      "end": 284.55999999999995
+    },
+    {
+      "text": "victims",
+      "start": 284.55999999999995,
+      "end": 284.96
+    },
+    {
+      "text": "were",
+      "start": 284.96,
+      "end": 285.11999999999995
+    },
+    {
+      "text": "largely",
+      "start": 285.11999999999995,
+      "end": 285.59999999999997
+    },
+    {
+      "text": "in",
+      "start": 285.59999999999997,
+      "end": 285.67999999999995
+    },
+    {
+      "text": "East",
+      "start": 285.76,
+      "end": 286.08
+    },
+    {
+      "text": "London",
+      "start": 286.08,
+      "end": 286.4
+    },
+    {
+      "text": "areas",
+      "start": 286.4,
+      "end": 286.79999999999995
+    },
+    {
+      "text": "not",
+      "start": 286.79999999999995,
+      "end": 287.11999999999995
+    },
+    {
+      "text": "yet",
+      "start": 287.11999999999995,
+      "end": 287.28
+    },
+    {
+      "text": "connected",
+      "start": 287.28,
+      "end": 287.76
+    },
+    {
+      "text": "to",
+      "start": 287.79999999999995,
+      "end": 287.89
+    },
+    {
+      "text": "the",
+      "start": 287.89,
+      "end": 287.99999999999994
+    },
+    {
+      "text": "new",
+      "start": 287.99999999999994,
+      "end": 288.15999999999997
+    },
+    {
+      "text": "network",
+      "start": 288.15999999999997,
+      "end": 288.64
+    },
+    {
+      "text": "where",
+      "start": 288.96,
+      "end": 289.03999999999996
+    },
+    {
+      "text": "contaminated",
+      "start": 289.03999999999996,
+      "end": 289.76
+    },
+    {
+      "text": "water",
+      "start": 289.76,
+      "end": 289.99999999999994
+    },
+    {
+      "text": "remained",
+      "start": 289.99999999999994,
+      "end": 290.47999999999996
+    },
+    {
+      "text": "in",
+      "start": 290.47999999999996,
+      "end": 290.55999999999995
+    },
+    {
+      "text": "use",
+      "start": 290.55999999999995,
+      "end": 291.03999999999996
+    },
+    {
+      "text": "William",
+      "start": 291.67999999999995,
+      "end": 292.08
+    },
+    {
+      "text": "Farr's",
+      "start": 292.08,
+      "end": 292.4
+    },
+    {
+      "text": "work",
+      "start": 292.4,
+      "end": 292.71999999999997
+    },
+    {
+      "text": "on",
+      "start": 292.71999999999997,
+      "end": 292.87999999999994
+    },
+    {
+      "text": "that",
+      "start": 292.87999999999994,
+      "end": 292.96
+    },
+    {
+      "text": "outbreak",
+      "start": 292.96,
+      "end": 293.43999999999994
+    },
+    {
+      "text": "helped",
+      "start": 293.43999999999994,
+      "end": 293.76
+    },
+    {
+      "text": "establish",
+      "start": 293.76,
+      "end": 294.31999999999994
+    },
+    {
+      "text": "the",
+      "start": 294.31999999999994,
+      "end": 294.4
+    },
+    {
+      "text": "force",
+      "start": 294.55999999999995,
+      "end": 294.79999999999995
+    },
+    {
+      "text": "of",
+      "start": 294.79999999999995,
+      "end": 294.88
+    },
+    {
+      "text": "the",
+      "start": 294.88,
+      "end": 294.96
+    },
+    {
+      "text": "waterborne",
+      "start": 294.96,
+      "end": 295.59999999999997
+    },
+    {
+      "text": "explanation",
+      "start": 295.59999999999997,
+      "end": 296.31999999999994
+    },
+    {
+      "text": "The",
+      "start": 296.88,
+      "end": 296.96
+    },
+    {
+      "text": "later",
+      "start": 296.96,
+      "end": 297.28
+    },
+    {
+      "text": "epidemic",
+      "start": 297.28,
+      "end": 297.84
+    },
+    {
+      "text": "is",
+      "start": 297.84,
+      "end": 297.99999999999994
+    },
+    {
+      "text": "therefore",
+      "start": 297.99999999999994,
+      "end": 298.4
+    },
+    {
+      "text": "evidence",
+      "start": 298.47999999999996,
+      "end": 298.88
+    },
+    {
+      "text": "of",
+      "start": 298.88,
+      "end": 299.03999999999996
+    },
+    {
+      "text": "unfinished",
+      "start": 299.03999999999996,
+      "end": 299.59999999999997
+    },
+    {
+      "text": "protection",
+      "start": 299.59999999999997,
+      "end": 300.23999999999995
+    },
+    {
+      "text": "and",
+      "start": 300.4,
+      "end": 300.55999999999995
+    },
+    {
+      "text": "of",
+      "start": 300.55999999999995,
+      "end": 300.64
+    },
+    {
+      "text": "changing",
+      "start": 300.64,
+      "end": 301.11999999999995
+    },
+    {
+      "text": "medical",
+      "start": 301.11999999999995,
+      "end": 301.52
+    },
+    {
+      "text": "understanding",
+      "start": 301.52,
+      "end": 302.23999999999995
+    },
+    {
+      "text": "It",
+      "start": 302.71999999999997,
+      "end": 302.79999999999995
+    },
+    {
+      "text": "prevents",
+      "start": 302.79999999999995,
+      "end": 303.2
+    },
+    {
+      "text": "the",
+      "start": 303.2,
+      "end": 303.28
+    },
+    {
+      "text": "story",
+      "start": 303.28,
+      "end": 303.67999999999995
+    },
+    {
+      "text": "from",
+      "start": 303.67999999999995,
+      "end": 303.84
+    },
+    {
+      "text": "ending",
+      "start": 303.84,
+      "end": 304.15999999999997
+    },
+    {
+      "text": "too",
+      "start": 304.15999999999997,
+      "end": 304.4
+    },
+    {
+      "text": "neatly",
+      "start": 304.4,
+      "end": 304.96
+    },
+    {
+      "text": "at",
+      "start": 304.96,
+      "end": 305.11999999999995
+    },
+    {
+      "text": "a",
+      "start": 305.14,
+      "end": 305.16999999999996
+    },
+    {
+      "text": "ceremonial",
+      "start": 305.16999999999996,
+      "end": 305.84
+    },
+    {
+      "text": "engineering",
+      "start": 305.84,
+      "end": 306.4
+    },
+    {
+      "text": "opening",
+      "start": 306.4,
+      "end": 306.79999999999995
+    },
+    {
+      "text": "These",
+      "start": 307.19999999999993,
+      "end": 307.43999999999994
+    },
+    {
+      "text": "illustrations",
+      "start": 307.43999999999994,
+      "end": 308.0799999999999
+    },
+    {
+      "text": "reconstruct",
+      "start": 308.0799999999999,
+      "end": 308.79999999999995
+    },
+    {
+      "text": "settings",
+      "start": 308.79999999999995,
+      "end": 309.35999999999996
+    },
+    {
+      "text": "rather",
+      "start": 309.43999999999994,
+      "end": 309.67999999999995
+    },
+    {
+      "text": "than",
+      "start": 309.67999999999995,
+      "end": 309.8399999999999
+    },
+    {
+      "text": "reproduce",
+      "start": 309.8399999999999,
+      "end": 310.3999999999999
+    },
+    {
+      "text": "archival",
+      "start": 310.3999999999999,
+      "end": 310.9599999999999
+    },
+    {
+      "text": "photographs",
+      "start": 310.9599999999999,
+      "end": 311.67999999999995
+    },
+    {
+      "text": "A",
+      "start": 312.23999999999995,
+      "end": 312.31999999999994
+    },
+    {
+      "text": "picture",
+      "start": 312.31999999999994,
+      "end": 312.7199999999999
+    },
+    {
+      "text": "of",
+      "start": 312.7199999999999,
+      "end": 312.79999999999995
+    },
+    {
+      "text": "a",
+      "start": 312.8399999999999,
+      "end": 312.8999999999999
+    },
+    {
+      "text": "river",
+      "start": 312.8999999999999,
+      "end": 313.35999999999996
+    },
+    {
+      "text": "or",
+      "start": 313.35999999999996,
+      "end": 313.5199999999999
+    },
+    {
+      "text": "a",
+      "start": 313.5199999999999,
+      "end": 313.5999999999999
+    },
+    {
+      "text": "sewer",
+      "start": 313.5999999999999,
+      "end": 314.0799999999999
+    },
+    {
+      "text": "cannot",
+      "start": 314.0799999999999,
+      "end": 314.4799999999999
+    },
+    {
+      "text": "prove",
+      "start": 314.4799999999999,
+      "end": 314.79999999999995
+    },
+    {
+      "text": "how",
+      "start": 314.79999999999995,
+      "end": 314.9599999999999
+    },
+    {
+      "text": "cholera",
+      "start": 314.9599999999999,
+      "end": 315.43999999999994
+    },
+    {
+      "text": "spread",
+      "start": 315.43999999999994,
+      "end": 315.8399999999999
+    },
+    {
+      "text": "nor",
+      "start": 316.31999999999994,
+      "end": 316.55999999999995
+    },
+    {
+      "text": "can",
+      "start": 316.55999999999995,
+      "end": 316.7199999999999
+    },
+    {
+      "text": "an",
+      "start": 316.7199999999999,
+      "end": 316.87999999999994
+    },
+    {
+      "text": "imagined",
+      "start": 316.87999999999994,
+      "end": 317.35999999999996
+    },
+    {
+      "text": "face",
+      "start": 317.35999999999996,
+      "end": 317.67999999999995
+    },
+    {
+      "text": "stand",
+      "start": 317.67999999999995,
+      "end": 318.0799999999999
+    },
+    {
+      "text": "for",
+      "start": 318.0799999999999,
+      "end": 318.23999999999995
+    },
+    {
+      "text": "a",
+      "start": 318.23999999999995,
+      "end": 318.29999999999995
+    },
+    {
+      "text": "documented",
+      "start": 318.29999999999995,
+      "end": 318.87999999999994
+    },
+    {
+      "text": "victim",
+      "start": 318.87999999999994,
+      "end": 319.35999999999996
+    },
+    {
+      "text": "The",
+      "start": 319.91999999999996,
+      "end": 319.99999999999994
+    },
+    {
+      "text": "factual",
+      "start": 319.99999999999994,
+      "end": 320.4799999999999
+    },
+    {
+      "text": "argument",
+      "start": 320.4799999999999,
+      "end": 320.9599999999999
+    },
+    {
+      "text": "rests",
+      "start": 321.0399999999999,
+      "end": 321.35999999999996
+    },
+    {
+      "text": "on",
+      "start": 321.35999999999996,
+      "end": 321.43999999999994
+    },
+    {
+      "text": "historical",
+      "start": 321.43999999999994,
+      "end": 322.0799999999999
+    },
+    {
+      "text": "evidence",
+      "start": 322.0799999999999,
+      "end": 322.55999999999995
+    },
+    {
+      "text": "about",
+      "start": 322.55999999999995,
+      "end": 322.79999999999995
+    },
+    {
+      "text": "infrastructure",
+      "start": 322.79999999999995,
+      "end": 323.67999999999995
+    },
+    {
+      "text": "exposure",
+      "start": 323.67999999999995,
+      "end": 324.3999999999999
+    },
+    {
+      "text": "and",
+      "start": 324.3999999999999,
+      "end": 324.55999999999995
+    },
+    {
+      "text": "disease",
+      "start": 324.55999999999995,
+      "end": 325.11999999999995
+    },
+    {
+      "text": "Keeping",
+      "start": 325.67999999999995,
+      "end": 325.99999999999994
+    },
+    {
+      "text": "that",
+      "start": 325.99999999999994,
+      "end": 326.1599999999999
+    },
+    {
+      "text": "distinction",
+      "start": 326.1599999999999,
+      "end": 326.7199999999999
+    },
+    {
+      "text": "clear",
+      "start": 326.7199999999999,
+      "end": 327.19999999999993
+    },
+    {
+      "text": "allows",
+      "start": 327.2799999999999,
+      "end": 327.5999999999999
+    },
+    {
+      "text": "the",
+      "start": 327.5999999999999,
+      "end": 327.75999999999993
+    },
+    {
+      "text": "images",
+      "start": 327.75999999999993,
+      "end": 328.1599999999999
+    },
+    {
+      "text": "to",
+      "start": 328.23999999999995,
+      "end": 328.31999999999994
+    },
+    {
+      "text": "explain",
+      "start": 328.31999999999994,
+      "end": 328.79999999999995
+    },
+    {
+      "text": "places",
+      "start": 328.79999999999995,
+      "end": 329.35999999999996
+    },
+    {
+      "text": "without",
+      "start": 329.35999999999996,
+      "end": 329.67999999999995
+    },
+    {
+      "text": "giving",
+      "start": 329.67999999999995,
+      "end": 329.91999999999996
+    },
+    {
+      "text": "them",
+      "start": 329.91999999999996,
+      "end": 330.0799999999999
+    },
+    {
+      "text": "an",
+      "start": 330.0799999999999,
+      "end": 330.1599999999999
+    },
+    {
+      "text": "authority",
+      "start": 330.1599999999999,
+      "end": 330.7199999999999
+    },
+    {
+      "text": "they",
+      "start": 330.7199999999999,
+      "end": 330.87999999999994
+    },
+    {
+      "text": "do",
+      "start": 330.87999999999994,
+      "end": 331.0399999999999
+    },
+    {
+      "text": "not",
+      "start": 331.0399999999999,
+      "end": 331.2799999999999
+    },
+    {
+      "text": "possess",
+      "start": 331.2799999999999,
+      "end": 331.8399999999999
+    },
+    {
+      "text": "In",
+      "start": 332.31999999999994,
+      "end": 332.4799999999999
+    },
+    {
+      "text": "a",
+      "start": 332.48999999999995,
+      "end": 332.5199999999999
+    },
+    {
+      "text": "story",
+      "start": 332.5199999999999,
+      "end": 332.87999999999994
+    },
+    {
+      "text": "about",
+      "start": 332.87999999999994,
+      "end": 333.11999999999995
+    },
+    {
+      "text": "mistaken",
+      "start": 333.11999999999995,
+      "end": 333.5999999999999
+    },
+    {
+      "text": "explanations",
+      "start": 333.5999999999999,
+      "end": 334.3999999999999
+    },
+    {
+      "text": "the",
+      "start": 334.7199999999999,
+      "end": 334.79999999999995
+    },
+    {
+      "text": "method",
+      "start": 334.79999999999995,
+      "end": 335.11999999999995
+    },
+    {
+      "text": "of",
+      "start": 335.11999999999995,
+      "end": 335.2799999999999
+    },
+    {
+      "text": "telling",
+      "start": 335.2799999999999,
+      "end": 335.66999999999996
+    },
+    {
+      "text": "the",
+      "start": 335.66999999999996,
+      "end": 335.75999999999993
+    },
+    {
+      "text": "story",
+      "start": 335.75999999999993,
+      "end": 336.1599999999999
+    },
+    {
+      "text": "deserves",
+      "start": 336.1599999999999,
+      "end": 336.55999999999995
+    },
+    {
+      "text": "particular",
+      "start": 336.55999999999995,
+      "end": 337.19999999999993
+    },
+    {
+      "text": "care",
+      "start": 337.19999999999993,
+      "end": 337.5999999999999
+    },
+    {
+      "text": "The",
+      "start": 338.0199999999999,
+      "end": 338.1099999999999
+    },
+    {
+      "text": "Great",
+      "start": 338.1099999999999,
+      "end": 338.43999999999994
+    },
+    {
+      "text": "Stink",
+      "start": 338.43999999999994,
+      "end": 338.8299999999999
+    },
+    {
+      "text": "asks",
+      "start": 338.8599999999999,
+      "end": 339.24999999999994
+    },
+    {
+      "text": "us",
+      "start": 339.24999999999994,
+      "end": 339.36999999999995
+    },
+    {
+      "text": "to",
+      "start": 339.36999999999995,
+      "end": 339.48999999999995
+    },
+    {
+      "text": "look",
+      "start": 339.48999999999995,
+      "end": 339.69999999999993
+    },
+    {
+      "text": "beyond",
+      "start": 339.69999999999993,
+      "end": 340.11999999999995
+    },
+    {
+      "text": "what",
+      "start": 340.11999999999995,
+      "end": 340.2699999999999
+    },
+    {
+      "text": "disgust",
+      "start": 340.2699999999999,
+      "end": 340.80999999999995
+    },
+    {
+      "text": "makes",
+      "start": 340.80999999999995,
+      "end": 341.0799999999999
+    },
+    {
+      "text": "obvious.",
+      "start": 341.0799999999999,
+      "end": 341.6499999999999
+    },
+    {
+      "text": "Smell",
+      "start": 342.12999999999994,
+      "end": 342.5799999999999
+    },
+    {
+      "text": "helped",
+      "start": 342.5799999999999,
+      "end": 342.81999999999994
+    },
+    {
+      "text": "draw",
+      "start": 342.81999999999994,
+      "end": 343.05999999999995
+    },
+    {
+      "text": "attention",
+      "start": 343.05999999999995,
+      "end": 343.4799999999999
+    },
+    {
+      "text": "to",
+      "start": 343.4799999999999,
+      "end": 343.62999999999994
+    },
+    {
+      "text": "a",
+      "start": 343.62999999999994,
+      "end": 343.6599999999999
+    },
+    {
+      "text": "crisis,",
+      "start": 343.6599999999999,
+      "end": 344.2899999999999
+    },
+    {
+      "text": "but",
+      "start": 344.5299999999999,
+      "end": 344.7099999999999
+    },
+    {
+      "text": "understanding",
+      "start": 344.7099999999999,
+      "end": 345.30999999999995
+    },
+    {
+      "text": "the",
+      "start": 345.30999999999995,
+      "end": 345.3999999999999
+    },
+    {
+      "text": "path",
+      "start": 345.3999999999999,
+      "end": 345.75999999999993
+    },
+    {
+      "text": "of",
+      "start": 345.75999999999993,
+      "end": 345.8499999999999
+    },
+    {
+      "text": "infection",
+      "start": 345.8499999999999,
+      "end": 346.4199999999999
+    },
+    {
+      "text": "required",
+      "start": 346.4199999999999,
+      "end": 346.8999999999999
+    },
+    {
+      "text": "other",
+      "start": 346.92999999999995,
+      "end": 347.1699999999999
+    },
+    {
+      "text": "kinds",
+      "start": 347.1699999999999,
+      "end": 347.4699999999999
+    },
+    {
+      "text": "of",
+      "start": 347.4699999999999,
+      "end": 347.55999999999995
+    },
+    {
+      "text": "investigation.",
+      "start": 347.55999999999995,
+      "end": 348.3399999999999
+    },
+    {
+      "text": "The",
+      "start": 348.81999999999994,
+      "end": 348.93999999999994
+    },
+    {
+      "text": "lasting",
+      "start": 348.93999999999994,
+      "end": 349.4199999999999
+    },
+    {
+      "text": "achievement",
+      "start": 349.4199999999999,
+      "end": 349.8999999999999
+    },
+    {
+      "text": "involved",
+      "start": 349.92999999999995,
+      "end": 350.31999999999994
+    },
+    {
+      "text": "collecting",
+      "start": 350.31999999999994,
+      "end": 350.7999999999999
+    },
+    {
+      "text": "evidence,",
+      "start": 350.7999999999999,
+      "end": 351.36999999999995
+    },
+    {
+      "text": "changing",
+      "start": 351.5199999999999,
+      "end": 351.99999999999994
+    },
+    {
+      "text": "infrastructure",
+      "start": 351.99999999999994,
+      "end": 352.74999999999994
+    },
+    {
+      "text": "and",
+      "start": 352.92999999999995,
+      "end": 353.0799999999999
+    },
+    {
+      "text": "extending",
+      "start": 353.0799999999999,
+      "end": 353.5899999999999
+    },
+    {
+      "text": "protection",
+      "start": 353.5899999999999,
+      "end": 354.12999999999994
+    },
+    {
+      "text": "across",
+      "start": 354.12999999999994,
+      "end": 354.4599999999999
+    },
+    {
+      "text": "the",
+      "start": 354.4599999999999,
+      "end": 354.5799999999999
+    },
+    {
+      "text": "city.",
+      "start": 354.5799999999999,
+      "end": 354.93999999999994
+    },
+    {
+      "text": "London",
+      "start": 355.4799999999999,
+      "end": 355.8999999999999
+    },
+    {
+      "text": "needed",
+      "start": 355.8999999999999,
+      "end": 356.19999999999993
+    },
+    {
+      "text": "a",
+      "start": 356.19999999999993,
+      "end": 356.25999999999993
+    },
+    {
+      "text": "river",
+      "start": 356.25999999999993,
+      "end": 356.5899999999999
+    },
+    {
+      "text": "it",
+      "start": 356.5899999999999,
+      "end": 356.67999999999995
+    },
+    {
+      "text": "could",
+      "start": 356.67999999999995,
+      "end": 356.8599999999999
+    },
+    {
+      "text": "live",
+      "start": 356.8599999999999,
+      "end": 357.0999999999999
+    },
+    {
+      "text": "beside",
+      "start": 357.0999999999999,
+      "end": 357.6099999999999
+    },
+    {
+      "text": "and",
+      "start": 357.69999999999993,
+      "end": 357.87999999999994
+    },
+    {
+      "text": "water",
+      "start": 357.87999999999994,
+      "end": 358.17999999999995
+    },
+    {
+      "text": "it",
+      "start": 358.17999999999995,
+      "end": 358.2699999999999
+    },
+    {
+      "text": "could",
+      "start": 358.3299999999999,
+      "end": 358.50999999999993
+    },
+    {
+      "text": "use",
+      "start": 358.50999999999993,
+      "end": 358.74999999999994
+    },
+    {
+      "text": "safely.",
+      "start": 358.74999999999994,
+      "end": 359.25999999999993
+    },
+    {
+      "text": "How",
+      "start": 359.7699999999999,
+      "end": 359.9799999999999
+    },
+    {
+      "text": "often",
+      "start": 359.9799999999999,
+      "end": 360.2799999999999
+    },
+    {
+      "text": "do",
+      "start": 360.2799999999999,
+      "end": 360.36999999999995
+    },
+    {
+      "text": "we",
+      "start": 360.36999999999995,
+      "end": 360.4899999999999
+    },
+    {
+      "text": "recognise",
+      "start": 360.4899999999999,
+      "end": 361.0299999999999
+    },
+    {
+      "text": "a",
+      "start": 361.0299999999999,
+      "end": 361.05999999999995
+    },
+    {
+      "text": "problem",
+      "start": 361.05999999999995,
+      "end": 361.5399999999999
+    },
+    {
+      "text": "through",
+      "start": 361.5399999999999,
+      "end": 361.7199999999999
+    },
+    {
+      "text": "its",
+      "start": 361.7199999999999,
+      "end": 361.86999999999995
+    },
+    {
+      "text": "most",
+      "start": 361.86999999999995,
+      "end": 362.13999999999993
+    },
+    {
+      "text": "noticeable",
+      "start": 362.13999999999993,
+      "end": 362.7099999999999
+    },
+    {
+      "text": "symptom",
+      "start": 362.7099999999999,
+      "end": 363.24999999999994
+    },
+    {
+      "text": "while",
+      "start": 363.4599999999999,
+      "end": 363.6699999999999
+    },
+    {
+      "text": "its",
+      "start": 363.6699999999999,
+      "end": 363.7899999999999
+    },
+    {
+      "text": "most",
+      "start": 363.7899999999999,
+      "end": 364.05999999999995
+    },
+    {
+      "text": "important",
+      "start": 364.05999999999995,
+      "end": 364.56999999999994
+    },
+    {
+      "text": "mechanism",
+      "start": 364.56999999999994,
+      "end": 365.13999999999993
+    },
+    {
+      "text": "remains",
+      "start": 365.13999999999993,
+      "end": 365.49999999999994
+    },
+    {
+      "text": "hidden?",
+      "start": 365.49999999999994,
+      "end": 365.88999999999993
+    }
+  ],
+  "montages": [
+    {
+      "start": 265.59999999999997,
+      "end": 277.59999999999997
+    }
+  ],
+  "music": "07_BACKGROUND_MUSIC/imported/ElevenLabs_audio_elevenlabs-music-v2-5_Original Middle_2026-12-08T17_25_30.mp3",
+  "sfx": [
+    {
+      "path": "08_SOUND_EFFECTS/imported/soundreality-wind-blowing-457954.mp3",
+      "start": 0,
+      "gain_db": -30
+    }
+  ],
+  "historical_reviewed": true,
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 3.494736842105263,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "Could a city improve its health while misunderstanding part of the danger",
+      "montage": false,
+      "motion": "push",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 3.494736842105263,
+      "end": 6.989473684210526,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/parliament.png",
+      "narration_reference": "The Great Stink of eighteen fifty eight raises that uncomfortable",
+      "montage": false,
+      "motion": "track",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 6.989473684210526,
+      "end": 10.484210526315788,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/pump.png",
+      "narration_reference": "question London's Thames was heavily polluted",
+      "montage": false,
+      "motion": "pull",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 10.484210526315788,
+      "end": 13.978947368421052,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "and summer heat made the smell unbearable Many",
+      "montage": false,
+      "motion": "vertical",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 13.978947368421052,
+      "end": 17.47368421052631,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/parliament.png",
+      "narration_reference": "feared that foul air spread disease Yet cholera's connection",
+      "montage": false,
+      "motion": "drift",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 17.47368421052631,
+      "end": 20.968421052631577,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/pump.png",
+      "narration_reference": "with contaminated water was the crucial medical issue",
+      "montage": false,
+      "motion": "push",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 20.968421052631577,
+      "end": 24.463157894736838,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "The story brings together a visible crisis an invisible",
+      "montage": false,
+      "motion": "track",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 24.463157894736838,
+      "end": 27.957894736842103,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/parliament.png",
+      "narration_reference": "route of infection and decisions that helped protect people before every",
+      "montage": false,
+      "motion": "pull",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 27.957894736842103,
+      "end": 31.452631578947365,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/pump.png",
+      "narration_reference": "argument about disease had been settled Start by separating three",
+      "montage": false,
+      "motion": "vertical",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 31.452631578947365,
+      "end": 34.94736842105262,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "things that can become blurred in a dramatic retelling",
+      "montage": false,
+      "motion": "drift",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 34.94736842105262,
+      "end": 38.442105263157885,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "There was a polluted river There was an offensive smell intensified",
+      "montage": false,
+      "motion": "push",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 38.442105263157885,
+      "end": 41.93684210526315,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "by hot weather And there were recurring outbreaks of cholera in",
+      "montage": false,
+      "motion": "track",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 41.93684210526315,
+      "end": 45.431578947368415,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "nineteenth century London These were connected parts of the city's",
+      "montage": false,
+      "motion": "pull",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 45.431578947368415,
+      "end": 48.926315789473676,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "sanitary failure but they were not identical events",
+      "montage": false,
+      "motion": "vertical",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 48.926315789473676,
+      "end": 52.42105263157894,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "The Great Stink should not be narrated as though every death in an earlier",
+      "montage": false,
+      "motion": "drift",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 52.42105263157894,
+      "end": 55.91578947368421,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "cholera epidemic happened during the hot summer of eighteen fifty",
+      "montage": false,
+      "motion": "push",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 55.91578947368421,
+      "end": 59.41052631578947,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "eight The Science Museum describes a capital overwhelmed by the",
+      "montage": false,
+      "motion": "track",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 59.41052631578947,
+      "end": 62.90526315789473,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/pump.png",
+      "narration_reference": "waste produced by its growing population. Human waste could",
+      "montage": false,
+      "motion": "pull",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 62.90526315789473,
+      "end": 66.39999999999999,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "accumulate around homes, overflow from cesspits and enter",
+      "montage": false,
+      "motion": "vertical",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 66.39999999999999,
+      "end": 69.89473684210525,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "waterways. Attempts to remove it more efficiently from streets",
+      "montage": false,
+      "motion": "drift",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 69.89473684210525,
+      "end": 73.38947368421051,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/pump.png",
+      "narration_reference": "and courtyards could send more raw sewage into the Thames.",
+      "montage": false,
+      "motion": "push",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 73.38947368421051,
+      "end": 76.88421052631577,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "This exposes a practical trap. Making one place",
+      "montage": false,
+      "motion": "track",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 76.88421052631577,
+      "end": 80.37894736842104,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "look cleaner does not guarantee that a community is safer if",
+      "montage": false,
+      "motion": "pull",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 80.37894736842104,
+      "end": 83.8736842105263,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/pump.png",
+      "narration_reference": "the waste is simply transferred into a resource on which other people depend.",
+      "montage": false,
+      "motion": "vertical",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 83.8736842105263,
+      "end": 87.36842105263156,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "Supporters of miasma theory associated disease",
+      "montage": false,
+      "motion": "drift",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 87.36842105263156,
+      "end": 90.86315789473683,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "with unhealthy air Removing bad smells therefore seemed",
+      "montage": false,
+      "motion": "push",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 90.86315789473683,
+      "end": 94.35789473684208,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "like a direct attack on the cause of illness It is easy",
+      "montage": false,
+      "motion": "track",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 94.35789473684208,
+      "end": 97.85263157894735,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "with hindsight to treat that belief as nothing more than foolishness",
+      "montage": false,
+      "motion": "pull",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 97.85263157894735,
+      "end": 101.34736842105262,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "A more careful account asks what observers could see",
+      "montage": false,
+      "motion": "vertical",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 101.34736842105262,
+      "end": 104.84210526315788,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "and smell what evidence they accepted and why a convincing",
+      "montage": false,
+      "motion": "drift",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 104.84210526315788,
+      "end": 108.33684210526314,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "explanation mattered Dirty surroundings and disease",
+      "montage": false,
+      "motion": "push",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 108.33684210526314,
+      "end": 111.83157894736841,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "often appeared together The difficult question was identifying",
+      "montage": false,
+      "motion": "track",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 111.83157894736841,
+      "end": 115.32631578947367,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "how an infection passed from one person or environment to another",
+      "montage": false,
+      "motion": "pull",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 115.32631578947367,
+      "end": 118.82105263157894,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/pump.png",
+      "narration_reference": "John Snow argued that cholera was transmitted through water",
+      "montage": false,
+      "motion": "vertical",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 118.82105263157894,
+      "end": 122.31578947368419,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "His work preceded the Great Stink In eighteen forty nine",
+      "montage": false,
+      "motion": "drift",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 122.31578947368419,
+      "end": 125.81052631578946,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/pump.png",
+      "narration_reference": "he published an account of his theory and he developed his evidence during",
+      "montage": false,
+      "motion": "push",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 125.81052631578946,
+      "end": 129.30526315789473,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "the outbreak of eighteen fifty four The Science Museum describes",
+      "montage": false,
+      "motion": "track",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 129.30526315789473,
+      "end": 132.79999999999998,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/pump.png",
+      "narration_reference": "his investigation around Broad Street in Soho where deaths",
+      "montage": false,
+      "motion": "pull",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 132.79999999999998,
+      "end": 136.29473684210524,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "clustered around a public water pump Snow connected patterns of",
+      "montage": false,
+      "motion": "vertical",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 136.29473684210524,
+      "end": 139.7894736842105,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/pump.png",
+      "narration_reference": "illness with a shared supply The significance lay in examining exposure",
+      "montage": false,
+      "motion": "drift",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 139.7894736842105,
+      "end": 143.28421052631577,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "rather than assuming that an offensive atmosphere explained",
+      "montage": false,
+      "motion": "push",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 143.28421052631577,
+      "end": 146.77894736842103,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/pump.png",
+      "narration_reference": "everything The removal of the Broad Street pump handle became",
+      "montage": false,
+      "motion": "track",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 146.77894736842103,
+      "end": 150.2736842105263,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "a famous image of public health But the Science Museum notes",
+      "montage": false,
+      "motion": "pull",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 150.2736842105263,
+      "end": 153.76842105263154,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/pump.png",
+      "narration_reference": "that the worst of the outbreak had already passed by the time the handle was removed",
+      "montage": false,
+      "motion": "vertical",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 153.76842105263154,
+      "end": 157.26315789473682,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "That qualification does not make Snow's investigation",
+      "montage": false,
+      "motion": "drift",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 157.26315789473682,
+      "end": 160.75789473684208,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/pump.png",
+      "narration_reference": "worthless It makes the evidence more interesting",
+      "montage": false,
+      "motion": "push",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 160.75789473684208,
+      "end": 164.25263157894736,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "A single dramatic intervention cannot stand for all the work",
+      "montage": false,
+      "motion": "track",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 164.25263157894736,
+      "end": 167.7473684210526,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/pump.png",
+      "narration_reference": "of building and testing an explanation A responsible",
+      "montage": false,
+      "motion": "pull",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 167.7473684210526,
+      "end": 171.24210526315787,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "account must distinguish the argument about water from a simplified",
+      "montage": false,
+      "motion": "vertical",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 171.24210526315787,
+      "end": 174.73684210526312,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/pump.png",
+      "narration_reference": "story in which one action instantly ended an epidemic",
+      "montage": false,
+      "motion": "drift",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 174.73684210526312,
+      "end": 178.2315789473684,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/parliament.png",
+      "narration_reference": "Snow did not persuade everyone immediately The Science",
+      "montage": false,
+      "motion": "push",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 178.2315789473684,
+      "end": 181.72631578947366,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/pump.png",
+      "narration_reference": "Museum records that important figures accepted aspects of his data",
+      "montage": false,
+      "motion": "track",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 181.72631578947366,
+      "end": 185.2210526315789,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "while rejecting his explanation Scientific arguments",
+      "montage": false,
+      "motion": "pull",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 185.2210526315789,
+      "end": 188.71578947368417,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/parliament.png",
+      "narration_reference": "are not settled simply because later audiences know which conclusion",
+      "montage": false,
+      "motion": "vertical",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 188.71578947368417,
+      "end": 192.21052631578945,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/pump.png",
+      "narration_reference": "became accepted Evidence has to be interpreted within institutions",
+      "montage": false,
+      "motion": "drift",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 192.21052631578945,
+      "end": 195.7052631578947,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "and habits of thought In this case the consequences",
+      "montage": false,
+      "motion": "push",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 195.7052631578947,
+      "end": 199.2,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/parliament.png",
+      "narration_reference": "were practical Decisions about drainage water",
+      "montage": false,
+      "motion": "track",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 199.2,
+      "end": 202.69473684210524,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/pump.png",
+      "narration_reference": "supply and disease prevention depended partly on what authorities believed",
+      "montage": false,
+      "motion": "pull",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 202.69473684210524,
+      "end": 206.1894736842105,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "they were trying to remove interrupt or avoid",
+      "montage": false,
+      "motion": "vertical",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 206.1894736842105,
+      "end": 209.68421052631575,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "Then came the hot summer of eighteen fifty eight The Thames's",
+      "montage": false,
+      "motion": "drift",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 209.68421052631575,
+      "end": 213.17894736842103,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/parliament.png",
+      "narration_reference": "condition intruded on Parliament helping create political urgency",
+      "montage": false,
+      "motion": "push",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 213.17894736842103,
+      "end": 216.6736842105263,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "for a new sewer network Fear of foul air played a role",
+      "montage": false,
+      "motion": "track",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 216.6736842105263,
+      "end": 220.16842105263157,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/parliament.png",
+      "narration_reference": "in the response Yet the engineering that followed could reduce contamination",
+      "montage": false,
+      "motion": "pull",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 220.16842105263157,
+      "end": 223.66315789473683,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "even when the reasoning behind public demand was incomplete",
+      "montage": false,
+      "motion": "vertical",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 223.66315789473683,
+      "end": 227.15789473684205,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/parliament.png",
+      "narration_reference": "This is not a reason to dismiss medical explanation",
+      "montage": false,
+      "motion": "drift",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 227.15789473684205,
+      "end": 230.65263157894734,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "It is a reason to see how politics engineering and medicine can",
+      "montage": false,
+      "motion": "push",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 230.65263157894734,
+      "end": 234.1473684210526,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/parliament.png",
+      "narration_reference": "move at different speeds while responding to the same crisis",
+      "montage": false,
+      "motion": "track",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 234.1473684210526,
+      "end": 237.64210526315787,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "Joseph Bazalgette's network intercepted flows from existing drains",
+      "montage": false,
+      "motion": "pull",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 237.64210526315787,
+      "end": 241.13684210526313,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/sewer.png",
+      "narration_reference": "and carried waste away from central London Larger",
+      "montage": false,
+      "motion": "vertical",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 241.13684210526313,
+      "end": 244.63157894736838,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "connecting sewers gradients pumping stations and riverfront",
+      "montage": false,
+      "motion": "drift",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 244.63157894736838,
+      "end": 248.12631578947367,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/sewer.png",
+      "narration_reference": "works made that redirection possible The important",
+      "montage": false,
+      "motion": "push",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 248.12631578947367,
+      "end": 251.62105263157892,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "relationship was between one local drain and a coordinated",
+      "montage": false,
+      "motion": "track",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 251.62105263157892,
+      "end": 255.1157894736842,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/sewer.png",
+      "narration_reference": "system A street could not solve the whole problem on its own",
+      "montage": false,
+      "motion": "pull",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 255.1157894736842,
+      "end": 258.61052631578946,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "Sewage crossed administrative and household boundaries",
+      "montage": false,
+      "motion": "vertical",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 258.61052631578946,
+      "end": 262.1052631578947,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/sewer.png",
+      "narration_reference": "and the response needed a scale large enough to deal with those connections",
+      "montage": false,
+      "motion": "drift",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 262.1052631578947,
+      "end": 265.59999999999997,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "rather than merely shift a nuisance to another district",
+      "montage": false,
+      "motion": "push",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 265.59999999999997,
+      "end": 267.59999999999997,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/parliament.png",
+      "narration_reference": "Joseph Bazalgette's network intercepted flows from existing drains and carried waste away from central London. Larger connecting sewers, gradients, pumping stations and riverfront works made that redirection possible. The important relationship was between one local drain and a coordinated system. A street could not solve the whole problem on its own. Sewage crossed administrative and household boundaries, and the response needed a scale large enough to deal with those connections rather than merely shift a nuisance to another district.",
+      "montage": true,
+      "motion": "track",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 267.59999999999997,
+      "end": 269.59999999999997,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/embankment.png",
+      "narration_reference": "Joseph Bazalgette's network intercepted flows from existing drains and carried waste away from central London. Larger connecting sewers, gradients, pumping stations and riverfront works made that redirection possible. The important relationship was between one local drain and a coordinated system. A street could not solve the whole problem on its own. Sewage crossed administrative and household boundaries, and the response needed a scale large enough to deal with those connections rather than merely shift a nuisance to another district.",
+      "montage": true,
+      "motion": "pull",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 269.59999999999997,
+      "end": 271.59999999999997,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/sewer.png",
+      "narration_reference": "Joseph Bazalgette's network intercepted flows from existing drains and carried waste away from central London. Larger connecting sewers, gradients, pumping stations and riverfront works made that redirection possible. The important relationship was between one local drain and a coordinated system. A street could not solve the whole problem on its own. Sewage crossed administrative and household boundaries, and the response needed a scale large enough to deal with those connections rather than merely shift a nuisance to another district.",
+      "montage": true,
+      "motion": "vertical",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 271.59999999999997,
+      "end": 273.59999999999997,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "The system opened in eighteen sixty-five, but cholera returned in eighteen sixty-six. The Science Museum explains that the victims were largely in East London areas not yet connected to the new network, where contaminated water remained in use. William Farr's work on that outbreak helped establish the force of the waterborne explanation. The later epidemic is therefore evidence of unfinished protection and of changing medical understanding. It prevents the story from ending too neatly at a ceremonial engineering opening.",
+      "montage": true,
+      "motion": "drift",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 273.59999999999997,
+      "end": 275.59999999999997,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "The system opened in eighteen sixty-five, but cholera returned in eighteen sixty-six. The Science Museum explains that the victims were largely in East London areas not yet connected to the new network, where contaminated water remained in use. William Farr's work on that outbreak helped establish the force of the waterborne explanation. The later epidemic is therefore evidence of unfinished protection and of changing medical understanding. It prevents the story from ending too neatly at a ceremonial engineering opening.",
+      "montage": true,
+      "motion": "push",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 275.59999999999997,
+      "end": 277.59999999999997,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/pump.png",
+      "narration_reference": "The system opened in eighteen sixty-five, but cholera returned in eighteen sixty-six. The Science Museum explains that the victims were largely in East London areas not yet connected to the new network, where contaminated water remained in use. William Farr's work on that outbreak helped establish the force of the waterborne explanation. The later epidemic is therefore evidence of unfinished protection and of changing medical understanding. It prevents the story from ending too neatly at a ceremonial engineering opening.",
+      "montage": true,
+      "motion": "track",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 277.59999999999997,
+      "end": 281.13703703703703,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "The system opened in eighteen sixty five but cholera returned in",
+      "montage": false,
+      "motion": "pull",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 281.13703703703703,
+      "end": 284.67407407407404,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/sewer.png",
+      "narration_reference": "eighteen sixty six The Science Museum explains that the victims",
+      "montage": false,
+      "motion": "vertical",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 284.67407407407404,
+      "end": 288.2111111111111,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/pump.png",
+      "narration_reference": "were largely in East London areas not yet connected to the new network",
+      "montage": false,
+      "motion": "drift",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 288.2111111111111,
+      "end": 291.7481481481481,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "where contaminated water remained in use William",
+      "montage": false,
+      "motion": "push",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 291.7481481481481,
+      "end": 295.2851851851852,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/sewer.png",
+      "narration_reference": "Farr's work on that outbreak helped establish the force of the waterborne",
+      "montage": false,
+      "motion": "track",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 295.2851851851852,
+      "end": 298.8222222222222,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/pump.png",
+      "narration_reference": "explanation The later epidemic is therefore evidence",
+      "montage": false,
+      "motion": "pull",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 298.8222222222222,
+      "end": 302.35925925925926,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "of unfinished protection and of changing medical understanding",
+      "montage": false,
+      "motion": "vertical",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 302.35925925925926,
+      "end": 305.89629629629627,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/sewer.png",
+      "narration_reference": "It prevents the story from ending too neatly at a ceremonial engineering",
+      "montage": false,
+      "motion": "drift",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 305.89629629629627,
+      "end": 309.43333333333334,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "opening These illustrations reconstruct settings",
+      "montage": false,
+      "motion": "push",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 309.43333333333334,
+      "end": 312.97037037037035,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "rather than reproduce archival photographs A picture of a river",
+      "montage": false,
+      "motion": "track",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 312.97037037037035,
+      "end": 316.5074074074074,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "or a sewer cannot prove how cholera spread nor",
+      "montage": false,
+      "motion": "pull",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 316.5074074074074,
+      "end": 320.0444444444444,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "can an imagined face stand for a documented victim The factual",
+      "montage": false,
+      "motion": "vertical",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 320.0444444444444,
+      "end": 323.5814814814815,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "argument rests on historical evidence about infrastructure",
+      "montage": false,
+      "motion": "drift",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 323.5814814814815,
+      "end": 327.1185185185185,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "exposure and disease Keeping that distinction clear",
+      "montage": false,
+      "motion": "push",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 327.1185185185185,
+      "end": 330.65555555555557,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "allows the images to explain places without giving them an authority",
+      "montage": false,
+      "motion": "track",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 330.65555555555557,
+      "end": 334.1925925925926,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "they do not possess In a story about mistaken explanations",
+      "montage": false,
+      "motion": "pull",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 334.1925925925926,
+      "end": 337.72962962962964,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/home.png",
+      "narration_reference": "the method of telling the story deserves particular care",
+      "montage": false,
+      "motion": "vertical",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 337.72962962962964,
+      "end": 341.26666666666665,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "The Great Stink asks us to look beyond what disgust makes obvious.",
+      "montage": false,
+      "motion": "drift",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 341.26666666666665,
+      "end": 344.8037037037037,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/pump.png",
+      "narration_reference": "Smell helped draw attention to a crisis, but understanding",
+      "montage": false,
+      "motion": "push",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 344.8037037037037,
+      "end": 348.3407407407407,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/embankment.png",
+      "narration_reference": "the path of infection required other kinds of investigation.",
+      "montage": false,
+      "motion": "track",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 348.3407407407407,
+      "end": 351.8777777777778,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "The lasting achievement involved collecting evidence, changing",
+      "montage": false,
+      "motion": "pull",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 351.8777777777778,
+      "end": 355.4148148148148,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/pump.png",
+      "narration_reference": "infrastructure and extending protection across the city.",
+      "montage": false,
+      "motion": "vertical",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 355.4148148148148,
+      "end": 358.95185185185187,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/embankment.png",
+      "narration_reference": "London needed a river it could live beside and water it could use safely.",
+      "montage": false,
+      "motion": "drift",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 358.95185185185187,
+      "end": 362.48888888888894,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "How often do we recognise a problem through its most noticeable",
+      "montage": false,
+      "motion": "push",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 362.48888888888894,
+      "end": 366.02592592592595,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/pump.png",
+      "narration_reference": "symptom while its most important mechanism remains hidden?",
+      "montage": false,
+      "motion": "track",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 366.02592592592595,
+      "end": 369.56296296296296,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/embankment.png",
+      "narration_reference": "The Great Stink asks us to look beyond what disgust makes obvious. Smell helped draw attention to a crisis, but understanding the path of infection required other kinds of investigation. The lasting achievement involved collecting evidence, changing infrastructure and extending protection across the city. London needed a river it could live beside and water it could use safely. How often do we recognise a problem through its most noticeable symptom while its most important mechanism remains hidden?",
+      "montage": false,
+      "motion": "pull",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 369.56296296296296,
+      "end": 373.1,
+      "image": "05_GENERATED_IMAGES/GREAT_STINK_1858/river1858.png",
+      "narration_reference": "The Great Stink asks us to look beyond what disgust makes obvious. Smell helped draw attention to a crisis, but understanding the path of infection required other kinds of investigation. The lasting achievement involved collecting evidence, changing infrastructure and extending protection across the city. London needed a river it could live beside and water it could use safely. How often do we recognise a problem through its most noticeable symptom while its most important mechanism remains hidden?",
+      "montage": false,
+      "motion": "vertical",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "id": "STINK-C02-L01",
+  "output": "16_FINAL_EXPORTS/GREAT_STINK_1858/CHANNEL_02/Long_Video.mp4",
+  "production_type": "batch",
+  "visual_disclosure": "AI HISTORICAL ILLUSTRATIONS",
+  "encoder_preset": "superfast",
+  "title_lines": [
+    "THE SMELL AND THE",
+    "WRONG EXPLANATION"
+  ],
+  "montage_label": "BENEATH THE CITY",
+  "music_sequence": [
+    "07_BACKGROUND_MUSIC/imported/ElevenLabs_audio_elevenlabs-music-v2-5_Original Middle_2026-12-08T17_24_33.mp3",
+    "07_BACKGROUND_MUSIC/imported/ElevenLabs_audio_elevenlabs-music-v2-5_Original Middle_2026-12-08T17_25_30.mp3",
+    "07_BACKGROUND_MUSIC/imported/ElevenLabs_audio_elevenlabs-music-v2-5_Original Middle_2026-12-08T17_27_06.mp3"
+  ]
+}

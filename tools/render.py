@@ -155,7 +155,9 @@ def visual_render(project,path,production=True):
     scenes=project['scenes'];starts=[s['start'] for s in scenes];words=project.get('words',[]);word_starts=[x['start'] for x in words]
     base=panel(project['heading']) if short else None
     path=Path(path);path.parent.mkdir(parents=True,exist_ok=True)
-    cmd=['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{w}x{h}','-r','30','-i','pipe:0','-an','-c:v','libx264','-preset','veryfast','-crf','19','-threads','3','-pix_fmt','yuv420p','-movflags','+faststart',str(path)]
+    preset=project.get('encoder_preset','veryfast')
+    if preset not in ('veryfast','superfast'):raise ValueError('Unsupported encoding preset')
+    cmd=['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{w}x{h}','-r','30','-i','pipe:0','-an','-c:v','libx264','-preset',preset,'-crf','19','-threads','3','-pix_fmt','yuv420p','-movflags','+faststart',str(path)]
     process=subprocess.Popen(cmd,stdin=subprocess.PIPE);cached={};overlay_cache={}
     disclosure=None
     if project.get('visual_disclosure'):

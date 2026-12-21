@@ -1,0 +1,113 @@
+[
+  {
+    "id": "STINK-C01-L01",
+    "caption_text_matches_script": true,
+    "frame_times": [
+      2,
+      179.73333333333332,
+      357.46666666666664,
+      254.53999999999996
+    ]
+  },
+  {
+    "id": "STINK-C02-L01",
+    "caption_text_matches_script": true,
+    "frame_times": [
+      2,
+      186.55,
+      371.1,
+      266.59999999999997
+    ]
+  },
+  {
+    "id": "STINK-C03-L01",
+    "caption_text_matches_script": true,
+    "frame_times": [
+      2,
+      185.68333333333334,
+      369.3666666666667,
+      265.93999999999994
+    ]
+  },
+  {
+    "id": "STINK-C01-S01",
+    "caption_text_matches_script": true,
+    "frame_times": [
+      5,
+      13,
+      27
+    ]
+  },
+  {
+    "id": "STINK-C01-S02",
+    "caption_text_matches_script": true,
+    "frame_times": [
+      5,
+      13,
+      27
+    ]
+  },
+  {
+    "id": "STINK-C01-S03",
+    "caption_text_matches_script": true,
+    "frame_times": [
+      5,
+      13,
+      27
+    ]
+  },
+  {
+    "id": "STINK-C02-S01",
+    "caption_text_matches_script": true,
+    "frame_times": [
+      5,
+      13,
+      27
+    ]
+  },
+  {
+    "id": "STINK-C02-S02",
+    "caption_text_matches_script": true,
+    "frame_times": [
+      5,
+      13,
+      27
+    ]
+  },
+  {
+    "id": "STINK-C02-S03",
+    "caption_text_matches_script": true,
+    "frame_times": [
+      5,
+      13,
+      27
+    ]
+  },
+  {
+    "id": "STINK-C03-S01",
+    "caption_text_matches_script": true,
+    "frame_times": [
+      5,
+      13,
+      27
+    ]
+  },
+  {
+    "id": "STINK-C03-S02",
+    "caption_text_matches_script": true,
+    "frame_times": [
+      5,
+      13,
+      27
+    ]
+  },
+  {
+    "id": "STINK-C03-S03",
+    "caption_text_matches_script": true,
+    "frame_times": [
+      5,
+      13,
+      27
+    ]
+  }
+]

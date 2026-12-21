@@ -1,0 +1,767 @@
+1
+00:00:00,000 --> 00:00:01,120
+Could a city improve its
+
+2
+00:00:01,120 --> 00:00:02,960
+health while misunderstanding part of
+
+3
+00:00:02,960 --> 00:00:05,120
+the danger The Great Stink
+
+4
+00:00:05,120 --> 00:00:06,720
+of eighteen fifty eight raises
+
+5
+00:00:06,720 --> 00:00:09,600
+that uncomfortable question London's Thames
+
+6
+00:00:09,600 --> 00:00:11,520
+was heavily polluted and summer
+
+7
+00:00:11,520 --> 00:00:13,360
+heat made the smell unbearable
+
+8
+00:00:13,920 --> 00:00:15,360
+Many feared that foul air
+
+9
+00:00:15,360 --> 00:00:17,840
+spread disease Yet cholera's connection
+
+10
+00:00:17,840 --> 00:00:19,440
+with contaminated water was the
+
+11
+00:00:19,440 --> 00:00:21,760
+crucial medical issue The story
+
+12
+00:00:21,760 --> 00:00:23,520
+brings together a visible crisis
+
+13
+00:00:23,760 --> 00:00:25,360
+an invisible route of infection
+
+14
+00:00:25,600 --> 00:00:27,120
+and decisions that helped protect
+
+15
+00:00:27,120 --> 00:00:28,800
+people before every argument about
+
+16
+00:00:28,800 --> 00:00:30,800
+disease had been settled Start
+
+17
+00:00:30,800 --> 00:00:32,320
+by separating three things that
+
+18
+00:00:32,320 --> 00:00:33,420
+can become blurred in a
+
+19
+00:00:33,420 --> 00:00:35,340
+dramatic retelling There was a
+
+20
+00:00:35,340 --> 00:00:36,880
+polluted river There was an
+
+21
+00:00:36,880 --> 00:00:39,040
+offensive smell intensified by hot
+
+22
+00:00:39,040 --> 00:00:40,720
+weather And there were recurring
+
+23
+00:00:40,720 --> 00:00:42,400
+outbreaks of cholera in nineteenth
+
+24
+00:00:42,400 --> 00:00:44,800
+century London These were connected
+
+25
+00:00:44,800 --> 00:00:46,160
+parts of the city's sanitary
+
+26
+00:00:46,160 --> 00:00:47,600
+failure but they were not
+
+27
+00:00:47,600 --> 00:00:49,840
+identical events The Great Stink
+
+28
+00:00:49,840 --> 00:00:51,120
+should not be narrated as
+
+29
+00:00:51,120 --> 00:00:52,240
+though every death in an
+
+30
+00:00:52,320 --> 00:00:54,320
+earlier cholera epidemic happened during
+
+31
+00:00:54,320 --> 00:00:55,520
+the hot summer of eighteen
+
+32
+00:00:55,520 --> 00:00:57,430
+fifty eight The Science Museum
+
+33
+00:00:57,430 --> 00:00:59,350
+describes a capital overwhelmed by
+
+34
+00:00:59,350 --> 00:01:00,550
+the waste produced by its
+
+35
+00:01:00,550 --> 00:01:02,950
+growing population. Human waste could
+
+36
+00:01:02,950 --> 00:01:05,290
+accumulate around homes, overflow from
+
+37
+00:01:05,290 --> 00:01:08,080
+cesspits and enter waterways. Attempts
+
+38
+00:01:08,080 --> 00:01:09,310
+to remove it more efficiently
+
+39
+00:01:09,310 --> 00:01:11,050
+from streets and courtyards could
+
+40
+00:01:11,050 --> 00:01:12,610
+send more raw sewage into
+
+41
+00:01:12,610 --> 00:01:14,530
+the Thames. This exposes a
+
+42
+00:01:14,530 --> 00:01:16,930
+practical trap. Making one place
+
+43
+00:01:16,930 --> 00:01:18,760
+look cleaner does not guarantee
+
+44
+00:01:18,760 --> 00:01:20,110
+that a community is safer
+
+45
+00:01:20,320 --> 00:01:21,370
+if the waste is simply
+
+46
+00:01:21,370 --> 00:01:23,080
+transferred into a resource on
+
+47
+00:01:23,080 --> 00:01:25,420
+which other people depend. Supporters
+
+48
+00:01:25,420 --> 00:01:27,580
+of miasma theory associated disease
+
+49
+00:01:27,580 --> 00:01:29,900
+with unhealthy air Removing bad
+
+50
+00:01:29,900 --> 00:01:31,260
+smells therefore seemed like a
+
+51
+00:01:31,260 --> 00:01:32,700
+direct attack on the cause
+
+52
+00:01:32,700 --> 00:01:34,620
+of illness It is easy
+
+53
+00:01:34,620 --> 00:01:36,220
+with hindsight to treat that
+
+54
+00:01:36,220 --> 00:01:37,420
+belief as nothing more than
+
+55
+00:01:37,420 --> 00:01:39,900
+foolishness A more careful account
+
+56
+00:01:39,900 --> 00:01:41,580
+asks what observers could see
+
+57
+00:01:41,580 --> 00:01:43,340
+and smell what evidence they
+
+58
+00:01:43,340 --> 00:01:45,180
+accepted and why a convincing
+
+59
+00:01:45,180 --> 00:01:48,060
+explanation mattered Dirty surroundings and
+
+60
+00:01:48,060 --> 00:01:50,360
+disease often appeared together The
+
+61
+00:01:50,360 --> 00:01:52,220
+difficult question was identifying how
+
+62
+00:01:52,220 --> 00:01:53,660
+an infection passed from one
+
+63
+00:01:53,660 --> 00:01:55,420
+person or environment to another
+
+64
+00:01:55,860 --> 00:01:57,460
+John Snow argued that cholera
+
+65
+00:01:57,460 --> 00:01:59,380
+was transmitted through water His
+
+66
+00:01:59,380 --> 00:02:01,060
+work preceded the Great Stink
+
+67
+00:02:01,460 --> 00:02:02,820
+In eighteen forty nine he
+
+68
+00:02:02,820 --> 00:02:03,940
+published an account of his
+
+69
+00:02:03,940 --> 00:02:05,300
+theory and he developed his
+
+70
+00:02:05,300 --> 00:02:06,660
+evidence during the outbreak of
+
+71
+00:02:06,660 --> 00:02:08,740
+eighteen fifty four The Science
+
+72
+00:02:08,740 --> 00:02:10,740
+Museum describes his investigation around
+
+73
+00:02:10,740 --> 00:02:12,340
+Broad Street in Soho where
+
+74
+00:02:12,340 --> 00:02:14,020
+deaths clustered around a public
+
+75
+00:02:14,020 --> 00:02:16,180
+water pump Snow connected patterns
+
+76
+00:02:16,180 --> 00:02:17,300
+of illness with a shared
+
+77
+00:02:17,300 --> 00:02:19,220
+supply The significance lay in
+
+78
+00:02:19,220 --> 00:02:21,540
+examining exposure rather than assuming
+
+79
+00:02:21,540 --> 00:02:23,380
+that an offensive atmosphere explained
+
+80
+00:02:23,380 --> 00:02:25,200
+everything The removal of the
+
+81
+00:02:25,200 --> 00:02:26,800
+Broad Street pump handle became
+
+82
+00:02:26,800 --> 00:02:28,080
+a famous image of public
+
+83
+00:02:28,080 --> 00:02:30,080
+health But the Science Museum
+
+84
+00:02:30,080 --> 00:02:31,120
+notes that the worst of
+
+85
+00:02:31,120 --> 00:02:32,720
+the outbreak had already passed
+
+86
+00:02:32,720 --> 00:02:33,600
+by the time the handle
+
+87
+00:02:33,600 --> 00:02:36,080
+was removed That qualification does
+
+88
+00:02:36,080 --> 00:02:38,320
+not make Snow's investigation worthless
+
+89
+00:02:38,640 --> 00:02:39,840
+It makes the evidence more
+
+90
+00:02:39,840 --> 00:02:42,720
+interesting A single dramatic intervention
+
+91
+00:02:42,720 --> 00:02:44,160
+cannot stand for all the
+
+92
+00:02:44,160 --> 00:02:45,680
+work of building and testing
+
+93
+00:02:45,680 --> 00:02:48,240
+an explanation A responsible account
+
+94
+00:02:48,240 --> 00:02:49,840
+must distinguish the argument about
+
+95
+00:02:49,840 --> 00:02:51,840
+water from a simplified story
+
+96
+00:02:51,840 --> 00:02:53,680
+in which one action instantly
+
+97
+00:02:53,680 --> 00:02:55,700
+ended an epidemic Snow did
+
+98
+00:02:55,700 --> 00:02:57,940
+not persuade everyone immediately The
+
+99
+00:02:57,940 --> 00:02:59,700
+Science Museum records that important
+
+100
+00:02:59,700 --> 00:03:01,460
+figures accepted aspects of his
+
+101
+00:03:01,460 --> 00:03:03,620
+data while rejecting his explanation
+
+102
+00:03:04,260 --> 00:03:06,180
+Scientific arguments are not settled
+
+103
+00:03:06,180 --> 00:03:08,020
+simply because later audiences know
+
+104
+00:03:08,020 --> 00:03:10,740
+which conclusion became accepted Evidence
+
+105
+00:03:10,740 --> 00:03:12,100
+has to be interpreted within
+
+106
+00:03:12,100 --> 00:03:14,020
+institutions and habits of thought
+
+107
+00:03:14,580 --> 00:03:16,260
+In this case the consequences
+
+108
+00:03:16,260 --> 00:03:18,820
+were practical Decisions about drainage
+
+109
+00:03:18,900 --> 00:03:20,820
+water supply and disease prevention
+
+110
+00:03:20,980 --> 00:03:22,660
+depended partly on what authorities
+
+111
+00:03:22,660 --> 00:03:23,860
+believed they were trying to
+
+112
+00:03:23,860 --> 00:03:26,500
+remove interrupt or avoid Then
+
+113
+00:03:26,500 --> 00:03:27,540
+came the hot summer of
+
+114
+00:03:27,620 --> 00:03:29,700
+eighteen fifty eight The Thames's
+
+115
+00:03:29,700 --> 00:03:32,020
+condition intruded on Parliament helping
+
+116
+00:03:32,020 --> 00:03:33,670
+create political urgency for a
+
+117
+00:03:33,670 --> 00:03:35,700
+new sewer network Fear of
+
+118
+00:03:35,700 --> 00:03:36,900
+foul air played a role
+
+119
+00:03:36,900 --> 00:03:38,340
+in the response Yet the
+
+120
+00:03:38,340 --> 00:03:40,020
+engineering that followed could reduce
+
+121
+00:03:40,020 --> 00:03:41,860
+contamination even when the reasoning
+
+122
+00:03:41,860 --> 00:03:43,780
+behind public demand was incomplete
+
+123
+00:03:44,340 --> 00:03:45,220
+This is not a reason
+
+124
+00:03:45,250 --> 00:03:47,380
+to dismiss medical explanation It
+
+125
+00:03:47,380 --> 00:03:48,180
+is a reason to see
+
+126
+00:03:48,180 --> 00:03:50,500
+how politics engineering and medicine
+
+127
+00:03:50,500 --> 00:03:51,860
+can move at different speeds
+
+128
+00:03:51,940 --> 00:03:53,140
+while responding to the same
+
+129
+00:03:53,140 --> 00:03:56,320
+crisis Joseph Bazalgette's network intercepted
+
+130
+00:03:56,320 --> 00:03:58,320
+flows from existing drains and
+
+131
+00:03:58,320 --> 00:03:59,840
+carried waste away from central
+
+132
+00:03:59,840 --> 00:04:03,200
+London Larger connecting sewers gradients
+
+133
+00:04:03,360 --> 00:04:05,360
+pumping stations and riverfront works
+
+134
+00:04:05,600 --> 00:04:08,000
+made that redirection possible The
+
+135
+00:04:08,000 --> 00:04:09,920
+important relationship was between one
+
+136
+00:04:09,920 --> 00:04:11,680
+local drain and a coordinated
+
+137
+00:04:11,680 --> 00:04:13,600
+system A street could not
+
+138
+00:04:13,600 --> 00:04:14,720
+solve the whole problem on
+
+139
+00:04:14,720 --> 00:04:17,360
+its own Sewage crossed administrative
+
+140
+00:04:17,360 --> 00:04:19,110
+and household boundaries and the
+
+141
+00:04:19,110 --> 00:04:20,800
+response needed a scale large
+
+142
+00:04:20,800 --> 00:04:21,760
+enough to deal with those
+
+143
+00:04:21,760 --> 00:04:23,820
+connections rather than merely shift
+
+144
+00:04:23,820 --> 00:04:25,360
+a nuisance to another district
+
+145
+00:04:37,600 --> 00:04:38,960
+The system opened in eighteen
+
+146
+00:04:38,960 --> 00:04:41,040
+sixty five but cholera returned
+
+147
+00:04:41,040 --> 00:04:43,120
+in eighteen sixty six The
+
+148
+00:04:43,120 --> 00:04:44,560
+Science Museum explains that the
+
+149
+00:04:44,560 --> 00:04:46,080
+victims were largely in East
+
+150
+00:04:46,080 --> 00:04:47,760
+London areas not yet connected
+
+151
+00:04:47,800 --> 00:04:49,040
+to the new network where
+
+152
+00:04:49,040 --> 00:04:51,040
+contaminated water remained in use
+
+153
+00:04:51,680 --> 00:04:52,960
+William Farr's work on that
+
+154
+00:04:52,960 --> 00:04:54,800
+outbreak helped establish the force
+
+155
+00:04:54,800 --> 00:04:56,960
+of the waterborne explanation The
+
+156
+00:04:56,960 --> 00:04:58,880
+later epidemic is therefore evidence
+
+157
+00:04:58,880 --> 00:05:00,640
+of unfinished protection and of
+
+158
+00:05:00,640 --> 00:05:03,200
+changing medical understanding It prevents
+
+159
+00:05:03,200 --> 00:05:04,400
+the story from ending too
+
+160
+00:05:04,400 --> 00:05:06,400
+neatly at a ceremonial engineering
+
+161
+00:05:06,400 --> 00:05:09,360
+opening These illustrations reconstruct settings
+
+162
+00:05:09,440 --> 00:05:11,680
+rather than reproduce archival photographs
+
+163
+00:05:12,240 --> 00:05:13,360
+A picture of a river
+
+164
+00:05:13,360 --> 00:05:14,800
+or a sewer cannot prove
+
+165
+00:05:14,800 --> 00:05:16,720
+how cholera spread nor can
+
+166
+00:05:16,720 --> 00:05:18,240
+an imagined face stand for
+
+167
+00:05:18,240 --> 00:05:20,480
+a documented victim The factual
+
+168
+00:05:20,480 --> 00:05:22,560
+argument rests on historical evidence
+
+169
+00:05:22,560 --> 00:05:25,120
+about infrastructure exposure and disease
+
+170
+00:05:25,680 --> 00:05:27,600
+Keeping that distinction clear allows
+
+171
+00:05:27,600 --> 00:05:29,360
+the images to explain places
+
+172
+00:05:29,360 --> 00:05:30,720
+without giving them an authority
+
+173
+00:05:30,720 --> 00:05:32,480
+they do not possess In
+
+174
+00:05:32,490 --> 00:05:34,400
+a story about mistaken explanations
+
+175
+00:05:34,720 --> 00:05:35,760
+the method of telling the
+
+176
+00:05:35,760 --> 00:05:38,110
+story deserves particular care The
+
+177
+00:05:38,110 --> 00:05:39,490
+Great Stink asks us to
+
+178
+00:05:39,490 --> 00:05:41,080
+look beyond what disgust makes
+
+179
+00:05:41,080 --> 00:05:43,480
+obvious. Smell helped draw attention
+
+180
+00:05:43,480 --> 00:05:45,310
+to a crisis, but understanding
+
+181
+00:05:45,310 --> 00:05:46,900
+the path of infection required
+
+182
+00:05:46,930 --> 00:05:48,940
+other kinds of investigation. The
+
+183
+00:05:48,940 --> 00:05:51,370
+lasting achievement involved collecting evidence,
+
+184
+00:05:51,520 --> 00:05:54,130
+changing infrastructure and extending protection
+
+185
+00:05:54,130 --> 00:05:56,200
+across the city. London needed
+
+186
+00:05:56,200 --> 00:05:57,100
+a river it could live
+
+187
+00:05:57,100 --> 00:05:58,510
+beside and water it could
+
+188
+00:05:58,510 --> 00:06:00,370
+use safely. How often do
+
+189
+00:06:00,370 --> 00:06:01,720
+we recognise a problem through
+
+190
+00:06:01,720 --> 00:06:03,670
+its most noticeable symptom while
+
+191
+00:06:03,670 --> 00:06:05,500
+its most important mechanism remains
+
+192
+00:06:05,500 --> 00:06:05,890
+hidden?

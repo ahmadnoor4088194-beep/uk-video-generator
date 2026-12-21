@@ -1,0 +1,50 @@
+[
+  {
+    "id": "STINK-C01-L01",
+    "channel": "CHANNEL_01",
+    "format": "long",
+    "title": "The Summer London Could Not Ignore",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/GREAT_STINK_1858/CHANNEL_01/Long_Video.mp4",
+    "duration": 359.466667,
+    "timeline": "17_PROJECT_DATA/STINK-C01-L01.timeline.json",
+    "script": "03_SCRIPTS/GREAT_STINK_1858/STINK-C01-L01.txt",
+    "sha256": "9dfccef015262567135971ffd315d0bc30c53b2447bd19df49fc7b967ea5fdb4"
+  },
+  {
+    "id": "STINK-C01-S01",
+    "channel": "CHANNEL_01",
+    "format": "short",
+    "title": "The Summer Parliament Could Smell",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/GREAT_STINK_1858/CHANNEL_01/Short_01.mp4",
+    "duration": 40.0,
+    "timeline": "17_PROJECT_DATA/STINK-C01-S01.timeline.json",
+    "script": "03_SCRIPTS/GREAT_STINK_1858/STINK-C01-S01.txt",
+    "sha256": "1b2d575f4eb3fe44e00482269fac479c791edf0a160364068dcf04914eecca6b"
+  },
+  {
+    "id": "STINK-C01-S02",
+    "channel": "CHANNEL_01",
+    "format": "short",
+    "title": "What an Intercepting Sewer Does",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/GREAT_STINK_1858/CHANNEL_01/Short_02.mp4",
+    "duration": 40.0,
+    "timeline": "17_PROJECT_DATA/STINK-C01-S02.timeline.json",
+    "script": "03_SCRIPTS/GREAT_STINK_1858/STINK-C01-S02.txt",
+    "sha256": "46f00acdc8a7c55a190aeb547ee82047a873d4e2becdbadb5812145fe0001f10"
+  },
+  {
+    "id": "STINK-C01-S03",
+    "channel": "CHANNEL_01",
+    "format": "short",
+    "title": "The River Walk Above a Sewer",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/GREAT_STINK_1858/CHANNEL_01/Short_03.mp4",
+    "duration": 40.0,
+    "timeline": "17_PROJECT_DATA/STINK-C01-S03.timeline.json",
+    "script": "03_SCRIPTS/GREAT_STINK_1858/STINK-C01-S03.txt",
+    "sha256": "88926c60b687a86f02cde6abf8c3cab34f4c5680221510bb83a633e5856e71bf"
+  }
+]

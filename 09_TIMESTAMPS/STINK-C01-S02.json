@@ -1,0 +1,424 @@
+{
+  "duration": 40.0,
+  "words": [
+    {
+      "text": "What",
+      "start": 0.0,
+      "end": 0.16
+    },
+    {
+      "text": "does",
+      "start": 0.16,
+      "end": 0.32
+    },
+    {
+      "text": "an",
+      "start": 0.32,
+      "end": 0.48
+    },
+    {
+      "text": "intercepting",
+      "start": 0.48,
+      "end": 1.12
+    },
+    {
+      "text": "sewer",
+      "start": 1.12,
+      "end": 1.52
+    },
+    {
+      "text": "actually",
+      "start": 1.6,
+      "end": 2.0
+    },
+    {
+      "text": "intercept",
+      "start": 2.0,
+      "end": 2.64
+    },
+    {
+      "text": "In",
+      "start": 3.36,
+      "end": 3.52
+    },
+    {
+      "text": "Victorian",
+      "start": 3.52,
+      "end": 4.08
+    },
+    {
+      "text": "London",
+      "start": 4.08,
+      "end": 4.4
+    },
+    {
+      "text": "many",
+      "start": 4.72,
+      "end": 5.04
+    },
+    {
+      "text": "existing",
+      "start": 5.04,
+      "end": 5.52
+    },
+    {
+      "text": "drains",
+      "start": 5.52,
+      "end": 5.92
+    },
+    {
+      "text": "sent",
+      "start": 5.92,
+      "end": 6.16
+    },
+    {
+      "text": "waste",
+      "start": 6.16,
+      "end": 6.56
+    },
+    {
+      "text": "towards",
+      "start": 6.56,
+      "end": 6.88
+    },
+    {
+      "text": "the",
+      "start": 6.88,
+      "end": 6.96
+    },
+    {
+      "text": "Thames",
+      "start": 6.96,
+      "end": 7.52
+    },
+    {
+      "text": "Joseph",
+      "start": 8.08,
+      "end": 8.48
+    },
+    {
+      "text": "Bazalgette's",
+      "start": 8.48,
+      "end": 9.12
+    },
+    {
+      "text": "network",
+      "start": 9.12,
+      "end": 9.52
+    },
+    {
+      "text": "collected",
+      "start": 9.52,
+      "end": 10.0
+    },
+    {
+      "text": "those",
+      "start": 10.0,
+      "end": 10.16
+    },
+    {
+      "text": "flows",
+      "start": 10.16,
+      "end": 10.56
+    },
+    {
+      "text": "into",
+      "start": 10.56,
+      "end": 10.8
+    },
+    {
+      "text": "larger",
+      "start": 10.8,
+      "end": 11.28
+    },
+    {
+      "text": "connecting",
+      "start": 11.28,
+      "end": 11.76
+    },
+    {
+      "text": "sewers",
+      "start": 11.76,
+      "end": 12.24
+    },
+    {
+      "text": "and",
+      "start": 12.48,
+      "end": 12.64
+    },
+    {
+      "text": "carried",
+      "start": 12.64,
+      "end": 12.96
+    },
+    {
+      "text": "them",
+      "start": 12.96,
+      "end": 13.04
+    },
+    {
+      "text": "farther",
+      "start": 13.04,
+      "end": 13.44
+    },
+    {
+      "text": "downstream",
+      "start": 13.44,
+      "end": 14.16
+    },
+    {
+      "text": "Gravity",
+      "start": 14.8,
+      "end": 15.28
+    },
+    {
+      "text": "and",
+      "start": 15.28,
+      "end": 15.36
+    },
+    {
+      "text": "pumping",
+      "start": 15.36,
+      "end": 15.84
+    },
+    {
+      "text": "helped",
+      "start": 15.84,
+      "end": 16.14
+    },
+    {
+      "text": "the",
+      "start": 16.14,
+      "end": 16.23
+    },
+    {
+      "text": "system",
+      "start": 16.23,
+      "end": 16.64
+    },
+    {
+      "text": "work",
+      "start": 16.64,
+      "end": 16.88
+    },
+    {
+      "text": "across",
+      "start": 16.88,
+      "end": 17.2
+    },
+    {
+      "text": "different",
+      "start": 17.2,
+      "end": 17.52
+    },
+    {
+      "text": "levels",
+      "start": 17.52,
+      "end": 18.0
+    },
+    {
+      "text": "The",
+      "start": 18.56,
+      "end": 18.64
+    },
+    {
+      "text": "essential",
+      "start": 18.64,
+      "end": 19.04
+    },
+    {
+      "text": "change",
+      "start": 19.04,
+      "end": 19.52
+    },
+    {
+      "text": "was",
+      "start": 19.52,
+      "end": 19.68
+    },
+    {
+      "text": "coordination",
+      "start": 19.68,
+      "end": 20.48
+    },
+    {
+      "text": "one",
+      "start": 20.96,
+      "end": 21.2
+    },
+    {
+      "text": "street's",
+      "start": 21.2,
+      "end": 21.6
+    },
+    {
+      "text": "drainage",
+      "start": 21.6,
+      "end": 22.08
+    },
+    {
+      "text": "became",
+      "start": 22.08,
+      "end": 22.4
+    },
+    {
+      "text": "part",
+      "start": 22.4,
+      "end": 22.64
+    },
+    {
+      "text": "of",
+      "start": 22.64,
+      "end": 22.72
+    },
+    {
+      "text": "a",
+      "start": 22.74,
+      "end": 22.77
+    },
+    {
+      "text": "larger",
+      "start": 22.77,
+      "end": 23.12
+    },
+    {
+      "text": "plan",
+      "start": 23.12,
+      "end": 23.44
+    },
+    {
+      "text": "The",
+      "start": 24.16,
+      "end": 24.24
+    },
+    {
+      "text": "city",
+      "start": 24.24,
+      "end": 24.48
+    },
+    {
+      "text": "needed",
+      "start": 24.48,
+      "end": 24.8
+    },
+    {
+      "text": "to",
+      "start": 24.8,
+      "end": 24.88
+    },
+    {
+      "text": "follow",
+      "start": 24.88,
+      "end": 25.2
+    },
+    {
+      "text": "waste",
+      "start": 25.2,
+      "end": 25.68
+    },
+    {
+      "text": "beyond",
+      "start": 25.68,
+      "end": 26.07
+    },
+    {
+      "text": "the",
+      "start": 26.07,
+      "end": 26.16
+    },
+    {
+      "text": "point",
+      "start": 26.16,
+      "end": 26.4
+    },
+    {
+      "text": "where",
+      "start": 26.4,
+      "end": 26.56
+    },
+    {
+      "text": "it",
+      "start": 26.56,
+      "end": 26.64
+    },
+    {
+      "text": "disappeared",
+      "start": 26.64,
+      "end": 27.2
+    },
+    {
+      "text": "from",
+      "start": 27.2,
+      "end": 27.36
+    },
+    {
+      "text": "a",
+      "start": 27.36,
+      "end": 27.44
+    },
+    {
+      "text": "household",
+      "start": 27.44,
+      "end": 28.0
+    },
+    {
+      "text": "Moving",
+      "start": 28.48,
+      "end": 28.8
+    },
+    {
+      "text": "a",
+      "start": 28.8,
+      "end": 28.88
+    },
+    {
+      "text": "nuisance",
+      "start": 28.88,
+      "end": 29.36
+    },
+    {
+      "text": "out",
+      "start": 29.36,
+      "end": 29.52
+    },
+    {
+      "text": "of",
+      "start": 29.52,
+      "end": 29.6
+    },
+    {
+      "text": "sight",
+      "start": 29.6,
+      "end": 30.0
+    },
+    {
+      "text": "was",
+      "start": 30.08,
+      "end": 30.24
+    },
+    {
+      "text": "only",
+      "start": 30.24,
+      "end": 30.48
+    },
+    {
+      "text": "the",
+      "start": 30.48,
+      "end": 30.56
+    },
+    {
+      "text": "beginning",
+      "start": 30.56,
+      "end": 31.04
+    }
+  ],
+  "sections": [
+    {
+      "start": 0,
+      "end": 31.3,
+      "paragraph": 1,
+      "text": "What does an intercepting sewer actually intercept? In Victorian London, many existing drains sent waste towards the Thames. Joseph Bazalgette's network collected those flows into larger connecting sewers and carried them farther downstream. Gravity and pumping helped the system work across different levels. The essential change was coordination: one street's drainage became part of a larger plan. The city needed to follow waste beyond the point where it disappeared from a household. Moving a nuisance out of sight was only the beginning."
+    }
+  ],
+  "montages": []
+}

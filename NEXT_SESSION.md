@@ -1,5 +1,7 @@
 # Studio handoff
 
+Latest completed story: The Great Stink of London, 1858. All 3 documentaries and 9 Shorts passed QC and browser playback. Read `17_PROJECT_DATA/GREAT-STINK-HANDOFF.md`; review route `/great-stink.html`. No unfinished Great Stink production remains.
+
 Latest delivery: The Blitz, all twelve MP4s complete and checked. Read `17_PROJECT_DATA/THE-BLITZ-HANDOFF.md`. Review route `/the-blitz.html`; originals and three channel ZIPs are retained. Great Smog also completed previously. No unfinished Blitz render is required.
 
 Current task: Great Smog of London, 1952. Read `17_PROJECT_DATA/GREAT-SMOG-HANDOFF.md` and `17_PROJECT_DATA/batch-great-smog.json` for its progress. This new batch is separate from the previously completed Great Fire films below.

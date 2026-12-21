@@ -1,0 +1,50 @@
+[
+  {
+    "id": "STINK-C02-L01",
+    "channel": "CHANNEL_02",
+    "format": "long",
+    "title": "The Smell and the Wrong Explanation",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/GREAT_STINK_1858/CHANNEL_02/Long_Video.mp4",
+    "duration": 373.12,
+    "timeline": "17_PROJECT_DATA/STINK-C02-L01.timeline.json",
+    "script": "03_SCRIPTS/GREAT_STINK_1858/STINK-C02-L01.txt",
+    "sha256": "3268e0f7f218476d937a129620a701f2ef8be7070248520a873015238b3802f5"
+  },
+  {
+    "id": "STINK-C02-S01",
+    "channel": "CHANNEL_02",
+    "format": "short",
+    "title": "Did the Smell Cause Cholera?",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/GREAT_STINK_1858/CHANNEL_02/Short_01.mp4",
+    "duration": 40.0,
+    "timeline": "17_PROJECT_DATA/STINK-C02-S01.timeline.json",
+    "script": "03_SCRIPTS/GREAT_STINK_1858/STINK-C02-S01.txt",
+    "sha256": "8c5493e36eaead0ad90d5b920563c65e0e760edb0fa29d15db44786f9ffcca0e"
+  },
+  {
+    "id": "STINK-C02-S02",
+    "channel": "CHANNEL_02",
+    "format": "short",
+    "title": "The Pump Handle Needs Context",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/GREAT_STINK_1858/CHANNEL_02/Short_02.mp4",
+    "duration": 40.0,
+    "timeline": "17_PROJECT_DATA/STINK-C02-S02.timeline.json",
+    "script": "03_SCRIPTS/GREAT_STINK_1858/STINK-C02-S02.txt",
+    "sha256": "83ddf4449f8ea7bba4aec806b3407580847461f3455bcfeb48c0a638b6c54bf4"
+  },
+  {
+    "id": "STINK-C02-S03",
+    "channel": "CHANNEL_02",
+    "format": "short",
+    "title": "Why Cholera Returned in 1866",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/GREAT_STINK_1858/CHANNEL_02/Short_03.mp4",
+    "duration": 40.0,
+    "timeline": "17_PROJECT_DATA/STINK-C02-S03.timeline.json",
+    "script": "03_SCRIPTS/GREAT_STINK_1858/STINK-C02-S03.txt",
+    "sha256": "33facdd599434b03c8f39743827ac836f6580c369595e25302b58a2df3f30ab4"
+  }
+]
