@@ -1,0 +1,359 @@
+{
+  "duration": 40.0,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "Docklands",
+      "start": 0.08,
+      "end": 0.56
+    },
+    {
+      "text": "held",
+      "start": 0.56,
+      "end": 0.8
+    },
+    {
+      "text": "warehouses",
+      "start": 0.8,
+      "end": 1.6
+    },
+    {
+      "text": "rail",
+      "start": 1.68,
+      "end": 1.92
+    },
+    {
+      "text": "lines",
+      "start": 1.92,
+      "end": 2.48
+    },
+    {
+      "text": "wharves",
+      "start": 2.56,
+      "end": 3.04
+    },
+    {
+      "text": "and",
+      "start": 3.04,
+      "end": 3.12
+    },
+    {
+      "text": "factories",
+      "start": 3.12,
+      "end": 3.76
+    },
+    {
+      "text": "important",
+      "start": 3.76,
+      "end": 4.26
+    },
+    {
+      "text": "to",
+      "start": 4.26,
+      "end": 4.38
+    },
+    {
+      "text": "Britain's",
+      "start": 4.38,
+      "end": 4.72
+    },
+    {
+      "text": "war",
+      "start": 4.72,
+      "end": 4.96
+    },
+    {
+      "text": "effort",
+      "start": 4.96,
+      "end": 5.28
+    },
+    {
+      "text": "They",
+      "start": 5.92,
+      "end": 6.0
+    },
+    {
+      "text": "were",
+      "start": 6.0,
+      "end": 6.08
+    },
+    {
+      "text": "also",
+      "start": 6.08,
+      "end": 6.4
+    },
+    {
+      "text": "surrounded",
+      "start": 6.4,
+      "end": 6.88
+    },
+    {
+      "text": "by",
+      "start": 6.88,
+      "end": 6.96
+    },
+    {
+      "text": "civilian",
+      "start": 6.96,
+      "end": 7.52
+    },
+    {
+      "text": "homes",
+      "start": 7.52,
+      "end": 7.92
+    },
+    {
+      "text": "and",
+      "start": 7.92,
+      "end": 8.0
+    },
+    {
+      "text": "streets",
+      "start": 8.0,
+      "end": 8.56
+    },
+    {
+      "text": "When",
+      "start": 9.2,
+      "end": 9.36
+    },
+    {
+      "text": "the",
+      "start": 9.36,
+      "end": 9.42
+    },
+    {
+      "text": "first",
+      "start": 9.42,
+      "end": 9.76
+    },
+    {
+      "text": "mass",
+      "start": 9.76,
+      "end": 10.24
+    },
+    {
+      "text": "London",
+      "start": 10.24,
+      "end": 10.56
+    },
+    {
+      "text": "raid",
+      "start": 10.56,
+      "end": 10.88
+    },
+    {
+      "text": "targeted",
+      "start": 10.88,
+      "end": 11.36
+    },
+    {
+      "text": "the",
+      "start": 11.36,
+      "end": 11.52
+    },
+    {
+      "text": "area",
+      "start": 11.52,
+      "end": 11.84
+    },
+    {
+      "text": "a",
+      "start": 12.16,
+      "end": 12.24
+    },
+    {
+      "text": "military",
+      "start": 12.24,
+      "end": 12.8
+    },
+    {
+      "text": "map",
+      "start": 12.8,
+      "end": 13.12
+    },
+    {
+      "text": "became",
+      "start": 13.12,
+      "end": 13.44
+    },
+    {
+      "text": "a",
+      "start": 13.44,
+      "end": 13.52
+    },
+    {
+      "text": "human",
+      "start": 13.52,
+      "end": 14.0
+    },
+    {
+      "text": "neighbourhood",
+      "start": 14.0,
+      "end": 14.48
+    },
+    {
+      "text": "The",
+      "start": 15.04,
+      "end": 15.12
+    },
+    {
+      "text": "distinction",
+      "start": 15.12,
+      "end": 15.68
+    },
+    {
+      "text": "between",
+      "start": 15.68,
+      "end": 15.92
+    },
+    {
+      "text": "industrial",
+      "start": 15.92,
+      "end": 16.56
+    },
+    {
+      "text": "target",
+      "start": 16.56,
+      "end": 17.04
+    },
+    {
+      "text": "and",
+      "start": 17.04,
+      "end": 17.2
+    },
+    {
+      "text": "domestic",
+      "start": 17.2,
+      "end": 17.68
+    },
+    {
+      "text": "life",
+      "start": 17.68,
+      "end": 18.0
+    },
+    {
+      "text": "could",
+      "start": 18.24,
+      "end": 18.48
+    },
+    {
+      "text": "disappear",
+      "start": 18.48,
+      "end": 19.04
+    },
+    {
+      "text": "in",
+      "start": 19.04,
+      "end": 19.2
+    },
+    {
+      "text": "a",
+      "start": 19.2,
+      "end": 19.26
+    },
+    {
+      "text": "single",
+      "start": 19.26,
+      "end": 19.68
+    },
+    {
+      "text": "blast",
+      "start": 19.68,
+      "end": 20.24
+    },
+    {
+      "text": "Remembering",
+      "start": 20.88,
+      "end": 21.36
+    },
+    {
+      "text": "the",
+      "start": 21.36,
+      "end": 21.44
+    },
+    {
+      "text": "Docklands",
+      "start": 21.44,
+      "end": 22.0
+    },
+    {
+      "text": "means",
+      "start": 22.0,
+      "end": 22.32
+    },
+    {
+      "text": "remembering",
+      "start": 22.32,
+      "end": 22.8
+    },
+    {
+      "text": "the",
+      "start": 22.8,
+      "end": 22.88
+    },
+    {
+      "text": "infrastructure",
+      "start": 22.96,
+      "end": 23.68
+    },
+    {
+      "text": "of",
+      "start": 23.68,
+      "end": 23.76
+    },
+    {
+      "text": "war",
+      "start": 23.76,
+      "end": 24.16
+    },
+    {
+      "text": "and",
+      "start": 24.4,
+      "end": 24.56
+    },
+    {
+      "text": "the",
+      "start": 24.56,
+      "end": 24.64
+    },
+    {
+      "text": "people",
+      "start": 24.64,
+      "end": 24.96
+    },
+    {
+      "text": "who",
+      "start": 24.96,
+      "end": 25.12
+    },
+    {
+      "text": "lived",
+      "start": 25.12,
+      "end": 25.44
+    },
+    {
+      "text": "beside",
+      "start": 25.44,
+      "end": 25.84
+    },
+    {
+      "text": "it",
+      "start": 25.84,
+      "end": 26.0
+    }
+  ],
+  "sections": [
+    {
+      "start": 0,
+      "end": 26.2,
+      "paragraph": 1,
+      "text": "The Docklands held warehouses, rail lines, wharves and factories important to Britain\u2019s war effort. They were also surrounded by civilian homes and streets. When the first mass London raid targeted the area, a military map became a human neighbourhood. The distinction between industrial target and domestic life could disappear in a single blast. Remembering the Docklands means remembering the infrastructure of war and the people who lived beside it."
+    }
+  ],
+  "montages": []
+}

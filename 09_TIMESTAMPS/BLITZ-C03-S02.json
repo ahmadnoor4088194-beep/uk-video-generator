@@ -1,0 +1,369 @@
+{
+  "duration": 40.0,
+  "words": [
+    {
+      "text": "Many",
+      "start": 0.03,
+      "end": 0.27
+    },
+    {
+      "text": "children",
+      "start": 0.27,
+      "end": 0.66
+    },
+    {
+      "text": "were",
+      "start": 0.66,
+      "end": 0.81
+    },
+    {
+      "text": "evacuated",
+      "start": 0.81,
+      "end": 1.44
+    },
+    {
+      "text": "from",
+      "start": 1.44,
+      "end": 1.62
+    },
+    {
+      "text": "urban",
+      "start": 1.65,
+      "end": 1.92
+    },
+    {
+      "text": "centres",
+      "start": 1.92,
+      "end": 2.4
+    },
+    {
+      "text": "through",
+      "start": 2.4,
+      "end": 2.61
+    },
+    {
+      "text": "Operation",
+      "start": 2.61,
+      "end": 3.18
+    },
+    {
+      "text": "Pied",
+      "start": 3.18,
+      "end": 3.48
+    },
+    {
+      "text": "Piper.",
+      "start": 3.48,
+      "end": 3.93
+    },
+    {
+      "text": "Sending",
+      "start": 4.41,
+      "end": 4.83
+    },
+    {
+      "text": "a",
+      "start": 4.83,
+      "end": 4.86
+    },
+    {
+      "text": "child",
+      "start": 4.86,
+      "end": 5.22
+    },
+    {
+      "text": "away",
+      "start": 5.22,
+      "end": 5.49
+    },
+    {
+      "text": "could",
+      "start": 5.49,
+      "end": 5.7
+    },
+    {
+      "text": "reduce",
+      "start": 5.7,
+      "end": 6.12
+    },
+    {
+      "text": "immediate",
+      "start": 6.12,
+      "end": 6.57
+    },
+    {
+      "text": "danger,",
+      "start": 6.57,
+      "end": 7.05
+    },
+    {
+      "text": "but",
+      "start": 7.32,
+      "end": 7.47
+    },
+    {
+      "text": "it",
+      "start": 7.47,
+      "end": 7.56
+    },
+    {
+      "text": "also",
+      "start": 7.56,
+      "end": 7.86
+    },
+    {
+      "text": "meant",
+      "start": 7.86,
+      "end": 8.07
+    },
+    {
+      "text": "separation",
+      "start": 8.07,
+      "end": 8.82
+    },
+    {
+      "text": "and",
+      "start": 8.82,
+      "end": 9.0
+    },
+    {
+      "text": "trust",
+      "start": 9.0,
+      "end": 9.39
+    },
+    {
+      "text": "in",
+      "start": 9.39,
+      "end": 9.48
+    },
+    {
+      "text": "strangers",
+      "start": 9.48,
+      "end": 10.08
+    },
+    {
+      "text": "or",
+      "start": 10.11,
+      "end": 10.23
+    },
+    {
+      "text": "relatives.",
+      "start": 10.23,
+      "end": 10.86
+    },
+    {
+      "text": "Keeping",
+      "start": 11.46,
+      "end": 11.82
+    },
+    {
+      "text": "children",
+      "start": 11.82,
+      "end": 12.15
+    },
+    {
+      "text": "at",
+      "start": 12.15,
+      "end": 12.27
+    },
+    {
+      "text": "home",
+      "start": 12.27,
+      "end": 12.6
+    },
+    {
+      "text": "reflected",
+      "start": 12.6,
+      "end": 13.08
+    },
+    {
+      "text": "different",
+      "start": 13.11,
+      "end": 13.44
+    },
+    {
+      "text": "circumstances,",
+      "start": 13.44,
+      "end": 14.28
+    },
+    {
+      "text": "not",
+      "start": 14.49,
+      "end": 14.76
+    },
+    {
+      "text": "one",
+      "start": 14.76,
+      "end": 15.06
+    },
+    {
+      "text": "simple",
+      "start": 15.06,
+      "end": 15.45
+    },
+    {
+      "text": "moral",
+      "start": 15.45,
+      "end": 15.81
+    },
+    {
+      "text": "choice.",
+      "start": 15.81,
+      "end": 16.32
+    },
+    {
+      "text": "During",
+      "start": 16.95,
+      "end": 17.25
+    },
+    {
+      "text": "the",
+      "start": 17.25,
+      "end": 17.34
+    },
+    {
+      "text": "Blitz,",
+      "start": 17.34,
+      "end": 17.79
+    },
+    {
+      "text": "safety",
+      "start": 17.91,
+      "end": 18.39
+    },
+    {
+      "text": "was",
+      "start": 18.39,
+      "end": 18.54
+    },
+    {
+      "text": "measured",
+      "start": 18.54,
+      "end": 18.9
+    },
+    {
+      "text": "in",
+      "start": 18.9,
+      "end": 19.02
+    },
+    {
+      "text": "distance",
+      "start": 19.02,
+      "end": 19.53
+    },
+    {
+      "text": "from",
+      "start": 19.53,
+      "end": 19.68
+    },
+    {
+      "text": "a",
+      "start": 19.68,
+      "end": 19.74
+    },
+    {
+      "text": "raid,",
+      "start": 19.74,
+      "end": 20.13
+    },
+    {
+      "text": "but",
+      "start": 20.37,
+      "end": 20.55
+    },
+    {
+      "text": "families",
+      "start": 20.55,
+      "end": 20.97
+    },
+    {
+      "text": "also",
+      "start": 20.97,
+      "end": 21.3
+    },
+    {
+      "text": "measured",
+      "start": 21.3,
+      "end": 21.63
+    },
+    {
+      "text": "it",
+      "start": 21.63,
+      "end": 21.75
+    },
+    {
+      "text": "in",
+      "start": 21.78,
+      "end": 21.9
+    },
+    {
+      "text": "familiarity,",
+      "start": 21.9,
+      "end": 22.71
+    },
+    {
+      "text": "care",
+      "start": 22.89,
+      "end": 23.37
+    },
+    {
+      "text": "and",
+      "start": 23.55,
+      "end": 23.7
+    },
+    {
+      "text": "the",
+      "start": 23.7,
+      "end": 23.76
+    },
+    {
+      "text": "possibility",
+      "start": 23.76,
+      "end": 24.42
+    },
+    {
+      "text": "of",
+      "start": 24.42,
+      "end": 24.51
+    },
+    {
+      "text": "being",
+      "start": 24.51,
+      "end": 24.78
+    },
+    {
+      "text": "together",
+      "start": 24.78,
+      "end": 25.26
+    },
+    {
+      "text": "when",
+      "start": 25.26,
+      "end": 25.44
+    },
+    {
+      "text": "the",
+      "start": 25.44,
+      "end": 25.53
+    },
+    {
+      "text": "sirens",
+      "start": 25.53,
+      "end": 25.98
+    },
+    {
+      "text": "sounded.",
+      "start": 25.98,
+      "end": 26.4
+    }
+  ],
+  "sections": [
+    {
+      "start": 0,
+      "end": 26.62,
+      "paragraph": 1,
+      "text": "Many children were evacuated from urban centres through Operation Pied Piper. Sending a child away could reduce immediate danger, but it also meant separation and trust in strangers or relatives. Keeping children at home reflected different circumstances, not one simple moral choice. During the Blitz, safety was measured in distance from a raid, but families also measured it in familiarity, care and the possibility of being together when the sirens sounded."
+    }
+  ],
+  "montages": []
+}

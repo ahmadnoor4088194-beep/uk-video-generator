@@ -1,0 +1,359 @@
+{
+  "duration": 40.0,
+  "words": [
+    {
+      "text": "Underground",
+      "start": 0.06,
+      "end": 0.48
+    },
+    {
+      "text": "stations",
+      "start": 0.48,
+      "end": 0.93
+    },
+    {
+      "text": "became",
+      "start": 0.93,
+      "end": 1.23
+    },
+    {
+      "text": "a",
+      "start": 1.23,
+      "end": 1.29
+    },
+    {
+      "text": "powerful",
+      "start": 1.29,
+      "end": 1.86
+    },
+    {
+      "text": "symbol",
+      "start": 1.86,
+      "end": 2.22
+    },
+    {
+      "text": "of",
+      "start": 2.22,
+      "end": 2.34
+    },
+    {
+      "text": "London",
+      "start": 2.34,
+      "end": 2.73
+    },
+    {
+      "text": "during",
+      "start": 2.73,
+      "end": 2.94
+    },
+    {
+      "text": "the",
+      "start": 2.94,
+      "end": 3.03
+    },
+    {
+      "text": "Blitz.",
+      "start": 3.03,
+      "end": 3.51
+    },
+    {
+      "text": "Some",
+      "start": 3.99,
+      "end": 4.26
+    },
+    {
+      "text": "people",
+      "start": 4.26,
+      "end": 4.5
+    },
+    {
+      "text": "sought",
+      "start": 4.5,
+      "end": 4.77
+    },
+    {
+      "text": "refuge",
+      "start": 4.77,
+      "end": 5.22
+    },
+    {
+      "text": "there,",
+      "start": 5.22,
+      "end": 5.52
+    },
+    {
+      "text": "while",
+      "start": 5.76,
+      "end": 5.97
+    },
+    {
+      "text": "others",
+      "start": 5.97,
+      "end": 6.27
+    },
+    {
+      "text": "used",
+      "start": 6.27,
+      "end": 6.48
+    },
+    {
+      "text": "public",
+      "start": 6.48,
+      "end": 6.84
+    },
+    {
+      "text": "shelters,",
+      "start": 6.84,
+      "end": 7.44
+    },
+    {
+      "text": "gardens,",
+      "start": 7.5,
+      "end": 8.13
+    },
+    {
+      "text": "indoor",
+      "start": 8.19,
+      "end": 8.55
+    },
+    {
+      "text": "shelters",
+      "start": 8.55,
+      "end": 9.09
+    },
+    {
+      "text": "or",
+      "start": 9.12,
+      "end": 9.24
+    },
+    {
+      "text": "stayed",
+      "start": 9.24,
+      "end": 9.54
+    },
+    {
+      "text": "with",
+      "start": 9.54,
+      "end": 9.66
+    },
+    {
+      "text": "relatives.",
+      "start": 9.66,
+      "end": 10.29
+    },
+    {
+      "text": "The",
+      "start": 10.8,
+      "end": 10.95
+    },
+    {
+      "text": "Tube",
+      "start": 10.95,
+      "end": 11.28
+    },
+    {
+      "text": "could",
+      "start": 11.28,
+      "end": 11.43
+    },
+    {
+      "text": "be",
+      "start": 11.43,
+      "end": 11.55
+    },
+    {
+      "text": "crowded",
+      "start": 11.55,
+      "end": 12.12
+    },
+    {
+      "text": "and",
+      "start": 12.18,
+      "end": 12.33
+    },
+    {
+      "text": "conditions",
+      "start": 12.33,
+      "end": 12.84
+    },
+    {
+      "text": "varied.",
+      "start": 12.84,
+      "end": 13.29
+    },
+    {
+      "text": "A",
+      "start": 13.8,
+      "end": 13.89
+    },
+    {
+      "text": "photograph",
+      "start": 13.89,
+      "end": 14.43
+    },
+    {
+      "text": "of",
+      "start": 14.43,
+      "end": 14.55
+    },
+    {
+      "text": "sleepers",
+      "start": 14.55,
+      "end": 15.03
+    },
+    {
+      "text": "on",
+      "start": 15.03,
+      "end": 15.15
+    },
+    {
+      "text": "a",
+      "start": 15.15,
+      "end": 15.18
+    },
+    {
+      "text": "platform",
+      "start": 15.18,
+      "end": 15.75
+    },
+    {
+      "text": "cannot",
+      "start": 15.75,
+      "end": 16.11
+    },
+    {
+      "text": "tell",
+      "start": 16.11,
+      "end": 16.35
+    },
+    {
+      "text": "us",
+      "start": 16.35,
+      "end": 16.5
+    },
+    {
+      "text": "what",
+      "start": 16.5,
+      "end": 16.65
+    },
+    {
+      "text": "every",
+      "start": 16.65,
+      "end": 16.98
+    },
+    {
+      "text": "Londoner",
+      "start": 16.98,
+      "end": 17.4
+    },
+    {
+      "text": "did.",
+      "start": 17.4,
+      "end": 17.76
+    },
+    {
+      "text": "The",
+      "start": 18.24,
+      "end": 18.39
+    },
+    {
+      "text": "wider",
+      "start": 18.39,
+      "end": 18.72
+    },
+    {
+      "text": "truth",
+      "start": 18.72,
+      "end": 19.08
+    },
+    {
+      "text": "is",
+      "start": 19.08,
+      "end": 19.2
+    },
+    {
+      "text": "more",
+      "start": 19.2,
+      "end": 19.38
+    },
+    {
+      "text": "complicated:",
+      "start": 19.38,
+      "end": 20.1
+    },
+    {
+      "text": "people",
+      "start": 20.46,
+      "end": 20.79
+    },
+    {
+      "text": "made",
+      "start": 20.79,
+      "end": 21.03
+    },
+    {
+      "text": "shelter",
+      "start": 21.03,
+      "end": 21.42
+    },
+    {
+      "text": "decisions",
+      "start": 21.42,
+      "end": 21.9
+    },
+    {
+      "text": "with",
+      "start": 21.9,
+      "end": 22.08
+    },
+    {
+      "text": "incomplete",
+      "start": 22.11,
+      "end": 22.68
+    },
+    {
+      "text": "information,",
+      "start": 22.68,
+      "end": 23.37
+    },
+    {
+      "text": "under",
+      "start": 23.58,
+      "end": 23.82
+    },
+    {
+      "text": "pressure,",
+      "start": 23.82,
+      "end": 24.36
+    },
+    {
+      "text": "and",
+      "start": 24.51,
+      "end": 24.66
+    },
+    {
+      "text": "with",
+      "start": 24.66,
+      "end": 24.84
+    },
+    {
+      "text": "unequal",
+      "start": 24.87,
+      "end": 25.32
+    },
+    {
+      "text": "protection.",
+      "start": 25.32,
+      "end": 25.95
+    }
+  ],
+  "sections": [
+    {
+      "start": 0,
+      "end": 26.16,
+      "paragraph": 1,
+      "text": "Underground stations became a powerful symbol of London during the Blitz. Some people sought refuge there, while others used public shelters, gardens, indoor shelters or stayed with relatives. The Tube could be crowded and conditions varied. A photograph of sleepers on a platform cannot tell us what every Londoner did. The wider truth is more complicated: people made shelter decisions with incomplete information, under pressure, and with unequal protection."
+    }
+  ],
+  "montages": []
+}

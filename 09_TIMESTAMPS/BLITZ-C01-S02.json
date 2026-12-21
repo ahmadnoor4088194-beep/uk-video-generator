@@ -1,0 +1,424 @@
+{
+  "duration": 40.0,
+  "words": [
+    {
+      "text": "Blackout",
+      "start": 0.03,
+      "end": 0.45
+    },
+    {
+      "text": "curtains",
+      "start": 0.45,
+      "end": 0.9
+    },
+    {
+      "text": "and",
+      "start": 0.9,
+      "end": 1.02
+    },
+    {
+      "text": "covered",
+      "start": 1.02,
+      "end": 1.35
+    },
+    {
+      "text": "street",
+      "start": 1.35,
+      "end": 1.68
+    },
+    {
+      "text": "lights",
+      "start": 1.68,
+      "end": 1.95
+    },
+    {
+      "text": "were",
+      "start": 1.95,
+      "end": 2.07
+    },
+    {
+      "text": "designed",
+      "start": 2.07,
+      "end": 2.46
+    },
+    {
+      "text": "to",
+      "start": 2.46,
+      "end": 2.55
+    },
+    {
+      "text": "make",
+      "start": 2.55,
+      "end": 2.73
+    },
+    {
+      "text": "London",
+      "start": 2.73,
+      "end": 3.09
+    },
+    {
+      "text": "harder",
+      "start": 3.09,
+      "end": 3.42
+    },
+    {
+      "text": "to",
+      "start": 3.42,
+      "end": 3.54
+    },
+    {
+      "text": "target",
+      "start": 3.54,
+      "end": 3.96
+    },
+    {
+      "text": "from",
+      "start": 3.96,
+      "end": 4.11
+    },
+    {
+      "text": "the",
+      "start": 4.11,
+      "end": 4.23
+    },
+    {
+      "text": "air.",
+      "start": 4.23,
+      "end": 4.53
+    },
+    {
+      "text": "But",
+      "start": 5.04,
+      "end": 5.22
+    },
+    {
+      "text": "darkness",
+      "start": 5.22,
+      "end": 5.7
+    },
+    {
+      "text": "also",
+      "start": 5.7,
+      "end": 6.06
+    },
+    {
+      "text": "hid",
+      "start": 6.06,
+      "end": 6.27
+    },
+    {
+      "text": "broken",
+      "start": 6.27,
+      "end": 6.66
+    },
+    {
+      "text": "glass,",
+      "start": 6.66,
+      "end": 7.23
+    },
+    {
+      "text": "blocked",
+      "start": 7.35,
+      "end": 7.74
+    },
+    {
+      "text": "roads",
+      "start": 7.74,
+      "end": 8.19
+    },
+    {
+      "text": "and",
+      "start": 8.19,
+      "end": 8.31
+    },
+    {
+      "text": "familiar",
+      "start": 8.31,
+      "end": 8.73
+    },
+    {
+      "text": "landmarks.",
+      "start": 8.73,
+      "end": 9.42
+    },
+    {
+      "text": "During",
+      "start": 9.96,
+      "end": 10.26
+    },
+    {
+      "text": "the",
+      "start": 10.26,
+      "end": 10.35
+    },
+    {
+      "text": "Blitz,",
+      "start": 10.35,
+      "end": 10.8
+    },
+    {
+      "text": "residents",
+      "start": 11.04,
+      "end": 11.52
+    },
+    {
+      "text": "had",
+      "start": 11.52,
+      "end": 11.67
+    },
+    {
+      "text": "to",
+      "start": 11.67,
+      "end": 11.73
+    },
+    {
+      "text": "navigate",
+      "start": 11.73,
+      "end": 12.21
+    },
+    {
+      "text": "a",
+      "start": 12.21,
+      "end": 12.27
+    },
+    {
+      "text": "city",
+      "start": 12.27,
+      "end": 12.57
+    },
+    {
+      "text": "that",
+      "start": 12.57,
+      "end": 12.72
+    },
+    {
+      "text": "looked",
+      "start": 12.72,
+      "end": 12.96
+    },
+    {
+      "text": "different",
+      "start": 12.96,
+      "end": 13.38
+    },
+    {
+      "text": "every",
+      "start": 13.41,
+      "end": 13.71
+    },
+    {
+      "text": "night.",
+      "start": 13.71,
+      "end": 14.07
+    },
+    {
+      "text": "Air-raid",
+      "start": 14.64,
+      "end": 15.09
+    },
+    {
+      "text": "wardens",
+      "start": 15.09,
+      "end": 15.48
+    },
+    {
+      "text": "checked",
+      "start": 15.51,
+      "end": 15.81
+    },
+    {
+      "text": "for",
+      "start": 15.81,
+      "end": 15.96
+    },
+    {
+      "text": "escaping",
+      "start": 15.96,
+      "end": 16.44
+    },
+    {
+      "text": "light,",
+      "start": 16.44,
+      "end": 16.8
+    },
+    {
+      "text": "while",
+      "start": 17.01,
+      "end": 17.16
+    },
+    {
+      "text": "families",
+      "start": 17.16,
+      "end": 17.64
+    },
+    {
+      "text": "learned",
+      "start": 17.64,
+      "end": 17.88
+    },
+    {
+      "text": "to",
+      "start": 17.88,
+      "end": 17.97
+    },
+    {
+      "text": "use",
+      "start": 17.97,
+      "end": 18.18
+    },
+    {
+      "text": "torches",
+      "start": 18.18,
+      "end": 18.66
+    },
+    {
+      "text": "carefully.",
+      "start": 18.66,
+      "end": 19.23
+    },
+    {
+      "text": "The",
+      "start": 19.68,
+      "end": 19.8
+    },
+    {
+      "text": "blackout",
+      "start": 19.8,
+      "end": 20.16
+    },
+    {
+      "text": "was",
+      "start": 20.25,
+      "end": 20.43
+    },
+    {
+      "text": "a",
+      "start": 20.43,
+      "end": 20.46
+    },
+    {
+      "text": "defence,",
+      "start": 20.46,
+      "end": 21.09
+    },
+    {
+      "text": "but",
+      "start": 21.27,
+      "end": 21.42
+    },
+    {
+      "text": "it",
+      "start": 21.42,
+      "end": 21.48
+    },
+    {
+      "text": "was",
+      "start": 21.48,
+      "end": 21.63
+    },
+    {
+      "text": "also",
+      "start": 21.63,
+      "end": 21.99
+    },
+    {
+      "text": "an",
+      "start": 21.99,
+      "end": 22.11
+    },
+    {
+      "text": "everyday",
+      "start": 22.11,
+      "end": 22.56
+    },
+    {
+      "text": "risk.",
+      "start": 22.56,
+      "end": 23.04
+    },
+    {
+      "text": "A",
+      "start": 23.49,
+      "end": 23.61
+    },
+    {
+      "text": "dark",
+      "start": 23.61,
+      "end": 23.94
+    },
+    {
+      "text": "street",
+      "start": 23.94,
+      "end": 24.33
+    },
+    {
+      "text": "could",
+      "start": 24.33,
+      "end": 24.51
+    },
+    {
+      "text": "protect",
+      "start": 24.51,
+      "end": 24.9
+    },
+    {
+      "text": "a",
+      "start": 24.9,
+      "end": 24.93
+    },
+    {
+      "text": "neighbourhood",
+      "start": 24.93,
+      "end": 25.41
+    },
+    {
+      "text": "from",
+      "start": 25.41,
+      "end": 25.59
+    },
+    {
+      "text": "above",
+      "start": 25.59,
+      "end": 26.07
+    },
+    {
+      "text": "and",
+      "start": 26.25,
+      "end": 26.4
+    },
+    {
+      "text": "make",
+      "start": 26.4,
+      "end": 26.58
+    },
+    {
+      "text": "reaching",
+      "start": 26.58,
+      "end": 26.91
+    },
+    {
+      "text": "safety",
+      "start": 26.91,
+      "end": 27.39
+    },
+    {
+      "text": "harder",
+      "start": 27.39,
+      "end": 27.78
+    },
+    {
+      "text": "below.",
+      "start": 27.78,
+      "end": 28.29
+    }
+  ],
+  "sections": [
+    {
+      "start": 0,
+      "end": 28.48,
+      "paragraph": 1,
+      "text": "Blackout curtains and covered street lights were designed to make London harder to target from the air. But darkness also hid broken glass, blocked roads and familiar landmarks. During the Blitz, residents had to navigate a city that looked different every night. Air-raid wardens checked for escaping light, while families learned to use torches carefully. The blackout was a defence, but it was also an everyday risk. A dark street could protect a neighbourhood from above and make reaching safety harder below."
+    }
+  ],
+  "montages": []
+}

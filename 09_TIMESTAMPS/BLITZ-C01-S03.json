@@ -1,0 +1,404 @@
+{
+  "duration": 40.0,
+  "words": [
+    {
+      "text": "During",
+      "start": 0.03,
+      "end": 0.24
+    },
+    {
+      "text": "the",
+      "start": 0.24,
+      "end": 0.36
+    },
+    {
+      "text": "Blitz,",
+      "start": 0.36,
+      "end": 0.81
+    },
+    {
+      "text": "shelter",
+      "start": 0.84,
+      "end": 1.32
+    },
+    {
+      "text": "was",
+      "start": 1.32,
+      "end": 1.5
+    },
+    {
+      "text": "not",
+      "start": 1.5,
+      "end": 1.83
+    },
+    {
+      "text": "one",
+      "start": 1.83,
+      "end": 2.13
+    },
+    {
+      "text": "universal",
+      "start": 2.13,
+      "end": 2.7
+    },
+    {
+      "text": "experience.",
+      "start": 2.7,
+      "end": 3.39
+    },
+    {
+      "text": "An",
+      "start": 3.81,
+      "end": 3.99
+    },
+    {
+      "text": "Anderson",
+      "start": 3.99,
+      "end": 4.44
+    },
+    {
+      "text": "shelter",
+      "start": 4.44,
+      "end": 4.8
+    },
+    {
+      "text": "was",
+      "start": 4.8,
+      "end": 4.98
+    },
+    {
+      "text": "designed",
+      "start": 4.98,
+      "end": 5.37
+    },
+    {
+      "text": "for",
+      "start": 5.37,
+      "end": 5.55
+    },
+    {
+      "text": "a",
+      "start": 5.55,
+      "end": 5.58
+    },
+    {
+      "text": "garden",
+      "start": 5.58,
+      "end": 6.12
+    },
+    {
+      "text": "and",
+      "start": 6.18,
+      "end": 6.33
+    },
+    {
+      "text": "covered",
+      "start": 6.33,
+      "end": 6.66
+    },
+    {
+      "text": "with",
+      "start": 6.66,
+      "end": 6.84
+    },
+    {
+      "text": "earth.",
+      "start": 6.87,
+      "end": 7.23
+    },
+    {
+      "text": "A",
+      "start": 7.77,
+      "end": 7.86
+    },
+    {
+      "text": "Morrison",
+      "start": 7.86,
+      "end": 8.37
+    },
+    {
+      "text": "shelter",
+      "start": 8.37,
+      "end": 8.76
+    },
+    {
+      "text": "was",
+      "start": 8.76,
+      "end": 8.94
+    },
+    {
+      "text": "an",
+      "start": 8.94,
+      "end": 9.06
+    },
+    {
+      "text": "indoor",
+      "start": 9.06,
+      "end": 9.45
+    },
+    {
+      "text": "steel",
+      "start": 9.45,
+      "end": 9.81
+    },
+    {
+      "text": "structure,",
+      "start": 9.81,
+      "end": 10.35
+    },
+    {
+      "text": "more",
+      "start": 10.53,
+      "end": 10.77
+    },
+    {
+      "text": "like",
+      "start": 10.77,
+      "end": 10.92
+    },
+    {
+      "text": "a",
+      "start": 10.92,
+      "end": 10.98
+    },
+    {
+      "text": "protective",
+      "start": 10.98,
+      "end": 11.49
+    },
+    {
+      "text": "table.",
+      "start": 11.49,
+      "end": 11.94
+    },
+    {
+      "text": "Public",
+      "start": 12.51,
+      "end": 12.9
+    },
+    {
+      "text": "shelters",
+      "start": 12.9,
+      "end": 13.38
+    },
+    {
+      "text": "and",
+      "start": 13.38,
+      "end": 13.5
+    },
+    {
+      "text": "Underground",
+      "start": 13.5,
+      "end": 13.95
+    },
+    {
+      "text": "stations",
+      "start": 13.95,
+      "end": 14.43
+    },
+    {
+      "text": "offered",
+      "start": 14.43,
+      "end": 14.76
+    },
+    {
+      "text": "other",
+      "start": 14.76,
+      "end": 15.0
+    },
+    {
+      "text": "choices.",
+      "start": 15.0,
+      "end": 15.54
+    },
+    {
+      "text": "Access",
+      "start": 16.05,
+      "end": 16.53
+    },
+    {
+      "text": "depended",
+      "start": 16.53,
+      "end": 16.92
+    },
+    {
+      "text": "on",
+      "start": 16.92,
+      "end": 17.04
+    },
+    {
+      "text": "housing,",
+      "start": 17.04,
+      "end": 17.61
+    },
+    {
+      "text": "space,",
+      "start": 17.64,
+      "end": 18.27
+    },
+    {
+      "text": "distance",
+      "start": 18.33,
+      "end": 18.96
+    },
+    {
+      "text": "and",
+      "start": 18.96,
+      "end": 19.14
+    },
+    {
+      "text": "time.",
+      "start": 19.14,
+      "end": 19.59
+    },
+    {
+      "text": "The",
+      "start": 20.07,
+      "end": 20.16
+    },
+    {
+      "text": "famous",
+      "start": 20.196524,
+      "end": 20.58
+    },
+    {
+      "text": "image",
+      "start": 20.58,
+      "end": 20.91
+    },
+    {
+      "text": "of",
+      "start": 20.91,
+      "end": 21.0
+    },
+    {
+      "text": "a",
+      "start": 21.0,
+      "end": 21.03
+    },
+    {
+      "text": "crowded",
+      "start": 21.03,
+      "end": 21.48
+    },
+    {
+      "text": "Tube",
+      "start": 21.48,
+      "end": 21.81
+    },
+    {
+      "text": "platform",
+      "start": 21.81,
+      "end": 22.35
+    },
+    {
+      "text": "tells",
+      "start": 22.35,
+      "end": 22.62
+    },
+    {
+      "text": "one",
+      "start": 22.62,
+      "end": 22.86
+    },
+    {
+      "text": "part",
+      "start": 22.86,
+      "end": 23.07
+    },
+    {
+      "text": "of",
+      "start": 23.07,
+      "end": 23.13
+    },
+    {
+      "text": "the",
+      "start": 23.13,
+      "end": 23.22
+    },
+    {
+      "text": "story.",
+      "start": 23.22,
+      "end": 23.64
+    },
+    {
+      "text": "It",
+      "start": 24.06,
+      "end": 24.18
+    },
+    {
+      "text": "cannot",
+      "start": 24.18,
+      "end": 24.51
+    },
+    {
+      "text": "stand",
+      "start": 24.51,
+      "end": 24.87
+    },
+    {
+      "text": "for",
+      "start": 24.87,
+      "end": 25.02
+    },
+    {
+      "text": "every",
+      "start": 25.02,
+      "end": 25.38
+    },
+    {
+      "text": "London",
+      "start": 25.38,
+      "end": 25.71
+    },
+    {
+      "text": "household",
+      "start": 25.71,
+      "end": 26.16
+    },
+    {
+      "text": "deciding",
+      "start": 26.16,
+      "end": 26.64
+    },
+    {
+      "text": "where",
+      "start": 26.64,
+      "end": 26.82
+    },
+    {
+      "text": "to",
+      "start": 26.82,
+      "end": 26.88
+    },
+    {
+      "text": "spend",
+      "start": 26.88,
+      "end": 27.18
+    },
+    {
+      "text": "the",
+      "start": 27.18,
+      "end": 27.27
+    },
+    {
+      "text": "next",
+      "start": 27.27,
+      "end": 27.51
+    },
+    {
+      "text": "night.",
+      "start": 27.51,
+      "end": 27.87
+    }
+  ],
+  "sections": [
+    {
+      "start": 0,
+      "end": 28.06,
+      "paragraph": 1,
+      "text": "During the Blitz, shelter was not one universal experience. An Anderson shelter was designed for a garden and covered with earth. A Morrison shelter was an indoor steel structure, more like a protective table. Public shelters and Underground stations offered other choices. Access depended on housing, space, distance and time. The famous image of a crowded Tube platform tells one part of the story. It cannot stand for every London household deciding where to spend the next night."
+    }
+  ],
+  "montages": []
+}

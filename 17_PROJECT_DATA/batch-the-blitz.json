@@ -1,0 +1,108 @@
+{
+  "story": "The Blitz: London Under Fire, 1940\u201341",
+  "standard": "approved-v1",
+  "jobs": [
+    {
+      "id": "BLITZ-C01-L01",
+      "channel": "CHANNEL_01",
+      "format": "long",
+      "title": "The Night War Came to London",
+      "status": "pending",
+      "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_01/Long_Video.mp4"
+    },
+    {
+      "id": "BLITZ-C02-L01",
+      "channel": "CHANNEL_02",
+      "format": "long",
+      "title": "What a Blackout Could Hide",
+      "status": "pending",
+      "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_02/Long_Video.mp4"
+    },
+    {
+      "id": "BLITZ-C03-L01",
+      "channel": "CHANNEL_03",
+      "format": "long",
+      "title": "The Morning After the Siren",
+      "status": "pending",
+      "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_03/Long_Video.mp4"
+    },
+    {
+      "id": "BLITZ-C01-S01",
+      "channel": "CHANNEL_01",
+      "format": "short",
+      "title": "The First Night of the Blitz",
+      "status": "rendering",
+      "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_01/Short_01.mp4",
+      "error": "name 'render_prepared' is not defined"
+    },
+    {
+      "id": "BLITZ-C01-S02",
+      "channel": "CHANNEL_01",
+      "format": "short",
+      "title": "Why London Went Dark",
+      "status": "rendering",
+      "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_01/Short_02.mp4",
+      "error": "name 'render_prepared' is not defined"
+    },
+    {
+      "id": "BLITZ-C01-S03",
+      "channel": "CHANNEL_01",
+      "format": "short",
+      "title": "Anderson or Morrison?",
+      "status": "needs_attention",
+      "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_01/Short_03.mp4",
+      "error": "name 'render_prepared' is not defined"
+    },
+    {
+      "id": "BLITZ-C02-S01",
+      "channel": "CHANNEL_02",
+      "format": "short",
+      "title": "Fifty-Seven Nights",
+      "status": "needs_attention",
+      "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_02/Short_01.mp4",
+      "error": "name 'render_prepared' is not defined"
+    },
+    {
+      "id": "BLITZ-C02-S02",
+      "channel": "CHANNEL_02",
+      "format": "short",
+      "title": "The Docklands Were Homes Too",
+      "status": "needs_attention",
+      "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_02/Short_02.mp4",
+      "error": "name 'render_prepared' is not defined"
+    },
+    {
+      "id": "BLITZ-C02-S03",
+      "channel": "CHANNEL_02",
+      "format": "short",
+      "title": "The Tube Was Not Everyone\u2019s Shelter",
+      "status": "pending",
+      "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_02/Short_03.mp4"
+    },
+    {
+      "id": "BLITZ-C03-S01",
+      "channel": "CHANNEL_03",
+      "format": "short",
+      "title": "What Morning Revealed",
+      "status": "pending",
+      "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_03/Short_01.mp4"
+    },
+    {
+      "id": "BLITZ-C03-S02",
+      "channel": "CHANNEL_03",
+      "format": "short",
+      "title": "Evacuation Was a Separation",
+      "status": "pending",
+      "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_03/Short_02.mp4"
+    },
+    {
+      "id": "BLITZ-C03-S03",
+      "channel": "CHANNEL_03",
+      "format": "short",
+      "title": "What \u201cBlitz Spirit\u201d Leaves Out",
+      "status": "pending",
+      "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_03/Short_03.mp4"
+    }
+  ],
+  "completed": 0
+}

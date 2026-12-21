@@ -1,0 +1,339 @@
+{
+  "duration": 40.0,
+  "words": [
+    {
+      "text": "People",
+      "start": 0.0,
+      "end": 0.24
+    },
+    {
+      "text": "helped",
+      "start": 0.24,
+      "end": 0.48
+    },
+    {
+      "text": "neighbours",
+      "start": 0.48,
+      "end": 1.04
+    },
+    {
+      "text": "worked",
+      "start": 1.2,
+      "end": 1.44
+    },
+    {
+      "text": "through",
+      "start": 1.44,
+      "end": 1.68
+    },
+    {
+      "text": "danger",
+      "start": 1.68,
+      "end": 2.16
+    },
+    {
+      "text": "and",
+      "start": 2.16,
+      "end": 2.32
+    },
+    {
+      "text": "kept",
+      "start": 2.32,
+      "end": 2.56
+    },
+    {
+      "text": "routines",
+      "start": 2.56,
+      "end": 3.04
+    },
+    {
+      "text": "going",
+      "start": 3.04,
+      "end": 3.36
+    },
+    {
+      "text": "They",
+      "start": 4.0,
+      "end": 4.08
+    },
+    {
+      "text": "were",
+      "start": 4.08,
+      "end": 4.24
+    },
+    {
+      "text": "also",
+      "start": 4.24,
+      "end": 4.48
+    },
+    {
+      "text": "frightened",
+      "start": 4.48,
+      "end": 5.12
+    },
+    {
+      "text": "exhausted",
+      "start": 5.28,
+      "end": 5.92
+    },
+    {
+      "text": "displaced",
+      "start": 6.08,
+      "end": 6.8
+    },
+    {
+      "text": "and",
+      "start": 6.8,
+      "end": 6.96
+    },
+    {
+      "text": "sometimes",
+      "start": 6.96,
+      "end": 7.44
+    },
+    {
+      "text": "angry",
+      "start": 7.44,
+      "end": 7.92
+    },
+    {
+      "text": "Blitz",
+      "start": 8.64,
+      "end": 8.8
+    },
+    {
+      "text": "spirit",
+      "start": 8.8,
+      "end": 9.36
+    },
+    {
+      "text": "can",
+      "start": 9.36,
+      "end": 9.44
+    },
+    {
+      "text": "describe",
+      "start": 9.44,
+      "end": 9.92
+    },
+    {
+      "text": "solidarity",
+      "start": 9.92,
+      "end": 10.64
+    },
+    {
+      "text": "but",
+      "start": 10.88,
+      "end": 11.04
+    },
+    {
+      "text": "it",
+      "start": 11.04,
+      "end": 11.12
+    },
+    {
+      "text": "cannot",
+      "start": 11.12,
+      "end": 11.52
+    },
+    {
+      "text": "be",
+      "start": 11.52,
+      "end": 11.68
+    },
+    {
+      "text": "the",
+      "start": 11.68,
+      "end": 11.76
+    },
+    {
+      "text": "whole",
+      "start": 11.76,
+      "end": 12.0
+    },
+    {
+      "text": "history",
+      "start": 12.0,
+      "end": 12.56
+    },
+    {
+      "text": "The",
+      "start": 13.12,
+      "end": 13.2
+    },
+    {
+      "text": "Blitz",
+      "start": 13.2,
+      "end": 13.52
+    },
+    {
+      "text": "ran",
+      "start": 13.52,
+      "end": 13.76
+    },
+    {
+      "text": "from",
+      "start": 13.76,
+      "end": 13.92
+    },
+    {
+      "text": "September",
+      "start": 13.92,
+      "end": 14.4
+    },
+    {
+      "text": "1940",
+      "start": 14.4,
+      "end": 15.33
+    },
+    {
+      "text": "to",
+      "start": 15.33,
+      "end": 15.51
+    },
+    {
+      "text": "May",
+      "start": 15.51,
+      "end": 15.76
+    },
+    {
+      "text": "1941",
+      "start": 15.76,
+      "end": 16.8
+    },
+    {
+      "text": "and",
+      "start": 17.13,
+      "end": 17.28
+    },
+    {
+      "text": "civilians",
+      "start": 17.28,
+      "end": 17.76
+    },
+    {
+      "text": "experienced",
+      "start": 17.76,
+      "end": 18.32
+    },
+    {
+      "text": "it",
+      "start": 18.32,
+      "end": 18.48
+    },
+    {
+      "text": "differently",
+      "start": 18.48,
+      "end": 18.96
+    },
+    {
+      "text": "across",
+      "start": 18.96,
+      "end": 19.28
+    },
+    {
+      "text": "streets",
+      "start": 19.28,
+      "end": 19.76
+    },
+    {
+      "text": "and",
+      "start": 19.76,
+      "end": 19.84
+    },
+    {
+      "text": "households",
+      "start": 19.84,
+      "end": 20.48
+    },
+    {
+      "text": "A",
+      "start": 21.06,
+      "end": 21.18
+    },
+    {
+      "text": "truthful",
+      "start": 21.18,
+      "end": 21.6
+    },
+    {
+      "text": "story",
+      "start": 21.6,
+      "end": 22.0
+    },
+    {
+      "text": "makes",
+      "start": 22.0,
+      "end": 22.24
+    },
+    {
+      "text": "room",
+      "start": 22.24,
+      "end": 22.48
+    },
+    {
+      "text": "for",
+      "start": 22.48,
+      "end": 22.56
+    },
+    {
+      "text": "courage",
+      "start": 22.56,
+      "end": 23.12
+    },
+    {
+      "text": "without",
+      "start": 23.36,
+      "end": 23.68
+    },
+    {
+      "text": "demanding",
+      "start": 23.68,
+      "end": 24.16
+    },
+    {
+      "text": "that",
+      "start": 24.16,
+      "end": 24.24
+    },
+    {
+      "text": "every",
+      "start": 24.32,
+      "end": 24.56
+    },
+    {
+      "text": "person",
+      "start": 24.56,
+      "end": 24.96
+    },
+    {
+      "text": "felt",
+      "start": 24.96,
+      "end": 25.28
+    },
+    {
+      "text": "brave",
+      "start": 25.28,
+      "end": 25.68
+    },
+    {
+      "text": "every",
+      "start": 25.76,
+      "end": 26.0
+    },
+    {
+      "text": "night",
+      "start": 26.0,
+      "end": 26.4
+    }
+  ],
+  "sections": [
+    {
+      "start": 0,
+      "end": 26.62,
+      "paragraph": 1,
+      "text": "People helped neighbours, worked through danger and kept routines going. They were also frightened, exhausted, displaced and sometimes angry. \u201cBlitz spirit\u201d can describe solidarity, but it cannot be the whole history. The Blitz ran from September 1940 to May 1941, and civilians experienced it differently across streets and households. A truthful story makes room for courage without demanding that every person felt brave every night."
+    }
+  ],
+  "montages": []
+}

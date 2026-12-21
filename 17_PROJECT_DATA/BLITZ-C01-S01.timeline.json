@@ -1,0 +1,629 @@
+{
+  "format": "short",
+  "heading": "The First Night of the Blitz",
+  "opening_label": "LONDON \u00b7 SEPTEMBER 1940",
+  "duration": 40.0,
+  "narration": "04_NARRATION/BLITZ-C01-S01.wav",
+  "words": [
+    {
+      "text": "On",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "7",
+      "start": 0.08,
+      "end": 0.56
+    },
+    {
+      "text": "September",
+      "start": 0.56,
+      "end": 1.12
+    },
+    {
+      "text": "1940",
+      "start": 1.12,
+      "end": 1.52
+    },
+    {
+      "text": "German",
+      "start": 2.32,
+      "end": 2.64
+    },
+    {
+      "text": "aircraft",
+      "start": 2.64,
+      "end": 3.2
+    },
+    {
+      "text": "began",
+      "start": 3.2,
+      "end": 3.51
+    },
+    {
+      "text": "the",
+      "start": 3.51,
+      "end": 3.57
+    },
+    {
+      "text": "first",
+      "start": 3.57,
+      "end": 4.0
+    },
+    {
+      "text": "mass",
+      "start": 4.0,
+      "end": 4.48
+    },
+    {
+      "text": "raid",
+      "start": 4.48,
+      "end": 4.64
+    },
+    {
+      "text": "on",
+      "start": 4.64,
+      "end": 4.88
+    },
+    {
+      "text": "London",
+      "start": 4.88,
+      "end": 5.28
+    },
+    {
+      "text": "targeting",
+      "start": 5.52,
+      "end": 5.92
+    },
+    {
+      "text": "the",
+      "start": 5.92,
+      "end": 6.0
+    },
+    {
+      "text": "Docklands",
+      "start": 6.0,
+      "end": 6.64
+    },
+    {
+      "text": "and",
+      "start": 6.64,
+      "end": 6.8
+    },
+    {
+      "text": "other",
+      "start": 6.8,
+      "end": 6.96
+    },
+    {
+      "text": "areas",
+      "start": 6.96,
+      "end": 7.52
+    },
+    {
+      "text": "The",
+      "start": 8.01,
+      "end": 8.16
+    },
+    {
+      "text": "Blitz",
+      "start": 8.16,
+      "end": 8.48
+    },
+    {
+      "text": "had",
+      "start": 8.48,
+      "end": 8.64
+    },
+    {
+      "text": "arrived",
+      "start": 8.64,
+      "end": 9.04
+    },
+    {
+      "text": "as",
+      "start": 9.04,
+      "end": 9.2
+    },
+    {
+      "text": "a",
+      "start": 9.2,
+      "end": 9.28
+    },
+    {
+      "text": "night",
+      "start": 9.28,
+      "end": 9.6
+    },
+    {
+      "text": "war",
+      "start": 9.6,
+      "end": 10.0
+    },
+    {
+      "text": "Fires",
+      "start": 10.4,
+      "end": 11.04
+    },
+    {
+      "text": "sirens",
+      "start": 11.04,
+      "end": 11.6
+    },
+    {
+      "text": "and",
+      "start": 11.6,
+      "end": 11.76
+    },
+    {
+      "text": "falling",
+      "start": 11.76,
+      "end": 12.16
+    },
+    {
+      "text": "masonry",
+      "start": 12.16,
+      "end": 12.64
+    },
+    {
+      "text": "crossed",
+      "start": 12.64,
+      "end": 13.08
+    },
+    {
+      "text": "the",
+      "start": 13.08,
+      "end": 13.17
+    },
+    {
+      "text": "boundary",
+      "start": 13.17,
+      "end": 13.6
+    },
+    {
+      "text": "between",
+      "start": 13.6,
+      "end": 13.92
+    },
+    {
+      "text": "industrial",
+      "start": 13.92,
+      "end": 14.48
+    },
+    {
+      "text": "targets",
+      "start": 14.48,
+      "end": 14.96
+    },
+    {
+      "text": "and",
+      "start": 14.96,
+      "end": 15.12
+    },
+    {
+      "text": "civilian",
+      "start": 15.12,
+      "end": 15.68
+    },
+    {
+      "text": "streets",
+      "start": 15.68,
+      "end": 16.16
+    },
+    {
+      "text": "London",
+      "start": 16.72,
+      "end": 17.12
+    },
+    {
+      "text": "would",
+      "start": 17.12,
+      "end": 17.2
+    },
+    {
+      "text": "be",
+      "start": 17.2,
+      "end": 17.28
+    },
+    {
+      "text": "attacked",
+      "start": 17.28,
+      "end": 17.76
+    },
+    {
+      "text": "for",
+      "start": 17.76,
+      "end": 17.92
+    },
+    {
+      "text": "57",
+      "start": 17.92,
+      "end": 18.72
+    },
+    {
+      "text": "consecutive",
+      "start": 18.8,
+      "end": 19.44
+    },
+    {
+      "text": "nights",
+      "start": 19.44,
+      "end": 19.92
+    },
+    {
+      "text": "The",
+      "start": 20.4,
+      "end": 20.48
+    },
+    {
+      "text": "date",
+      "start": 20.48,
+      "end": 20.72
+    },
+    {
+      "text": "is",
+      "start": 20.72,
+      "end": 20.88
+    },
+    {
+      "text": "a",
+      "start": 20.88,
+      "end": 20.96
+    },
+    {
+      "text": "fact",
+      "start": 20.96,
+      "end": 21.44
+    },
+    {
+      "text": "the",
+      "start": 21.68,
+      "end": 21.76
+    },
+    {
+      "text": "experience",
+      "start": 21.76,
+      "end": 22.32
+    },
+    {
+      "text": "was",
+      "start": 22.32,
+      "end": 22.48
+    },
+    {
+      "text": "local",
+      "start": 22.48,
+      "end": 22.96
+    },
+    {
+      "text": "One",
+      "start": 23.36,
+      "end": 23.6
+    },
+    {
+      "text": "family",
+      "start": 23.6,
+      "end": 23.92
+    },
+    {
+      "text": "heard",
+      "start": 23.92,
+      "end": 24.16
+    },
+    {
+      "text": "aircraft",
+      "start": 24.16,
+      "end": 24.64
+    },
+    {
+      "text": "overhead",
+      "start": 24.64,
+      "end": 25.12
+    },
+    {
+      "text": "another",
+      "start": 25.44,
+      "end": 25.76
+    },
+    {
+      "text": "saw",
+      "start": 25.76,
+      "end": 25.92
+    },
+    {
+      "text": "the",
+      "start": 25.92,
+      "end": 26.0
+    },
+    {
+      "text": "sky",
+      "start": 26.0,
+      "end": 26.4
+    },
+    {
+      "text": "glow",
+      "start": 26.4,
+      "end": 26.88
+    },
+    {
+      "text": "and",
+      "start": 27.04,
+      "end": 27.2
+    },
+    {
+      "text": "another",
+      "start": 27.2,
+      "end": 27.52
+    },
+    {
+      "text": "searched",
+      "start": 27.52,
+      "end": 27.84
+    },
+    {
+      "text": "for",
+      "start": 27.84,
+      "end": 28.0
+    },
+    {
+      "text": "a",
+      "start": 28.0,
+      "end": 28.08
+    },
+    {
+      "text": "shelter",
+      "start": 28.08,
+      "end": 28.48
+    },
+    {
+      "text": "in",
+      "start": 28.48,
+      "end": 28.64
+    },
+    {
+      "text": "darkness",
+      "start": 28.64,
+      "end": 29.2
+    },
+    {
+      "text": "A",
+      "start": 29.68,
+      "end": 29.76
+    },
+    {
+      "text": "city",
+      "start": 29.76,
+      "end": 30.08
+    },
+    {
+      "text": "entered",
+      "start": 30.08,
+      "end": 30.39
+    },
+    {
+      "text": "a",
+      "start": 30.39,
+      "end": 30.45
+    },
+    {
+      "text": "new",
+      "start": 30.45,
+      "end": 30.64
+    },
+    {
+      "text": "routine",
+      "start": 30.64,
+      "end": 31.2
+    },
+    {
+      "text": "without",
+      "start": 31.2,
+      "end": 31.52
+    },
+    {
+      "text": "knowing",
+      "start": 31.52,
+      "end": 31.84
+    },
+    {
+      "text": "how",
+      "start": 31.84,
+      "end": 32.0
+    },
+    {
+      "text": "long",
+      "start": 32.0,
+      "end": 32.24
+    },
+    {
+      "text": "it",
+      "start": 32.24,
+      "end": 32.32
+    },
+    {
+      "text": "would",
+      "start": 32.32,
+      "end": 32.48
+    },
+    {
+      "text": "last",
+      "start": 32.48,
+      "end": 32.96
+    }
+  ],
+  "montages": [],
+  "music": "07_BACKGROUND_MUSIC/imported/ElevenLabs_audio_elevenlabs-music-v2-5_Original Middle_2026-12-08T17_24_33.mp3",
+  "sfx": [
+    {
+      "path": "08_SOUND_EFFECTS/imported/soundreality-wind-blowing-457954.mp3",
+      "start": 0,
+      "gain_db": -27
+    }
+  ],
+  "historical_reviewed": true,
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 3.6363636363636362,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/blackout.png",
+      "narration_reference": "On 7 September 1940 German aircraft began the first",
+      "montage": false,
+      "motion": "push",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 3.6363636363636362,
+      "end": 7.2727272727272725,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/tube.png",
+      "narration_reference": "mass raid on London targeting the Docklands and other areas",
+      "montage": false,
+      "motion": "track",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 7.2727272727272725,
+      "end": 10.909090909090908,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/anderson.png",
+      "narration_reference": "The Blitz had arrived as a night war Fires",
+      "montage": false,
+      "motion": "pull",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 10.909090909090908,
+      "end": 14.545454545454545,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/docklands.png",
+      "narration_reference": "sirens and falling masonry crossed the boundary between industrial targets",
+      "montage": false,
+      "motion": "vertical",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 14.545454545454545,
+      "end": 18.181818181818183,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/firewatch.png",
+      "narration_reference": "and civilian streets London would be attacked for 57",
+      "montage": false,
+      "motion": "drift",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 18.181818181818183,
+      "end": 21.818181818181817,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/blackout.png",
+      "narration_reference": "consecutive nights The date is a fact the experience",
+      "montage": false,
+      "motion": "push",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 21.818181818181817,
+      "end": 25.454545454545453,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/tube.png",
+      "narration_reference": "was local One family heard aircraft overhead another",
+      "montage": false,
+      "motion": "track",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 25.454545454545453,
+      "end": 29.09090909090909,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/docklands.png",
+      "narration_reference": "saw the sky glow and another searched for a shelter in darkness",
+      "montage": false,
+      "motion": "pull",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 29.09090909090909,
+      "end": 32.72727272727273,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/anderson.png",
+      "narration_reference": "A city entered a new routine without knowing how long it would last",
+      "montage": false,
+      "motion": "vertical",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 32.72727272727273,
+      "end": 36.36363636363637,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/firewatch.png",
+      "narration_reference": "On 7 September 1940, German aircraft began the first mass raid on London, targeting the Docklands and other areas. The Blitz had arrived as a night war. Fires, sirens and falling masonry crossed the boundary between industrial targets and civilian streets. London would be attacked for 57 consecutive nights. The date is a fact; the experience was local. One family heard aircraft overhead, another saw the sky glow, and another searched for a shelter in darkness. A city entered a new routine without knowing how long it would last.",
+      "montage": false,
+      "motion": "drift",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 36.36363636363637,
+      "end": 40.0,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/blackout.png",
+      "narration_reference": "On 7 September 1940, German aircraft began the first mass raid on London, targeting the Docklands and other areas. The Blitz had arrived as a night war. Fires, sirens and falling masonry crossed the boundary between industrial targets and civilian streets. London would be attacked for 57 consecutive nights. The date is a fact; the experience was local. One family heard aircraft overhead, another saw the sky glow, and another searched for a shelter in darkness. A city entered a new routine without knowing how long it would last.",
+      "montage": false,
+      "motion": "push",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "id": "BLITZ-C01-S01",
+  "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_01/Short_01.mp4",
+  "production_type": "batch",
+  "visual_disclosure": "AI HISTORICAL ILLUSTRATIONS",
+  "title_lines": [
+    "THE NIGHT WAR",
+    "CAME TO LONDON"
+  ],
+  "montage_label": "A CITY UNDER WARNING"
+}
