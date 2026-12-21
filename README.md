@@ -1,6 +1,8 @@
 # British Documentary Studio
 
-Current story: **The Great Smog of London, 1952**. Nine Shorts are rendered and the three documentaries are in production. Check `17_PROJECT_DATA/batch-great-smog.json` for the saved progress and `17_PROJECT_DATA/GREAT-SMOG-HANDOFF.md` for resume commands. The review route is `/great-smog.html`; source scripts, new illustrations, all twelve narration WAVs and word timestamps are retained. These new films are for approval, not publication.
+Latest completed story: **The Great Stink of London, 1858**. All three documentaries and nine Shorts passed technical QC, exact caption/script checks and browser playback/seek tests. Review route: `/great-stink.html`. Original MP4s, scripts, narration, illustrations and reports are retained under the story folders. Read `17_PROJECT_DATA/GREAT-STINK-HANDOFF.md` for details and packaging commands. These films are for approval.
+
+The Great Smog and The Blitz are also complete, with twelve films each. Their review routes are `/great-smog.html` and `/the-blitz.html`. The previous Great Fire and Skara Brae materials remain preserved.
 
 ## Previous completed production
 
