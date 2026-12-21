@@ -7,27 +7,36 @@
       "channel": "CHANNEL_01",
       "format": "long",
       "title": "The Night War Came to London",
-      "status": "needs_attention",
+      "status": "complete",
       "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_01/Long_Video.mp4",
-      "error": "Narration timeline under 300 sec and montage insertion pending"
+      "duration": 295.381,
+      "timeline": "17_PROJECT_DATA/BLITZ-C01-L01.timeline.json",
+      "script": "03_SCRIPTS/THE_BLITZ_1940/BLITZ-C01-L01.txt",
+      "sha256": "ce30a9cc0602bb0145ca35bf721eda7b2f578751619d7aab27a7ec9159b79056"
     },
     {
       "id": "BLITZ-C02-L01",
       "channel": "CHANNEL_02",
       "format": "long",
       "title": "What a Blackout Could Hide",
-      "status": "needs_attention",
+      "status": "complete",
       "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_02/Long_Video.mp4",
-      "error": "Narration timeline under 300 sec and montage insertion pending"
+      "duration": 278.037,
+      "timeline": "17_PROJECT_DATA/BLITZ-C02-L01.timeline.json",
+      "script": "03_SCRIPTS/THE_BLITZ_1940/BLITZ-C02-L01.txt",
+      "sha256": "74e344359cd95be4e188ac7d24692becbc87cc7f136f19178661de571a55d5b3"
     },
     {
       "id": "BLITZ-C03-L01",
       "channel": "CHANNEL_03",
       "format": "long",
       "title": "The Morning After the Siren",
-      "status": "needs_attention",
+      "status": "complete",
       "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_03/Long_Video.mp4",
-      "error": "Narration timeline under 300 sec and montage insertion pending"
+      "duration": 267.968,
+      "timeline": "17_PROJECT_DATA/BLITZ-C03-L01.timeline.json",
+      "script": "03_SCRIPTS/THE_BLITZ_1940/BLITZ-C03-L01.txt",
+      "sha256": "8abeaa4f9963c70747ce90bbdcefccfab86e6f29529dfe2c0a0cc62b608bc2bc"
     },
     {
       "id": "BLITZ-C01-S01",
@@ -38,7 +47,8 @@
       "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_01/Short_01.mp4",
       "duration": 40.0,
       "timeline": "17_PROJECT_DATA/BLITZ-C01-S01.timeline.json",
-      "script": "03_SCRIPTS/GREAT_SMOG_1952/BLITZ-C01-S01.txt"
+      "script": "03_SCRIPTS/THE_BLITZ_1940/BLITZ-C01-S01.txt",
+      "sha256": "05b529bc06590deb950f97b687ae81cbf6e28f7f43585f6ada494b9ec1f412b0"
     },
     {
       "id": "BLITZ-C01-S02",
@@ -46,7 +56,11 @@
       "format": "short",
       "title": "Why London Went Dark",
       "status": "complete",
-      "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_01/Short_02.mp4"
+      "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_01/Short_02.mp4",
+      "duration": 40.0,
+      "timeline": "17_PROJECT_DATA/BLITZ-C01-S02.timeline.json",
+      "script": "03_SCRIPTS/THE_BLITZ_1940/BLITZ-C01-S02.txt",
+      "sha256": "979905885011fb6b1ac80ffce2a0dcbb884c8d831e8be957ab9574ad025c2511"
     },
     {
       "id": "BLITZ-C01-S03",
@@ -54,7 +68,11 @@
       "format": "short",
       "title": "Anderson or Morrison?",
       "status": "complete",
-      "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_01/Short_03.mp4"
+      "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_01/Short_03.mp4",
+      "duration": 40.0,
+      "timeline": "17_PROJECT_DATA/BLITZ-C01-S03.timeline.json",
+      "script": "03_SCRIPTS/THE_BLITZ_1940/BLITZ-C01-S03.txt",
+      "sha256": "e0117f7c39b35d39a33769bba335a524404dc98e877b60491044d17bd2eb4df5"
     },
     {
       "id": "BLITZ-C02-S01",
@@ -65,7 +83,8 @@
       "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_02/Short_01.mp4",
       "duration": 40.0,
       "timeline": "17_PROJECT_DATA/BLITZ-C02-S01.timeline.json",
-      "script": "03_SCRIPTS/GREAT_SMOG_1952/BLITZ-C02-S01.txt"
+      "script": "03_SCRIPTS/THE_BLITZ_1940/BLITZ-C02-S01.txt",
+      "sha256": "901e7a0f6f24f5b927217703fd0dbe5711b56993f46e16d9ab00d8536f489d82"
     },
     {
       "id": "BLITZ-C02-S02",
@@ -76,7 +95,8 @@
       "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_02/Short_02.mp4",
       "duration": 40.0,
       "timeline": "17_PROJECT_DATA/BLITZ-C02-S02.timeline.json",
-      "script": "03_SCRIPTS/GREAT_SMOG_1952/BLITZ-C02-S02.txt"
+      "script": "03_SCRIPTS/THE_BLITZ_1940/BLITZ-C02-S02.txt",
+      "sha256": "47751c29dd658a73900ee344b9088adb7722e89a26804fbc98a19075dc56d9d8"
     },
     {
       "id": "BLITZ-C02-S03",
@@ -87,7 +107,8 @@
       "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_02/Short_03.mp4",
       "duration": 40.0,
       "timeline": "17_PROJECT_DATA/BLITZ-C02-S03.timeline.json",
-      "script": "03_SCRIPTS/GREAT_SMOG_1952/BLITZ-C02-S03.txt"
+      "script": "03_SCRIPTS/THE_BLITZ_1940/BLITZ-C02-S03.txt",
+      "sha256": "3b14994438a9532361dc152954a68a58c5c54c12d74ce58c5248a9838686ba76"
     },
     {
       "id": "BLITZ-C03-S01",
@@ -98,7 +119,8 @@
       "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_03/Short_01.mp4",
       "duration": 40.0,
       "timeline": "17_PROJECT_DATA/BLITZ-C03-S01.timeline.json",
-      "script": "03_SCRIPTS/GREAT_SMOG_1952/BLITZ-C03-S01.txt"
+      "script": "03_SCRIPTS/THE_BLITZ_1940/BLITZ-C03-S01.txt",
+      "sha256": "3682d147a9af3a0d932c6b972ff87be6ac8070cb1aab7f28b5bd258a7c874ffe"
     },
     {
       "id": "BLITZ-C03-S02",
@@ -109,7 +131,8 @@
       "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_03/Short_02.mp4",
       "duration": 40.0,
       "timeline": "17_PROJECT_DATA/BLITZ-C03-S02.timeline.json",
-      "script": "03_SCRIPTS/GREAT_SMOG_1952/BLITZ-C03-S02.txt"
+      "script": "03_SCRIPTS/THE_BLITZ_1940/BLITZ-C03-S02.txt",
+      "sha256": "94efb917fd3585d3109bc4a70c7ec5dbf117bba6eb68141660e9780dc3d9ea1c"
     },
     {
       "id": "BLITZ-C03-S03",
@@ -120,8 +143,9 @@
       "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_03/Short_03.mp4",
       "duration": 40.0,
       "timeline": "17_PROJECT_DATA/BLITZ-C03-S03.timeline.json",
-      "script": "03_SCRIPTS/GREAT_SMOG_1952/BLITZ-C03-S03.txt"
+      "script": "03_SCRIPTS/THE_BLITZ_1940/BLITZ-C03-S03.txt",
+      "sha256": "a4533ab80528e42244f284dbb6023a9b1bc4605fd8c1006304c30f0ae99aae26"
     }
   ],
-  "completed": 9
+  "completed": 12
 }

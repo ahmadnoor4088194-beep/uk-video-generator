@@ -1,5 +1,5 @@
 {
-  "duration": 255.96666666666667,
+  "duration": 267.9666666666667,
   "words": [
     {
       "text": "A",
@@ -3511,5 +3511,10 @@
       "text": "The morning after a siren was not a return to normal. It was a set of tasks: count the people, find the missing, cover the window, clear the road, make tea, report the damage and decide where to go when darkness came again. The Blitz was a military campaign, but its history was lived in those practical decisions."
     }
   ],
-  "montages": []
+  "montages": [
+    {
+      "start": 248.95999999999995,
+      "end": 260.9599999999999
+    }
+  ]
 }

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "BLITZ-C02-L01",
+    "channel": "CHANNEL_02",
+    "format": "long",
+    "title": "What a Blackout Could Hide",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_02/Long_Video.mp4",
+    "duration": 278.037,
+    "timeline": "17_PROJECT_DATA/BLITZ-C02-L01.timeline.json",
+    "script": "03_SCRIPTS/THE_BLITZ_1940/BLITZ-C02-L01.txt",
+    "sha256": "74e344359cd95be4e188ac7d24692becbc87cc7f136f19178661de571a55d5b3"
+  },
+  {
+    "id": "BLITZ-C02-S01",
+    "channel": "CHANNEL_02",
+    "format": "short",
+    "title": "Fifty-Seven Nights",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_02/Short_01.mp4",
+    "duration": 40.0,
+    "timeline": "17_PROJECT_DATA/BLITZ-C02-S01.timeline.json",
+    "script": "03_SCRIPTS/THE_BLITZ_1940/BLITZ-C02-S01.txt",
+    "sha256": "901e7a0f6f24f5b927217703fd0dbe5711b56993f46e16d9ab00d8536f489d82"
+  },
+  {
+    "id": "BLITZ-C02-S02",
+    "channel": "CHANNEL_02",
+    "format": "short",
+    "title": "The Docklands Were Homes Too",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_02/Short_02.mp4",
+    "duration": 40.0,
+    "timeline": "17_PROJECT_DATA/BLITZ-C02-S02.timeline.json",
+    "script": "03_SCRIPTS/THE_BLITZ_1940/BLITZ-C02-S02.txt",
+    "sha256": "47751c29dd658a73900ee344b9088adb7722e89a26804fbc98a19075dc56d9d8"
+  },
+  {
+    "id": "BLITZ-C02-S03",
+    "channel": "CHANNEL_02",
+    "format": "short",
+    "title": "The Tube Was Not Everyone\u2019s Shelter",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_02/Short_03.mp4",
+    "duration": 40.0,
+    "timeline": "17_PROJECT_DATA/BLITZ-C02-S03.timeline.json",
+    "script": "03_SCRIPTS/THE_BLITZ_1940/BLITZ-C02-S03.txt",
+    "sha256": "3b14994438a9532361dc152954a68a58c5c54c12d74ce58c5248a9838686ba76"
+  }
+]

@@ -1,5 +1,5 @@
 {
-  "duration": 266.03333333333336,
+  "duration": 278.03333333333336,
   "words": [
     {
       "text": "This",
@@ -3691,5 +3691,10 @@
       "text": "What did the blackout hide? It hid London from aircraft imperfectly. It also hid the scale of ordinary effort: the hands checking a curtain, the warden signalling a turn, the family sharing a narrow shelter, the worker finding a damaged route at dawn. Those are not decorative details around the history. They are where the history happened."
     }
   ],
-  "montages": []
+  "montages": [
+    {
+      "start": 259.0199999999999,
+      "end": 271.0199999999999
+    }
+  ]
 }

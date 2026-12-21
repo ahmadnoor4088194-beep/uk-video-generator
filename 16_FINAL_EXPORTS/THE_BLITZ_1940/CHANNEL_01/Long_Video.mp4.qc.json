@@ -1,0 +1,39 @@
+{
+  "file": "/workspace/work/uk-video-generator/16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_01/Long_Video.mp4",
+  "duration": 295.381,
+  "checks": {
+    "resolution": true,
+    "fps": true,
+    "h264": true,
+    "aac_48k": true,
+    "duration": true,
+    "full_decode": true,
+    "no_black_intervals": true,
+    "loudness": true,
+    "true_peak": true
+  },
+  "black_intervals": [],
+  "loudness": {
+    "input_i": "-15.96",
+    "input_tp": "-1.79",
+    "input_lra": "2.80",
+    "input_thresh": "-26.61",
+    "output_i": "-15.35",
+    "output_tp": "-1.50",
+    "output_lra": "2.70",
+    "output_thresh": "-25.90",
+    "normalization_type": "dynamic",
+    "target_offset": "0.35"
+  },
+  "automated_pass": true,
+  "manual_review_required": [
+    "Word sync and exact spoken text",
+    "British pronunciation and historical names",
+    "Historical accuracy and reconstruction disclosure",
+    "Character consistency and architecture",
+    "Motion, transitions, artifacts and watermarks",
+    "Music/SFX balance by ear",
+    "Opening hook and clean ending"
+  ],
+  "sample_approved": false
+}

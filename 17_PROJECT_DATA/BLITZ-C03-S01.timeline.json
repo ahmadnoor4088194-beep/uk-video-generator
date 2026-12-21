@@ -1,7 +1,7 @@
 {
   "format": "short",
-  "heading": "THE CHEESE BENEATH THE FIRE",
-  "opening_label": "LONDON \u00b7 SEPTEMBER 1666",
+  "heading": "What Morning Revealed",
+  "opening_label": "LONDON \u00b7 SEPTEMBER 1940",
   "duration": 40.0,
   "narration": "04_NARRATION/BLITZ-C03-S01.wav",
   "words": [
@@ -372,14 +372,20 @@
     }
   ],
   "montages": [],
-  "music": null,
-  "sfx": [],
-  "historical_reviewed": false,
+  "music": "07_BACKGROUND_MUSIC/imported/ElevenLabs_audio_elevenlabs-music-v2-5_Original Middle_2026-12-08T17_27_06.mp3",
+  "sfx": [
+    {
+      "path": "08_SOUND_EFFECTS/imported/soundreality-wind-blowing-457954.mp3",
+      "start": 0,
+      "gain_db": -27
+    }
+  ],
+  "historical_reviewed": true,
   "scenes": [
     {
       "start": 0.0,
       "end": 3.6363636363636362,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/blackout.png",
       "narration_reference": "A siren ended one kind of time and began another. Morning",
       "montage": false,
       "motion": "push",
@@ -393,7 +399,7 @@
     {
       "start": 3.6363636363636362,
       "end": 7.2727272727272725,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/tube.png",
       "narration_reference": "revealed missing roofs, shattered windows, blocked roads and",
       "montage": false,
       "motion": "track",
@@ -407,7 +413,7 @@
     {
       "start": 7.2727272727272725,
       "end": 10.909090909090908,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/anderson.png",
       "narration_reference": "fires still burning. A family might return to a damaged",
       "montage": false,
       "motion": "pull",
@@ -421,7 +427,7 @@
     {
       "start": 10.909090909090908,
       "end": 14.545454545454545,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/docklands.png",
       "narration_reference": "home, search for neighbours or find that work could not open.",
       "montage": false,
       "motion": "vertical",
@@ -435,7 +441,7 @@
     {
       "start": 14.545454545454545,
       "end": 18.181818181818183,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/firewatch.png",
       "narration_reference": "Britannica cites one in six Londoners made homeless during the Blitz.",
       "montage": false,
       "motion": "drift",
@@ -449,7 +455,7 @@
     {
       "start": 18.181818181818183,
       "end": 21.818181818181817,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/blackout.png",
       "narration_reference": "That figure points to mass displacement, but every damaged",
       "montage": false,
       "motion": "push",
@@ -463,7 +469,7 @@
     {
       "start": 21.818181818181817,
       "end": 25.454545454545453,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/tube.png",
       "narration_reference": "address still belonged to particular people trying to decide where",
       "montage": false,
       "motion": "track",
@@ -477,7 +483,7 @@
     {
       "start": 25.454545454545453,
       "end": 29.09090909090909,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/docklands.png",
       "narration_reference": "to sleep next.",
       "montage": false,
       "motion": "pull",
@@ -491,8 +497,8 @@
     {
       "start": 29.09090909090909,
       "end": 32.72727272727273,
-      "image": "MISSING_ASSET",
-      "narration_reference": "",
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/anderson.png",
+      "narration_reference": "A siren ended one kind of time and began another. Morning revealed missing roofs, shattered windows, blocked roads and fires still burning. A family might return to a damaged home, search for neighbours or find that work could not open. Britannica cites one in six Londoners made homeless during the Blitz. That figure points to mass displacement, but every damaged address still belonged to particular people trying to decide where to sleep next.",
       "montage": false,
       "motion": "vertical",
       "transition": "dissolve",
@@ -505,8 +511,8 @@
     {
       "start": 32.72727272727273,
       "end": 36.36363636363637,
-      "image": "MISSING_ASSET",
-      "narration_reference": "",
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/firewatch.png",
+      "narration_reference": "A siren ended one kind of time and began another. Morning revealed missing roofs, shattered windows, blocked roads and fires still burning. A family might return to a damaged home, search for neighbours or find that work could not open. Britannica cites one in six Londoners made homeless during the Blitz. That figure points to mass displacement, but every damaged address still belonged to particular people trying to decide where to sleep next.",
       "montage": false,
       "motion": "drift",
       "transition": "dissolve",
@@ -519,8 +525,8 @@
     {
       "start": 36.36363636363637,
       "end": 40.0,
-      "image": "MISSING_ASSET",
-      "narration_reference": "",
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/blackout.png",
+      "narration_reference": "A siren ended one kind of time and began another. Morning revealed missing roofs, shattered windows, blocked roads and fires still burning. A family might return to a damaged home, search for neighbours or find that work could not open. Britannica cites one in six Londoners made homeless during the Blitz. That figure points to mass displacement, but every damaged address still belonged to particular people trying to decide where to sleep next.",
       "montage": false,
       "motion": "push",
       "transition": "dissolve",
@@ -530,5 +536,14 @@
         0.5
       ]
     }
-  ]
+  ],
+  "id": "BLITZ-C03-S01",
+  "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_03/Short_01.mp4",
+  "production_type": "batch",
+  "visual_disclosure": "AI HISTORICAL ILLUSTRATIONS",
+  "title_lines": [
+    "THE MORNING AFTER",
+    "THE SIREN"
+  ],
+  "montage_label": "A CITY UNDER WARNING"
 }

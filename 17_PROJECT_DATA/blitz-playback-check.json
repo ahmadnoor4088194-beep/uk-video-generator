@@ -1,0 +1,98 @@
+[
+  {
+    "src": "media/THE_BLITZ_1940/CHANNEL_01/Long_Video.mp4",
+    "duration": 295.381,
+    "width": 1920,
+    "height": 1080,
+    "advanced": 1.1574880000000007,
+    "error": null
+  },
+  {
+    "src": "media/THE_BLITZ_1940/CHANNEL_01/Short_01.mp4",
+    "duration": 40,
+    "width": 1080,
+    "height": 1920,
+    "advanced": 1.1597259999999991,
+    "error": null
+  },
+  {
+    "src": "media/THE_BLITZ_1940/CHANNEL_01/Short_02.mp4",
+    "duration": 40,
+    "width": 1080,
+    "height": 1920,
+    "advanced": 1.1600160000000024,
+    "error": null
+  },
+  {
+    "src": "media/THE_BLITZ_1940/CHANNEL_01/Short_03.mp4",
+    "duration": 40,
+    "width": 1080,
+    "height": 1920,
+    "advanced": 1.1401610000000026,
+    "error": null
+  },
+  {
+    "src": "media/THE_BLITZ_1940/CHANNEL_02/Long_Video.mp4",
+    "duration": 278.037,
+    "width": 1920,
+    "height": 1080,
+    "advanced": 1.1599749999999744,
+    "error": null
+  },
+  {
+    "src": "media/THE_BLITZ_1940/CHANNEL_02/Short_01.mp4",
+    "duration": 40,
+    "width": 1080,
+    "height": 1920,
+    "advanced": 1.1601459999999975,
+    "error": null
+  },
+  {
+    "src": "media/THE_BLITZ_1940/CHANNEL_02/Short_02.mp4",
+    "duration": 40,
+    "width": 1080,
+    "height": 1920,
+    "advanced": 1.1402280000000005,
+    "error": null
+  },
+  {
+    "src": "media/THE_BLITZ_1940/CHANNEL_02/Short_03.mp4",
+    "duration": 40,
+    "width": 1080,
+    "height": 1920,
+    "advanced": 1.039359000000001,
+    "error": null
+  },
+  {
+    "src": "media/THE_BLITZ_1940/CHANNEL_03/Long_Video.mp4",
+    "duration": 267.968,
+    "width": 1920,
+    "height": 1080,
+    "advanced": 0.9201950000000068,
+    "error": null
+  },
+  {
+    "src": "media/THE_BLITZ_1940/CHANNEL_03/Short_01.mp4",
+    "duration": 40,
+    "width": 1080,
+    "height": 1920,
+    "advanced": 1.1602949999999979,
+    "error": null
+  },
+  {
+    "src": "media/THE_BLITZ_1940/CHANNEL_03/Short_02.mp4",
+    "duration": 40,
+    "width": 1080,
+    "height": 1920,
+    "advanced": 1.059896000000002,
+    "error": null
+  },
+  {
+    "src": "media/THE_BLITZ_1940/CHANNEL_03/Short_03.mp4",
+    "duration": 40,
+    "width": 1080,
+    "height": 1920,
+    "advanced": 1.1621179999999995,
+    "error": null
+  }
+]

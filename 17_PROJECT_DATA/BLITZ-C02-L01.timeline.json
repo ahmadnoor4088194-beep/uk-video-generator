@@ -1,8 +1,8 @@
 {
   "format": "long",
-  "heading": "Four Days That Changed London",
-  "opening_label": "LONDON \u00b7 SEPTEMBER 1666",
-  "duration": 266.03333333333336,
+  "heading": "What a Blackout Could Hide",
+  "opening_label": "LONDON \u00b7 SEPTEMBER 1940",
+  "duration": 278.03333333333336,
   "narration": "04_NARRATION/BLITZ-C02-L01.wav",
   "words": [
     {
@@ -3621,29 +3621,40 @@
       "end": 258.8499999999999
     }
   ],
-  "montages": [],
-  "music": null,
-  "sfx": [],
-  "historical_reviewed": false,
+  "montages": [
+    {
+      "start": 259.0199999999999,
+      "end": 271.0199999999999
+    }
+  ],
+  "music": "07_BACKGROUND_MUSIC/imported/ElevenLabs_audio_elevenlabs-music-v2-5_Original Middle_2026-12-08T17_25_30.mp3",
+  "sfx": [
+    {
+      "path": "08_SOUND_EFFECTS/imported/soundreality-wind-blowing-457954.mp3",
+      "start": 0,
+      "gain_db": -27
+    }
+  ],
+  "historical_reviewed": true,
   "scenes": [
     {
       "start": 0.0,
-      "end": 3.5004385964912283,
-      "image": "MISSING_ASSET",
+      "end": 3.5002702702702693,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/blackout.png",
       "narration_reference": "This blackout is often pictured as a patriotic image: a darkened",
       "montage": false,
       "motion": "push",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.68,
         0.5
       ]
     },
     {
-      "start": 3.5004385964912283,
-      "end": 7.000877192982457,
-      "image": "MISSING_ASSET",
+      "start": 3.5002702702702693,
+      "end": 7.0005405405405385,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/tube.png",
       "narration_reference": "city resisting an enemy overhead. But darkness was also",
       "montage": false,
       "motion": "track",
@@ -3655,9 +3666,9 @@
       ]
     },
     {
-      "start": 7.000877192982457,
-      "end": 10.501315789473686,
-      "image": "MISSING_ASSET",
+      "start": 7.0005405405405385,
+      "end": 10.500810810810806,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/anderson.png",
       "narration_reference": "an everyday hazard. During the Blitz, Londoners had to move",
       "montage": false,
       "motion": "pull",
@@ -3669,23 +3680,23 @@
       ]
     },
     {
-      "start": 10.501315789473686,
-      "end": 14.001754385964913,
-      "image": "MISSING_ASSET",
+      "start": 10.500810810810806,
+      "end": 14.001081081081077,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/blackout.png",
       "narration_reference": "through streets where even a small light could reveal a target, while",
       "montage": false,
       "motion": "vertical",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.68,
         0.5
       ]
     },
     {
-      "start": 14.001754385964913,
-      "end": 17.50219298245614,
-      "image": "MISSING_ASSET",
+      "start": 14.001081081081077,
+      "end": 17.501351351351346,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/tube.png",
       "narration_reference": "the absence of light concealed broken glass, blocked roads and",
       "montage": false,
       "motion": "drift",
@@ -3697,9 +3708,9 @@
       ]
     },
     {
-      "start": 17.50219298245614,
-      "end": 21.002631578947373,
-      "image": "MISSING_ASSET",
+      "start": 17.501351351351346,
+      "end": 21.001621621621613,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/anderson.png",
       "narration_reference": "the person walking beside them. The London Blitz began on the seventh",
       "montage": false,
       "motion": "push",
@@ -3711,9 +3722,9 @@
       ]
     },
     {
-      "start": 21.002631578947373,
-      "end": 24.503070175438598,
-      "image": "MISSING_ASSET",
+      "start": 21.001621621621613,
+      "end": 24.501891891891884,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/docklands.png",
       "narration_reference": "of September nineteen forty, when German aircraft attacked the Docklands",
       "montage": false,
       "motion": "track",
@@ -3725,23 +3736,23 @@
       ]
     },
     {
-      "start": 24.503070175438598,
-      "end": 28.003508771929827,
-      "image": "MISSING_ASSET",
+      "start": 24.501891891891884,
+      "end": 28.002162162162154,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/blackout.png",
       "narration_reference": "and other parts of the capital. Britain had already introduced",
       "montage": false,
       "motion": "pull",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.68,
         0.5
       ]
     },
     {
-      "start": 28.003508771929827,
-      "end": 31.503947368421056,
-      "image": "MISSING_ASSET",
+      "start": 28.002162162162154,
+      "end": 31.502432432432425,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/firewatch.png",
       "narration_reference": "blackout measures. Curtains, screens and restrictions",
       "montage": false,
       "motion": "vertical",
@@ -3753,9 +3764,9 @@
       ]
     },
     {
-      "start": 31.503947368421056,
-      "end": 35.00438596491228,
-      "image": "MISSING_ASSET",
+      "start": 31.502432432432425,
+      "end": 35.00270270270269,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/docklands.png",
       "narration_reference": "on street lighting were designed to make navigation from the air more difficult.",
       "montage": false,
       "motion": "drift",
@@ -3767,23 +3778,23 @@
       ]
     },
     {
-      "start": 35.00438596491228,
-      "end": 38.50482456140351,
-      "image": "MISSING_ASSET",
+      "start": 35.00270270270269,
+      "end": 38.50297297297296,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/blackout.png",
       "narration_reference": "The policy was strategic. Its consequences",
       "montage": false,
       "motion": "push",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.68,
         0.5
       ]
     },
     {
-      "start": 38.50482456140351,
-      "end": 42.005263157894746,
-      "image": "MISSING_ASSET",
+      "start": 38.50297297297296,
+      "end": 42.003243243243226,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/tube.png",
       "narration_reference": "were intimate. The first lesson of a blackout was that a familiar",
       "montage": false,
       "motion": "track",
@@ -3795,9 +3806,9 @@
       ]
     },
     {
-      "start": 42.005263157894746,
-      "end": 45.505701754385974,
-      "image": "MISSING_ASSET",
+      "start": 42.003243243243226,
+      "end": 45.5035135135135,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/anderson.png",
       "narration_reference": "city could become unfamiliar without its buildings moving.",
       "montage": false,
       "motion": "pull",
@@ -3809,9 +3820,9 @@
       ]
     },
     {
-      "start": 45.505701754385974,
-      "end": 49.006140350877196,
-      "image": "MISSING_ASSET",
+      "start": 45.5035135135135,
+      "end": 49.00378378378377,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/tube.png",
       "narration_reference": "A corner shop lost its sign. A station entrance became a dark",
       "montage": false,
       "motion": "vertical",
@@ -3823,23 +3834,23 @@
       ]
     },
     {
-      "start": 49.006140350877196,
-      "end": 52.506578947368425,
-      "image": "MISSING_ASSET",
+      "start": 49.00378378378377,
+      "end": 52.50405405405404,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/blackout.png",
       "narration_reference": "opening. A road that was safe in daylight demanded slower",
       "montage": false,
       "motion": "drift",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.68,
         0.5
       ]
     },
     {
-      "start": 52.506578947368425,
-      "end": 56.007017543859654,
-      "image": "MISSING_ASSET",
+      "start": 52.50405405405404,
+      "end": 56.00432432432431,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/tube.png",
       "narration_reference": "steps at night. Air-raid wardens enforced the rules,",
       "montage": false,
       "motion": "push",
@@ -3851,9 +3862,9 @@
       ]
     },
     {
-      "start": 56.007017543859654,
-      "end": 59.50745614035089,
-      "image": "MISSING_ASSET",
+      "start": 56.00432432432431,
+      "end": 59.50459459459457,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/anderson.png",
       "narration_reference": "but ordinary residents also became responsible for what escaped through",
       "montage": false,
       "motion": "track",
@@ -3865,23 +3876,23 @@
       ]
     },
     {
-      "start": 59.50745614035089,
-      "end": 63.00789473684211,
-      "image": "MISSING_ASSET",
+      "start": 59.50459459459457,
+      "end": 63.00486486486485,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/blackout.png",
       "narration_reference": "a window or doorway. Sirens divided the night into before",
       "montage": false,
       "motion": "pull",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.68,
         0.5
       ]
     },
     {
-      "start": 63.00789473684211,
-      "end": 66.50833333333334,
-      "image": "MISSING_ASSET",
+      "start": 63.00486486486485,
+      "end": 66.5051351351351,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/firewatch.png",
       "narration_reference": "and after. The sound did not tell a family exactly where",
       "montage": false,
       "motion": "vertical",
@@ -3893,9 +3904,9 @@
       ]
     },
     {
-      "start": 66.50833333333334,
-      "end": 70.00877192982456,
-      "image": "MISSING_ASSET",
+      "start": 66.5051351351351,
+      "end": 70.00540540540538,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/docklands.png",
       "narration_reference": "a bomb would fall, how long the raid would last or whether the shelter",
       "montage": false,
       "motion": "drift",
@@ -3907,23 +3918,23 @@
       ]
     },
     {
-      "start": 70.00877192982456,
-      "end": 73.5092105263158,
-      "image": "MISSING_ASSET",
+      "start": 70.00540540540538,
+      "end": 73.50567567567565,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/blackout.png",
       "narration_reference": "nearby was safe. It announced uncertainty.",
       "montage": false,
       "motion": "push",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.68,
         0.5
       ]
     },
     {
-      "start": 73.5092105263158,
-      "end": 77.00964912280702,
-      "image": "MISSING_ASSET",
+      "start": 73.50567567567565,
+      "end": 77.00594594594592,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/firewatch.png",
       "narration_reference": "A household might gather documents, a blanket, a torch kept covered",
       "montage": false,
       "motion": "track",
@@ -3935,9 +3946,9 @@
       ]
     },
     {
-      "start": 77.00964912280702,
-      "end": 80.51008771929826,
-      "image": "MISSING_ASSET",
+      "start": 77.00594594594592,
+      "end": 80.50621621621619,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/docklands.png",
       "narration_reference": "and whatever food or water seemed practical. These",
       "montage": false,
       "motion": "pull",
@@ -3949,23 +3960,23 @@
       ]
     },
     {
-      "start": 80.51008771929826,
-      "end": 84.01052631578949,
-      "image": "MISSING_ASSET",
+      "start": 80.50621621621619,
+      "end": 84.00648648648645,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/blackout.png",
       "narration_reference": "details varied by family; they are not evidence for one universal",
       "montage": false,
       "motion": "vertical",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.68,
         0.5
       ]
     },
     {
-      "start": 84.01052631578949,
-      "end": 87.51096491228071,
-      "image": "MISSING_ASSET",
+      "start": 84.00648648648645,
+      "end": 87.50675675675673,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/tube.png",
       "narration_reference": "routine. Shelter arrangements reveal the limits of simple national",
       "montage": false,
       "motion": "drift",
@@ -3977,23 +3988,23 @@
       ]
     },
     {
-      "start": 87.51096491228071,
-      "end": 91.01140350877195,
-      "image": "MISSING_ASSET",
+      "start": 87.50675675675673,
+      "end": 91.007027027027,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/blackout.png",
       "narration_reference": "stories Anderson shelters were installed in gardens",
       "montage": false,
       "motion": "push",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.68,
         0.5
       ]
     },
     {
-      "start": 91.01140350877195,
-      "end": 94.51184210526317,
-      "image": "MISSING_ASSET",
+      "start": 91.007027027027,
+      "end": 94.50729729729727,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/docklands.png",
       "narration_reference": "and covered with earth Morrison shelters were designed for indoor",
       "montage": false,
       "motion": "track",
@@ -4005,23 +4016,23 @@
       ]
     },
     {
-      "start": 94.51184210526317,
-      "end": 98.01228070175439,
-      "image": "MISSING_ASSET",
+      "start": 94.50729729729727,
+      "end": 98.00756756756753,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/blackout.png",
       "narration_reference": "use Public shelters and Underground stations offered other possibilities",
       "montage": false,
       "motion": "pull",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.68,
         0.5
       ]
     },
     {
-      "start": 98.01228070175439,
-      "end": 101.51271929824561,
-      "image": "MISSING_ASSET",
+      "start": 98.00756756756753,
+      "end": 101.50783783783781,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/tube.png",
       "narration_reference": "but access crowding and distance mattered",
       "montage": false,
       "motion": "vertical",
@@ -4033,9 +4044,9 @@
       ]
     },
     {
-      "start": 101.51271929824561,
-      "end": 105.01315789473685,
-      "image": "MISSING_ASSET",
+      "start": 101.50783783783781,
+      "end": 105.00810810810808,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/docklands.png",
       "narration_reference": "The image of a Tube platform full of sleepers is real as",
       "montage": false,
       "motion": "drift",
@@ -4047,23 +4058,23 @@
       ]
     },
     {
-      "start": 105.01315789473685,
-      "end": 108.51359649122809,
-      "image": "MISSING_ASSET",
+      "start": 105.00810810810808,
+      "end": 108.50837837837835,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/blackout.png",
       "narration_reference": "a type of wartime experience but it cannot tell us how every Londoner",
       "montage": false,
       "motion": "push",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.68,
         0.5
       ]
     },
     {
-      "start": 108.51359649122809,
-      "end": 112.01403508771931,
-      "image": "MISSING_ASSET",
+      "start": 108.50837837837835,
+      "end": 112.00864864864862,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/tube.png",
       "narration_reference": "spent every night The question where was safest",
       "montage": false,
       "motion": "track",
@@ -4075,23 +4086,23 @@
       ]
     },
     {
-      "start": 112.01403508771931,
-      "end": 115.51447368421053,
-      "image": "MISSING_ASSET",
+      "start": 112.00864864864862,
+      "end": 115.5089189189189,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/blackout.png",
       "narration_reference": "had no answer that remained constant A shelter could protect against",
       "montage": false,
       "motion": "pull",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.68,
         0.5
       ]
     },
     {
-      "start": 115.51447368421053,
-      "end": 119.01491228070178,
-      "image": "MISSING_ASSET",
+      "start": 115.5089189189189,
+      "end": 119.00918918918914,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/anderson.png",
       "narration_reference": "fragments and falling debris yet feel cold damp or",
       "montage": false,
       "motion": "vertical",
@@ -4103,9 +4114,9 @@
       ]
     },
     {
-      "start": 119.01491228070178,
-      "end": 122.515350877193,
-      "image": "MISSING_ASSET",
+      "start": 119.00918918918914,
+      "end": 122.50945945945942,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/tube.png",
       "narration_reference": "crowded A home could provide familiarity while being vulnerable",
       "montage": false,
       "motion": "drift",
@@ -4117,23 +4128,23 @@
       ]
     },
     {
-      "start": 122.515350877193,
-      "end": 126.01578947368422,
-      "image": "MISSING_ASSET",
+      "start": 122.50945945945942,
+      "end": 126.0097297297297,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/blackout.png",
       "narration_reference": "to fire and structural collapse People made decisions",
       "montage": false,
       "motion": "push",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.68,
         0.5
       ]
     },
     {
-      "start": 126.01578947368422,
-      "end": 129.51622807017543,
-      "image": "MISSING_ASSET",
+      "start": 126.0097297297297,
+      "end": 129.50999999999996,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/anderson.png",
       "narration_reference": "with incomplete information often under time pressure",
       "montage": false,
       "motion": "track",
@@ -4145,9 +4156,9 @@
       ]
     },
     {
-      "start": 129.51622807017543,
-      "end": 133.01666666666668,
-      "image": "MISSING_ASSET",
+      "start": 129.50999999999996,
+      "end": 133.0102702702702,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/tube.png",
       "narration_reference": "Later photographs can make those choices look more orderly than they felt",
       "montage": false,
       "motion": "pull",
@@ -4159,9 +4170,9 @@
       ]
     },
     {
-      "start": 133.01666666666668,
-      "end": 136.5171052631579,
-      "image": "MISSING_ASSET",
+      "start": 133.0102702702702,
+      "end": 136.5105405405405,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/docklands.png",
       "narration_reference": "Fire changed the meaning of darkness. Incendiary",
       "montage": false,
       "motion": "vertical",
@@ -4173,9 +4184,9 @@
       ]
     },
     {
-      "start": 136.5171052631579,
-      "end": 140.01754385964912,
-      "image": "MISSING_ASSET",
+      "start": 136.5105405405405,
+      "end": 140.01081081081077,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/firewatch.png",
       "narration_reference": "bombs could create a rapidly spreading emergency, and fire watchers",
       "montage": false,
       "motion": "drift",
@@ -4187,9 +4198,9 @@
       ]
     },
     {
-      "start": 140.01754385964912,
-      "end": 143.51798245614037,
-      "image": "MISSING_ASSET",
+      "start": 140.01081081081077,
+      "end": 143.51108108108102,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/docklands.png",
       "narration_reference": "had to spot and report danger. Auxiliary fire crews",
       "montage": false,
       "motion": "push",
@@ -4201,9 +4212,9 @@
       ]
     },
     {
-      "start": 143.51798245614037,
-      "end": 147.0184210526316,
-      "image": "MISSING_ASSET",
+      "start": 143.51108108108102,
+      "end": 147.0113513513513,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/tube.png",
       "narration_reference": "worked across a city where roads were hard to see and water supplies",
       "montage": false,
       "motion": "track",
@@ -4215,9 +4226,9 @@
       ]
     },
     {
-      "start": 147.0184210526316,
-      "end": 150.51885964912282,
-      "image": "MISSING_ASSET",
+      "start": 147.0113513513513,
+      "end": 150.51162162162157,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/docklands.png",
       "narration_reference": "could be threatened. The glow of a fire made a target visible",
       "montage": false,
       "motion": "pull",
@@ -4229,9 +4240,9 @@
       ]
     },
     {
-      "start": 150.51885964912282,
-      "end": 154.01929824561404,
-      "image": "MISSING_ASSET",
+      "start": 150.51162162162157,
+      "end": 154.01189189189185,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/firewatch.png",
       "narration_reference": "even as smoke obscured the people trying to control it. Morning",
       "montage": false,
       "motion": "vertical",
@@ -4243,9 +4254,9 @@
       ]
     },
     {
-      "start": 154.01929824561404,
-      "end": 157.5197368421053,
-      "image": "MISSING_ASSET",
+      "start": 154.01189189189185,
+      "end": 157.5121621621621,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/tube.png",
       "narration_reference": "photographs show damage clearly but they flatten time",
       "montage": false,
       "motion": "drift",
@@ -4257,23 +4268,23 @@
       ]
     },
     {
-      "start": 157.5197368421053,
-      "end": 161.0201754385965,
-      "image": "MISSING_ASSET",
+      "start": 157.5121621621621,
+      "end": 161.01243243243238,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/blackout.png",
       "narration_reference": "They do not show the warning the wait the sound overhead",
       "montage": false,
       "motion": "push",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.68,
         0.5
       ]
     },
     {
-      "start": 161.0201754385965,
-      "end": 164.52061403508773,
-      "image": "MISSING_ASSET",
+      "start": 161.01243243243238,
+      "end": 164.51270270270265,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/anderson.png",
       "narration_reference": "or the moment a family decided to leave Nor can an illustration",
       "montage": false,
       "motion": "track",
@@ -4285,9 +4296,9 @@
       ]
     },
     {
-      "start": 164.52061403508773,
-      "end": 168.02105263157898,
-      "image": "MISSING_ASSET",
+      "start": 164.51270270270265,
+      "end": 168.0129729729729,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/tube.png",
       "narration_reference": "prove that a particular person stood at a particular doorway",
       "montage": false,
       "motion": "pull",
@@ -4299,23 +4310,23 @@
       ]
     },
     {
-      "start": 168.02105263157898,
-      "end": 171.5214912280702,
-      "image": "MISSING_ASSET",
+      "start": 168.0129729729729,
+      "end": 171.51324324324318,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/blackout.png",
       "narration_reference": "The visuals in this film are reconstructions used to explain",
       "montage": false,
       "motion": "vertical",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.68,
         0.5
       ]
     },
     {
-      "start": 171.5214912280702,
-      "end": 175.02192982456143,
-      "image": "MISSING_ASSET",
+      "start": 171.51324324324318,
+      "end": 175.01351351351346,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/anderson.png",
       "narration_reference": "settings while the claims rest on documented sources",
       "montage": false,
       "motion": "drift",
@@ -4327,9 +4338,9 @@
       ]
     },
     {
-      "start": 175.02192982456143,
-      "end": 178.52236842105265,
-      "image": "MISSING_ASSET",
+      "start": 175.01351351351346,
+      "end": 178.51378378378374,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/docklands.png",
       "narration_reference": "The Blitz ran from September nineteen forty to May nineteen",
       "montage": false,
       "motion": "push",
@@ -4341,9 +4352,9 @@
       ]
     },
     {
-      "start": 178.52236842105265,
-      "end": 182.0228070175439,
-      "image": "MISSING_ASSET",
+      "start": 178.51378378378374,
+      "end": 182.014054054054,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/firewatch.png",
       "narration_reference": "forty one Britannica describes fifty seven consecutive",
       "montage": false,
       "motion": "track",
@@ -4355,23 +4366,23 @@
       ]
     },
     {
-      "start": 182.0228070175439,
-      "end": 185.52324561403512,
-      "image": "MISSING_ASSET",
+      "start": 182.014054054054,
+      "end": 185.51432432432426,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/blackout.png",
       "narration_reference": "nights of attacks on London A run of nights matters",
       "montage": false,
       "motion": "pull",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.68,
         0.5
       ]
     },
     {
-      "start": 185.52324561403512,
-      "end": 189.02368421052634,
-      "image": "MISSING_ASSET",
+      "start": 185.51432432432426,
+      "end": 189.01459459459454,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/docklands.png",
       "narration_reference": "because it changed the meaning of recovery A repaired window",
       "montage": false,
       "motion": "vertical",
@@ -4383,9 +4394,9 @@
       ]
     },
     {
-      "start": 189.02368421052634,
-      "end": 192.52412280701756,
-      "image": "MISSING_ASSET",
+      "start": 189.01459459459454,
+      "end": 192.51486486486482,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/firewatch.png",
       "narration_reference": "could be broken again A family could clear rubble during the day",
       "montage": false,
       "motion": "drift",
@@ -4397,24 +4408,24 @@
       ]
     },
     {
-      "start": 192.52412280701756,
-      "end": 196.02456140350878,
-      "image": "MISSING_ASSET",
+      "start": 192.51486486486482,
+      "end": 196.01513513513507,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/blackout.png",
       "narration_reference": "and return to shelter after dark The city was not simply",
       "montage": false,
       "motion": "push",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.68,
         0.5
       ]
     },
     {
-      "start": 196.02456140350878,
-      "end": 199.525,
-      "image": "MISSING_ASSET",
-      "narration_reference": "damaged once it was repeatedly asked to function under",
+      "start": 196.01513513513507,
+      "end": 199.51540540540535,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/docklands.png",
+      "narration_reference": "damaged once it was repeatedly asked to function",
       "montage": false,
       "motion": "track",
       "transition": "dissolve",
@@ -4425,10 +4436,10 @@
       ]
     },
     {
-      "start": 199.525,
-      "end": 203.02543859649123,
-      "image": "MISSING_ASSET",
-      "narration_reference": "threat The phrase \u201cBlitz spirit\u201d can describe solidarity,",
+      "start": 199.51540540540535,
+      "end": 203.01567567567562,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/tube.png",
+      "narration_reference": "under threat The phrase \u201cBlitz spirit\u201d can describe solidarity,",
       "montage": false,
       "motion": "pull",
       "transition": "dissolve",
@@ -4439,9 +4450,9 @@
       ]
     },
     {
-      "start": 203.02543859649123,
-      "end": 206.52587719298248,
-      "image": "MISSING_ASSET",
+      "start": 203.01567567567562,
+      "end": 206.51594594594587,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/docklands.png",
       "narration_reference": "humour or determination, but it can also hide",
       "montage": false,
       "motion": "vertical",
@@ -4453,23 +4464,23 @@
       ]
     },
     {
-      "start": 206.52587719298248,
-      "end": 210.0263157894737,
-      "image": "MISSING_ASSET",
+      "start": 206.51594594594587,
+      "end": 210.01621621621615,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/blackout.png",
       "narration_reference": "disagreement and exhaustion if used as a complete explanation.",
       "montage": false,
       "motion": "drift",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.68,
         0.5
       ]
     },
     {
-      "start": 210.0263157894737,
-      "end": 213.52675438596492,
-      "image": "MISSING_ASSET",
+      "start": 210.01621621621615,
+      "end": 213.51648648648643,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/tube.png",
       "narration_reference": "People helped one another, and people were frightened.",
       "montage": false,
       "motion": "push",
@@ -4481,9 +4492,9 @@
       ]
     },
     {
-      "start": 213.52675438596492,
-      "end": 217.02719298245617,
-      "image": "MISSING_ASSET",
+      "start": 213.51648648648643,
+      "end": 217.0167567567567,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/docklands.png",
       "narration_reference": "Some wanted to stay; others sought evacuation.",
       "montage": false,
       "motion": "track",
@@ -4495,23 +4506,23 @@
       ]
     },
     {
-      "start": 217.02719298245617,
-      "end": 220.5276315789474,
-      "image": "MISSING_ASSET",
+      "start": 217.0167567567567,
+      "end": 220.51702702702696,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/blackout.png",
       "narration_reference": "The evidence permits a human story with more than one emotion.",
       "montage": false,
       "motion": "pull",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.68,
         0.5
       ]
     },
     {
-      "start": 220.5276315789474,
-      "end": 224.02807017543861,
-      "image": "MISSING_ASSET",
+      "start": 220.51702702702696,
+      "end": 224.01729729729723,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/anderson.png",
       "narration_reference": "After the heavy raid of the tenth to eleventh of May nineteen forty-one,",
       "montage": false,
       "motion": "vertical",
@@ -4523,9 +4534,9 @@
       ]
     },
     {
-      "start": 224.02807017543861,
-      "end": 227.52850877192984,
-      "image": "MISSING_ASSET",
+      "start": 224.01729729729723,
+      "end": 227.5175675675675,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/firewatch.png",
       "narration_reference": "the concentrated Blitz period ended as Germany shifted",
       "montage": false,
       "motion": "drift",
@@ -4537,9 +4548,9 @@
       ]
     },
     {
-      "start": 227.52850877192984,
-      "end": 231.02894736842106,
-      "image": "MISSING_ASSET",
+      "start": 227.5175675675675,
+      "end": 231.0178378378378,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/tube.png",
       "narration_reference": "forces eastward. London still faced danger in the war,",
       "montage": false,
       "motion": "push",
@@ -4551,9 +4562,9 @@
       ]
     },
     {
-      "start": 231.02894736842106,
-      "end": 234.52938596491228,
-      "image": "MISSING_ASSET",
+      "start": 231.0178378378378,
+      "end": 234.51810810810807,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/anderson.png",
       "narration_reference": "and the end of the main campaign did not restore every home or routine.",
       "montage": false,
       "motion": "track",
@@ -4565,9 +4576,9 @@
       ]
     },
     {
-      "start": 234.52938596491228,
-      "end": 238.02982456140356,
-      "image": "MISSING_ASSET",
+      "start": 234.51810810810807,
+      "end": 238.0183783783783,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/firewatch.png",
       "narration_reference": "The blackout, the shelters and the memory of the nights",
       "montage": false,
       "motion": "pull",
@@ -4579,9 +4590,9 @@
       ]
     },
     {
-      "start": 238.02982456140356,
-      "end": 241.53026315789478,
-      "image": "MISSING_ASSET",
+      "start": 238.0183783783783,
+      "end": 241.51864864864856,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/tube.png",
       "narration_reference": "remained. What did the blackout hide? It hid London",
       "montage": false,
       "motion": "vertical",
@@ -4593,24 +4604,24 @@
       ]
     },
     {
-      "start": 241.53026315789478,
-      "end": 245.030701754386,
-      "image": "MISSING_ASSET",
+      "start": 241.51864864864856,
+      "end": 245.01891891891884,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/blackout.png",
       "narration_reference": "from aircraft imperfectly. It also hid the scale",
       "montage": false,
       "motion": "drift",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.68,
         0.5
       ]
     },
     {
-      "start": 245.030701754386,
-      "end": 248.53114035087722,
-      "image": "MISSING_ASSET",
-      "narration_reference": "of ordinary effort: the hands checking a curtain, the warden signalling",
+      "start": 245.01891891891884,
+      "end": 248.51918918918912,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/docklands.png",
+      "narration_reference": "of ordinary effort: the hands checking a curtain, the warden",
       "montage": false,
       "motion": "push",
       "transition": "dissolve",
@@ -4621,10 +4632,10 @@
       ]
     },
     {
-      "start": 248.53114035087722,
-      "end": 252.03157894736844,
-      "image": "MISSING_ASSET",
-      "narration_reference": "a turn, the family sharing a narrow shelter, the",
+      "start": 248.51918918918912,
+      "end": 252.0194594594594,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/tube.png",
+      "narration_reference": "signalling a turn, the family sharing a narrow shelter, the",
       "montage": false,
       "motion": "track",
       "transition": "dissolve",
@@ -4635,23 +4646,23 @@
       ]
     },
     {
-      "start": 252.03157894736844,
-      "end": 255.53201754385967,
-      "image": "MISSING_ASSET",
+      "start": 252.0194594594594,
+      "end": 255.51972972972968,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/blackout.png",
       "narration_reference": "worker finding a damaged route at dawn. Those are not decorative",
       "montage": false,
       "motion": "pull",
       "transition": "dissolve",
       "atmosphere": "none",
       "focus": [
-        0.5,
+        0.68,
         0.5
       ]
     },
     {
-      "start": 255.53201754385967,
-      "end": 259.03245614035086,
-      "image": "MISSING_ASSET",
+      "start": 255.51972972972968,
+      "end": 259.0199999999999,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/docklands.png",
       "narration_reference": "details around the history. They are where the history happened.",
       "montage": false,
       "motion": "vertical",
@@ -4663,11 +4674,67 @@
       ]
     },
     {
-      "start": 259.03245614035086,
-      "end": 262.53289473684214,
-      "image": "MISSING_ASSET",
-      "narration_reference": "",
-      "montage": false,
+      "start": 259.0199999999999,
+      "end": 261.0199999999999,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/blackout.png",
+      "narration_reference": "What did the blackout hide? It hid London from aircraft imperfectly. It also hid the scale of ordinary effort: the hands checking a curtain, the warden signalling a turn, the family sharing a narrow shelter, the worker finding a damaged route at dawn. Those are not decorative details around the history. They are where the history happened.",
+      "montage": true,
+      "motion": "push",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.68,
+        0.5
+      ]
+    },
+    {
+      "start": 261.0199999999999,
+      "end": 263.0199999999999,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/docklands.png",
+      "narration_reference": "What did the blackout hide? It hid London from aircraft imperfectly. It also hid the scale of ordinary effort: the hands checking a curtain, the warden signalling a turn, the family sharing a narrow shelter, the worker finding a damaged route at dawn. Those are not decorative details around the history. They are where the history happened.",
+      "montage": true,
+      "motion": "track",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 263.0199999999999,
+      "end": 265.0199999999999,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/tube.png",
+      "narration_reference": "What did the blackout hide? It hid London from aircraft imperfectly. It also hid the scale of ordinary effort: the hands checking a curtain, the warden signalling a turn, the family sharing a narrow shelter, the worker finding a damaged route at dawn. Those are not decorative details around the history. They are where the history happened.",
+      "montage": true,
+      "motion": "pull",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 265.0199999999999,
+      "end": 267.0199999999999,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/anderson.png",
+      "narration_reference": "What did the blackout hide? It hid London from aircraft imperfectly. It also hid the scale of ordinary effort: the hands checking a curtain, the warden signalling a turn, the family sharing a narrow shelter, the worker finding a damaged route at dawn. Those are not decorative details around the history. They are where the history happened.",
+      "montage": true,
+      "motion": "vertical",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 267.0199999999999,
+      "end": 269.0199999999999,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/firewatch.png",
+      "narration_reference": "What did the blackout hide? It hid London from aircraft imperfectly. It also hid the scale of ordinary effort: the hands checking a curtain, the warden signalling a turn, the family sharing a narrow shelter, the worker finding a damaged route at dawn. Those are not decorative details around the history. They are where the history happened.",
+      "montage": true,
       "motion": "drift",
       "transition": "dissolve",
       "atmosphere": "none",
@@ -4677,10 +4744,24 @@
       ]
     },
     {
-      "start": 262.53289473684214,
-      "end": 266.03333333333336,
-      "image": "MISSING_ASSET",
-      "narration_reference": "",
+      "start": 269.0199999999999,
+      "end": 271.0199999999999,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/blackout.png",
+      "narration_reference": "What did the blackout hide? It hid London from aircraft imperfectly. It also hid the scale of ordinary effort: the hands checking a curtain, the warden signalling a turn, the family sharing a narrow shelter, the worker finding a damaged route at dawn. Those are not decorative details around the history. They are where the history happened.",
+      "montage": true,
+      "motion": "push",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.68,
+        0.5
+      ]
+    },
+    {
+      "start": 271.0199999999999,
+      "end": 274.52666666666664,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/tube.png",
+      "narration_reference": "What did the blackout hide? It hid London from aircraft imperfectly. It also hid the scale of ordinary effort: the hands checking a curtain, the warden signalling a turn, the family sharing a narrow shelter, the worker finding a damaged route at dawn. Those are not decorative details around the history. They are where the history happened.",
       "montage": false,
       "motion": "push",
       "transition": "dissolve",
@@ -4689,6 +4770,34 @@
         0.5,
         0.5
       ]
+    },
+    {
+      "start": 274.52666666666664,
+      "end": 278.03333333333336,
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/blackout.png",
+      "narration_reference": "What did the blackout hide? It hid London from aircraft imperfectly. It also hid the scale of ordinary effort: the hands checking a curtain, the warden signalling a turn, the family sharing a narrow shelter, the worker finding a damaged route at dawn. Those are not decorative details around the history. They are where the history happened.",
+      "montage": false,
+      "motion": "track",
+      "transition": "dissolve",
+      "atmosphere": "none",
+      "focus": [
+        0.68,
+        0.5
+      ]
     }
+  ],
+  "id": "BLITZ-C02-L01",
+  "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_02/Long_Video.mp4",
+  "production_type": "batch",
+  "visual_disclosure": "AI HISTORICAL ILLUSTRATIONS",
+  "title_lines": [
+    "WHAT A BLACKOUT",
+    "COULD HIDE"
+  ],
+  "montage_label": "A CITY UNDER WARNING",
+  "music_sequence": [
+    "07_BACKGROUND_MUSIC/imported/ElevenLabs_audio_elevenlabs-music-v2-5_Original Middle_2026-12-08T17_24_33.mp3",
+    "07_BACKGROUND_MUSIC/imported/ElevenLabs_audio_elevenlabs-music-v2-5_Original Middle_2026-12-08T17_25_30.mp3",
+    "07_BACKGROUND_MUSIC/imported/ElevenLabs_audio_elevenlabs-music-v2-5_Original Middle_2026-12-08T17_27_06.mp3"
   ]
 }

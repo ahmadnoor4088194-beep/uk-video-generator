@@ -1,0 +1,113 @@
+[
+  {
+    "id": "BLITZ-C01-L01",
+    "caption_text_matches_script": true,
+    "frame_times": [
+      2,
+      147.68333333333334,
+      293.3666666666667,
+      251.09999999999997
+    ]
+  },
+  {
+    "id": "BLITZ-C02-L01",
+    "caption_text_matches_script": true,
+    "frame_times": [
+      2,
+      139.01666666666668,
+      276.03333333333336,
+      260.0199999999999
+    ]
+  },
+  {
+    "id": "BLITZ-C03-L01",
+    "caption_text_matches_script": true,
+    "frame_times": [
+      2,
+      133.98333333333335,
+      265.9666666666667,
+      249.95999999999995
+    ]
+  },
+  {
+    "id": "BLITZ-C01-S01",
+    "caption_text_matches_script": true,
+    "frame_times": [
+      5,
+      13,
+      27
+    ]
+  },
+  {
+    "id": "BLITZ-C01-S02",
+    "caption_text_matches_script": true,
+    "frame_times": [
+      5,
+      13,
+      27
+    ]
+  },
+  {
+    "id": "BLITZ-C01-S03",
+    "caption_text_matches_script": true,
+    "frame_times": [
+      5,
+      13,
+      27
+    ]
+  },
+  {
+    "id": "BLITZ-C02-S01",
+    "caption_text_matches_script": true,
+    "frame_times": [
+      5,
+      13,
+      27
+    ]
+  },
+  {
+    "id": "BLITZ-C02-S02",
+    "caption_text_matches_script": true,
+    "frame_times": [
+      5,
+      13,
+      27
+    ]
+  },
+  {
+    "id": "BLITZ-C02-S03",
+    "caption_text_matches_script": true,
+    "frame_times": [
+      5,
+      13,
+      27
+    ]
+  },
+  {
+    "id": "BLITZ-C03-S01",
+    "caption_text_matches_script": true,
+    "frame_times": [
+      5,
+      13,
+      27
+    ]
+  },
+  {
+    "id": "BLITZ-C03-S02",
+    "caption_text_matches_script": true,
+    "frame_times": [
+      5,
+      13,
+      27
+    ]
+  },
+  {
+    "id": "BLITZ-C03-S03",
+    "caption_text_matches_script": true,
+    "frame_times": [
+      5,
+      13,
+      27
+    ]
+  }
+]

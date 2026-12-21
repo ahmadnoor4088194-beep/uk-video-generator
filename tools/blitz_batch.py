@@ -23,11 +23,14 @@ def assign(j):
         mid=(s['start']+s['end'])/2
         sec=min(timing['sections'],key=lambda x:0 if x['start']<=mid<=x['end'] else min(abs(mid-x['start']),abs(mid-x['end'])))
         pool=TOPICS[c][sec['paragraph']-1].split() if long else [SHORT_TOPICS[j['id']][n%11]]
-        if s['montage']:pool=['roofs','coal','factory','street','home','blackout']
+        if s['montage']:pool=['docklands','tube','anderson','firewatch','blackout']
         name=pool[n%len(pool)]
         if name==previous:name=next((x for x in pool if x!=previous),'roofs' if name!='roofs' else 'street')
         if not (ROOT/(ASSETS+name+'.png')).is_file(): name='blackout'
-        if name==previous: name=['blackout','tube','anderson','docklands','firewatch'][n%5]
+        
+        if name==previous:
+            for alt in ['blackout','tube','anderson','docklands','firewatch']:
+                if alt!=previous: name=alt; break
         previous=name;s['image']=ASSETS+name+'.png'
         s['narration_reference']=s['narration_reference'] or sec['text']
         s['atmosphere']='none';s['transition']='dissolve'
@@ -60,7 +63,8 @@ def main():
                 shutil.move(tmp,output);report=inspect(output,j['format'],batch=True)
             Path(str(output)+'.qc.json').write_text(json.dumps(report,indent=2))
             if not report['automated_pass']:raise RuntimeError('QC failed '+str(report['checks']))
-            j.update(status='complete',duration=report['duration'],timeline=str(path.relative_to(ROOT)),script=f"03_SCRIPTS/GREAT_SMOG_1952/{j['id']}.txt")
+            j.pop('error',None)
+            j.update(status='complete',duration=report['duration'],timeline=str(path.relative_to(ROOT)),script=f"03_SCRIPTS/THE_BLITZ_1940/{j['id']}.txt")
             save();print('COMPLETE',j['id'],report['duration'],flush=True)
             # Reproducible temporary media can be removed once the final passes QC.
             for tmp in [ROOT/'work'/f"visual-{j['id']}.mp4",ROOT/'work'/f"mix-final-{j['id']}.wav"]:tmp.unlink(missing_ok=True)

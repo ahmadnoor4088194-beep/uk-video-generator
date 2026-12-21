@@ -1,5 +1,7 @@
 # Studio handoff
 
+Latest delivery: The Blitz, all twelve MP4s complete and checked. Read `17_PROJECT_DATA/THE-BLITZ-HANDOFF.md`. Review route `/the-blitz.html`; originals and three channel ZIPs are retained. Great Smog also completed previously. No unfinished Blitz render is required.
+
 Current task: Great Smog of London, 1952. Read `17_PROJECT_DATA/GREAT-SMOG-HANDOFF.md` and `17_PROJECT_DATA/batch-great-smog.json` for its progress. This new batch is separate from the previously completed Great Fire films below.
 
 All 12 Great Fire MP4s are complete in 16_FINAL_EXPORTS/GREAT_FIRE_1666. Technical QC, caption text, browser playback and seeking passed. Two initial samples were approved. No YouTube publication is authorised.

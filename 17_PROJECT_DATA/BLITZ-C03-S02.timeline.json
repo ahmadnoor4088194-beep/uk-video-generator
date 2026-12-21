@@ -1,7 +1,7 @@
 {
   "format": "short",
-  "heading": "THE CHEESE BENEATH THE FIRE",
-  "opening_label": "LONDON \u00b7 SEPTEMBER 1666",
+  "heading": "Evacuation Was a Separation",
+  "opening_label": "LONDON \u00b7 SEPTEMBER 1940",
   "duration": 40.0,
   "narration": "04_NARRATION/BLITZ-C03-S02.wav",
   "words": [
@@ -362,14 +362,20 @@
     }
   ],
   "montages": [],
-  "music": null,
-  "sfx": [],
-  "historical_reviewed": false,
+  "music": "07_BACKGROUND_MUSIC/imported/ElevenLabs_audio_elevenlabs-music-v2-5_Original Middle_2026-12-08T17_27_06.mp3",
+  "sfx": [
+    {
+      "path": "08_SOUND_EFFECTS/imported/soundreality-wind-blowing-457954.mp3",
+      "start": 0,
+      "gain_db": -27
+    }
+  ],
+  "historical_reviewed": true,
   "scenes": [
     {
       "start": 0.0,
       "end": 3.6363636363636362,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/blackout.png",
       "narration_reference": "Many children were evacuated from urban centres through Operation Pied Piper.",
       "montage": false,
       "motion": "push",
@@ -383,7 +389,7 @@
     {
       "start": 3.6363636363636362,
       "end": 7.2727272727272725,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/tube.png",
       "narration_reference": "Sending a child away could reduce immediate danger,",
       "montage": false,
       "motion": "track",
@@ -397,7 +403,7 @@
     {
       "start": 7.2727272727272725,
       "end": 10.909090909090908,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/anderson.png",
       "narration_reference": "but it also meant separation and trust in strangers or relatives.",
       "montage": false,
       "motion": "pull",
@@ -411,7 +417,7 @@
     {
       "start": 10.909090909090908,
       "end": 14.545454545454545,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/docklands.png",
       "narration_reference": "Keeping children at home reflected different circumstances, not",
       "montage": false,
       "motion": "vertical",
@@ -425,7 +431,7 @@
     {
       "start": 14.545454545454545,
       "end": 18.181818181818183,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/firewatch.png",
       "narration_reference": "one simple moral choice. During the Blitz, safety",
       "montage": false,
       "motion": "drift",
@@ -439,7 +445,7 @@
     {
       "start": 18.181818181818183,
       "end": 21.818181818181817,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/blackout.png",
       "narration_reference": "was measured in distance from a raid, but families also measured it in",
       "montage": false,
       "motion": "push",
@@ -453,7 +459,7 @@
     {
       "start": 21.818181818181817,
       "end": 25.454545454545453,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/tube.png",
       "narration_reference": "familiarity, care and the possibility of being together when the",
       "montage": false,
       "motion": "track",
@@ -467,7 +473,7 @@
     {
       "start": 25.454545454545453,
       "end": 29.09090909090909,
-      "image": "MISSING_ASSET",
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/docklands.png",
       "narration_reference": "sirens sounded.",
       "montage": false,
       "motion": "pull",
@@ -481,8 +487,8 @@
     {
       "start": 29.09090909090909,
       "end": 32.72727272727273,
-      "image": "MISSING_ASSET",
-      "narration_reference": "",
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/anderson.png",
+      "narration_reference": "Many children were evacuated from urban centres through Operation Pied Piper. Sending a child away could reduce immediate danger, but it also meant separation and trust in strangers or relatives. Keeping children at home reflected different circumstances, not one simple moral choice. During the Blitz, safety was measured in distance from a raid, but families also measured it in familiarity, care and the possibility of being together when the sirens sounded.",
       "montage": false,
       "motion": "vertical",
       "transition": "dissolve",
@@ -495,8 +501,8 @@
     {
       "start": 32.72727272727273,
       "end": 36.36363636363637,
-      "image": "MISSING_ASSET",
-      "narration_reference": "",
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/firewatch.png",
+      "narration_reference": "Many children were evacuated from urban centres through Operation Pied Piper. Sending a child away could reduce immediate danger, but it also meant separation and trust in strangers or relatives. Keeping children at home reflected different circumstances, not one simple moral choice. During the Blitz, safety was measured in distance from a raid, but families also measured it in familiarity, care and the possibility of being together when the sirens sounded.",
       "montage": false,
       "motion": "drift",
       "transition": "dissolve",
@@ -509,8 +515,8 @@
     {
       "start": 36.36363636363637,
       "end": 40.0,
-      "image": "MISSING_ASSET",
-      "narration_reference": "",
+      "image": "05_GENERATED_IMAGES/THE_BLITZ_1940/blackout.png",
+      "narration_reference": "Many children were evacuated from urban centres through Operation Pied Piper. Sending a child away could reduce immediate danger, but it also meant separation and trust in strangers or relatives. Keeping children at home reflected different circumstances, not one simple moral choice. During the Blitz, safety was measured in distance from a raid, but families also measured it in familiarity, care and the possibility of being together when the sirens sounded.",
       "montage": false,
       "motion": "push",
       "transition": "dissolve",
@@ -520,5 +526,14 @@
         0.5
       ]
     }
-  ]
+  ],
+  "id": "BLITZ-C03-S02",
+  "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_03/Short_02.mp4",
+  "production_type": "batch",
+  "visual_disclosure": "AI HISTORICAL ILLUSTRATIONS",
+  "title_lines": [
+    "THE MORNING AFTER",
+    "THE SIREN"
+  ],
+  "montage_label": "A CITY UNDER WARNING"
 }

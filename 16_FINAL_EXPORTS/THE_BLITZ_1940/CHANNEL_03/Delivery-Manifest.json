@@ -1,0 +1,50 @@
+[
+  {
+    "id": "BLITZ-C03-L01",
+    "channel": "CHANNEL_03",
+    "format": "long",
+    "title": "The Morning After the Siren",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_03/Long_Video.mp4",
+    "duration": 267.968,
+    "timeline": "17_PROJECT_DATA/BLITZ-C03-L01.timeline.json",
+    "script": "03_SCRIPTS/THE_BLITZ_1940/BLITZ-C03-L01.txt",
+    "sha256": "8abeaa4f9963c70747ce90bbdcefccfab86e6f29529dfe2c0a0cc62b608bc2bc"
+  },
+  {
+    "id": "BLITZ-C03-S01",
+    "channel": "CHANNEL_03",
+    "format": "short",
+    "title": "What Morning Revealed",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_03/Short_01.mp4",
+    "duration": 40.0,
+    "timeline": "17_PROJECT_DATA/BLITZ-C03-S01.timeline.json",
+    "script": "03_SCRIPTS/THE_BLITZ_1940/BLITZ-C03-S01.txt",
+    "sha256": "3682d147a9af3a0d932c6b972ff87be6ac8070cb1aab7f28b5bd258a7c874ffe"
+  },
+  {
+    "id": "BLITZ-C03-S02",
+    "channel": "CHANNEL_03",
+    "format": "short",
+    "title": "Evacuation Was a Separation",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_03/Short_02.mp4",
+    "duration": 40.0,
+    "timeline": "17_PROJECT_DATA/BLITZ-C03-S02.timeline.json",
+    "script": "03_SCRIPTS/THE_BLITZ_1940/BLITZ-C03-S02.txt",
+    "sha256": "94efb917fd3585d3109bc4a70c7ec5dbf117bba6eb68141660e9780dc3d9ea1c"
+  },
+  {
+    "id": "BLITZ-C03-S03",
+    "channel": "CHANNEL_03",
+    "format": "short",
+    "title": "What \u201cBlitz Spirit\u201d Leaves Out",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_03/Short_03.mp4",
+    "duration": 40.0,
+    "timeline": "17_PROJECT_DATA/BLITZ-C03-S03.timeline.json",
+    "script": "03_SCRIPTS/THE_BLITZ_1940/BLITZ-C03-S03.txt",
+    "sha256": "a4533ab80528e42244f284dbb6023a9b1bc4605fd8c1006304c30f0ae99aae26"
+  }
+]

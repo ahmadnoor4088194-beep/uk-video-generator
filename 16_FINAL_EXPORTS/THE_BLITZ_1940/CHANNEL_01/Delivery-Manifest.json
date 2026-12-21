@@ -1,0 +1,50 @@
+[
+  {
+    "id": "BLITZ-C01-L01",
+    "channel": "CHANNEL_01",
+    "format": "long",
+    "title": "The Night War Came to London",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_01/Long_Video.mp4",
+    "duration": 295.381,
+    "timeline": "17_PROJECT_DATA/BLITZ-C01-L01.timeline.json",
+    "script": "03_SCRIPTS/THE_BLITZ_1940/BLITZ-C01-L01.txt",
+    "sha256": "ce30a9cc0602bb0145ca35bf721eda7b2f578751619d7aab27a7ec9159b79056"
+  },
+  {
+    "id": "BLITZ-C01-S01",
+    "channel": "CHANNEL_01",
+    "format": "short",
+    "title": "The First Night of the Blitz",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_01/Short_01.mp4",
+    "duration": 40.0,
+    "timeline": "17_PROJECT_DATA/BLITZ-C01-S01.timeline.json",
+    "script": "03_SCRIPTS/THE_BLITZ_1940/BLITZ-C01-S01.txt",
+    "sha256": "05b529bc06590deb950f97b687ae81cbf6e28f7f43585f6ada494b9ec1f412b0"
+  },
+  {
+    "id": "BLITZ-C01-S02",
+    "channel": "CHANNEL_01",
+    "format": "short",
+    "title": "Why London Went Dark",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_01/Short_02.mp4",
+    "duration": 40.0,
+    "timeline": "17_PROJECT_DATA/BLITZ-C01-S02.timeline.json",
+    "script": "03_SCRIPTS/THE_BLITZ_1940/BLITZ-C01-S02.txt",
+    "sha256": "979905885011fb6b1ac80ffce2a0dcbb884c8d831e8be957ab9574ad025c2511"
+  },
+  {
+    "id": "BLITZ-C01-S03",
+    "channel": "CHANNEL_01",
+    "format": "short",
+    "title": "Anderson or Morrison?",
+    "status": "complete",
+    "output": "16_FINAL_EXPORTS/THE_BLITZ_1940/CHANNEL_01/Short_03.mp4",
+    "duration": 40.0,
+    "timeline": "17_PROJECT_DATA/BLITZ-C01-S03.timeline.json",
+    "script": "03_SCRIPTS/THE_BLITZ_1940/BLITZ-C01-S03.txt",
+    "sha256": "e0117f7c39b35d39a33769bba335a524404dc98e877b60491044d17bd2eb4df5"
+  }
+]
