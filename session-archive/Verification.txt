@@ -1,0 +1,1 @@
+All 28 GitHub release asset SHA-256 digests and sizes match the archive manifest. Total ZIP size 7350183454 bytes. Contains 1533 files, 89 distinct MP4s and 402 distinct photos/images. Reconstruction script tested with a two-part fixture through extraction.
